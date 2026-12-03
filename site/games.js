@@ -55,6 +55,7 @@
     recitePeeked: false,
     reciteShowText: false,
     reciteMsg: "",
+    close: { phase: "read" },
     ghostEntries: {}, // lineIdx -> typed line
     ghostReveal: {},  // lineIdx -> bool
     ghostCompare: false,
@@ -218,6 +219,7 @@
     const rec = getRecord();
     gameState.ghostLevel = LADDER[Math.min(rec ? rec.step : 0, LADDER.length - 2)];
     resetRecite();
+    resetClose();
 
     if (playPoemSelect) playPoemSelect.value = String(poem.id);
     renderGame();
@@ -314,7 +316,9 @@
       renderProgress();
       return;
     }
-    if (gameState.mode === "recite") {
+    if (gameState.mode === "close") {
+      renderClose(p);
+    } else if (gameState.mode === "recite") {
       renderRecite(p);
     } else if (gameState.mode === "cloze") {
       renderCloze(p);
@@ -1125,6 +1129,404 @@
     document.getElementById("reciteClearBtn").addEventListener("click", () => {
       resetRecite();
       renderGame();
+    });
+  }
+
+  // ---------- Close Reading ----------
+  //
+  // Read the poem once, carefully; then it is hidden and three short rounds,
+  // all generated from the text itself, test how closely it was read:
+  //   1. the poem comes back with a few words swapped for others from the
+  //      same poem, and the reader picks out the changed ones;
+  //   2. lines with one word missing, and four words to choose from;
+  //   3. a handful of lines, some of which belong to a different poem.
+  const CLOSE_KEY = "anthology_close_reading_v1";
+  // Filler words that are too easy to spot when moved, on top of STOPWORDS.
+  const CLOSE_SKIP = new Set([
+    "about", "again", "also", "always", "been", "before", "being", "both", "could", "does", "done",
+    "each", "else", "even", "ever", "every", "here", "just", "like", "many", "more", "most", "much",
+    "must", "never", "only", "other", "over", "perhaps", "shall", "should", "some", "still", "such",
+    "than", "these", "those", "though", "through", "under", "until", "upon", "very", "whom", "whose",
+    "while", "without", "yet", "hath", "doth", "thus", "unto", "have", "after", "because", "might",
+  ]);
+
+  // Enough lines and enough distinct content words to make the rounds fair.
+  function closePlayable(p) {
+    const words = new Set();
+    closeTokens(p.verse).forEach((l) => l.parts.forEach((t) => t.eligible && words.add(t.norm)));
+    return words.size >= 8 && splitPoemUnits(p.verse).units.length >= 4;
+  }
+
+  function loadCloseLog() {
+    try {
+      const log = JSON.parse(localStorage.getItem(CLOSE_KEY) || "{}");
+      return log && typeof log === "object" ? log : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function closeStreak(log) {
+    let n = 0;
+    // A streak survives until the end of today even if today isn't done yet.
+    let offset = log[dayString()] ? 0 : -1;
+    while (log[dayString(offset)]) {
+      n++;
+      offset--;
+    }
+    return n;
+  }
+
+  function dailyPoem() {
+    const pool = poems.filter((p) => p.verse_lines >= 8 && !p.is_collection);
+    const day = dayString();
+    let h = 0;
+    for (const ch of day) h = (h * 31 + ch.charCodeAt(0)) % 2147483647;
+    return pool[(h * 7919) % pool.length] || poems[0];
+  }
+
+  function closeTokens(verse) {
+    return verse.split("\n").map((line, lIdx) => {
+      if (!line.trim()) return { blankLine: true, parts: [] };
+      const parts = line.split(/(\s+)/).map((tok, tIdx) => {
+        if (!tok || /^\s+$/.test(tok)) return { space: true, raw: tok };
+        const m = tok.match(/^([^A-Za-z']*)([A-Za-z'’-]+)([^A-Za-z']*)$/);
+        if (!m) return { raw: tok, key: `${lIdx}-${tIdx}`, prefix: "", word: tok, suffix: "", eligible: false };
+        const [, prefix, word, suffix] = m;
+        const norm = normTok(word);
+        // Lower-case content words only: capitalised words are line openers
+        // or proper nouns, and moving those gives the game away.
+        const eligible =
+          norm.length >= 4 && !STOPWORDS.has(norm) && !CLOSE_SKIP.has(norm) && /^[a-z]+$/.test(word);
+        return { raw: tok, key: `${lIdx}-${tIdx}`, prefix, word, suffix, norm, eligible };
+      });
+      return { blankLine: false, parts };
+    });
+  }
+
+  function wordShape(norm) {
+    const m = norm.match(/(ing|ed|ly|s)$/);
+    return m ? m[1] : "";
+  }
+
+  function pickOtherWords(tok, pool, count, rnd, taken) {
+    const usable = pool.filter((w) => w !== tok.word && !taken.has(w));
+    const near = (w) => Math.abs(w.length - tok.word.length) <= 3;
+    const sameShape = usable.filter((w) => wordShape(w) === wordShape(tok.word) && near(w));
+    const ordered = shuffled(sameShape, rnd).concat(shuffled(usable.filter((w) => !sameShape.includes(w)), rnd));
+    return ordered.slice(0, count);
+  }
+
+  function shuffled(list, rnd) {
+    const out = list.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(rnd() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  }
+
+  // Lines from another poem (same poet if possible, otherwise same era),
+  // in the same kind of text the reader is playing.
+  function impostorLines(p, realLines, count, rnd) {
+    const others = poems.filter((x) => x.file !== p.file);
+    const byPoet = others.filter((x) => x.author === p.author);
+    const byEra = others.filter((x) => x.era_dir === p.era_dir && x.author !== p.author);
+    const avg = realLines.reduce((n, l) => n + l.length, 0) / Math.max(realLines.length, 1);
+    const fits = (l) => l.length >= avg * 0.6 && l.length <= avg * 1.6 && !realLines.includes(l);
+    const found = [];
+    for (const source of shuffled(byPoet, rnd).concat(shuffled(byEra, rnd)).slice(0, 40)) {
+      const lines = splitPoemUnits(versionView(source, gameState.version).verse).units.filter(fits);
+      if (lines.length) found.push(lines[Math.floor(rnd() * lines.length)]);
+      if (found.length === count) break;
+    }
+    return found;
+  }
+
+  function resetClose() {
+    gameState.close = { phase: "read" };
+  }
+
+  function startClose(p) {
+    const rnd = seededRandom(Math.floor(Math.random() * 1e6) + p.id);
+    const lines = closeTokens(p.verse);
+    const eligible = [];
+    lines.forEach((l) => l.parts.forEach((t) => t.eligible && eligible.push(t)));
+    const pool = Array.from(new Set(eligible.map((t) => t.word)));
+    if (!closePlayable(p)) {
+      gameState.close = { phase: "tooshort" };
+      return;
+    }
+
+    // Round 1: swap some words for other words of the poem.
+    const order = shuffled(eligible, rnd);
+    const changeCount = Math.min(6, Math.max(3, Math.round(eligible.length / 8)));
+    const changed = {};
+    const used = new Set();
+    for (const tok of order.slice(0, changeCount)) {
+      const [repl] = pickOtherWords(tok, pool, 1, rnd, used);
+      if (!repl) continue;
+      used.add(repl);
+      changed[tok.key] = repl;
+    }
+
+    // Round 2: a missing word and four candidates, from untouched lines first.
+    const changedLines = new Set(Object.keys(changed).map((k) => k.split("-")[0]));
+    const rest = order.slice(changeCount);
+    const fresh = rest.filter((t) => !changedLines.has(t.key.split("-")[0]));
+    const questions = [];
+    const seenLines = new Set();
+    for (const tok of fresh.concat(rest)) {
+      const lineNo = tok.key.split("-")[0];
+      if (seenLines.has(lineNo) || changed[tok.key]) continue;
+      seenLines.add(lineNo);
+      const options = shuffled([tok.word].concat(pickOtherWords(tok, pool, 3, rnd, new Set())), rnd);
+      questions.push({ key: tok.key, answer: tok.word, options });
+      if (questions.length === 4) break;
+    }
+
+    // Round 3: real lines mixed with lines from another poem.
+    const units = splitPoemUnits(p.verse).units;
+    const real = shuffled(units.filter((l) => l.length >= 15), rnd).slice(0, 4);
+    const fake = impostorLines(p, units, 2, rnd);
+    const lineItems = shuffled(
+      real.map((text) => ({ text, fake: false })).concat(fake.map((text) => ({ text, fake: true }))),
+      rnd
+    );
+
+    gameState.close = {
+      phase: "changes",
+      lines,
+      changed,
+      picked: {},
+      questions,
+      answers: {},
+      lineItems: fake.length ? lineItems : [],
+      linePicks: {},
+      checked: false,
+      scores: {},
+    };
+  }
+
+  function closeWordHtml(tok, text) {
+    return `${escapeHtml(tok.prefix)}${escapeHtml(text)}${escapeHtml(tok.suffix)}`;
+  }
+
+  function closeRoundsTotal(c) {
+    return c.lineItems.length ? 3 : 2;
+  }
+
+  function finishClose(p) {
+    const c = gameState.close;
+    const got = Object.values(c.scores).reduce((n, s) => n + s.got, 0);
+    const outOf = Object.values(c.scores).reduce((n, s) => n + s.outOf, 0);
+    c.pct = outOf ? Math.round((got / outOf) * 100) : 0;
+    const log = loadCloseLog();
+    const today = dayString();
+    if (!log[today] || log[today].pct < c.pct) {
+      log[today] = { file: gameState.source.file, title: p.title, author: p.author, pct: c.pct };
+      localStorage.setItem(CLOSE_KEY, JSON.stringify(log));
+    }
+    c.phase = "done";
+  }
+
+  function renderClose(p) {
+    const c = gameState.close;
+    const log = loadCloseLog();
+    const streak = closeStreak(log);
+    const today = log[dayString()];
+    const daily = dailyPoem();
+    const streakHtml = `<span style="color:var(--muted)">${today ? `Today's reading done (${today.pct}%). ` : ""}${streak ? `${streak}-day reading streak.` : "One careful reading a day builds a streak."}</span>`;
+    const bind = (id, fn) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("click", fn);
+    };
+    let body = "";
+    if (c.phase === "read" && !closePlayable(p)) c.phase = "tooshort";
+
+    if (c.phase === "read" || c.phase === "tooshort") {
+      const isDaily = daily.file === gameState.source.file;
+      body = `
+        <div class="game-controls">
+          <button id="closeStartBtn" class="btn btn-primary btn-sm" ${c.phase === "tooshort" ? "disabled" : ""}>I've Read It — Hide the Poem</button>
+          ${isDaily ? `<span class="badge badge-accent">Today's poem</span>` : `<button id="closeDailyBtn" class="btn btn-ghost btn-sm">Go to Today's Poem</button>`}
+        </div>
+        <div class="status-banner">
+          <span>${c.phase === "tooshort" ? "This one is too short for the reading rounds. Pick a longer poem." : "Read slowly, as often as you like. Then three short rounds: changed words, missing words, and lines that don't belong."}</span>
+          ${streakHtml}
+        </div>
+        <div class="close-verse">${escapeHtml(p.verse)}</div>
+      `;
+    } else if (c.phase === "changes") {
+      const total = Object.keys(c.changed).length;
+      let hits = 0;
+      let falseAlarms = 0;
+      const verseHtml = c.lines
+        .map((line) => {
+          if (line.blankLine) return `<div class="cloze-stanza-break"></div>`;
+          const inner = line.parts
+            .map((tok) => {
+              if (tok.space) return tok.raw;
+              if (!tok.norm) return escapeHtml(tok.raw);
+              const repl = c.changed[tok.key];
+              const picked = !!c.picked[tok.key];
+              let cls = "close-word";
+              let after = "";
+              if (c.checked) {
+                if (repl && picked) {
+                  cls += " is-hit";
+                  hits++;
+                } else if (repl) cls += " is-missed";
+                else if (picked) {
+                  cls += " is-false";
+                  falseAlarms++;
+                }
+                if (repl) after = `<span class="word-reveal-pill">(${escapeHtml(tok.word)})</span>`;
+              } else if (picked) cls += " is-picked";
+              return `<button type="button" class="${cls}" data-close-word="${tok.key}" ${c.checked ? "disabled" : ""}>${closeWordHtml(tok, repl || tok.word)}</button>${after}`;
+            })
+            .join("");
+          return `<div class="cloze-line">${inner}</div>`;
+        })
+        .join("");
+      if (c.checked) c.scores.changes = { got: Math.max(0, hits - falseAlarms), outOf: total };
+      const pickedCount = Object.values(c.picked).filter(Boolean).length;
+      body = `
+        <div class="game-controls">
+          ${c.checked ? `<button id="closeNextBtn" class="btn btn-primary btn-sm">Next Round</button>` : `<button id="closeCheckBtn" class="btn btn-primary btn-sm">Check (${pickedCount} picked)</button>`}
+        </div>
+        <div class="status-banner">
+          <span><strong>Round 1 of ${closeRoundsTotal(c)}.</strong> ${c.checked ? `You found ${hits} of ${total}${falseAlarms ? `, with ${falseAlarms} wrong pick${falseAlarms === 1 ? "" : "s"}` : ""}. The poet's words are in brackets.` : `${total} words have been swapped for other words from this poem. Click the ones that don't belong.`}</span>
+        </div>
+        <div class="cloze-verse">${verseHtml}</div>
+      `;
+    } else if (c.phase === "words") {
+      const byKey = {};
+      c.lines.forEach((line) => line.parts.forEach((t) => t.key && (byKey[t.key] = { tok: t, line })));
+      let right = 0;
+      const qHtml = c.questions
+        .map((q, qi) => {
+          const { tok, line } = byKey[q.key];
+          const lineHtml = line.parts
+            .map((t) => {
+              if (t.space) return t.raw;
+              if (t.key !== q.key) return escapeHtml(t.raw);
+              return c.checked ? `<strong>${closeWordHtml(t, t.word)}</strong>` : `${escapeHtml(t.prefix)}<span class="close-gap">______</span>${escapeHtml(t.suffix)}`;
+            })
+            .join("");
+          const chosen = c.answers[qi];
+          if (c.checked && chosen === q.answer) right++;
+          const opts = q.options
+            .map((o) => {
+              let cls = "close-option";
+              if (c.checked) {
+                if (o === q.answer) cls += " is-hit";
+                else if (o === chosen) cls += " is-missed";
+              } else if (o === chosen) cls += " is-picked";
+              return `<button type="button" class="${cls}" data-close-q="${qi}" data-close-opt="${escapeHtml(o)}" ${c.checked ? "disabled" : ""}>${escapeHtml(o)}</button>`;
+            })
+            .join("");
+          return `<div class="close-question"><div class="close-question-line">${lineHtml}</div><div class="close-options">${opts}</div></div>`;
+        })
+        .join("");
+      if (c.checked) c.scores.words = { got: right, outOf: c.questions.length };
+      const answered = Object.keys(c.answers).length;
+      body = `
+        <div class="game-controls">
+          ${c.checked ? `<button id="closeNextBtn" class="btn btn-primary btn-sm">${c.lineItems.length ? "Next Round" : "See My Result"}</button>` : `<button id="closeCheckBtn" class="btn btn-primary btn-sm" ${answered < c.questions.length ? "disabled" : ""}>Check</button>`}
+        </div>
+        <div class="status-banner">
+          <span><strong>Round 2 of ${closeRoundsTotal(c)}.</strong> ${c.checked ? `${right} of ${c.questions.length} right.` : "Which word did the poet use? Every choice appears somewhere in the poem."}</span>
+        </div>
+        ${qHtml}
+      `;
+    } else if (c.phase === "lines") {
+      const fakes = c.lineItems.filter((x) => x.fake).length;
+      let found = 0;
+      let wrong = 0;
+      const rows = c.lineItems
+        .map((item, i) => {
+          const picked = !!c.linePicks[i];
+          let cls = "close-line-option";
+          if (c.checked) {
+            if (item.fake && picked) {
+              cls += " is-hit";
+              found++;
+            } else if (item.fake) cls += " is-missed";
+            else if (picked) {
+              cls += " is-false";
+              wrong++;
+            }
+          } else if (picked) cls += " is-picked";
+          return `<button type="button" class="${cls}" data-close-line="${i}" ${c.checked ? "disabled" : ""}>${escapeHtml(item.text)}${c.checked && item.fake ? ` <span class="word-reveal-pill">(from another poem)</span>` : ""}</button>`;
+        })
+        .join("");
+      if (c.checked) c.scores.lines = { got: Math.max(0, found - wrong), outOf: fakes };
+      body = `
+        <div class="game-controls">
+          ${c.checked ? `<button id="closeNextBtn" class="btn btn-primary btn-sm">See My Result</button>` : `<button id="closeCheckBtn" class="btn btn-primary btn-sm">Check</button>`}
+        </div>
+        <div class="status-banner">
+          <span><strong>Round 3 of 3.</strong> ${c.checked ? `You caught ${found} of ${fakes}${wrong ? `, and doubted ${wrong} real line${wrong === 1 ? "" : "s"}` : ""}.` : `${fakes} of these lines come from a different poem. Click the ones that don't belong.`}</span>
+        </div>
+        <div class="close-line-list">${rows}</div>
+      `;
+    } else if (c.phase === "done") {
+      const label = { changes: "Changed words", words: "Missing words", lines: "Lines that don't belong" };
+      const parts = Object.entries(c.scores)
+        .map(([k, s]) => `<li>${label[k]}: <strong>${s.got} / ${s.outOf}</strong></li>`)
+        .join("");
+      body = `
+        <div class="result-banner is-pass"><strong>${c.pct}%</strong> on this reading. ${escapeHtml(streakHtml.replace(/<[^>]+>/g, ""))}</div>
+        <ul class="close-summary">${parts}</ul>
+        <div class="game-controls">
+          <button id="closeAgainBtn" class="btn btn-ghost btn-sm">Read It Again</button>
+          ${daily.file === gameState.source.file ? "" : `<button id="closeDailyBtn" class="btn btn-ghost btn-sm">Go to Today's Poem</button>`}
+        </div>
+        <div class="close-verse">${escapeHtml(p.verse)}</div>
+      `;
+    }
+
+    gameStage.innerHTML = `${renderGameHeader(p)}${body}`;
+
+    bind("closeStartBtn", () => {
+      startClose(p);
+      renderGame();
+    });
+    bind("closeDailyBtn", () => preparePoem(daily));
+    bind("closeAgainBtn", () => {
+      resetClose();
+      renderGame();
+    });
+    bind("closeCheckBtn", () => {
+      c.checked = true;
+      renderGame();
+    });
+    bind("closeNextBtn", () => {
+      c.checked = false;
+      if (c.phase === "changes") c.phase = "words";
+      else if (c.phase === "words" && c.lineItems.length) c.phase = "lines";
+      else finishClose(p);
+      renderGame();
+    });
+    gameStage.querySelectorAll("[data-close-word]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        c.picked[btn.dataset.closeWord] = !c.picked[btn.dataset.closeWord];
+        renderGame();
+      });
+    });
+    gameStage.querySelectorAll("[data-close-opt]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        c.answers[Number(btn.dataset.closeQ)] = btn.dataset.closeOpt;
+        renderGame();
+      });
+    });
+    gameStage.querySelectorAll("[data-close-line]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const i = Number(btn.dataset.closeLine);
+        c.linePicks[i] = !c.linePicks[i];
+        renderGame();
+      });
     });
   }
 
