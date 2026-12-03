@@ -7,8 +7,8 @@ date: "c. 1387–1400"
 origin: "England"
 tradition: "Middle English Frame Narrative"
 gender: "Male"
-original_language: "English"
-translator: ""
+original_language: "Middle English"
+translator: "Original Middle English"
 source: "The Complete Works of Geoffrey Chaucer, ed. W. W. Skeat (1900): General Prologue (Wikisource)"
 copyright_status: "public_domain"
 is_collection: false
@@ -20,6 +20,7 @@ verse_lines: 18
 
 **Poet:** Geoffrey Chaucer (c. 1340s–1400)  
 **Origin:** England · **Date:** c. 1387–1400  
+**Translation:** Translated from Middle English by Original Middle English  
 **Source:** The Complete Works of Geoffrey Chaucer, ed. W. W. Skeat (1900): General Prologue (Wikisource)
 
 Whan that Aprille with his shoures sote  

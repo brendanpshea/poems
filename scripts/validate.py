@@ -83,6 +83,127 @@ def parse_poem_file(path: Path) -> tuple[dict, str, str]:
     return meta, verse_text, bio_section
 
 
+MODERN_SUFFIX = ".modern.md"
+MODERN_PUBLISHED = {"approved", "revised"}
+MODERN_STATUSES = MODERN_PUBLISHED | {"sourced", "translated", "needs_revision", "needs_human"}
+MODERN_REQUIRED = {
+    "translation_of",
+    "title",
+    "author",
+    "original_language",
+    "translator",
+    "original_source",
+    "verse_lines",
+    "status",
+}
+
+
+def is_modern(path: Path) -> bool:
+    """True for a modern-translation sibling file (<slug>.modern.md)."""
+    return path.name.endswith(MODERN_SUFFIX)
+
+
+def classic_files(root: Path) -> list[Path]:
+    """All classic poem files under root (skips _-prefixed and .modern.md files)."""
+    return [
+        pf for pf in sorted(root.rglob("*.md")) if not pf.name.startswith("_") and not is_modern(pf)
+    ]
+
+
+def parse_frontmatter(fm_raw: str) -> dict:
+    meta: dict = {}
+    for line in fm_raw.splitlines():
+        if not line.strip() or ":" not in line:
+            continue
+        k, v = line.split(":", 1)
+        k, v = k.strip(), v.strip()
+        if v.startswith('"') and v.endswith('"'):
+            v = json.loads(v)
+        elif v in ("true", "false"):
+            v = v == "true"
+        elif re.fullmatch(r"\d+", v):
+            v = int(v)
+        meta[k] = v
+    return meta
+
+
+def parse_modern_file(path: Path) -> dict:
+    """Parse a .modern.md file into {meta, verse, note, original}."""
+    text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    m = re.match(r"^---\n(.*?)\n---\n(.*)$", text, re.DOTALL)
+    if not m:
+        raise ValueError(f"{path}: missing YAML frontmatter")
+    meta = parse_frontmatter(m.group(1))
+    body = m.group(2)
+    parts = re.split(r"\n## Original[^\n]*\n", body, maxsplit=1)
+    if len(parts) != 2:
+        raise ValueError(f"{path}: missing '## Original' section")
+    head = re.sub(r"\n---\s*$", "", parts[0].rstrip())
+    original = "\n".join(ln.rstrip() for ln in parts[1].strip().splitlines())
+    note = ""
+    nm = re.search(r"\*\*Translator's Note:\*\*(.*)$", head, re.DOTALL)
+    if nm:
+        note = " ".join(nm.group(1).split())
+        head = head[: nm.start()]
+    lines = head.strip().splitlines()
+    if lines and lines[0].startswith("# "):
+        lines = lines[1:]
+    verse = "\n".join(ln.rstrip() for ln in lines).strip()
+    return {"meta": meta, "verse": verse, "note": note, "original": original}
+
+
+def modern_for(classic_path: Path) -> dict | None:
+    """Return the parsed, published modern translation for a classic file, if any."""
+    mp = classic_path.with_name(classic_path.stem + MODERN_SUFFIX)
+    if not mp.exists():
+        return None
+    parsed = parse_modern_file(mp)
+    if parsed["meta"].get("status") not in MODERN_PUBLISHED:
+        return None
+    return parsed
+
+
+def validate_modern_files(errors: list[str]) -> Counter:
+    statuses: Counter[str] = Counter()
+    for mp in sorted(POEMS_DIR.rglob("*" + MODERN_SUFFIX)):
+        try:
+            parsed = parse_modern_file(mp)
+        except Exception as exc:
+            errors.append(str(exc))
+            continue
+        meta = parsed["meta"]
+        missing = MODERN_REQUIRED - set(meta.keys())
+        if missing:
+            errors.append(f"{mp}: missing frontmatter keys {sorted(missing)}")
+            continue
+        status = meta["status"]
+        statuses[status] += 1
+        if status not in MODERN_STATUSES:
+            errors.append(f"{mp}: unknown status '{status}'")
+        classic = mp.with_name(str(meta["translation_of"]))
+        if not classic.exists() or classic.name != mp.name[: -len(MODERN_SUFFIX)] + ".md":
+            errors.append(f"{mp}: translation_of does not name its sibling classic file")
+        else:
+            cmeta, _, _ = parse_poem_file(classic)
+            if cmeta.get("author") != meta["author"]:
+                errors.append(f"{mp}: author differs from classic file")
+            if cmeta.get("original_language", "English") == "English":
+                errors.append(f"{mp}: classic file is not a translation")
+        if not parsed["original"]:
+            errors.append(f"{mp}: empty Original section")
+        if status in MODERN_PUBLISHED:
+            n = count_verse_lines(parsed["verse"])
+            if "PENDING" in parsed["verse"] or n == 0:
+                errors.append(f"{mp}: published but has no translation")
+            if n > 20:
+                errors.append(f"{mp}: {n} verse lines exceeds limit of 20")
+            if meta["verse_lines"] != n:
+                errors.append(f"{mp}: frontmatter verse_lines={meta['verse_lines']} != actual={n}")
+            if not parsed["note"] or parsed["note"] == "PENDING":
+                errors.append(f"{mp}: missing Translator's Note")
+    return statuses
+
+
 def count_verse_lines(verse_text: str) -> int:
     """Count non-blank verse lines (excluding horizontal rule separators)."""
     count = 0
@@ -105,7 +226,7 @@ def validate(strict_total: bool = False) -> int:
     if AUTHORS_FILE.exists():
         authors_db = json.loads(AUTHORS_FILE.read_text(encoding="utf-8"))
 
-    poem_files = sorted(POEMS_DIR.rglob("*.md"))
+    poem_files = classic_files(POEMS_DIR)
     author_counts: Counter[str] = Counter()
     era_counts: Counter[str] = Counter()
     gender_counts: Counter[str] = Counter()
@@ -179,6 +300,8 @@ def validate(strict_total: bool = False) -> int:
         if cnt > cap:
             errors.append(f"Author '{author}' has {cnt} poems (max {cap})")
 
+    modern_statuses = validate_modern_files(errors)
+
     total = sum(author_counts.values())
     post_1900 = era_counts["06_early_twentieth_century"] + era_counts["07_mid_to_contemporary"]
 
@@ -194,6 +317,7 @@ def validate(strict_total: bool = False) -> int:
     print("Top genders:", dict(gender_counts))
     print(f"Unique origins: {len(origin_counts)}, Unique languages: {len(lang_counts)}")
     print("Top 10 authors:", author_counts.most_common(10))
+    print("Modern translations by status:", dict(modern_statuses))
 
     if errors:
         print(f"\nERRORS ({len(errors)}):")

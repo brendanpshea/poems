@@ -24,6 +24,7 @@
     perPage: 24,
     filtered: poems.slice(),
     modalIndex: -1,
+    version: localStorage.getItem("anthologyVersion") || "modern",
   };
 
   // Elements
@@ -149,12 +150,14 @@
           : p.is_collection
             ? `<span class="badge badge-accent">Set</span>`
             : `<span class="badge">${p.verse_lines} lines</span>`;
+        const modernBadge = p.modern ? `<span class="badge badge-accent">Modern</span>` : "";
 
         card.innerHTML = `
           <div>
             <div class="card-top">
               <span class="badge">#${String(p.id).padStart(4, "0")}</span>
               ${tag}
+              ${modernBadge}
             </div>
             <h3>${escapeHtml(p.title)}</h3>
             <div class="card-author">${escapeHtml(p.author)} · ${escapeHtml(p.date)}</div>
@@ -224,9 +227,19 @@
     const p = state.filtered[filteredIdx];
     const authorInfo = authors[p.author] || {};
 
+    const m = p.modern;
+    const version = m ? state.version : "classic";
+    const tabs = document.getElementById("modalVersions");
+    tabs.classList.toggle("hidden", !m);
+    tabs.querySelectorAll(".version-tab").forEach((b) =>
+      b.classList.toggle("active", b.dataset.version === version)
+    );
+
+    const shownLines = version === "modern" ? m.verse_lines : p.verse_lines;
     document.getElementById("modalNum").textContent =
-      `#${String(p.id).padStart(4, "0")} · ${p.verse_lines} verse lines`;
-    document.getElementById("modalTitle").textContent = p.title;
+      `#${String(p.id).padStart(4, "0")} · ${shownLines} verse lines`;
+    document.getElementById("modalTitle").textContent =
+      version === "modern" ? m.title : version === "original" && m.original_title ? m.original_title : p.title;
 
     const metaParts = [
       `<strong>${escapeHtml(p.author)}</strong> (${escapeHtml(p.author_dates)})`,
@@ -234,24 +247,33 @@
       escapeHtml(p.date),
       escapeHtml(p.era_title),
     ];
-    if (p.original_language !== "English" && p.translator) {
+    if (version === "modern") {
+      metaParts.push(`Translated from ${escapeHtml(p.original_language)} by ${escapeHtml(m.translator)}`);
+    } else if (version === "original") {
+      metaParts.push(`Original ${escapeHtml(p.original_language)} text`);
+    } else if (p.original_language !== "English" && p.translator) {
       metaParts.push(`Translated from ${escapeHtml(p.original_language)} by ${escapeHtml(p.translator)}`);
     }
     document.getElementById("modalMeta").innerHTML = metaParts.join(" · ");
-    document.getElementById("modalVerse").textContent = p.verse;
+    document.getElementById("modalVerse").textContent =
+      version === "modern" ? m.verse : version === "original" ? m.original : p.verse;
 
     const edBox = document.getElementById("modalEditorial");
-    if (p.editorial_note) {
-      edBox.textContent = `Editorial Note: ${p.editorial_note}`;
-      edBox.classList.remove("hidden");
-    } else {
-      edBox.classList.add("hidden");
-    }
+    const note =
+      version === "modern"
+        ? `Translator's Note: ${m.note}`
+        : version === "classic" && p.editorial_note
+          ? `Editorial Note: ${p.editorial_note}`
+          : "";
+    edBox.textContent = note;
+    edBox.classList.toggle("hidden", !note);
 
     document.getElementById("modalBio").innerHTML =
       `<strong>About ${escapeHtml(p.author)}:</strong> ${escapeHtml(authorInfo.bio || "")}`;
     document.getElementById("modalSource").textContent =
-      `Source: ${p.source} · File: ${p.file}`;
+      version === "classic"
+        ? `Source: ${p.source} · File: ${p.file}`
+        : `Original text: ${m.original_source} · File: ${p.file.replace(/\.md$/, ".modern.md")}`;
 
     prevPoemBtn.disabled = filteredIdx === 0;
     nextPoemBtn.disabled = filteredIdx === state.filtered.length - 1;
@@ -259,6 +281,14 @@
     modal.classList.remove("hidden");
     history.replaceState(null, "", `#poem=${p.slug}`);
   }
+
+  document.getElementById("modalVersions").addEventListener("click", (e) => {
+    const btn = e.target.closest(".version-tab");
+    if (!btn) return;
+    state.version = btn.dataset.version;
+    localStorage.setItem("anthologyVersion", state.version);
+    openModal(state.modalIndex);
+  });
 
   function closeModal() {
     modal.classList.add("hidden");

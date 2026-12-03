@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from compile import ERA_TITLES
-from validate import ERA_DIRS, count_verse_lines, parse_poem_file
+from validate import ERA_DIRS, classic_files, count_verse_lines, modern_for, parse_poem_file
 
 ROOT = Path(__file__).resolve().parent.parent
 POEMS_DIR = ROOT / "poems"
@@ -30,7 +30,7 @@ def build_site_data() -> None:
         edir = POEMS_DIR / era
         if not edir.exists():
             continue
-        files = sorted(edir.rglob("*.md"))
+        files = classic_files(edir)
         # Sort consistently by author then title
         parsed_list = []
         for pf in files:
@@ -42,10 +42,23 @@ def build_site_data() -> None:
             ed_note = ed_match.group(1).replace("**Editorial Note:**", "").strip() if ed_match else ""
             # Clean trailing two-space markdown line breaks for clean display
             clean_verse = "\n".join(ln.rstrip() for ln in verse_text.splitlines())
-            parsed_list.append((pf, meta, clean_verse, ed_note))
+            modern = modern_for(pf)
+            if modern:
+                mm = modern["meta"]
+                modern = {
+                    "title": mm["title"],
+                    "original_title": mm.get("original_title", ""),
+                    "translator": mm["translator"],
+                    "original_source": mm["original_source"],
+                    "verse_lines": int(mm["verse_lines"]),
+                    "verse": modern["verse"],
+                    "note": modern["note"],
+                    "original": modern["original"],
+                }
+            parsed_list.append((pf, meta, clean_verse, ed_note, modern))
 
         parsed_list.sort(key=lambda item: (item[1]["author"].lower(), item[1]["title"].lower()))
-        for pf, meta, clean_verse, ed_note in parsed_list:
+        for pf, meta, clean_verse, ed_note, modern in parsed_list:
             idx += 1
             poems.append(
                 {
@@ -72,6 +85,8 @@ def build_site_data() -> None:
                     "file": str(pf.relative_to(ROOT)).replace("\\", "/"),
                 }
             )
+            if modern:
+                poems[-1]["modern"] = modern
 
     payload = {
         "meta": {
@@ -90,6 +105,7 @@ def build_site_data() -> None:
     (SITE_DATA_DIR / "anthology.js").write_text(
         "window.ANTHOLOGY_DATA = " + json_str + ";\n", encoding="utf-8"
     )
+    print(f"Modern translations included: {sum(1 for p in poems if 'modern' in p)}")
     print(f"Built site data: {len(poems)} poems, {len(authors_db)} authors -> {SITE_DATA_DIR}")
 
 

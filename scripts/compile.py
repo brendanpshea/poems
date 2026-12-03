@@ -7,7 +7,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from validate import ERA_DIRS, count_verse_lines, parse_poem_file
+from validate import ERA_DIRS, classic_files, count_verse_lines, modern_for, parse_poem_file
 
 ROOT = Path(__file__).resolve().parent.parent
 POEMS_DIR = ROOT / "poems"
@@ -37,9 +37,7 @@ def compile_anthology() -> None:
         edir = POEMS_DIR / era
         if not edir.exists():
             continue
-        for pf in sorted(edir.rglob("*.md")):
-            if pf.name.startswith("_"):
-                continue
+        for pf in classic_files(edir):
             meta, verse_text, bio_section = parse_poem_file(pf)
             # Extract editorial note if present
             raw_text = pf.read_text(encoding="utf-8")
@@ -106,6 +104,15 @@ def compile_anthology() -> None:
             lines.append(verse_text + "\n")
             if ed_note:
                 lines.append(ed_note + "\n")
+            modern = modern_for(pf)
+            if modern:
+                mm = modern["meta"]
+                modern_verse = "\n".join(
+                    ln + "  " if ln.strip() else ln for ln in modern["verse"].splitlines()
+                )
+                lines.append(f"**Modern translation: {mm['title']}** · {mm['translator']}\n")
+                lines.append(modern_verse + "\n")
+                lines.append(f"*Translator's note: {modern['note']}*\n")
 
     lines.append("---\n\n## Biographical Index of Poets\n")
     for author in sorted(author_counts.keys(), key=lambda s: s.lower()):

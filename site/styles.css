@@ -522,6 +522,33 @@ body {
   margin: 0 0 1.4rem;
 }
 
+.version-tabs {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.9rem;
+}
+
+.version-tabs.hidden {
+  display: none;
+}
+
+.version-tab {
+  font: inherit;
+  font-size: 0.82rem;
+  padding: 0.25rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: inherit;
+  cursor: pointer;
+}
+
+.version-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
 .editorial-box {
   background: var(--accent-soft);
   border-left: 3px solid var(--accent);
