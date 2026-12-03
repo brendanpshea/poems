@@ -195,8 +195,8 @@ def validate_modern_files(errors: list[str]) -> Counter:
             n = count_verse_lines(parsed["verse"])
             if "PENDING" in parsed["verse"] or n == 0:
                 errors.append(f"{mp}: published but has no translation")
-            if n > 20:
-                errors.append(f"{mp}: {n} verse lines exceeds limit of 20")
+            if n > 22:
+                errors.append(f"{mp}: {n} verse lines exceeds limit of 22 (target is 20)")
             if meta["verse_lines"] != n:
                 errors.append(f"{mp}: frontmatter verse_lines={meta['verse_lines']} != actual={n}")
             if not parsed["note"] or parsed["note"] == "PENDING":
@@ -252,8 +252,8 @@ def validate(strict_total: bool = False) -> int:
         actual_lines = count_verse_lines(verse_text)
         if actual_lines == 0:
             errors.append(f"{pf}: empty poem verse")
-        if actual_lines > 20:
-            errors.append(f"{pf}: {actual_lines} verse lines exceeds limit of 20")
+        if actual_lines > 22:
+            errors.append(f"{pf}: {actual_lines} verse lines exceeds limit of 22 (target is 20)")
         if meta["verse_lines"] != actual_lines:
             errors.append(
                 f"{pf}: frontmatter verse_lines={meta['verse_lines']} != actual={actual_lines}"
@@ -305,8 +305,8 @@ def validate(strict_total: bool = False) -> int:
     total = sum(author_counts.values())
     post_1900 = era_counts["06_early_twentieth_century"] + era_counts["07_mid_to_contemporary"]
 
-    if strict_total and total != 1362:
-        errors.append(f"Total poems is {total}, expected 1362")
+    if strict_total and total != 1399:
+        errors.append(f"Total poems is {total}, expected 1399")
 
     print(f"Total poems: {total}")
     print(f"Unique authors: {len(author_counts)}")

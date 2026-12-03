@@ -58,12 +58,12 @@ def compile_anthology() -> None:
     post_1900 = len(era_poems["06_early_twentieth_century"]) + len(era_poems["07_mid_to_contemporary"])
 
     lines: list[str] = []
-    lines.append("# A Global Anthology of 1,362 Lyric Poems (1000 BCE – Present)\n")
+    lines.append("# A Global Anthology of 1,399 Lyric Poems (1000 BCE – Present)\n")
     lines.append(
         "> *Compiled from individual poem files across seven historical eras, representing diverse global traditions, languages (in English or verified English translation), and voices.*\n"
     )
     lines.append("## Editorial Principles\n")
-    lines.append("- **Scope:** 1,362 lyric poems and substantial long-poem, saga, and verse-drama excerpts spanning ~1000 BCE to the 21st century.")
+    lines.append("- **Scope:** 1,399 lyric poems and substantial long-poem, saga, and verse-drama excerpts spanning ~1000 BCE to the 21st century.")
     lines.append("- **Brevity:** Every entry is at most 20 verse lines (including short-form sets of ~3 haiku, tanka, or fragments).")
     lines.append("- **Breadth:** No author appears more than 20 times (with an explicit allowance up to 35 for William Shakespeare's sonnets and dramatic speeches), reserved only for major canonical figures.")
     lines.append("- **Copyright & Fair Use:** Pre-1931 publications and verified public-domain/open-license works appear in full; post-1930 copyrighted works appear strictly as brief, clearly safe fair-use excerpts with editorial context.")

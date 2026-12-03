@@ -2532,5 +2532,47 @@
     "tradition": "Stoic Hymn",
     "gender": "Male",
     "bio": "Stoic philosopher, successor to Zeno of Citium as head of the Stoa, whose Hymn to Zeus is the chief surviving Stoic poem."
+  },
+  "John Masefield": {
+    "dates": "1878–1967",
+    "origin": "England",
+    "tradition": "Edwardian / Georgian Lyric",
+    "gender": "Male",
+    "bio": "English poet and novelist, Poet Laureate from 1930 to 1967, best known for his sea poems and narrative verse."
+  },
+  "Lewis Carroll": {
+    "dates": "1832–1898",
+    "origin": "England",
+    "tradition": "Victorian Nonsense Verse",
+    "gender": "Male",
+    "bio": "Pen name of Charles Lutwidge Dodgson, English mathematician and author of Alice's Adventures in Wonderland and its sequel, famed for nonsense verse."
+  },
+  "Walter de la Mare": {
+    "dates": "1873–1956",
+    "origin": "England",
+    "tradition": "Georgian / Edwardian Lyric",
+    "gender": "Male",
+    "bio": "English poet, short-story writer, and novelist known for haunting, dreamlike verse for adults and children."
+  },
+  "Isaac Rosenberg": {
+    "dates": "1890–1918",
+    "origin": "England",
+    "tradition": "World War I Trench Poetry",
+    "gender": "Male",
+    "bio": "English poet and painter of Jewish immigrant parentage, killed on the Western Front in 1918, whose compressed, original war poems were collected posthumously."
+  },
+  "Dorothy Parker": {
+    "dates": "1893–1967",
+    "origin": "United States",
+    "tradition": "American Wit / Algonquin Round Table",
+    "gender": "Female",
+    "bio": "Dorothy Parker (1893–1967) was an American poet, short-story writer and critic, a member of the Algonquin Round Table, whose first poetry collection, Enough Rope (1926), was a bestseller."
+  },
+  "Edwin Arlington Robinson": {
+    "dates": "1869–1935",
+    "origin": "United States",
+    "tradition": "American Modernist / New England Realist",
+    "gender": "Male",
+    "bio": "Edwin Arlington Robinson (1869–1935) was an American poet from Gardiner, Maine, famed for his character sketches of small-town New England life, and winner of three Pulitzer Prizes for poetry."
   }
 }

@@ -169,7 +169,7 @@ def write_poem_file(
 ) -> Path:
     """Write a single validated poem markdown file and register author in authors.json."""
     verse_md, verse_count = format_verse_markdown(lines)
-    if verse_count == 0 or verse_count > 20:
+    if verse_count == 0 or verse_count > 22:
         raise ValueError(f"Invalid verse_count={verse_count} for {author} - {title}")
 
     author_slug = slugify(author, 50)

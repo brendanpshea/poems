@@ -90,7 +90,7 @@ def build_site_data() -> None:
 
     payload = {
         "meta": {
-            "title": "A Global Anthology of 1,362 Lyric Poems (1000 BCE – Present)",
+            "title": "A Global Anthology of 1,399 Lyric Poems (1000 BCE – Present)",
             "total_poems": len(poems),
             "total_authors": len(authors_db),
             "eras": [{"id": e, "title": ERA_TITLES[e]} for e in ERA_DIRS],
