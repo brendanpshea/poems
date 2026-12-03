@@ -104,7 +104,7 @@ def compile_anthology() -> None:
             lines.append(verse_text + "\n")
             if ed_note:
                 lines.append(ed_note + "\n")
-            modern = modern_for(pf)
+            modern = None if meta.get("modern_only") else modern_for(pf)
             if modern:
                 mm = modern["meta"]
                 modern_verse = "\n".join(

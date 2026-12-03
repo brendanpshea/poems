@@ -1,0 +1,13 @@
+# Brief: Old Norse (Eddic poems, Egill) and the Finnish Kalevala
+
+**Voice and register.** The Eddic voices (the seeress, Odin, the gnomic speaker) are terse, impersonal and grave: short clauses, few adjectives, no ornament beyond the kenning. Egill is the same but knotted and personal, a grieving old man struggling to make verse at all. The Kalevala singer is expansive and warm, talking to a fellow singer, piling up near-synonyms. English: plain monosyllabic speech for the Norse; plain but rhythmic, repetitive speech for the Finnish. No "lo", "yore", "ween".
+
+**Form.** Norse fornyrðislag, ljóðaháttr and kviðuháttr have two-stress half-lines bound by alliteration, unrhymed. I keep the line count and stanza shape exactly, two (sometimes three) stresses a line, and use alliteration where it comes naturally, never forced. The Kalevala's trochaic tetrameter here is printed two verses to a line; I keep each long line as two loose four-beat halves, falling (trochaic) rhythm where it is easy, with the parallelism intact, since repetition is the form.
+
+**Fixed renderings.** æsir: "the gods". Valföðr: "Father of the Slain". Fimbultýr: "the Mighty God". Iðavöllr: "Idavoll". moldþinurr: "the serpent that ringed the earth". mjötviðr: "the measuring tree". fé: "herds". orðstírr / dómr: "name" / "verdict". Viðurr's theft: "Odin's plunder" (the mead of poetry). ilman tyttö: "daughter of the air"; Pohja: "the North"; virsi: "song".
+
+**What the old translations get wrong.** Bellows (Hávamál 76) is misaligned: it begins with a line of stanza 75 and cuts the last line of 77 ("dómr um dauðan hvern"). His "I ween" and "Thou wilt" are archaic; "who gave me bread" (Völuspá 2) narrows *fœdda* ("raised"). His Völuspá passages run on into stanzas the Original lacks. Green gives Egill four lines where the Original has eight, dropping the scales of song, Odin's plunder and the mind's hiding place. Crawford pads hugely ("Mastered by desire impulsive" for "my mind wants"), invents "prairies" and "Waves her coach", and drops the North and the two directions.
+
+**Keep / give up.** Keep line order, the kennings (glossed only in the Translator's Note), the refrain repetitions (Deyr fé...), the parallel pairs. Give up strict alliteration and syllable counts.
+
+**Pitfalls.** *Sældu* (Háv. 139) is often emended to *seldu* "gave": read as "gave". *Íviðjur* (Völ. 2): giantesses or "wood-dwellers"; I use "wood-women". *Fyr mold neðan*: the World Tree still a seed under the soil, not "mighty roots". *Iästä* (Kalevala): "from the east". *Luonnotar* is a title, "nature-spirit", not a name. *Dæma* means "talk over", not "judge".

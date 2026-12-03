@@ -1,0 +1,13 @@
+# Translation brief: French poets, 1829–1913 (Hugo, Desbordes-Valmore, Nerval, Verlaine, Rimbaud, Rostand, Apollinaire)
+
+**1. Voice and register.** Hugo is public and plain-spoken even in grief ("Demain, dès l'aube" is almost prose). Desbordes-Valmore is intimate and direct. Nerval is hermetic but uses simple syntax. Verlaine is song: short words, repetition, sound before sense. Rimbaud is sensual and blunt. Cyrano is bravura. Apollinaire is unpunctuated and conversational. The common register is plain spoken English with contractions where speech would use them, and no elevated diction.
+
+**2. Form.** The alexandrine becomes a loose six-beat line (Hugo, Desbordes-Valmore, Rimbaud's "Sensation", Cyrano). Decasyllables become loose pentameter. The three sonnets (Nerval, "Le Dormeur du val", "Voyelles") are iambic pentameter with each original's quatrain/tercet layout, keeping the original's rhyme pattern where slant rhyme allows. Verlaine's short-line poems keep their line lengths and refrains. Rhyme is slant and opportunistic elsewhere. Apollinaire stays unpunctuated.
+
+**3. Fixed renderings.** âme = soul; cœur = heart; rêve = dream; sanglot = sob; langueur = languor; pleurer = weep or cry; flots = waves; siècle = the age; triste = sad; nue = sky/air; trou = hole (both times in Rimbaud); panache = panache; Seigneur = Lord.
+
+**4. Old translations checked against the originals.** Carrington pads Hugo's last line into "The Lord, our great Creator, His glory we proclaim!" and has the sails "to Harfleur come" when they go *down toward* it. Dutt's "Roses" invents "flowers I pick daily", a river and "embers". Lang's Nerval drops "widower", invents "golden grain" and turns the fairy's cries into "laughter". Wingate inverts Verlaine's line 7: the dancers do *not* believe in their happiness. Dowson puts life "up there", but *là* means out in the town. Hooker's Cyrano invents "sweep all the stars away". Archaisms throughout: thee, hath, swayeth, mine heart.
+
+**5. Priorities.** Keep repetitions and refrains, sound, line shape and key images. Give up full rhyme and exact syllable counts. Never explain an allusion inside the verse.
+
+**6. Pitfalls.** *Candeur* means whiteness, not candour. *Bohémien* means wanderer as well as artist. *Il pleure* is impersonal, like *il pleut*, and *s'écœure* puns on *cœur*. *Nue* means both "bare" and "cloud". *Vie opportune* = a favourable life. In Nerval, the fairy is Mélusine, *abolie* means wiped out, and the title comes from *Ivanhoe*. Port-Aviation was an airfield. Avoid Wilbur's and Padgett's phrasing ("bells end the day", "elderly world", "fed up").

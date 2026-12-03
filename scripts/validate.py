@@ -85,7 +85,7 @@ def parse_poem_file(path: Path) -> tuple[dict, str, str]:
 
 MODERN_SUFFIX = ".modern.md"
 MODERN_PUBLISHED = {"approved", "revised"}
-MODERN_STATUSES = MODERN_PUBLISHED | {"sourced", "translated", "needs_revision", "needs_human"}
+MODERN_STATUSES = MODERN_PUBLISHED | {"sourced", "translated", "needs_revision", "needs_human", "held"}
 MODERN_REQUIRED = {
     "translation_of",
     "title",
@@ -181,7 +181,12 @@ def validate_modern_files(errors: list[str]) -> Counter:
         if status not in MODERN_STATUSES:
             errors.append(f"{mp}: unknown status '{status}'")
         classic = mp.with_name(str(meta["translation_of"]))
-        if not classic.exists() or classic.name != mp.name[: -len(MODERN_SUFFIX)] + ".md":
+        if meta.get("modern_only") and not classic.exists():
+            # New entry with no older translation: its classic-format file is generated
+            # from this file by scripts/make_modern_only.py once the translation is approved.
+            if status in MODERN_PUBLISHED:
+                errors.append(f"{mp}: run scripts/make_modern_only.py to generate its entry file")
+        elif not classic.exists() or classic.name != mp.name[: -len(MODERN_SUFFIX)] + ".md":
             errors.append(f"{mp}: translation_of does not name its sibling classic file")
         else:
             cmeta, _, _ = parse_poem_file(classic)

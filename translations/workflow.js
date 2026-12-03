@@ -105,7 +105,7 @@ function translatePrompt(a, sourced) {
   return `${COMMON}
 
 YOUR JOB: make new modern English translations of these poems by ${a.author}, working from the ORIGINAL text in each skeleton's "## Original" section:
-${sourced.map(p => `- ${p.modern_file}  (old translation: ${p.classic_file})`).join('\n')}
+${sourced.map(p => `- ${p.modern_file}  ${p.classic_file ? '(old translation: ' + p.classic_file + ')' : '(new entry: no old translation exists; do not change any front matter keys other than title, verse_lines and status)'}`).join('\n')}
 
 ${HOUSE}
 
@@ -128,7 +128,7 @@ function reviewPrompt(a, sourced) {
 YOUR JOB: independently review new modern translations of poems by ${a.author}. You did not write them. Be exacting but fair: the aim is translations that are accurate and read as real contemporary English poems, not ones that match your own preferences.
 
 Files (each holds the new translation, a Translator's Note, and the "## Original" source text):
-${sourced.map(p => `- ${p.modern_file}  (old translation: ${p.classic_file})`).join('\n')}
+${sourced.map(p => `- ${p.modern_file}  ${p.classic_file ? '(old translation: ' + p.classic_file + ')' : '(new entry: no old translation exists; do not change any front matter keys other than title, verse_lines and status)'}`).join('\n')}
 Also read the brief translations/briefs/${a.slug}.md. Do NOT read anything under translations/notes/.
 
 ${HOUSE}
@@ -161,7 +161,7 @@ Return, per poem, one line on what you changed or declined.`
 
 const results = await pipeline(
   args,
-  a => a.files ? { poems: a.files.map(f => ({ classic_file: f + '.md', modern_file: f + '.modern.md', sourced: true, note: '' })) } : agent(sourcePrompt(a), { label: `source:${a.slug}`, phase: 'Source', schema: SOURCE_SCHEMA, model: 'sonnet', agentType: 'general-purpose' }),
+  a => a.files ? { poems: a.files.map(f => ({ classic_file: a.noClassic ? '' : f + '.md', modern_file: f + '.modern.md', sourced: true, note: '' })) } : agent(sourcePrompt(a), { label: `source:${a.slug}`, phase: 'Source', schema: SOURCE_SCHEMA, model: 'sonnet', agentType: 'general-purpose' }),
   async (src, a) => {
     const sourced = src.poems.filter(p => p.sourced && p.modern_file)
     const unsourced = src.poems.filter(p => !(p.sourced && p.modern_file))

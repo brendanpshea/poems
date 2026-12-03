@@ -87,6 +87,8 @@ def build_site_data() -> None:
             )
             if modern:
                 poems[-1]["modern"] = modern
+            if meta.get("modern_only"):
+                poems[-1]["modern_only"] = True
 
     payload = {
         "meta": {

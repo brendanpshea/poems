@@ -228,12 +228,14 @@
     const authorInfo = authors[p.author] || {};
 
     const m = p.modern;
-    const version = m ? state.version : "classic";
+    let version = m ? state.version : "classic";
+    if (p.modern_only && version === "classic") version = "modern";
     const tabs = document.getElementById("modalVersions");
     tabs.classList.toggle("hidden", !m);
-    tabs.querySelectorAll(".version-tab").forEach((b) =>
-      b.classList.toggle("active", b.dataset.version === version)
-    );
+    tabs.querySelectorAll(".version-tab").forEach((b) => {
+      b.classList.toggle("active", b.dataset.version === version);
+      b.hidden = b.dataset.version === "classic" && !!p.modern_only;
+    });
 
     const shownLines = version === "modern" ? m.verse_lines : p.verse_lines;
     document.getElementById("modalNum").textContent =
