@@ -15,7 +15,28 @@
     "will", "with", "would", "ye", "you", "your"
   ]);
 
+  const VERSION_KEY = "anthologyGameVersion";
+
+  // The games play either the older ("classic") text or, where one exists,
+  // the modern translation. A poem with only a modern text always uses it.
+  function hasVersionChoice(poem) {
+    return !!poem.modern && !poem.modern_only;
+  }
+
+  function versionView(poem, version) {
+    if (!poem.modern || (version !== "modern" && !poem.modern_only)) return poem;
+    const m = poem.modern;
+    return Object.assign({}, poem, {
+      title: m.title || poem.title,
+      verse: m.verse,
+      verse_lines: m.verse_lines || m.verse.split("\n").filter((l) => l.trim()).length,
+      playingModern: true,
+    });
+  }
+
   const gameState = {
+    version: localStorage.getItem(VERSION_KEY) === "classic" ? "classic" : "modern",
+    source: null, // the anthology entry; `poem` is the version of it being played
     poem: poems.find((p) => p.verse_lines <= 12) || poems[0],
     mode: "cloze",
     clozeRate: 0.3,
@@ -168,7 +189,10 @@
     return { units, segmented };
   }
 
-  function preparePoem(poem) {
+  function preparePoem(source) {
+    source = poems.find((x) => x.id === source.id) || source;
+    const poem = versionView(source, gameState.version);
+    gameState.source = source;
     gameState.poem = poem;
     gameState.clozeSeed = (gameState.clozeSeed % 997) + 1;
     gameState.clozeEntries = {};
@@ -245,14 +269,26 @@
     gameState.clozeTokens = parsed;
   }
 
+  function versionToggleHtml() {
+    const src = gameState.source;
+    if (!src || !src.modern) return "";
+    if (!hasVersionChoice(src)) return `<span class="game-version-note">Modern translation</span>`;
+    const btn = (v, label) =>
+      `<button type="button" class="version-tab${gameState.version === v ? " active" : ""}" data-game-version="${v}">${label}</button>`;
+    return `<div class="version-tabs game-version-tabs" role="group" aria-label="Text to practice">${btn("modern", "Modern")}${btn("classic", "Classic")}</div>`;
+  }
+
   function renderGameHeader(p) {
     return `
       <div class="game-header">
         <div>
           <h2>${escapeHtml(p.title)}</h2>
-          <div class="game-subtitle">${escapeHtml(p.author)} (${escapeHtml(p.author_dates)}) · ${escapeHtml(p.origin)} · ${p.verse_lines} lines</div>
+          <div class="game-subtitle">${escapeHtml(p.author)} (${escapeHtml(p.author_dates)}) · ${escapeHtml(p.origin)} · ${p.verse_lines} lines${p.playingModern ? " · modern translation" : ""}</div>
         </div>
-        <button id="openInReaderBtn" class="btn btn-ghost btn-sm">Read Full Bio &amp; Notes</button>
+        <div class="game-header-actions">
+          ${versionToggleHtml()}
+          <button id="openInReaderBtn" class="btn btn-ghost btn-sm">Read Full Bio &amp; Notes</button>
+        </div>
       </div>
     `;
   }
@@ -270,6 +306,15 @@
     } else if (gameState.mode === "ghost") {
       renderGhost(p);
     }
+
+    gameStage.querySelectorAll("[data-game-version]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (btn.dataset.gameVersion === gameState.version) return;
+        gameState.version = btn.dataset.gameVersion;
+        localStorage.setItem(VERSION_KEY, gameState.version);
+        preparePoem(gameState.source);
+      });
+    });
 
     const openReaderBtn = document.getElementById("openInReaderBtn");
     if (openReaderBtn) {

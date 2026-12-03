@@ -943,3 +943,20 @@ body.dark .compare-verse .hl-variant {
     padding: 1.25rem;
   }
 }
+
+.game-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.game-version-tabs {
+  margin: 0;
+}
+
+.game-version-note {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
