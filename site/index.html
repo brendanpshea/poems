@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Anthology of 1,330 Lyric Poems (1000 BCE – Present)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="eyebrow">1000 BCE – Present · 42 Languages · 1,330 Poems &amp; Verse Excerpts</span>
+        <h1>A Global Anthology of Lyric Poetry</h1>
+        <p class="subtitle">Curated across seven historical eras, each poem ≤ 20 lines, with verified translations, author biographies, and fair-use editorial notes.</p>
+      </div>
+      <div class="header-actions">
+        <button id="randomBtn" class="btn btn-primary" title="Open a random poem">Surprise Me</button>
+        <button id="themeToggle" class="btn btn-ghost" title="Toggle reading theme">Dark Mode</button>
+      </div>
+    </div>
+    <nav class="main-tabs" aria-label="Views">
+      <button class="tab-btn active" data-view="explore">Explore Poems</button>
+      <button class="tab-btn" data-view="play">Memorize &amp; Play</button>
+      <button class="tab-btn" data-view="poets">Poet Directory</button>
+      <button class="tab-btn" data-view="stats">Statistics &amp; Diversity</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- EXPLORE VIEW -->
+    <section id="view-explore" class="view active">
+      <aside class="filters-panel" aria-label="Filters">
+        <div class="filter-group">
+          <label for="searchInput">Search poems, lines, or poets</label>
+          <input id="searchInput" type="search" placeholder="e.g. moon, Sappho, Dickinson, haiku..." />
+        </div>
+
+        <div class="filter-group">
+          <label for="eraFilter">Historical Era</label>
+          <select id="eraFilter">
+            <option value="">All Eras (1,330)</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="langFilter">Original Language</label>
+          <select id="langFilter">
+            <option value="">All Languages</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="genderFilter">Poet Gender</label>
+          <select id="genderFilter">
+            <option value="">All</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="originFilter">Culture / Origin</label>
+          <select id="originFilter">
+            <option value="">All Origins</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="typeFilter">Edition / Format</label>
+          <select id="typeFilter">
+            <option value="">All Formats</option>
+            <option value="public_domain">Complete Public Domain</option>
+            <option value="fair_use_excerpt">Fair-Use Excerpt</option>
+            <option value="collection">Short-Form Set (Haiku / Tanka / Fragments)</option>
+            <option value="translated">Translated Works Only</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="authorFilter">Poet</label>
+          <select id="authorFilter">
+            <option value="">All Poets</option>
+          </select>
+        </div>
+
+        <button id="clearFiltersBtn" class="btn btn-ghost full-width">Reset All Filters</button>
+      </aside>
+
+      <div class="results-area">
+        <div class="results-toolbar">
+          <div id="resultsCount" class="results-count">Loading anthology...</div>
+          <div class="sort-wrap">
+            <label for="sortSelect">Sort:</label>
+            <select id="sortSelect">
+              <option value="chronological">Chronological (Era)</option>
+              <option value="author">Poet (A–Z)</option>
+              <option value="title">Poem Title (A–Z)</option>
+              <option value="shortest">Shortest First</option>
+              <option value="longest">Longest First (≤20)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="poemGrid" class="poem-grid"></div>
+        <div id="pagination" class="pagination"></div>
+      </div>
+    </section>
+
+    <!-- POETS DIRECTORY VIEW -->
+    <section id="view-poets" class="view">
+      <div class="poets-toolbar">
+        <input id="poetSearchInput" type="search" placeholder="Filter poets by name, origin, or tradition..." />
+        <div id="poetCount" class="results-count"></div>
+      </div>
+      <div id="poetGrid" class="poet-grid"></div>
+    </section>
+
+    <!-- MEMORIZE & PLAY VIEW -->
+    <section id="view-play" class="view">
+      <div class="play-layout">
+        <aside class="play-sidebar">
+          <div class="filter-group">
+            <label for="playSearchInput">Find a poem to practice</label>
+            <input id="playSearchInput" type="search" placeholder="Search title or poet..." />
+          </div>
+          <div class="filter-group">
+            <label for="playPoemSelect">Select poem</label>
+            <select id="playPoemSelect"></select>
+          </div>
+          <div class="play-quick-btns">
+            <button id="playRandomBtn" class="btn btn-primary btn-sm">Random Poem</button>
+            <button id="playShortBtn" class="btn btn-ghost btn-sm">Short (≤10 lines)</button>
+          </div>
+
+          <hr class="divider" />
+
+          <div class="filter-group">
+            <label>Game Mode</label>
+            <div class="mode-pills" role="tablist">
+              <button class="mode-pill active" data-mode="cloze">1. Gentle Cloze</button>
+              <button class="mode-pill" data-mode="scramble">2. Line Scramble</button>
+              <button class="mode-pill" data-mode="ghost">3. Ghost Letters</button>
+              <button class="mode-pill" data-mode="notebook">Remix Notebook <span id="remixCountBadge" class="badge">0</span></button>
+            </div>
+          </div>
+
+          <div class="philosophy-note">
+            <strong>No wrong answers:</strong> Words or line orders that differ from the poet's are treated as your own creative remix—never penalized.
+          </div>
+        </aside>
+
+        <div class="play-main">
+          <div id="gameStage" class="game-stage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS VIEW -->
+    <section id="view-stats" class="view">
+      <div id="statsContainer" class="stats-container"></div>
+    </section>
+  </main>
+
+  <!-- POEM READER MODAL -->
+  <div id="readerModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <article class="modal-card">
+      <div class="modal-top">
+        <span id="modalNum" class="badge"></span>
+        <div class="modal-nav">
+          <button id="playThisPoemBtn" class="btn btn-primary btn-sm" title="Practice memorizing or remixing this poem">Memorize / Play</button>
+          <button id="prevPoemBtn" class="btn btn-ghost btn-sm" title="Previous poem (Left Arrow)">← Prev</button>
+          <button id="nextPoemBtn" class="btn btn-ghost btn-sm" title="Next poem (Right Arrow)">Next →</button>
+          <button id="closeModalBtn" class="btn btn-ghost btn-sm" title="Close (Esc)">✕</button>
+        </div>
+      </div>
+
+      <h2 id="modalTitle"></h2>
+      <div id="modalMeta" class="modal-meta"></div>
+
+      <div id="modalVerse" class="modal-verse"></div>
+
+      <div id="modalEditorial" class="editorial-box hidden"></div>
+
+      <div class="modal-footer">
+        <div id="modalBio" class="bio-box"></div>
+        <div id="modalSource" class="source-line"></div>
+      </div>
+    </article>
+  </div>
+
+  <script src="data/anthology.js"></script>
+  <script src="app.js"></script>
+  <script src="games.js"></script>
+</body>
+</html>
