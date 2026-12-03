@@ -2483,5 +2483,54 @@
     "tradition": "Mid-Century Irish Realist Long Poem",
     "gender": "Male",
     "bio": "Irish poet from County Monaghan whose landmark long poem The Great Hunger and lyrics like 'On Raglan Road' transformed post-Yeatsian Irish poetry."
+  },
+  "Laozi": {
+    "dates": "traditionally 6th century BCE",
+    "origin": "China (Zhou dynasty)",
+    "tradition": "Chinese (Daoist)",
+    "gender": "Male",
+    "bio": "Laozi is the semi-legendary Chinese sage traditionally credited as author of the Tao Te Ching and as an elder contemporary of Confucius, though modern scholars regard the text as a composite compiled in the Warring States period."
+  },
+  "Zhuangzi": {
+    "dates": "c. 369-286 BCE",
+    "origin": "China (Zhou dynasty)",
+    "tradition": "Chinese (Daoist)",
+    "gender": "Male",
+    "bio": "Zhuangzi (Zhuang Zhou) was a Chinese philosopher of the Warring States period to whom the Zhuangzi is traditionally attributed, though scholars hold that only its Inner Chapters are likely his own work."
+  },
+  "Phaedrus": {
+    "dates": "c. 15 BCE – c. 50 CE",
+    "origin": "Ancient Rome",
+    "tradition": "Latin Fable Verse",
+    "gender": "Male",
+    "bio": "Thracian-born freedman of the emperor Augustus who retold Aesopic fables in Latin iambic senarii."
+  },
+  "Babrius": {
+    "dates": "fl. c. 2nd century CE",
+    "origin": "Roman Greece",
+    "tradition": "Greek Fable Verse (Choliambic)",
+    "gender": "Male",
+    "bio": "Hellenized Roman-era poet who versified Aesop's fables in Greek choliambic verse."
+  },
+  "Xenophanes": {
+    "dates": "c. 570 – c. 475 BCE",
+    "origin": "Colophon, Ionia (later Elea)",
+    "tradition": "Presocratic Philosophical Poetry",
+    "gender": "Male",
+    "bio": "Ionian poet-philosopher from Colophon who attacked anthropomorphic gods and is often counted the forerunner of the Eleatic school."
+  },
+  "Parmenides": {
+    "dates": "c. 515 – c. 450 BCE",
+    "origin": "Elea, Magna Graecia",
+    "tradition": "Presocratic Philosophical Poetry",
+    "gender": "Male",
+    "bio": "Philosopher of Elea who set out his doctrine of being in a hexameter poem presented as a goddess's revelation."
+  },
+  "Cleanthes": {
+    "dates": "c. 331 – c. 232 BCE",
+    "origin": "Assos, Troad (worked in Athens)",
+    "tradition": "Stoic Hymn",
+    "gender": "Male",
+    "bio": "Stoic philosopher, successor to Zeno of Citium as head of the Stoa, whose Hymn to Zeus is the chief surviving Stoic poem."
   }
 }
