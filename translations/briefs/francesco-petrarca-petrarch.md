@@ -5,6 +5,7 @@ Petrarch speaks in a polished, inward, self-examining voice: elegant but not orn
 
 ## 2. Form
 All three are Petrarchan sonnets: hendecasyllables, octave ABBAABBA, sestet CDE CDE or CDE DCE, laid out 4-4-3-3. English form: fourteen lines in the same 4-4-3-3 stanzas, in a loose iambic pentameter (9 to 12 syllables, five main stresses as the default). Rhyme is given up: the Italian rhymes come cheaply from verb and noun endings, and forcing eight -A- rhymes in English would mean padding and inversion, the main faults of the old versions. Slant rhyme or assonance is welcome only where it arrives naturally. The volta (turn at line 9) and the closing line's weight must be kept; the last line of each poem should be quotable.
+- **Form decision (rework):** At the editor's request, the form is now kept: each poem is a rhymed Petrarchan sonnet in loose iambic pentameter, 4-4-3-3. The octave is ABBA ABBA where possible, and otherwise ABBA ACCA or ABBA CDDC; the sestet follows the original's pattern. Slant rhyme is used freely, and there is no inversion or padding. The "Rhyme is given up" sentence above is superseded; see each poem's notes for its scheme.
 
 ## 3. Images and fixed renderings
 - *aura / l'òra*: "breeze" (pun on Laura; cannot be carried, mention in a note only).

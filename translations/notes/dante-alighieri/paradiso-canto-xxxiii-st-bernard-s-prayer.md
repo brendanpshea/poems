@@ -13,3 +13,6 @@
 
 ## Form
 Five unrhymed tercets, loose five-beat lines.
+
+## Form rework
+Reworked in terza rima, ABA BCB CDC DED EFE (15 lines, opening quotation left open): son / creature / plan; nature / deem / creature; womb / force / bloom; torch / beings / source; things / you / wings. Slant: son/plan, deem/womb/bloom, force/torch/source, beings/things/wings. Compromises: "creature" rhymes with itself (lines 2 and 6); this mirrors *creatura / fattura*, and *fattura* becomes "his own creature"; "did not deem it beneath him" for *non disdegnò*; "its warmth ... was the force that brought this flower ... into bloom" for *per lo cui caldo ... è germinato*; "a spring of hope, a living source" doubles *fontana vivace*; "so mighty in all things" pads *tanto vali*.

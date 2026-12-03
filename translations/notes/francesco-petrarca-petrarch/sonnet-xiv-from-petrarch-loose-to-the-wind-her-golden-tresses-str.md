@@ -20,3 +20,6 @@
 
 ## Form
 14 lines, 4-4-3-3, loose pentameter, unrhymed; aphoristic last line.
+
+## Form rework
+Reworked as a rhymed Petrarchan sonnet in loose iambic pentameter, 4-4-3-3, volta at line 9. Scheme ABBA ACCA DEF EDF (original ABBA ABBA CDE DCE): air / knots / not / spare; appear / guess / breast / there; showed / one / tongue; sun / so / unstrung. The A rhyme carries across both quatrains; the B rhyme changes in the second quatrain (fallback, as four -ot rhymes forced distortion). Compromises: *aura* is "air" rather than the brief's "breeze" (needed for the A rhyme; still literal); lines 3-4 recast as "burned past all measure, not as now" to carry *ch'or ne son sì scarsi*; "I can only guess" for *non so*; *pur voce umana* becomes "not one [word] sounded only like a human tongue".

@@ -13,3 +13,6 @@
 
 ## Form
 Five unrhymed tercets, loose five-beat lines.
+
+## Form rework
+Reworked in terza rima, ABA BCB CDC DED EFE (15 lines, quotation left open): this / days / is; trace / grew / face; through / fast / two; cast / died / last; desired / lover / side. Slant: this/is, days/trace/face, died/desired/side. Compromises: "your teacher knows how true it is" for *ciò sa 'l tuo dottore*; "longing to trace" for *a conoscer ... cotanto affetto*; "one who speaks with tears on her face" for *colui che piange e dice*; "held him fast" for *lo strinse*; "we two" is added to *soli eravamo*; "made us cast our eyes on each other" for *li occhi ci sospinse*; "our color died" for *scolorocci il viso*; "at last" is added to line 12.

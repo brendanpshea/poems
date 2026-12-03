@@ -13,3 +13,6 @@
 
 ## Form
 Four unrhymed tercets plus the single closing line, loose five-beat lines.
+
+## Form rework
+Reworked in terza rima, ABA BCB CDC DED E (13 lines; the closing line rhymes with line 11, as *stelle* with *velle*): caught / trace / sought; face / knit / place; fit / out / it; out / desires / about; stars. Compromises: line 8's "burst out" and line 10's "gave out" share the rhyme word "out" (weak); desires/stars is a slant rhyme, and *disio* becomes plural "desires" with the order "will and desires"; "the principle he's sought" for *ond' elli indige* (lacks); "face to face" is added in line 4; "how the image was knit to the circle" for *si convenne*; "found its place" kept for *s'indova*; "moved evenly about" adds "about" to *igualmente è mossa*. Last line unchanged.

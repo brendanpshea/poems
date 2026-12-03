@@ -12,3 +12,6 @@
 
 ## Form
 Loose pentameter, 4/4/3/3, unrhymed.
+
+## Form rework
+Reworked as a rhymed sonnet, loose iambic pentameter, 4/4/3/3, turn at line 9. Scheme ABBA CDDC EFG GFE (original ABBA ABBA CDE EDC): him / gaze / way / within; through / sighs / eyes / due; humble / speak / praise; plays / keep / noble. Octave uses the ABBA CDDC fallback. humble/noble (feminine -ble) mirrors the Italian *umile/gentile* frame. Compromises: "by him" (Love) for *per che*; "in her gaze" for *ciò ch'ella mira*; "turns her way"; "gone pale all through" for *tutto smore*; "flee before her eyes" for *fugge dinanzi a lei*; "the honor due" for *farle onore*; "wins praise" for *laudato*; "when a slight smile plays" for *quando un poco sorride*; "nor can memory keep" for *né tenere a mente*.

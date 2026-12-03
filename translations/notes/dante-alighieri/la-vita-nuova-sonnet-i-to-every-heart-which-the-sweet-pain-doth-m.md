@@ -12,3 +12,6 @@
 
 ## Form
 Loose pentameter, 4/4/3/3, unrhymed.
+
+## Form rework
+Reworked as a rhymed sonnet, loose iambic pentameter, 4/4/3/3, turn at line 9. Scheme ABBA CBBC DED DED (original ABBA ABBA CDC CDC): heart / write / insight / lord; fled / bright / sight / dread; keeping / arms / sleeping; burning / alarm / weeping. Octave uses the fallback, with the B rhyme shared across both quatrains; heart/lord and burning/keeping are slant. Compromises: "who have before them these words I write" for *nel cui cospetto ven lo dir presente*; "with their own insight" for *suo parvente*; line 4 now "I send greetings in Love, who is their lord" (Love no longer the last word); "keeping" for *tenendo*; "who was in alarm" for *paventosa*.

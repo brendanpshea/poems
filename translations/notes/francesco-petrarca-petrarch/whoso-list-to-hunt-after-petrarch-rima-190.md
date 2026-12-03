@@ -24,3 +24,6 @@
 
 ## Form
 14 lines, 4-4-3-3, loose pentameter, unrhymed.
+
+## Form rework
+Reworked as a rhymed Petrarchan sonnet, loose iambic pentameter, 4-4-3-3, volta at line 9. Scheme ABBA ABBA CDE CDE with slant rhyme (original the same): white / horns / dawn / unripe; pride / undone / on / delight; inlaid / said / wish; midday / fed / vanished. Compromises: "shining white" for *candida*; "at dawn" for *levando 'l sole*; "left all my work undone"; "while the hunt for treasure goes on" for *'n cercar tesoro*; the motto's second half is "My Caesar set me free: it was his wish" (was "It pleased my Caesar to set me free"); "inlaid" describes the diamond lettering; "not yet fed" for *non sazi* (keeps the food sense of *sazio*).

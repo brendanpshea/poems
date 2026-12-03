@@ -29,3 +29,6 @@
 - Line 7: accepted. "grieve for" became "repent of", keeping the guilt in *si pente*.
 - Line 13: accepted. "but proud" became "but glory" (with line 14 "in being kept ..."), matching *anzi mi glorio*.
 - Translator's Note now mentions that "the later season" is deliberately left ambiguous. Nothing declined.
+
+## Form rework
+Reworked as a rhymed Petrarchan sonnet, still one sentence, loose iambic pentameter, 4-4-3-3. Scheme ABBA CDDC EFG EFG (original ABBA ABBA CDE CDE): before / sighs / desires / more; again / wet / regret / vain; snows / ivory / gaze; goes / glory / days. Octave uses the ABBA CDDC fallback. Compromises: "in ways unheard before" for *sì novamente*; "once more" carries the re- of *raccenderei*; "come to feel regret ... in vain" for *si pente ... quando non val* (repent → regret); "anyone who comes close to gaze" for *chi da presso 'l guarda*; *stagion più tarda* is now "the later days" (the word "season" is lost, the ambiguity kept).

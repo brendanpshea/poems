@@ -8,6 +8,7 @@ Dante writes in the Florentine of his day, not in a special poetic language. The
 
 - **Commedia**: hendecasyllables in terza rima (aba bcb cdc ...), arranged in tercets. English cannot keep terza rima line-for-line without padding and distortion. Form: a loose five-beat line (roughly 9-12 syllables), unrhymed, one English line per Italian line, tercets kept as stanzas, with the final single line of Paradiso XXXIII kept alone. Slant rhyme is welcome when it arrives (find/mind in the geometer simile) but is never forced. These are excerpts that stop mid-sentence (Inferno I, III, V end on a comma or an unclosed quotation); the English stops at the same point.
 - **Sonnets**: Italian sonnets (ABBA ABBA + sestet), hendecasyllables, laid out 4/4/3/3. Form: loose pentameter, 4/4/3/3, unrhymed by default, keeping the turn at line 9. Full rhyme would force the padding the Rossetti versions show.
+- **Form decision (rework):** At the editor's request, the form is now kept. The Commedia excerpts are in terza rima (pentameter tercets, ABA BCB CDC..., slant rhyme allowed, same line count, and the Paradiso close rhymes back into the last tercet). The Vita Nuova sonnets are rhymed in loose iambic pentameter, 4/4/3/3, with an ABBA octave (fallback ABBA CDDC or a shared-rhyme variant) and a sestet modelled on the original. This supersedes the "unrhymed" and "give up terza rima" defaults above; see each poem's notes for its scheme.
 
 ## 3. Recurring images and fixed renderings
 

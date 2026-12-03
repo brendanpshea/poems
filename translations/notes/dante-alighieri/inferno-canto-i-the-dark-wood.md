@@ -13,3 +13,6 @@
 
 ## Form
 Five unrhymed tercets, loose five-beat lines.
+
+## Form rework
+Reworked in terza rima, pentameter tercets, ABA BCB CDC DED EFE (15 lines, ending mid-sentence on a comma): days / wood / away; understood / fierce / renewed; worse / I / first; inside / sleep / aside; feet / end / deep. Slant: days/away, wood/renewed, fierce/worse/first, sleep/feet/deep. Compromises: "the journey of our days" for *cammin di nostra vita* ("life" lost); "the path that ran straight had slipped away" for *era smarrita*; "what it was is hard to make understood" for *a dir qual era è cosa dura*; line 9 adds "first" (implied by the Italian's order of telling); "there at its feet" for *al piè*; "so deep" is an intensifier added to *compunto*.

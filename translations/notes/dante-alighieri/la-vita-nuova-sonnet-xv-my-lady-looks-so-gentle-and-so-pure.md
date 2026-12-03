@@ -12,3 +12,6 @@
 
 ## Form
 Loose pentameter, 4/4/3/3, unrhymed.
+
+## Form rework
+Reworked as a rhymed sonnet, loose iambic pentameter, 4/4/3/3, turn at line 9, ending on "Sigh". Scheme ABBA ACCA DEF FED (original ABBA ABBA CDE EDC): air / someone / dumb / dare; ear / gown / down / appear; eye / sweetness / know; flows / gentleness / Sigh. The A rhyme carries across both quatrains (slant); the B rhyme changes. Compromises: *pare* becomes "So noble and so modest is my lady's air" (her visible bearing); "struck dumb" for *muta*; "the praises reach her ear" for *sentendosi laudare*; "with humility for her gown" spells out *d'umiltà vestuta*; "to make a miracle appear" for *a miracol mostrare* (the show / shows-herself echo with line 9 is weakened); "each watching eye" for *a chi la mira*; "cannot know" for *'ntender no la può*; "flows" for *si mova*; "a spirit full of love and gentleness" for *spirito soave pien d'amore*.

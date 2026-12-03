@@ -14,3 +14,6 @@
 
 ## Form
 Five unrhymed tercets, loose five-beat lines.
+
+## Form rework
+Reworked in terza rima, ABA BCB CDC DED EFE (15 lines, Virgil's quotation left open): pain / done / remain; above / together / Love; whatever / eternally / enter; see / head / me; said / behind / dead. Slant: done/above/Love, together/whatever/enter. Anaphora "Through me you pass" x3 and "leave" x2 kept; Trinity order kept. Compromises: "city of pain" for *città dolente* and "the grief that's never done" for *etterno dolore* (nouns swapped between lines); "to where the lost remain" for *tra la perduta gente*; "high above" for *alto*; "together with" joins the three Persons; "no created things whatever" for *non fuor cose create*; "I last eternally" for *etterno duro*; "across its head" for *al sommo*; "So I:" keeps Dante's elliptical *per ch'io*.
