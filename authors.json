@@ -1,0 +1,2487 @@
+{
+  "William Shakespeare": {
+    "dates": "1564–1616",
+    "origin": "England",
+    "tradition": "English Renaissance",
+    "gender": "Male",
+    "bio": "English playwright, poet, and actor of Stratford-upon-Avon and London, widely regarded as the preeminent dramatist and sonneteer in the English language."
+  },
+  "John Donne": {
+    "dates": "1572–1631",
+    "origin": "England",
+    "tradition": "English Metaphysical",
+    "gender": "Male",
+    "bio": "English poet, satirist, and Dean of St Paul's Cathedral, celebrated as the foremost figure of Metaphysical poetry for his intricate wit and spiritual intensity."
+  },
+  "George Herbert": {
+    "dates": "1593–1633",
+    "origin": "Wales / England",
+    "tradition": "English Metaphysical",
+    "gender": "Male",
+    "bio": "Welsh-born English poet, orator, and Anglican priest whose posthumous collection The Temple (1633) exemplifies devotional Metaphysical lyric."
+  },
+  "Robert Herrick": {
+    "dates": "1591–1674",
+    "origin": "England",
+    "tradition": "Cavalier Poetry",
+    "gender": "Male",
+    "bio": "English Cavalier lyric poet and Anglican cleric whose Hesperides (1648) is renowned for musicality, pastoral wit, and carpe diem verse."
+  },
+  "Sir Philip Sidney": {
+    "dates": "1554–1586",
+    "origin": "England",
+    "tradition": "English Renaissance",
+    "gender": "Male",
+    "bio": "Elizabethan courtier, soldier, scholar, and poet whose sonnet sequence Astrophil and Stella helped ignite the English Renaissance sonnet tradition."
+  },
+  "Edmund Spenser": {
+    "dates": "1552–1599",
+    "origin": "England",
+    "tradition": "English Renaissance",
+    "gender": "Male",
+    "bio": "English Renaissance poet best known for The Faerie Queene and his Amoretti sonnet sequence celebrating courtship and spiritual beauty."
+  },
+  "Michael Drayton": {
+    "dates": "1563–1631",
+    "origin": "England",
+    "tradition": "English Renaissance",
+    "gender": "Male",
+    "bio": "English Elizabethan and Jacobean poet whose Idea sonnet sequence and historical verses spanned five decades."
+  },
+  "Ben Jonson": {
+    "dates": "1572–1637",
+    "origin": "England",
+    "tradition": "English Renaissance / Cavalier",
+    "gender": "Male",
+    "bio": "English playwright and poet, contemporary of Shakespeare and intellectual leader of the Cavalier 'Tribe of Ben,' noted for classical restraint and epigrammatic grace."
+  },
+  "John Milton": {
+    "dates": "1608–1674",
+    "origin": "England",
+    "tradition": "English Seventeenth-Century",
+    "gender": "Male",
+    "bio": "English poet and polemicist, author of Paradise Lost, whose sonnets transformed the Italian form into an instrument of political and personal meditation."
+  },
+  "Sir Thomas Wyatt": {
+    "dates": "1503–1542",
+    "origin": "England",
+    "tradition": "Tudor Lyric",
+    "gender": "Male",
+    "bio": "Tudor diplomat and poet credited with introducing the Petrarchan sonnet and Italian lyric forms into English verse."
+  },
+  "Sir Walter Raleigh": {
+    "dates": "c. 1552–1618",
+    "origin": "England",
+    "tradition": "Elizabethan Lyric",
+    "gender": "Male",
+    "bio": "Elizabethan explorer, courtier, and poet whose sparse, disillusioned lyrics probe mortality, vanity, and the passing of youth."
+  },
+  "Richard Crashaw": {
+    "dates": "c. 1613–1649",
+    "origin": "England",
+    "tradition": "English Metaphysical / Baroque",
+    "gender": "Male",
+    "bio": "English Metaphysical poet and Roman Catholic convert celebrated for ecstatic, Baroque religious imagery."
+  },
+  "Anne Bradstreet": {
+    "dates": "1612–1672",
+    "origin": "Colonial America",
+    "tradition": "Early American Puritan",
+    "gender": "Female",
+    "bio": "English-born colonial poet who became the first published poet of North America, writing intimate domestic and spiritual lyrics."
+  },
+  "Katherine Philips": {
+    "dates": "1632–1664",
+    "origin": "Wales / England",
+    "tradition": "Restoration Lyric",
+    "gender": "Female",
+    "bio": "Anglo-Welsh poet known as 'the Matchless Orinda,' admired by contemporaries for her poems on female friendship and Cavalier royalism."
+  },
+  "Anne Killigrew": {
+    "dates": "1660–1685",
+    "origin": "England",
+    "tradition": "Restoration Lyric",
+    "gender": "Female",
+    "bio": "English Restoration poet and painter praised by John Dryden for her lyric grace before her death from smallpox at twenty-five."
+  },
+  "Henry Vaughan": {
+    "dates": "1621–1695",
+    "origin": "Wales",
+    "tradition": "Welsh Metaphysical",
+    "gender": "Male",
+    "bio": "Welsh-born Metaphysical poet and physician whose Silex Scintillans explores mystical light, childhood memory, and nature."
+  },
+  "John Wilmot, Earl of Rochester": {
+    "dates": "1647–1680",
+    "origin": "England",
+    "tradition": "Restoration Satire & Lyric",
+    "gender": "Male",
+    "bio": "English Restoration courtier, satirist, and lyricist known for sharp philosophical wit and skeptical verse."
+  },
+  "John Dryden": {
+    "dates": "1631–1700",
+    "origin": "England",
+    "tradition": "Restoration Neoclassical",
+    "gender": "Male",
+    "bio": "England's first official Poet Laureate, whose satires, odes, and translations shaped Neoclassical English prosody."
+  },
+  "William Blake": {
+    "dates": "1757–1827",
+    "origin": "England",
+    "tradition": "Pre-Romantic Visionary",
+    "gender": "Male",
+    "bio": "English visionary poet, painter, and printmaker whose illuminated Songs of Innocence and of Experience fuse lyric simplicity with radical prophetic critique."
+  },
+  "Robert Burns": {
+    "dates": "1759–1796",
+    "origin": "Scotland",
+    "tradition": "Scottish Lyric & Song",
+    "gender": "Male",
+    "bio": "Scotland's national poet, whose Scots and English songs drew on folk melody to celebrate love, egalitarianism, and rural life."
+  },
+  "Alexander Pope": {
+    "dates": "1688–1744",
+    "origin": "England",
+    "tradition": "Augustan Neoclassical",
+    "gender": "Male",
+    "bio": "Preeminent English poet and satirist of the Enlightenment, master of the heroic couplet, epigram, and Horatian verse."
+  },
+  "Anne Finch, Countess of Winchilsea": {
+    "dates": "1661–1720",
+    "origin": "England",
+    "tradition": "Augustan Lyric",
+    "gender": "Female",
+    "bio": "English poet and courtier whose Miscellany Poems on Several Occasions (1713) offered pioneering nature lyrics and reflections on women's authorship."
+  },
+  "Mary Robinson": {
+    "dates": "1757–1800",
+    "origin": "England",
+    "tradition": "Late Eighteenth-Century Lyric",
+    "gender": "Female",
+    "bio": "English poet, novelist, and actress dubbed 'the English Sappho,' celebrated for her innovative sonnet sequence Sappho and Phaon (1796)."
+  },
+  "Isaac Watts": {
+    "dates": "1674–1748",
+    "origin": "England",
+    "tradition": "English Hymnody",
+    "gender": "Male",
+    "bio": "English Nonconformist minister and prolific hymnwriter who modernized English sacred lyric."
+  },
+  "Charlotte Smith": {
+    "dates": "1749–1806",
+    "origin": "England",
+    "tradition": "Sensibility & Early Romantic",
+    "gender": "Female",
+    "bio": "English poet and novelist whose Elegiac Sonnets (1784) helped revive the English sonnet and shaped the Romantic movement."
+  },
+  "Jonathan Swift": {
+    "dates": "1667–1745",
+    "origin": "Ireland",
+    "tradition": "Anglo-Irish Augustan",
+    "gender": "Male",
+    "bio": "Anglo-Irish satirist, essayist, and poet, Dean of St Patrick's Cathedral, famous for Gulliver's Travels and sharp, colloquial octosyllabic verse."
+  },
+  "William Cowper": {
+    "dates": "1731–1800",
+    "origin": "England",
+    "tradition": "Pre-Romantic & Hymnody",
+    "gender": "Male",
+    "bio": "English poet and hymnwriter whose conversational nature verse and intimate struggles with melancholy bridged Augustan and Romantic sensibility."
+  },
+  "Philip Freneau": {
+    "dates": "1752–1832",
+    "origin": "United States",
+    "tradition": "Early American",
+    "gender": "Male",
+    "bio": "American poet, editor, and 'Poet of the American Revolution,' noted for both political satire and early American nature lyrics."
+  },
+  "Oliver Goldsmith": {
+    "dates": "1728–1774",
+    "origin": "Ireland / England",
+    "tradition": "Anglo-Irish Augustan",
+    "gender": "Male",
+    "bio": "Anglo-Irish novelist, playwright, and poet remembered for The Deserted Village, She Stoops to Conquer, and lyric brevity."
+  },
+  "Thomas Warton": {
+    "dates": "1728–1790",
+    "origin": "England",
+    "tradition": "Pre-Romantic",
+    "gender": "Male",
+    "bio": "English literary historian, Poet Laureate, and sonneteer whose medieval and nature poems heralded Romanticism."
+  },
+  "William Lisle Bowles": {
+    "dates": "1762–1850",
+    "origin": "England",
+    "tradition": "Pre-Romantic",
+    "gender": "Male",
+    "bio": "English cleric and poet whose Fourteen Sonnets (1789) deeply influenced the young Coleridge and Wordsworth."
+  },
+  "Emily Dickinson": {
+    "dates": "1830–1886",
+    "origin": "United States",
+    "tradition": "American Lyric",
+    "gender": "Female",
+    "bio": "Reclusive Amherst poet whose slant-rhymed, compressed lyrics transformed American poetry after their posthumous publication."
+  },
+  "Percy Bysshe Shelley": {
+    "dates": "1792–1822",
+    "origin": "England",
+    "tradition": "English Romantic",
+    "gender": "Male",
+    "bio": "Major English Romantic poet known for radical political vision, lyrical intensity, and philosophical idealism."
+  },
+  "Walt Whitman": {
+    "dates": "1819–1892",
+    "origin": "United States",
+    "tradition": "American Transcendentalist / Free Verse",
+    "gender": "Male",
+    "bio": "American poet, essayist, and journalist whose Leaves of Grass pioneered free verse in celebration of democracy, the body, and the cosmos."
+  },
+  "Elizabeth Barrett Browning": {
+    "dates": "1806–1861",
+    "origin": "England",
+    "tradition": "Victorian Lyric",
+    "gender": "Female",
+    "bio": "Victorian English poet celebrated across Britain and America for Sonnets from the Portuguese and politically engaged verse."
+  },
+  "Gerard Manley Hopkins": {
+    "dates": "1844–1889",
+    "origin": "England",
+    "tradition": "Victorian / Sprung Rhythm",
+    "gender": "Male",
+    "bio": "English Jesuit priest and poet whose posthumously published 'sprung rhythm' and 'inscape' imagery anticipated twentieth-century modernism."
+  },
+  "Lord Byron": {
+    "dates": "1788–1824",
+    "origin": "England / Scotland",
+    "tradition": "English Romantic",
+    "gender": "Male",
+    "bio": "Flamboyant British Romantic poet and satirist whose brooding lyric persona and Mediterranean travels electrified nineteenth-century Europe."
+  },
+  "John Clare": {
+    "dates": "1793–1864",
+    "origin": "England",
+    "tradition": "English Romantic / Pastoral",
+    "gender": "Male",
+    "bio": "Northamptonshire agricultural laborer turned poet, revered for unflinching, intimate observation of English rural ecology and personal alienation."
+  },
+  "Alfred, Lord Tennyson": {
+    "dates": "1809–1892",
+    "origin": "England",
+    "tradition": "Victorian Lyric",
+    "gender": "Male",
+    "bio": "Victorian Poet Laureate of the United Kingdom, acclaimed for musical prosody, elegiac depth, and Arthurian mythmaking."
+  },
+  "John Keats": {
+    "dates": "1795–1821",
+    "origin": "England",
+    "tradition": "English Romantic",
+    "gender": "Male",
+    "bio": "Second-generation English Romantic poet whose odes, sonnets, and letters achieved extraordinary sensory richness before his death at twenty-five."
+  },
+  "Robert Browning": {
+    "dates": "1812–1889",
+    "origin": "England",
+    "tradition": "Victorian Dramatic Monologue",
+    "gender": "Male",
+    "bio": "Victorian English poet famous for dramatic monologues, psychological portraiture, and condensed lyric intensity."
+  },
+  "Edgar Allan Poe": {
+    "dates": "1809–1849",
+    "origin": "United States",
+    "tradition": "American Romantic / Gothic",
+    "gender": "Male",
+    "bio": "American writer, poet, and critic whose musical, melancholic lyrics and Gothic aesthetics deeply shaped French Symbolism."
+  },
+  "Stephen Crane": {
+    "dates": "1871–1900",
+    "origin": "United States",
+    "tradition": "American Realism / Proto-Modernism",
+    "gender": "Male",
+    "bio": "American novelist and poet whose terse, ironic free-verse parables in The Black Riders (1895) foreshadowed twentieth-century Imagism."
+  },
+  "Samuel Taylor Coleridge": {
+    "dates": "1772–1834",
+    "origin": "England",
+    "tradition": "English Romantic",
+    "gender": "Male",
+    "bio": "English poet, critic, and philosopher who co-founded the Romantic Movement with William Wordsworth in Lyrical Ballads (1798)."
+  },
+  "Emily Brontë": {
+    "dates": "1818–1848",
+    "origin": "England",
+    "tradition": "Victorian / Romantic",
+    "gender": "Female",
+    "bio": "English novelist and poet, author of Wuthering Heights, whose austere, passionate Gondal and philosophical lyrics endure as masterpieces of nineteenth-century verse."
+  },
+  "Amy Levy": {
+    "dates": "1861–1889",
+    "origin": "England",
+    "tradition": "Victorian / Anglo-Jewish",
+    "gender": "Female",
+    "bio": "Anglo-Jewish poet, novelist, and essayist, one of the first Jewish women at Cambridge, noted for urban London lyrics and feminist insight."
+  },
+  "Helen Hunt Jackson": {
+    "dates": "1830–1885",
+    "origin": "United States",
+    "tradition": "American Nineteenth-Century",
+    "gender": "Female",
+    "bio": "American poet, novelist, and activist for Indigenous rights, championed as a lyricist by her Amherst contemporary Emily Dickinson."
+  },
+  "Henry Wadsworth Longfellow": {
+    "dates": "1807–1882",
+    "origin": "United States",
+    "tradition": "American Fireside Poets",
+    "gender": "Male",
+    "bio": "Beloved nineteenth-century American poet and Harvard scholar known for lyrical ballads, sonnets, and translations."
+  },
+  "Robert Louis Stevenson": {
+    "dates": "1850–1894",
+    "origin": "Scotland",
+    "tradition": "Scottish Victorian",
+    "gender": "Male",
+    "bio": "Scottish novelist, travel writer, and poet whose A Child's Garden of Verses (1885) and Songs of Travel are prized for clarity and cadence."
+  },
+  "Christina Rossetti": {
+    "dates": "1830–1894",
+    "origin": "England",
+    "tradition": "Victorian / Pre-Raphaelite",
+    "gender": "Female",
+    "bio": "English devotional, romantic, and children's poet associated with the Pre-Raphaelite circle, acclaimed for lyric purity and formal mastery."
+  },
+  "Paul Laurence Dunbar": {
+    "dates": "1872–1906",
+    "origin": "United States",
+    "tradition": "African American Literature",
+    "gender": "Male",
+    "bio": "Trailblazing African American poet and novelist of the late nineteenth century, renowned for both standard English lyrics and dialect verse."
+  },
+  "Emma Lazarus": {
+    "dates": "1849–1887",
+    "origin": "United States",
+    "tradition": "American Jewish Lyric",
+    "gender": "Female",
+    "bio": "American Jewish poet, translator, and activist whose sonnet 'The New Colossus' (1883) is inscribed on the Statue of Liberty."
+  },
+  "Anne Brontë": {
+    "dates": "1820–1849",
+    "origin": "England",
+    "tradition": "Victorian Lyric",
+    "gender": "Female",
+    "bio": "English novelist and poet, youngest of the Brontë sisters, whose lyrics combine quiet religious faith with unvarnished emotional honesty."
+  },
+  "Charlotte Brontë": {
+    "dates": "1816–1855",
+    "origin": "England",
+    "tradition": "Victorian Lyric",
+    "gender": "Female",
+    "bio": "English novelist and poet, author of Jane Eyre, who initiated the publication of Poems by Currer, Ellis, and Acton Bell (1846)."
+  },
+  "Mary Elizabeth Coleridge": {
+    "dates": "1861–1907",
+    "origin": "England",
+    "tradition": "Late Victorian Lyric",
+    "gender": "Female",
+    "bio": "English poet and novelist, great-niece of Samuel Taylor Coleridge, admired for uncanny, compressed lyric miniatures."
+  },
+  "Algernon Charles Swinburne": {
+    "dates": "1837–1909",
+    "origin": "England",
+    "tradition": "Victorian / Pre-Raphaelite",
+    "gender": "Male",
+    "bio": "English poet and critic associated with the Pre-Raphaelites, celebrated for virtuosic rhythm and decadent lyricism."
+  },
+  "George Meredith": {
+    "dates": "1828–1909",
+    "origin": "England",
+    "tradition": "Victorian Lyric",
+    "gender": "Male",
+    "bio": "English Victorian novelist and poet best known in verse for Modern Love (1862), a sequence of sixteen-line sonnets anatomizing a failing marriage."
+  },
+  "Walter Savage Landor": {
+    "dates": "1775–1864",
+    "origin": "England",
+    "tradition": "Romantic / Classical Epigram",
+    "gender": "Male",
+    "bio": "English poet and prose stylist whose epigrammatic, classically chiseled short lyrics were admired by Ezra Pound and W.B. Yeats."
+  },
+  "Henry David Thoreau": {
+    "dates": "1817–1862",
+    "origin": "United States",
+    "tradition": "American Transcendentalism",
+    "gender": "Male",
+    "bio": "American Transcendentalist philosopher, naturalist, and poet whose spare nature verses complement Walden."
+  },
+  "Thomas Moore": {
+    "dates": "1779–1852",
+    "origin": "Ireland",
+    "tradition": "Irish Romantic Song",
+    "gender": "Male",
+    "bio": "Irish poet, singer, and lyricist celebrated for Irish Melodies, blending Romantic sentiment with traditional airs."
+  },
+  "Oscar Wilde": {
+    "dates": "1854–1900",
+    "origin": "Ireland",
+    "tradition": "Aestheticism / Decadence",
+    "gender": "Male",
+    "bio": "Irish poet, playwright, and wit whose early Poems (1881) and late Ballad of Reading Gaol span Aestheticism and tragic confession."
+  },
+  "Ernest Dowson": {
+    "dates": "1867–1900",
+    "origin": "England",
+    "tradition": "Fin-de-Siècle / Decadence",
+    "gender": "Male",
+    "bio": "English Decadent poet of the 1890s whose wistful lyrics bequeathed 'days of wine and roses' and 'gone with the wind' to English idiom."
+  },
+  "Matthew Arnold": {
+    "dates": "1822–1888",
+    "origin": "England",
+    "tradition": "Victorian Lyric",
+    "gender": "Male",
+    "bio": "English poet and cultural critic whose elegiac verse confronts modern religious doubt and historical transition."
+  },
+  "George Eliot": {
+    "dates": "1819–1880",
+    "origin": "England",
+    "tradition": "Victorian",
+    "gender": "Female",
+    "bio": "Pen name of Mary Ann Evans, major Victorian novelist, translator, and poet of moral sympathy."
+  },
+  "Louisa May Alcott": {
+    "dates": "1832–1888",
+    "origin": "United States",
+    "tradition": "American Nineteenth-Century",
+    "gender": "Female",
+    "bio": "American novelist and poet, author of Little Women, who also published earnest personal and abolitionist verse."
+  },
+  "Sarah Flower Adams": {
+    "dates": "1805–1848",
+    "origin": "England",
+    "tradition": "Victorian Hymnody",
+    "gender": "Female",
+    "bio": "English poet and Unitarian hymnwriter remembered especially for 'Nearer, My God, to Thee' (1841)."
+  },
+  "Jane Austen": {
+    "dates": "1775–1817",
+    "origin": "England",
+    "tradition": "Regency Verse",
+    "gender": "Female",
+    "bio": "English novelist famed for Pride and Prejudice and Emma, who also composed witty occasional and lyric poems."
+  },
+  "Sidney Lanier": {
+    "dates": "1842–1881",
+    "origin": "United States",
+    "tradition": "American Southern Lyric",
+    "gender": "Male",
+    "bio": "American musician and poet from Georgia who theorized verse through musical prosody."
+  },
+  "William Morris": {
+    "dates": "1834–1896",
+    "origin": "England",
+    "tradition": "Pre-Raphaelite / Arts and Crafts",
+    "gender": "Male",
+    "bio": "English textile designer, socialist activist, and Pre-Raphaelite poet associated with the Arts and Crafts movement."
+  },
+  "William Ernest Henley": {
+    "dates": "1849–1903",
+    "origin": "England",
+    "tradition": "Late Victorian",
+    "gender": "Male",
+    "bio": "English poet, critic, and editor best known for the stoic lyric 'Invictus' (1875)."
+  },
+  "Edward Thomas": {
+    "dates": "1878–1917",
+    "origin": "England / Wales",
+    "tradition": "Georgian / World War I",
+    "gender": "Male",
+    "bio": "Anglo-Welsh poet and prose writer encouraged into verse by Robert Frost; killed at the Battle of Arras in 1917."
+  },
+  "Rupert Brooke": {
+    "dates": "1887–1915",
+    "origin": "England",
+    "tradition": "Georgian / World War I",
+    "gender": "Male",
+    "bio": "English poet famed for his 1914 war sonnets before his death of sepsis in the Aegean en route to Gallipoli."
+  },
+  "Wilfred Owen": {
+    "dates": "1893–1918",
+    "origin": "England",
+    "tradition": "World War I Trench Poetry",
+    "gender": "Male",
+    "bio": "English soldier-poet whose searing, pararhymed testimony on World War I trench warfare reshaped modern war poetry."
+  },
+  "Charles Sorley": {
+    "dates": "1895–1915",
+    "origin": "Scotland",
+    "tradition": "World War I Poetry",
+    "gender": "Male",
+    "bio": "Scottish poet killed at twenty at the Battle of Loos, admired for his unsentimental sonnet 'When you see millions of the mouthless dead.'"
+  },
+  "John McCrae": {
+    "dates": "1872–1918",
+    "origin": "Canada",
+    "tradition": "Canadian / World War I",
+    "gender": "Male",
+    "bio": "Canadian physician, soldier, and poet who wrote 'In Flanders Fields' during the Second Battle of Ypres in 1915."
+  },
+  "Joyce Kilmer": {
+    "dates": "1886–1918",
+    "origin": "United States",
+    "tradition": "American Early Twentieth-Century",
+    "gender": "Male",
+    "bio": "American journalist and poet killed in World War I, widely remembered for his lyric 'Trees' (1913)."
+  },
+  "Anonymous (Han Dynasty)": {
+    "dates": "c. 2nd c. BCE – 2nd c. CE",
+    "origin": "Han Dynasty China",
+    "tradition": "Chinese Yuefu & Old Poems",
+    "gender": "Unknown",
+    "bio": "Anonymous folk and literati poets of Han dynasty China whose 'Nineteen Old Poems' and Music Bureau (Yuefu) ballads shaped classical Chinese lyricism."
+  },
+  "Emperor Wu of Han": {
+    "dates": "156–87 BCE",
+    "origin": "Han Dynasty China",
+    "tradition": "Han Imperial Lyric",
+    "gender": "Male",
+    "bio": "Liu Che, seventh emperor of the Han dynasty, whose 'Autumn Wind' lyric reflects on mortality amidst imperial splendor."
+  },
+  "Liu Xijun": {
+    "dates": "fl. 105 BCE",
+    "origin": "Han Dynasty China",
+    "tradition": "Han Dynasty Lyric",
+    "gender": "Female",
+    "bio": "Han princess sent in diplomatic marriage to the Wusun confederation in Central Asia, remembered for her homesick lament."
+  },
+  "Xu Shu": {
+    "dates": "fl. 2nd c. CE",
+    "origin": "Eastern Han China",
+    "tradition": "Han Dynasty Lyric",
+    "gender": "Female",
+    "bio": "Eastern Han poet praised in early Chinese anthologies for her poignant verse letters exchanged with her husband Qin Jia."
+  },
+  "Fu Xuan": {
+    "dates": "217–278 CE",
+    "origin": "Western Jin China",
+    "tradition": "Six Dynasties Lyric",
+    "gender": "Male",
+    "bio": "Chinese scholar-official and poet of the Wei and Western Jin dynasties, noted for yuefu ballads and meditative verse."
+  },
+  "Bai Juyi": {
+    "dates": "772–846 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Tang Poetry",
+    "gender": "Male",
+    "bio": "Prolific Tang poet and official renowned for lucid, accessible language addressing social injustice, friendship, and quiet retirement."
+  },
+  "Horace": {
+    "dates": "65–8 BCE",
+    "origin": "Ancient Rome",
+    "tradition": "Latin Lyric (Odes)",
+    "gender": "Male",
+    "bio": "Quintus Horatius Flaccus, leading Roman lyric poet of the Augustan age, famed for Odes blending Epicurean calm, friendship, and civic grace."
+  },
+  "Li Bai": {
+    "dates": "701–762 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Tang Poetry",
+    "gender": "Male",
+    "bio": "Tang dynasty master poet celebrated for exuberant imagination, moonlit solitude, friendship, and Daoist transcendence."
+  },
+  "Qiwu Qian": {
+    "dates": "692–c. 749 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "High Tang Poetry",
+    "gender": "Male",
+    "bio": "High Tang poet and friend of Wang Wei whose meditative river verses exemplify Tang nature aesthetics."
+  },
+  "Chang Jian": {
+    "dates": "c. 708–765 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "High Tang Poetry",
+    "gender": "Male",
+    "bio": "High Tang poet remembered especially for serene mountain-temple verses praised across East Asia."
+  },
+  "Li Shangyin": {
+    "dates": "c. 813–858 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Late Tang Poetry",
+    "gender": "Male",
+    "bio": "Late Tang poet celebrated for enigmatic, jewel-like 'Untitled' poems of longing, memory, and political disillusion."
+  },
+  "Du Mu": {
+    "dates": "803–852 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Late Tang Poetry",
+    "gender": "Male",
+    "bio": "Late Tang poet admired for concise, evocative quatrains on autumn landscapes, river towns, and historical memory."
+  },
+  "Du Fu": {
+    "dates": "712–770 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Tang Poetry",
+    "gender": "Male",
+    "bio": "Tang dynasty poet revered alongside Li Bai as China's 'poet-historian' for compassionate, technically exacting verse during the An Lushan Rebellion."
+  },
+  "Wei Yingwu": {
+    "dates": "737–792 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Mid-Tang Poetry",
+    "gender": "Male",
+    "bio": "Tang poet and provincial governor known for quiet, meditative nature lyrics reminiscent of Tao Yuanming."
+  },
+  "Wang Wei": {
+    "dates": "c. 699–761 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Tang Landscape Poetry",
+    "gender": "Male",
+    "bio": "Tang dynasty poet, painter, musician, and statesman whose serene quatrains embody Chan Buddhist stillness and mountain scenery."
+  },
+  "Meng Haoran": {
+    "dates": "c. 689–740 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "Tang Landscape Poetry",
+    "gender": "Male",
+    "bio": "Tang recluse poet of Xiangyang whose understated nature lyrics pioneered High Tang landscape verse."
+  },
+  "Cen Shen": {
+    "dates": "715–770 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "High Tang Frontier Poetry",
+    "gender": "Male",
+    "bio": "Tang poet and frontier administrator whose dramatic desert and snow imagery defined Tang borderland verse."
+  },
+  "Wang Changling": {
+    "dates": "698–756 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "High Tang Frontier Poetry",
+    "gender": "Male",
+    "bio": "High Tang master of the seven-syllable quatrain, famous for frontier war ballads and palace laments."
+  },
+  "Cui Hao": {
+    "dates": "c. 704–754 CE",
+    "origin": "Tang Dynasty China",
+    "tradition": "High Tang Poetry",
+    "gender": "Male",
+    "bio": "High Tang poet celebrated for 'Yellow Crane Tower,' considered one of the finest regulated verses of the Tang era."
+  },
+  "Classical Japanese Poets (Hyakunin Isshu)": {
+    "dates": "7th–9th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Mixed",
+    "bio": "Anthologized in Fujiwara no Teika's thirteenth-century Hyakunin Isshu, spanning early imperial voices including Emperor Tenji and Empress Jitō."
+  },
+  "Classical Japanese Poets (Man'yōshū Circle)": {
+    "dates": "7th–8th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Male",
+    "bio": "Master poets of the Man'yōshū and early Heian court, including Kakinomoto no Hitomaro, Ōtomo no Yakamochi, and Abe no Nakamaro."
+  },
+  "Ono no Komachi, Lady Ise & Ukon": {
+    "dates": "9th–10th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Female",
+    "bio": "Foremost women tanka poets of the Heian court, whose subtle meditations on rain, fading blossoms, and broken vows define classical Japanese lyric."
+  },
+  "Ki no Tsurayuki & Kokinshū Circle": {
+    "dates": "c. 905 CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Male",
+    "bio": "Chief compilers of the Kokin Wakashū (c. 905), who established the seasonal and aesthetic canons of classical Japanese waka."
+  },
+  "Ariwara no Narihira & Heian Circle": {
+    "dates": "9th–10th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Male",
+    "bio": "Heian courtiers and waka masters whose romantic and nocturnal verses shaped The Tales of Ise and courtly sensibility."
+  },
+  "Izumi Shikibu, Sei Shōnagon & Murasaki Shikibu": {
+    "dates": "c. 966–c. 1030 CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Female",
+    "bio": "The three towering women writers of mid-Heian Japan, famed respectively for passionate tanka, The Pillow Book, and The Tale of Genji."
+  },
+  "Akazome Emon, Sagami & Suō no Naishi": {
+    "dates": "11th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Female",
+    "bio": "Eleventh-century Heian women court poets whose verses appear across imperial anthologies and the Hyakunin Isshu."
+  },
+  "Saigyō & Shinkokinshū Monk Poets": {
+    "dates": "12th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Male",
+    "bio": "Late Heian and early Kamakura Buddhist monk-poets whose wandering mountain and moonlit tanka embody sabi and yūgen."
+  },
+  "Fujiwara no Teika, Shunzei & Princess Shikishi": {
+    "dates": "12th–13th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Mixed",
+    "bio": "Leading architects of the Shinkokinshū style, led by compiler Fujiwara no Teika and imperial princess-poet Princess Shikishi."
+  },
+  "Bunya no Asayasu, Harumichi & Sosei": {
+    "dates": "9th–10th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Male",
+    "bio": "Early Heian waka poets celebrated for delicate observations of autumn dew, mountain maples, and spring mist."
+  },
+  "Nōin, Tsunenobu & Yoshitaka": {
+    "dates": "10th–11th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Male",
+    "bio": "Mid-Heian poets whose evocative coastal and seasonal tanka bridged the Kokinshū and Shinkokinshū eras."
+  },
+  "Koshikibu no Naishi, Ise no Taifu & Horikawa": {
+    "dates": "11th–12th c. CE",
+    "origin": "Japan",
+    "tradition": "Classical Japanese Tanka (Waka)",
+    "gender": "Female",
+    "bio": "Acclaimed women poets of the Heian imperial court celebrated for wit, spontaneous repartee, and emotional clarity."
+  },
+  "William Wordsworth": {
+    "dates": "1770–1850",
+    "origin": "England",
+    "tradition": "English Romantic",
+    "gender": "Male",
+    "bio": "Co-founder of English Romanticism with Samuel Taylor Coleridge and Poet Laureate (1843–1850), celebrated for lyrics of nature, memory, and ordinary life."
+  },
+  "Frances Ellen Watkins Harper": {
+    "dates": "1825–1911",
+    "origin": "United States",
+    "tradition": "African American / Abolitionist",
+    "gender": "Female",
+    "bio": "Abolitionist, suffragist, lecturer, and pioneering African American poet and novelist whose accessible verse championed freedom and racial justice."
+  },
+  "Toru Dutt": {
+    "dates": "1856–1877",
+    "origin": "Bengal, India",
+    "tradition": "Indian English Poetry",
+    "gender": "Female",
+    "bio": "Pioneering Bengali poet who wrote in English and French, weaving Indian mythology and landscape into classic lyric forms before her death at twenty-one."
+  },
+  "W. B. Yeats": {
+    "dates": "1865–1939",
+    "origin": "Ireland",
+    "tradition": "Irish Literary Revival / Modernist",
+    "gender": "Male",
+    "bio": "Irish poet, dramatist, and 1923 Nobel laureate whose work moved from Celtic Twilight lyricism to austere modernist myth and history."
+  },
+  "Robert Frost": {
+    "dates": "1874–1963",
+    "origin": "United States",
+    "tradition": "American Modernist / Pastoral",
+    "gender": "Male",
+    "bio": "Four-time Pulitzer Prize–winning American poet whose conversational New England verse pairs deceptive rural simplicity with philosophical tension."
+  },
+  "Edna St. Vincent Millay": {
+    "dates": "1892–1950",
+    "origin": "United States",
+    "tradition": "American Lyric / Modernist",
+    "gender": "Female",
+    "bio": "Pulitzer Prize–winning American lyric poet and playwright celebrated for witty, rebellious Jazz Age verse and masterful sonnets."
+  },
+  "Langston Hughes": {
+    "dates": "1901–1967",
+    "origin": "United States",
+    "tradition": "Harlem Renaissance",
+    "gender": "Male",
+    "bio": "Central figure of the Harlem Renaissance and pioneer of jazz poetry, whose lyrics celebrate Black working-class life, resilience, and vernacular rhythm."
+  },
+  "Rabindranath Tagore": {
+    "dates": "1861–1941",
+    "origin": "Bengal, India",
+    "tradition": "Bengali / Indian Lyric",
+    "gender": "Male",
+    "bio": "Bengali polymath, poet, composer, and 1913 Nobel laureate—the first non-European to win the Nobel Prize in Literature—for Gitanjali."
+  },
+  "Sarojini Naidu": {
+    "dates": "1879–1949",
+    "origin": "Hyderabad, India",
+    "tradition": "Indian English Poetry",
+    "gender": "Female",
+    "bio": "Indian independence activist and poet dubbed 'the Nightingale of India,' acclaimed for lyrical depictions of Indian landscapes, folk songs, and festivals."
+  },
+  "Sara Teasdale": {
+    "dates": "1884–1933",
+    "origin": "United States",
+    "tradition": "American Lyric",
+    "gender": "Female",
+    "bio": "American lyric poet awarded the inaugural 1918 Columbia Poetry Prize (precursor to the Pulitzer) for Love Songs, noted for crystalline emotional brevity."
+  },
+  "Claude McKay": {
+    "dates": "1889–1948",
+    "origin": "Jamaica / United States",
+    "tradition": "Harlem Renaissance",
+    "gender": "Male",
+    "bio": "Jamaican-born writer and foundational figure of the Harlem Renaissance who forged militant protest sonnets and nostalgic island lyrics."
+  },
+  "Countee Cullen": {
+    "dates": "1903–1946",
+    "origin": "United States",
+    "tradition": "Harlem Renaissance",
+    "gender": "Male",
+    "bio": "Leading Harlem Renaissance poet known for classical sonnet and quatrain forms examining Black identity, faith, and heritage."
+  },
+  "Wallace Stevens": {
+    "dates": "1879–1955",
+    "origin": "United States",
+    "tradition": "American Modernist",
+    "gender": "Male",
+    "bio": "Pulitzer Prize–winning American modernist poet and insurance executive whose Harmonium explores imagination, perception, and reality."
+  },
+  "William Carlos Williams": {
+    "dates": "1883–1963",
+    "origin": "United States",
+    "tradition": "American Modernist / Imagism",
+    "gender": "Male",
+    "bio": "American modernist poet and pediatrician in Rutherford, New Jersey, who championed plainspoken American speech and 'no ideas but in things.'"
+  },
+  "Elinor Wylie": {
+    "dates": "1885–1928",
+    "origin": "United States",
+    "tradition": "American Lyric / Modernist",
+    "gender": "Female",
+    "bio": "American poet and novelist admired in the 1920s for chiseled, silvered lyric craftsmanship and ironic poise."
+  },
+  "T. S. Eliot": {
+    "dates": "1888–1965",
+    "origin": "United States / United Kingdom",
+    "tradition": "Anglo-American Modernism",
+    "gender": "Male",
+    "bio": "St. Louis–born modernist poet, critic, and 1948 Nobel laureate whose early urban miniatures reshaped twentieth-century English verse."
+  },
+  "Ezra Pound": {
+    "dates": "1885–1972",
+    "origin": "United States / Europe",
+    "tradition": "Modernism / Imagism",
+    "gender": "Male",
+    "bio": "Expatriate American poet and critic who spearheaded Imagism and Vorticism, transforming modern free verse and poetic translation."
+  },
+  "Rainer Maria Rilke": {
+    "dates": "1875–1926",
+    "origin": "Prague / Austria",
+    "tradition": "German Modernism",
+    "gender": "Male",
+    "bio": "Bohemian-Austrian poet celebrated as one of the most intense German-language lyricists, exploring solitude, art, and existential transformation."
+  },
+  "Yosano Akiko": {
+    "dates": "1878–1942",
+    "origin": "Japan",
+    "tradition": "Modern Japanese Tanka",
+    "gender": "Female",
+    "bio": "Pioneering modern Japanese feminist, poet, and translator whose passionate 1901 tanka collection Midaregami (Tangled Hair) revolutionized waka."
+  },
+  "Georgia Douglas Johnson": {
+    "dates": "1880–1966",
+    "origin": "United States",
+    "tradition": "Harlem Renaissance",
+    "gender": "Female",
+    "bio": "Poet, playwright, and host of Washington, D.C.'s Saturday Nighters literary salon, a vital woman voice of the Harlem Renaissance."
+  },
+  "Anonymous (Ancient Israel)": {
+    "dates": "c. 10th–5th c. BCE",
+    "origin": "Ancient Israel / Judah",
+    "tradition": "Biblical Hebrew Lyric",
+    "gender": "Unknown",
+    "bio": "Anonymous Biblical Hebrew psalmist and lyric poet of ancient Israel and Judah, whose devotional and liturgical songs were preserved in the Hebrew Book of Psalms."
+  },
+  "Anonymous (Ancient Egypt)": {
+    "dates": "c. 1300–1100 BCE",
+    "origin": "New Kingdom Egypt",
+    "tradition": "Ancient Egyptian New Kingdom Lyric",
+    "gender": "Unknown",
+    "bio": "Anonymous New Kingdom Egyptian love poet whose secular lyrics, preserved on Ramesside papyri such as Papyrus Harris 500 and Chester Beatty I, celebrate longing, courtship, and gardens along the Nile."
+  },
+  "Sappho": {
+    "dates": "c. 630–570 BCE",
+    "origin": "Ancient Greece (Lesbos)",
+    "tradition": "Ancient Greek Lyric (Aeolic Monody)",
+    "gender": "Female",
+    "bio": "Sappho of Lesbos was the foremost archaic Greek lyric poet, celebrated throughout antiquity as the \"Tenth Muse\" for her monodic songs of longing, Aphrodite, and intimate female companionship."
+  },
+  "Anyte of Tegea": {
+    "dates": "fl. c. 300 BCE",
+    "origin": "Ancient Greece (Tegea, Arcadia)",
+    "tradition": "Hellenistic Greek Epigram",
+    "gender": "Female",
+    "bio": "Anyte of Tegea in Arcadia was one of antiquity's most celebrated women poets, praised as \"the female Homer\" and credited with pioneering pastoral landscape and animal epitaphs in Greek epigram."
+  },
+  "Nossis": {
+    "dates": "fl. c. 300 BCE",
+    "origin": "Ancient Greece (Locri, Magna Graecia)",
+    "tradition": "Hellenistic Greek Epigram",
+    "gender": "Female",
+    "bio": "Nossis of Epizephyrian Locri in southern Italy was a Hellenistic poet famed for epigrams celebrating women's lives, love, art, and her own kinship with Sappho."
+  },
+  "Erinna": {
+    "dates": "fl. c. 4th century BCE",
+    "origin": "Ancient Greece (Telos)",
+    "tradition": "Ancient Greek Epigram",
+    "gender": "Female",
+    "bio": "Erinna of Telos was an early Greek poet celebrated for her poignant hexameter lament The Distaff and three surviving epigrams in the Greek Anthology mourning her childhood friend Baucis and praising lifelike portraiture."
+  },
+  "Moero of Byzantium": {
+    "dates": "fl. c. 300 BCE",
+    "origin": "Ancient Greece (Byzantium)",
+    "tradition": "Hellenistic Greek Epigram and Epic",
+    "gender": "Female",
+    "bio": "Moero (or Myro) of Byzantium was a Hellenistic Greek poet praised in Antipater of Thessalonica's canon of the nine earthly Muses, known for her epic Mnemosyne and two surviving epigrams in the Greek Anthology."
+  },
+  "Alcaeus": {
+    "dates": "c. 625–580 BCE",
+    "origin": "Ancient Greece (Lesbos)",
+    "tradition": "Archaic Greek Monodic Lyric",
+    "gender": "Male",
+    "bio": "Archaic Greek lyric poet of Mytilene on the island of Lesbos, celebrated for his political allegories, drinking songs, and invention of the Alcaic stanza."
+  },
+  "Anacreon": {
+    "dates": "c. 570–485 BCE",
+    "origin": "Ancient Greece (Teos)",
+    "tradition": "Archaic Greek Monodic Lyric",
+    "gender": "Male",
+    "bio": "Archaic Greek lyric poet of Teos, famed throughout antiquity for witty, graceful songs of love, wine, revelry, and advancing age."
+  },
+  "Anacreontea (Pseudo-Anacreon)": {
+    "dates": "c. 1st c. BCE – 6th c. CE",
+    "origin": "Ancient Greece",
+    "tradition": "Greek Anacreontic Lyric",
+    "gender": "Unknown",
+    "bio": "Anonymous Hellenistic and Greco-Roman poets who composed lighthearted drinking and love lyrics in the meter and persona of Anacreon of Teos."
+  },
+  "Simonides of Ceos": {
+    "dates": "c. 556–468 BCE",
+    "origin": "Ancient Greece (Ceos)",
+    "tradition": "Classical Greek Elegy & Epigram",
+    "gender": "Male",
+    "bio": "Celebrated Greek lyric and elegiac poet of the island of Ceos, renowned for choral odes and poignant epitaphs honoring the fallen of the Greco-Persian Wars."
+  },
+  "Archilochus": {
+    "dates": "c. 680–645 BCE",
+    "origin": "Ancient Greece (Paros)",
+    "tradition": "Archaic Greek Lyric & Trochaic Verse",
+    "gender": "Male",
+    "bio": "Early Greek soldier-poet of Paros, one of the founders of personal lyric and iambic verse, noted for unsentimental realism and stoic resilience."
+  },
+  "Ibycus": {
+    "dates": "c. 6th century BCE",
+    "origin": "Ancient Greece (Rhegium / Samos)",
+    "tradition": "Archaic Greek Choral Lyric",
+    "gender": "Male",
+    "bio": "Archaic Greek choral lyric poet from Rhegium in southern Italy who spent his career at the court of Polycrates on Samos, celebrated for passionate erotic imagery."
+  },
+  "Callimachus": {
+    "dates": "c. 310–240 BCE",
+    "origin": "Ancient Greece (Alexandria)",
+    "tradition": "Hellenistic Greek Epigram",
+    "gender": "Male",
+    "bio": "Hellenistic scholar-poet of Cyrene and Alexandria who shaped the Library of Alexandria's catalog and championed concise, learned epigram and elegy."
+  },
+  "Meleager": {
+    "dates": "c. 130–60 BCE",
+    "origin": "Hellenistic Syria (Gadara)",
+    "tradition": "Hellenistic Greek Epigram",
+    "gender": "Male",
+    "bio": "Hellenistic Syrian-Greek poet of Gadara who compiled the Garland, the foundational collection that formed the core of the Greek Anthology, famed for sensuous and poignant epigrams."
+  },
+  "Asclepiades and Palladas": {
+    "dates": "c. 3rd c. BCE / c. 4th c. CE",
+    "origin": "Ancient Greece / Roman Egypt",
+    "tradition": "Greek Anthology Epigram",
+    "gender": "Male",
+    "bio": "Greek epigrammatists preserved in the Palatine Anthology: Asclepiades of Samos pioneered Hellenistic erotic epigram, while Palladas of Alexandria wrote bleak, mordant verse in late antiquity."
+  },
+  "Catullus": {
+    "dates": "c. 84–c. 54 BCE",
+    "origin": "Ancient Rome",
+    "tradition": "Latin Neoteric Lyric",
+    "gender": "Male",
+    "bio": "Gaius Valerius Catullus, Roman neoteric lyric poet born in Verona, famed for passionate love lyrics to Lesbia, barbed invectives, and deeply felt elegies."
+  },
+  "Sulpicia": {
+    "dates": "fl. late 1st c. BCE",
+    "origin": "Ancient Rome",
+    "tradition": "Latin Elegy",
+    "gender": "Female",
+    "bio": "Roman aristocratic poet of the Augustan era whose six short Latin elegies, preserved in the Corpus Tibullianum, are among the very few surviving verses by a classical Roman woman."
+  },
+  "Martial": {
+    "dates": "c. 38–104 CE",
+    "origin": "Ancient Rome",
+    "tradition": "Latin Epigram",
+    "gender": "Male",
+    "bio": "Marcus Valerius Martialis, Hispania-born Roman poet of the Flavian era, celebrated as the supreme master of the concise, witty, and satirical Latin epigram."
+  },
+  "Vedic Rishis (Rigveda)": {
+    "dates": "c. 1500–1000 BCE",
+    "origin": "Ancient India",
+    "tradition": "Vedic Sanskrit Hymn",
+    "gender": "Unknown",
+    "bio": "Collective seer-poets (rishis) of early Vedic India, including Vasistha Maitravaruni, whose Sanskrit hymns in the Rigveda praise cosmic order, dawn, and natural forces."
+  },
+  "Kalidasa": {
+    "dates": "c. 4th–5th c. CE",
+    "origin": "Ancient India",
+    "tradition": "Classical Sanskrit Kavya",
+    "gender": "Male",
+    "bio": "Foremost Classical Sanskrit poet and dramatist of Gupta-era India, renowned for Shakuntala, The Cloud-Messenger (Meghaduta), and The Seasons (Ritusamhara)."
+  },
+  "Bhartrihari": {
+    "dates": "c. 5th c. CE",
+    "origin": "Ancient India",
+    "tradition": "Classical Sanskrit Muktaka (Epigram)",
+    "gender": "Male",
+    "bio": "Classical Sanskrit poet and philosopher celebrated for the Satakatraya (Three Hundred Verses), whose epigrams distill worldly wisdom, passion, and renunciation."
+  },
+  "Kaniyan Pungundranar": {
+    "dates": "c. 100 BCE – 300 CE",
+    "origin": "Ancient Tamilakam (South India)",
+    "tradition": "Classical Tamil Sangam (Puram)",
+    "gender": "Male",
+    "bio": "Classical Tamil Sangam philosopher-poet whose Purananuru 192 ('To us all towns are one, all men our kin') stands as a landmark of universal humanism."
+  },
+  "Thodithalai Vizhuthandinar": {
+    "dates": "c. 100 BCE – 300 CE",
+    "origin": "Ancient Tamilakam (South India)",
+    "tradition": "Classical Tamil Sangam (Puram)",
+    "gender": "Male",
+    "bio": "Classical Tamil Sangam poet known from Purananuru 243, named after his heavy walking stick and famed for his poignant elegy on lost youth and aging."
+  },
+  "Cempulappeyanirar": {
+    "dates": "c. 100 BCE – 300 CE",
+    "origin": "Ancient Tamilakam (South India)",
+    "tradition": "Classical Tamil Sangam (Akam)",
+    "gender": "Male",
+    "bio": "Classical Tamil Sangam poet known solely by the honorific name derived from Kuruntokai 40, meaning 'the poet of red earth and pouring rain.'"
+  },
+  "Kavarppendu": {
+    "dates": "c. 100 BCE – 300 CE",
+    "origin": "Ancient Tamilakam (South India)",
+    "tradition": "Classical Tamil Sangam (Puram)",
+    "gender": "Female",
+    "bio": "Classical Tamil Sangam woman poet celebrated for Purananuru 86, a terse heroic lyric comparing a mother's womb to a tiger's lair."
+  },
+  "Tao Yuanming": {
+    "dates": "365–427 CE",
+    "origin": "Eastern Jin China",
+    "tradition": "Fields and Gardens Poetry",
+    "gender": "Male",
+    "bio": "Also known as Tao Qian, Eastern Jin recluse and poet who renounced officialdom to celebrate rural simplicity, wine, and solitude."
+  },
+  "Rābiʿa al-ʿAdawiyya": {
+    "dates": "c. 717–801",
+    "origin": "Iraq",
+    "tradition": "Classical Arabic / Sufi Mysticism",
+    "gender": "Female",
+    "bio": "Early Islamic ascetic and Sufi mystic of Basra, celebrated as the pioneering poet of disinterested divine love (mahabbah), worshipping God neither from fear of hell nor hope of paradise."
+  },
+  "Al-Khansāʾ": {
+    "dates": "c. 575–645",
+    "origin": "Arabia",
+    "tradition": "Pre-Islamic & Early Islamic Arabic",
+    "gender": "Female",
+    "bio": "Pre-eminent pre-Islamic and early Islamic Arabian poetess of the Banū Sulaym, revered across Arabic literary history for her poignant elegies (rithāʾ) mourning her slain brothers Muʿāwiya and Ṣakhr."
+  },
+  "Wallāda bint al-Mustakfī": {
+    "dates": "c. 1001–1091",
+    "origin": "Al-Andalus (Spain)",
+    "tradition": "Andalusian Arabic",
+    "gender": "Female",
+    "bio": "Andalusian Umayyad princess and celebrated poet of Córdoba who hosted a famed literary salon and defied social convention with bold, fiercely independent verse and her renowned love affair with Ibn Zaydūn."
+  },
+  "Ibn ʿArabī": {
+    "dates": "1165–1240",
+    "origin": "Al-Andalus / Syria",
+    "tradition": "Sufi Mystical Arabic",
+    "gender": "Male",
+    "bio": "Andalusian-born Sufi philosopher, mystic, and poet (al-Shaykh al-Akbar) whose Tarjumān al-Ashwāq ('The Interpreter of Desires') transforms classical Arabic love imagery into mystical allegory."
+  },
+  "Al-Mutanabbī": {
+    "dates": "915–965",
+    "origin": "Iraq / Syria",
+    "tradition": "Classical Arabic",
+    "gender": "Male",
+    "bio": "Abbasid-era Arab poet born in Kufa, widely acclaimed as one of the greatest masters of classical Arabic verse for his soaring rhetoric, martial panegyrics to Sayf al-Dawla, and fierce pride in his art."
+  },
+  "Abū Nuwās": {
+    "dates": "c. 756–814",
+    "origin": "Iraq",
+    "tradition": "Classical Arabic",
+    "gender": "Male",
+    "bio": "Major Abbasid poet of Persian and Arab descent in Baghdad, celebrated for transforming classical Arabic verse through his witty, rebellious wine songs (khamriyyāt) and urban lyricism."
+  },
+  "Kabir": {
+    "dates": "c. 1440–1518",
+    "origin": "Varanasi, India",
+    "tradition": "Sant / Bhakti Mysticism",
+    "gender": "Male",
+    "bio": "Fifteenth-century Indian mystic poet and saint of Varanasi whose vernacular songs bridged Hindu Bhakti and Islamic Sufi devotion, rejecting caste hierarchy and empty ritualism."
+  },
+  "Mirabai": {
+    "dates": "c. 1498–c. 1547",
+    "origin": "Rajasthan, India",
+    "tradition": "Bhakti Poetry / Krishna Devotion",
+    "gender": "Female",
+    "bio": "Sixteenth-century Rajput princess, mystic, and Bhakti poet-saint of Rajasthan whose passionate vernacular bhajans celebrate fearless, ecstatic devotion to Krishna."
+  },
+  "Akka Mahadevi": {
+    "dates": "c. 1130–c. 1160",
+    "origin": "Karnataka, India",
+    "tradition": "Virashaiva Bhakti / Vachana Poetry",
+    "gender": "Female",
+    "bio": "Twelfth-century Kannada poet and Virashaiva mystic who renounced marriage and royal privilege to wander as a sky-clad devotee of Shiva, addressed as the 'Lord white as jasmine.'"
+  },
+  "Lal Ded": {
+    "dates": "c. 1320–1392",
+    "origin": "Kashmir, India",
+    "tradition": "Kashmir Shaivism / Vakh Poetry",
+    "gender": "Female",
+    "bio": "Fourteenth-century Kashmiri Shaivite yogini and mystic poet—revered across Hindu and Sufi traditions alike—whose terse vernacular vakhs remain foundational to Kashmiri literature."
+  },
+  "Anonymous (Middle English)": {
+    "dates": "c. 15th–early 16th century",
+    "origin": "England",
+    "tradition": "Middle English Lyric",
+    "gender": "Unknown",
+    "bio": "Anonymous English lyric poet whose brief four-line song survives with musical notation in the early Tudor manuscript Royal Appendix MS 58."
+  },
+  "Geoffrey Chaucer": {
+    "dates": "c. 1340–1400",
+    "origin": "England",
+    "tradition": "Middle English Courtly & Moral Verse",
+    "gender": "Male",
+    "bio": "English poet, civil servant, and diplomat, widely regarded as the father of English literature and author of The Canterbury Tales."
+  },
+  "Dante Alighieri": {
+    "dates": "1265–1321",
+    "origin": "Italy",
+    "tradition": "Dolce Stil Novo",
+    "gender": "Male",
+    "bio": "Florentine poet, philosopher, and political thinker whose La Vita Nuova and Divine Comedy shaped Italian literature and the European poetic tradition."
+  },
+  "Francesco Petrarca (Petrarch)": {
+    "dates": "1304–1374",
+    "origin": "Italy",
+    "tradition": "Italian Renaissance / Petrarchan Sonnet",
+    "gender": "Male",
+    "bio": "Italian Renaissance humanist, scholar, and poet whose Canzoniere established the Petrarchan sonnet as a cornerstone of European lyric verse."
+  },
+  "Comtessa de Dia": {
+    "dates": "fl. late 12th century",
+    "origin": "Occitania (France)",
+    "tradition": "Troubadour / Trobairitz Lyric",
+    "gender": "Female",
+    "bio": "Provençal noblewoman and the most celebrated of the trobairitz (female troubadours), renowned for her candid cansos on love, longing, and betrayal."
+  },
+  "Christine de Pizan": {
+    "dates": "1364–c. 1430",
+    "origin": "France",
+    "tradition": "Late Medieval French Courtly Lyric",
+    "gender": "Female",
+    "bio": "Venetian-born French poet, court writer, and early feminist thinker, celebrated as Europe's first professional woman of letters."
+  },
+  "Hildegard of Bingen": {
+    "dates": "1098–1179",
+    "origin": "Germany",
+    "tradition": "Medieval Latin Visionary Hymnody",
+    "gender": "Female",
+    "bio": "German Benedictine abbess, mystic, visionary, polymath, and composer of the liturgical song cycle Symphonia armonie celestium revelationum."
+  },
+  "François Villon": {
+    "dates": "c. 1431–after 1463",
+    "origin": "France",
+    "tradition": "Late Medieval French Ballade",
+    "gender": "Male",
+    "bio": "French late-medieval lyric poet famed for Le Testament and his poignant ballades on mortality, poverty, and lost beauty."
+  },
+  "Sor Juana Inés de la Cruz": {
+    "dates": "1648–1695",
+    "origin": "New Spain (Mexico)",
+    "tradition": "Spanish Baroque",
+    "gender": "Female",
+    "bio": "Mexican Hieronymite nun, scholar, dramatist, and Baroque poet of New Spain, celebrated as the Tenth Muse for her philosophical sonnets, satires, and defense of women's intellectual life."
+  },
+  "St. John of the Cross": {
+    "dates": "1542–1591",
+    "origin": "Spain",
+    "tradition": "Spanish Renaissance Mysticism",
+    "gender": "Male",
+    "bio": "Spanish Carmelite friar, Catholic mystic, and Counter-Reformation poet whose allegorical lyrics of nocturnal ascent and divine union rank among the summits of Spanish Renaissance verse."
+  },
+  "Teresa of Ávila": {
+    "dates": "1515–1582",
+    "origin": "Spain",
+    "tradition": "Spanish Renaissance Mysticism",
+    "gender": "Female",
+    "bio": "Spanish Carmelite nun, reformer, and mystical writer whose devotional lyrics and prose treatises express ardent spiritual longing and contemplative surrender."
+  },
+  "Louise Labé": {
+    "dates": "c. 1524–1566",
+    "origin": "France",
+    "tradition": "French Renaissance",
+    "gender": "Female",
+    "bio": "French Renaissance poet of Lyon, known as La Belle Cordière, whose 1555 Oeuvres—especially her sequence of twenty-four Petrarchan love sonnets—transformed female desire into bold vernacular lyric."
+  },
+  "Pierre de Ronsard": {
+    "dates": "1524–1585",
+    "origin": "France",
+    "tradition": "French Renaissance (La Pléiade)",
+    "gender": "Male",
+    "bio": "French Renaissance poet and leader of La Pléiade, celebrated as the 'Prince of Poets' for his Horatian odes, Petrarchan love sonnets, and carpe diem lyrics."
+  },
+  "Joachim du Bellay": {
+    "dates": "c. 1522–1560",
+    "origin": "France",
+    "tradition": "French Renaissance (La Pléiade)",
+    "gender": "Male",
+    "bio": "French Renaissance poet and co-founder of La Pléiade, famed for his linguistic manifesto and for Les Regrets (1558), a bittersweet sonnet sequence of homesickness and satire composed in Rome."
+  },
+  "Gaspara Stampa": {
+    "dates": "1523–1554",
+    "origin": "Italy",
+    "tradition": "Italian Renaissance",
+    "gender": "Female",
+    "bio": "Italian Renaissance lyric poet and musician of Padua and Venice whose posthumous Rime (1554) broke Petrarchan convention with passionate, candid self-examination."
+  },
+  "Michelangelo Buonarroti": {
+    "dates": "1475–1564",
+    "origin": "Italy",
+    "tradition": "Italian Renaissance",
+    "gender": "Male",
+    "bio": "Italian High Renaissance sculptor, painter, architect, and poet whose rugged, philosophically intense Rime probe Neoplatonic beauty, artistic creation, and spiritual yearning."
+  },
+  "H.D. (Hilda Doolittle)": {
+    "dates": "1886–1961",
+    "origin": "United States / United Kingdom",
+    "tradition": "Modernism / Imagism",
+    "gender": "Female",
+    "bio": "American-born modernist poet and novelist who moved to London and helped define the Imagist movement with crystalline, stark natural imagery and classical austerity."
+  },
+  "Amy Lowell": {
+    "dates": "1874–1925",
+    "origin": "United States",
+    "tradition": "American Modernism / Imagism",
+    "gender": "Female",
+    "bio": "Boston-born Imagist poet, critic, and posthumous 1926 Pulitzer Prize winner who championed free verse, polyphonic prose, and modern American poetry."
+  },
+  "Mina Loy": {
+    "dates": "1882–1966",
+    "origin": "United Kingdom / United States / France",
+    "tradition": "Anglo-American Avant-Garde Modernism",
+    "gender": "Female",
+    "bio": "British-born avant-garde poet, artist, and feminist modernist associated with Futurism, Dada, and the Paris expatriate circles of Lunar Baedecker (1923)."
+  },
+  "Marianne Moore": {
+    "dates": "1887–1972",
+    "origin": "United States",
+    "tradition": "American Modernist / Syllabic Verse",
+    "gender": "Female",
+    "bio": "Pulitzer Prize–winning American modernist poet celebrated for intricate syllabic stanzas, crisp observation, and witty ethical precision in Observations (1924)."
+  },
+  "E. E. Cummings": {
+    "dates": "1894–1962",
+    "origin": "United States",
+    "tradition": "American Modernist",
+    "gender": "Male",
+    "bio": "American modernist poet, painter, and essayist famous for radical experiments in lowercase typography, fractured syntax, and playful yet tender lyricism."
+  },
+  "Charlotte Mew": {
+    "dates": "1869–1928",
+    "origin": "England",
+    "tradition": "British Georgian / Early Modernist",
+    "gender": "Female",
+    "bio": "English poet admired by Thomas Hardy and Virginia Woolf for the stark psychological intensity and dramatic monologues of The Farmer's Bride (1916)."
+  },
+  "Siegfried Sassoon": {
+    "dates": "1886–1967",
+    "origin": "England",
+    "tradition": "World War I Trench Poetry",
+    "gender": "Male",
+    "bio": "English soldier-poet and novelist decorated for bravery on the Western Front, whose bitterly ironic trench lyrics in Counter-Attack (1918) exposed war's brutality."
+  },
+  "D. H. Lawrence": {
+    "dates": "1885–1930",
+    "origin": "England",
+    "tradition": "British Modernist",
+    "gender": "Male",
+    "bio": "English novelist, poet, and essayist whose visceral lyrics and free verse explore childhood memory, nature's vitality, and modern industrial alienation."
+  },
+  "Adelaide Crapsey": {
+    "dates": "1878–1914",
+    "origin": "United States",
+    "tradition": "American Modernist / Cinquain",
+    "gender": "Female",
+    "bio": "American poet and prosodist who invented the English-language five-line cinquain (2-4-6-8-2 syllables), collected posthumously in Verse (1915)."
+  },
+  "Kahlil Gibran": {
+    "dates": "1883–1931",
+    "origin": "Lebanon / United States",
+    "tradition": "Arabic-American Romantic / Mystical",
+    "gender": "Male",
+    "bio": "Lebanese-American writer, poet, and visual artist whose English prose-poetry classic The Prophet (1923) became one of the most widely translated spiritual works of the twentieth century."
+  },
+  "Gabriela Mistral": {
+    "dates": "1889–1957",
+    "origin": "Chile",
+    "tradition": "Latin American Modernism / Lyric",
+    "gender": "Female",
+    "bio": "Chilean poet, educator, and diplomat (born Lucila Godoy Alcayaga) who in 1945 became the first Latin American author to win the Nobel Prize in Literature."
+  },
+  "Alfonsina Storni": {
+    "dates": "1892–1938",
+    "origin": "Argentina",
+    "tradition": "Latin American Postmodernism / Feminist Lyric",
+    "gender": "Female",
+    "bio": "Swiss-born Argentine modernist and feminist poet celebrated for sharp psychological lyrics challenging patriarchal conventions in early twentieth-century Latin America."
+  },
+  "Delmira Agustini": {
+    "dates": "1886–1914",
+    "origin": "Uruguay",
+    "tradition": "Latin American Modernismo",
+    "gender": "Female",
+    "bio": "Pioneering Uruguayan Modernista poet whose daring, visionary explorations of female desire and eros transformed early twentieth-century Latin American lyric poetry."
+  },
+  "C. P. Cavafy": {
+    "dates": "1863–1933",
+    "origin": "Egypt (Alexandria) / Greece",
+    "tradition": "Modern Greek Poetry",
+    "gender": "Male",
+    "bio": "Greek poet of Alexandria, Egypt, whose understated, ironic historical and meditative lyrics made him one of the most influential modern European poets."
+  },
+  "Fernando Pessoa": {
+    "dates": "1888–1935",
+    "origin": "Portugal",
+    "tradition": "Portuguese Modernism",
+    "gender": "Male",
+    "bio": "Portuguese modernist poet, writer, and critic of Lisbon who created dozens of autonomous literary heteronyms—most famously Alberto Caeiro, Ricardo Reis, and Álvaro de Campos."
+  },
+  "Anna Akhmatova": {
+    "dates": "1889–1966",
+    "origin": "Russia",
+    "tradition": "Russian Acmeism",
+    "gender": "Female",
+    "bio": "Leading Russian Acmeist poet renowned for crystalline lyric restraint in her early love poems and stark moral witness during the Stalinist era."
+  },
+  "Marina Tsvetaeva": {
+    "dates": "1892–1941",
+    "origin": "Russia",
+    "tradition": "Russian Modernism",
+    "gender": "Female",
+    "bio": "Major Russian modernist poet of fierce rhythmic invention and emotional intensity whose life spanned revolution, Parisian exile, and tragic return to the Soviet Union."
+  },
+  "Guillaume Apollinaire": {
+    "dates": "1880–1918",
+    "origin": "France",
+    "tradition": "French Modernism / Avant-Garde",
+    "gender": "Male",
+    "bio": "French poet, critic, and champion of Cubism and Surrealism (born Wilhelm Apollinaris de Kostrowitzky) whose Alcools (1913) and Calligrammes (1918) reshaped European avant-garde verse."
+  },
+  "Ishikawa Takuboku": {
+    "dates": "1886–1912",
+    "origin": "Japan",
+    "tradition": "Modern Japanese Tanka",
+    "gender": "Male",
+    "bio": "Pioneering Japanese Meiji-era poet who revolutionized traditional 31-syllable tanka by breaking lines into colloquial, diary-like reflections on poverty, alienation, and daily life."
+  },
+  "Xu Zhimo": {
+    "dates": "1897–1931",
+    "origin": "China",
+    "tradition": "Modern Chinese Poetry (Crescent Moon Society)",
+    "gender": "Male",
+    "bio": "Celebrated early twentieth-century Chinese romantic poet and co-founder of the Crescent Moon Society, educated in part at King's College, Cambridge."
+  },
+  "Muhammad Iqbal": {
+    "dates": "1877–1938",
+    "origin": "South Asia (British India / Pakistan)",
+    "tradition": "Indo-Persian / Urdu Philosophical Poetry",
+    "gender": "Male",
+    "bio": "South Asian philosopher, poet, and political thinker writing in Urdu and Persian whose verse explores the awakening of the individual selfhood (khudi) and spiritual renewal."
+  },
+  "W. H. Auden": {
+    "dates": "1907–1973",
+    "origin": "England / United States",
+    "tradition": "Modernist / Mid-Century Anglophone",
+    "gender": "Male",
+    "bio": "Anglo-American poet, essayist, and dramatist celebrated for his formal virtuosity, moral seriousness, and acute diagnosis of modern political and spiritual anxiety."
+  },
+  "Dylan Thomas": {
+    "dates": "1914–1953",
+    "origin": "Wales",
+    "tradition": "Modernist / Neo-Romantic Welsh",
+    "gender": "Male",
+    "bio": "Welsh poet and broadcaster renowned for incandescent, musical, and mythically charged lyrics exploring birth, nature, and mortality."
+  },
+  "Elizabeth Bishop": {
+    "dates": "1911–1979",
+    "origin": "United States",
+    "tradition": "Mid-Century American Lyric",
+    "gender": "Female",
+    "bio": "American poet and short-story writer admired for her precise visual observation, understated emotional depth, and mastery of formal and free verse."
+  },
+  "Gwendolyn Brooks": {
+    "dates": "1917–2000",
+    "origin": "United States",
+    "tradition": "African American / Chicago Black Renaissance",
+    "gender": "Female",
+    "bio": "American poet from Chicago who became the first Black author to win the Pulitzer Prize, uniting formal rigor with unflinching portraits of urban Black life."
+  },
+  "Robert Hayden": {
+    "dates": "1913–1980",
+    "origin": "United States",
+    "tradition": "African American / Modernist Historical Lyric",
+    "gender": "Male",
+    "bio": "American poet, essayist, and U.S. Consultant in Poetry whose richly layered historical lyrics confront African American history and spiritual endurance."
+  },
+  "Theodore Roethke": {
+    "dates": "1908–1963",
+    "origin": "United States",
+    "tradition": "Mid-Century American Lyric",
+    "gender": "Male",
+    "bio": "American Pulitzer Prize-winning poet whose visceral, rhythmically charged verse moves from greenhouse childhood memories to mystical self-reckoning."
+  },
+  "Muriel Rukeyser": {
+    "dates": "1913–1980",
+    "origin": "United States",
+    "tradition": "American Documentary Modernism",
+    "gender": "Female",
+    "bio": "American poet, biographer, and political activist whose documentary and lyric verse fused social witness with feminist and modernist experimentation."
+  },
+  "Pablo Neruda": {
+    "dates": "1904–1973",
+    "origin": "Chile",
+    "tradition": "Latin American Surrealism / Modernism",
+    "gender": "Male",
+    "bio": "Chilean Nobel laureate and diplomat whose poetry ranged from surrealist alienation and erotic odes to monumental historical epics of the Americas."
+  },
+  "Octavio Paz": {
+    "dates": "1914–1998",
+    "origin": "Mexico",
+    "tradition": "Latin American Modernism / Surrealism",
+    "gender": "Male",
+    "bio": "Mexican poet, essayist, and Nobel laureate whose work unites Mesoamerican myth, Surrealist imagery, and philosophical reflections on time and solitude."
+  },
+  "César Vallejo": {
+    "dates": "1892–1938",
+    "origin": "Peru",
+    "tradition": "Latin American Avant-Garde",
+    "gender": "Male",
+    "bio": "Peruvian avant-garde poet whose radical syntax and compassionate urgency forged a deeply human witness to poverty, exile, and the Spanish Civil War."
+  },
+  "Paul Celan": {
+    "dates": "1920–1970",
+    "origin": "Romania / France (German-language)",
+    "tradition": "Postwar European / Holocaust Poetry",
+    "gender": "Male",
+    "bio": "German-language Romanian-born Jewish poet and Holocaust survivor whose fractured, contrapuntal verse confronts trauma, silence, and memory."
+  },
+  "Wisława Szymborska": {
+    "dates": "1923–2012",
+    "origin": "Poland",
+    "tradition": "Postwar Polish Poetry",
+    "gender": "Female",
+    "bio": "Polish Nobel laureate celebrated for her ironic clarity, philosophical wit, and quiet wonder at the fragility of ordinary existence."
+  },
+  "Czesław Miłosz": {
+    "dates": "1911–2004",
+    "origin": "Poland / Lithuania",
+    "tradition": "Postwar Polish Poetry",
+    "gender": "Male",
+    "bio": "Polish-Lithuanian Nobel laureate and essayist whose poetry bore witness to twentieth-century totalitarianism, exile, and historical memory."
+  },
+  "Forugh Farrokhzad": {
+    "dates": "1934–1967",
+    "origin": "Iran",
+    "tradition": "Modernist Persian Poetry",
+    "gender": "Female",
+    "bio": "Pioneering Iranian modernist poet and filmmaker whose bold, intimate lyrics transformed contemporary Persian poetry by giving voice to female desire and autonomy."
+  },
+  "Léopold Sédar Senghor": {
+    "dates": "1906–2001",
+    "origin": "Senegal",
+    "tradition": "Négritude / Francophone African Poetry",
+    "gender": "Male",
+    "bio": "Senegalese poet, cultural theorist, and first President of Senegal, who co-founded the Négritude movement celebrating African heritage and rhythmic lyricism."
+  },
+  "Aimé Césaire": {
+    "dates": "1913–2008",
+    "origin": "Martinique",
+    "tradition": "Négritude / Caribbean Surrealism",
+    "gender": "Male",
+    "bio": "Martinican poet, playwright, and statesman who co-founded the Négritude movement and forged a volcanic, Surrealist-inflected anticolonial poetics."
+  },
+  "Sylvia Plath": {
+    "dates": "1932–1963",
+    "origin": "United States",
+    "tradition": "Confessional / Postwar American Poetry",
+    "gender": "Female",
+    "bio": "American poet and novelist whose late Ariel poems combine mythic extremity, fierce sonic control, and confessional psychological drama."
+  },
+  "Anne Sexton": {
+    "dates": "1928–1974",
+    "origin": "United States",
+    "tradition": "Confessional / Mid-Century American Poetry",
+    "gender": "Female",
+    "bio": "American Pulitzer Prize-winning confessional poet noted for candidly dramatizing mental illness, womanhood, and domestic alienation in tightly structured verse."
+  },
+  "Jalal al-Din Rumi": {
+    "dates": "1207–1273",
+    "origin": "Persia / Anatolia",
+    "tradition": "Classical Persian / Sufi Mysticism",
+    "gender": "Male",
+    "bio": "Thirteenth-century Persian Sufi mystic, jurist, and poet born in Balkh and settled in Konya, celebrated for the Masnavi and the ecstatic lyric odes of the Divan-i Shams-i Tabrizi."
+  },
+  "Hafez": {
+    "dates": "c. 1315–1390",
+    "origin": "Persia (Shiraz)",
+    "tradition": "Classical Persian Ghazal",
+    "gender": "Male",
+    "bio": "Fourteenth-century Persian lyric master of Shiraz whose Divan of ghazals fuses musical mastery, earthly beauty, and Sufi spiritual longing."
+  },
+  "Omar Khayyam": {
+    "dates": "1048–1131",
+    "origin": "Persia (Nishapur)",
+    "tradition": "Classical Persian Ruba'i",
+    "gender": "Male",
+    "bio": "Persian mathematician, astronomer, philosopher, and poet of Nishapur whose attributed quatrains (ruba'iyat) meditate on mortality, fate, and the fleeting present."
+  },
+  "Saadi of Shiraz": {
+    "dates": "c. 1210–c. 1291",
+    "origin": "Persia (Shiraz)",
+    "tradition": "Classical Persian Didactic & Lyric Verse",
+    "gender": "Male",
+    "bio": "Thirteenth-century Persian poet and moralist of Shiraz, revered for the ethical wisdom, humane wit, and lucid style of the Bustan (1257) and the Gulistan (1258)."
+  },
+  "Matsuo Bashō": {
+    "dates": "1644–1694",
+    "origin": "Japan",
+    "tradition": "Edo-Period Haikai / Haiku",
+    "gender": "Male",
+    "bio": "Japanese Edo-period master poet of haikai and renku whose spare, meditative seventeen-syllable hokku elevated haiku into an enduring art of nature, travel, and impermanence."
+  },
+  "Hwang Jini": {
+    "dates": "c. 1506–1567",
+    "origin": "Korea",
+    "tradition": "Joseon Korean Sijo",
+    "gender": "Female",
+    "bio": "Sixteenth-century Joseon Korean poet and gisaeng of Songdo (Kaesong), celebrated as the foremost woman master of classical Korean sijo for her subtle wit, musicality, and meditations on love and time."
+  },
+  "Yun Seondo": {
+    "dates": "1587–1671",
+    "origin": "Korea",
+    "tradition": "Joseon Korean Sijo",
+    "gender": "Male",
+    "bio": "Joseon Korean statesman and master poet (pen name Gosan) whose vernacular sijo cycles, notably Song of Five Friends and The Fisherman's Calendar, brought classical Korean nature poetry to its height."
+  },
+  "Jeong Cheol": {
+    "dates": "1536–1593",
+    "origin": "Korea",
+    "tradition": "Joseon Korean Sijo",
+    "gender": "Male",
+    "bio": "Sixteenth-century Joseon Korean statesman and lyric poet (pen name Songgang), renowned alongside Yun Seondo as a preeminent master of both vernacular sijo and long-form gasa verse."
+  },
+  "Tukaram": {
+    "dates": "c. 1608–1650",
+    "origin": "Maharashtra, India",
+    "tradition": "Marathi Varkari Bhakti / Abhang",
+    "gender": "Male",
+    "bio": "Seventeenth-century Marathi Varkari saint-poet of Dehu whose thousands of colloquial, fiercely intimate abhangs dedicated to Lord Vithoba of Pandharpur stand at the heart of Marathi Bhakti literature."
+  },
+  "Enomoto Kikaku": {
+    "dates": "1661–1707",
+    "origin": "Japan",
+    "tradition": "Edo-Period Haikai / Haiku",
+    "gender": "Male",
+    "bio": "Japanese Edo-period haikai poet (also known as Takarai Kikaku) and foremost disciple of Matsuo Bashō, celebrated for his urban wit, bold imagery, and founding of the Edo-za school."
+  },
+  "Uejima Onitsura": {
+    "dates": "1661–1738",
+    "origin": "Japan",
+    "tradition": "Edo-Period Haikai / Haiku",
+    "gender": "Male",
+    "bio": "Japanese Edo-period haikai poet and contemporary of Matsuo Bashō who championed makoto (sincerity and natural truth) as the sole foundation of authentic haikai verse."
+  },
+  "Richard Lovelace": {
+    "dates": "1618–1657",
+    "origin": "England",
+    "tradition": "Cavalier Poetry",
+    "gender": "Male",
+    "bio": "English Cavalier poet and Royalist soldier whose collection Lucasta (1649) celebrates chivalric honor, loyalty, and steadfast love during the English Civil War."
+  },
+  "Sir John Suckling": {
+    "dates": "1609–1642",
+    "origin": "England",
+    "tradition": "Cavalier Poetry",
+    "gender": "Male",
+    "bio": "English Cavalier poet, courtier, and dramatist famed for his witty, cynical, and conversational love lyrics collected posthumously in Fragmenta Aurea (1646)."
+  },
+  "Andrew Marvell": {
+    "dates": "1621–1678",
+    "origin": "England",
+    "tradition": "English Metaphysical",
+    "gender": "Male",
+    "bio": "English Metaphysical poet, satirist, and Member of Parliament whose posthumous Miscellaneous Poems (1681) fuses pastoral grace, philosophical wit, and political complexity."
+  },
+  "Aphra Behn": {
+    "dates": "1640–1689",
+    "origin": "England",
+    "tradition": "Restoration Lyric",
+    "gender": "Female",
+    "bio": "English Restoration playwright, poet, and novelist, one of the first Englishwomen to earn her living by writing, celebrated for her bold explorations of desire, agency, and wit."
+  },
+  "Lady Mary Wroth": {
+    "dates": "1587–c. 1651",
+    "origin": "England",
+    "tradition": "English Renaissance",
+    "gender": "Female",
+    "bio": "English Renaissance poet and prose writer, niece of Sir Philip Sidney, who authored Pamphilia to Amphilanthus (1621), the first known sonnet sequence written by an Englishwoman."
+  },
+  "Phillis Wheatley": {
+    "dates": "c. 1753–1784",
+    "origin": "Colonial America (Massachusetts)",
+    "tradition": "Early African American / Neoclassical",
+    "gender": "Female",
+    "bio": "African-born American poet whose Poems on Various Subjects, Religious and Moral (1773) made her the first African American author of a published book of poetry."
+  },
+  "Yosa Buson": {
+    "dates": "1716–1784",
+    "origin": "Japan",
+    "tradition": "Japanese Haikai / Edo Haiku",
+    "gender": "Male",
+    "bio": "Eighteenth-century Japanese haiku master and Nanga painter who revitalized the Edo haikai tradition with painterly visual clarity, lyrical atmosphere, and classical literary allusion."
+  },
+  "Kobayashi Issa": {
+    "dates": "1763–1828",
+    "origin": "Japan",
+    "tradition": "Japanese Haikai / Edo Haiku",
+    "gender": "Male",
+    "bio": "Japanese haiku master of the late Edo period renowned for his deeply humane, tender, and wryly humorous verses celebrating small creatures, rural poverty, and personal grief."
+  },
+  "Fukuda Chiyo-ni": {
+    "dates": "1703–1775",
+    "origin": "Japan",
+    "tradition": "Japanese Haikai / Edo Haiku",
+    "gender": "Female",
+    "bio": "Celebrated eighteenth-century Japanese haiku master and Buddhist nun of Kaga Province, widely honored as the foremost woman poet of the Edo haikai tradition."
+  },
+  "Johann Wolfgang von Goethe": {
+    "dates": "1749–1832",
+    "origin": "Germany",
+    "tradition": "German Sturm und Drang / Weimar Classicism",
+    "gender": "Male",
+    "bio": "German poet, playwright, novelist, and polymath whose lyrics—from Sturm und Drang folk-songs to Weimar Classicism—reshaped European literature."
+  },
+  "Friedrich Schiller": {
+    "dates": "1759–1805",
+    "origin": "Germany",
+    "tradition": "German Weimar Classicism",
+    "gender": "Male",
+    "bio": "German poet, playwright, philosopher, and historian closely allied with Goethe in Weimar Classicism, celebrated for his philosophical lyrics, ballads, and epigrams on freedom and idealism."
+  },
+  "Friedrich Hölderlin": {
+    "dates": "1770–1843",
+    "origin": "Germany",
+    "tradition": "German Romanticism / Classical Ode",
+    "gender": "Male",
+    "bio": "German lyric poet whose classical odes and late elegiac fragments fuse ancient Greek form with Romantic yearning and visionary intensity."
+  },
+  "Mir Taqi Mir": {
+    "dates": "1723–1810",
+    "origin": "India (Delhi / Lucknow)",
+    "tradition": "Classical Urdu Ghazal",
+    "gender": "Male",
+    "bio": "Preeminent eighteenth-century Urdu poet of Mughal Delhi and Lucknow, revered as Khuda-e Sukhan ('God of Poetry') for the stark emotional immediacy of his ghazals."
+  },
+  "Charles Baudelaire": {
+    "dates": "1821–1867",
+    "origin": "France",
+    "tradition": "French Symbolism",
+    "gender": "Male",
+    "bio": "French poet, essayist, and art critic whose 1857 collection Les Fleurs du mal transformed modern lyric poetry and laid the foundations for Symbolism."
+  },
+  "Paul Verlaine": {
+    "dates": "1844–1896",
+    "origin": "France",
+    "tradition": "French Symbolism",
+    "gender": "Male",
+    "bio": "French Symbolist and Decadent poet celebrated for the musicality, delicate melancholy, and rhythmic subtlety of collections such as Poèmes saturniens and Fêtes galantes."
+  },
+  "Arthur Rimbaud": {
+    "dates": "1854–1891",
+    "origin": "France",
+    "tradition": "French Symbolism",
+    "gender": "Male",
+    "bio": "Precocious French Symbolist poet whose visionary adolescence produced Illuminations and A Season in Hell before he abandoned literature at twenty-one."
+  },
+  "Victor Hugo": {
+    "dates": "1802–1885",
+    "origin": "France",
+    "tradition": "French Romanticism",
+    "gender": "Male",
+    "bio": "Foremost French Romantic poet, novelist, and dramatist whose lyric collections Les Orientales and Les Contemplations shaped nineteenth-century European verse."
+  },
+  "Marceline Desbordes-Valmore": {
+    "dates": "1786–1859",
+    "origin": "France",
+    "tradition": "French Romanticism",
+    "gender": "Female",
+    "bio": "French Romantic lyric poet admired by Baudelaire and Verlaine for the musical intimacy, tenderness, and emotional candor of her elegiac verse."
+  },
+  "Gérard de Nerval": {
+    "dates": "1808–1855",
+    "origin": "France",
+    "tradition": "French Romanticism",
+    "gender": "Male",
+    "bio": "French Romantic poet, prose stylist, and precursor to Symbolism and Surrealism whose esoteric sonnet sequence Les Chimères opens with 'El Desdichado'."
+  },
+  "Heinrich Heine": {
+    "dates": "1797–1856",
+    "origin": "Germany",
+    "tradition": "German Romanticism",
+    "gender": "Male",
+    "bio": "German lyric poet, essayist, and satirist whose Buch der Lieder blended folk-song simplicity with Romantic longing and biting irony."
+  },
+  "Eduard Mörike": {
+    "dates": "1804–1875",
+    "origin": "Germany",
+    "tradition": "German Romanticism",
+    "gender": "Male",
+    "bio": "German Lutheran pastor, novelist, and lyric poet of the Swabian school whose finely wrought lyrics were famously set to music by Hugo Wolf."
+  },
+  "Adrienne Rich": {
+    "dates": "1929–2012",
+    "origin": "United States",
+    "tradition": "Contemporary American / Feminist Poetry",
+    "gender": "Female",
+    "bio": "American poet, essayist, and feminist theorist whose landmark collections transformed contemporary lyric verse through political clarity and self-examination."
+  },
+  "Audre Lorde": {
+    "dates": "1934–1992",
+    "origin": "United States",
+    "tradition": "Black Arts / Contemporary American Feminist Poetry",
+    "gender": "Female",
+    "bio": "Caribbean-American poet, essayist, and activist whose verse confronts racism, patriarchy, sexuality, and survival with incandescent moral urgency."
+  },
+  "Maya Angelou": {
+    "dates": "1928–2014",
+    "origin": "United States",
+    "tradition": "African American / Contemporary American Poetry",
+    "gender": "Female",
+    "bio": "American poet, memoirist, and civil rights activist celebrated for rhythmic, resilient verse rooted in African American oral and musical traditions."
+  },
+  "Mary Oliver": {
+    "dates": "1935–2019",
+    "origin": "United States",
+    "tradition": "Contemporary American Nature Lyric",
+    "gender": "Female",
+    "bio": "American Pulitzer Prize-winning poet revered for luminous, attentive lyrics on the natural world, solitude, and spiritual wonder."
+  },
+  "Lucille Clifton": {
+    "dates": "1936–2010",
+    "origin": "United States",
+    "tradition": "African American / Contemporary American Minimalist Lyric",
+    "gender": "Female",
+    "bio": "American poet and former Poet Laureate of Maryland praised for spare, uncapitalized lyrics of Black womanhood, family, grief, and endurance."
+  },
+  "Rita Dove": {
+    "dates": "b. 1952",
+    "origin": "United States",
+    "tradition": "Contemporary American Historical Lyric",
+    "gender": "Female",
+    "bio": "American Pulitzer Prize-winning poet and former U.S. Poet Laureate whose formal and historical poems weave intimate memory with global history."
+  },
+  "Derek Walcott": {
+    "dates": "1930–2017",
+    "origin": "Saint Lucia",
+    "tradition": "Caribbean / Postcolonial English Poetry",
+    "gender": "Male",
+    "bio": "Saint Lucian Nobel laureate poet and playwright whose lush, formally inventive verse bridges Caribbean experience and Western epic traditions."
+  },
+  "Seamus Heaney": {
+    "dates": "1939–2013",
+    "origin": "Northern Ireland",
+    "tradition": "Contemporary Irish Poetry",
+    "gender": "Male",
+    "bio": "Northern Irish Nobel laureate poet celebrated for tactile, archaeological lyrics probing rural labor, language, memory, and the Troubles."
+  },
+  "Eavan Boland": {
+    "dates": "1944–2020",
+    "origin": "Ireland",
+    "tradition": "Contemporary Irish Poetry",
+    "gender": "Female",
+    "bio": "Irish poet and essayist whose lyric work reclaims domestic life, maternal memory, and women's voices within Irish history and myth."
+  },
+  "Mahmoud Darwish": {
+    "dates": "1941–2008",
+    "origin": "Palestine",
+    "tradition": "Contemporary Arabic / Palestinian Resistance Poetry",
+    "gender": "Male",
+    "bio": "Palestinian poet and prose writer widely regarded as Palestine's national poet, whose lyric sequences explore exile, memory, homeland, and endurance."
+  },
+  "Yehuda Amichai": {
+    "dates": "1924–2000",
+    "origin": "Israel",
+    "tradition": "Contemporary Hebrew Poetry",
+    "gender": "Male",
+    "bio": "German-born Israeli poet and novelist credited with pioneering colloquial modern Hebrew poetry, blending everyday domestic detail with history, love, and theology."
+  },
+  "Joy Harjo": {
+    "dates": "b. 1951",
+    "origin": "United States (Muscogee Creek Nation)",
+    "tradition": "Contemporary Indigenous / American Lyric",
+    "gender": "Female",
+    "bio": "Muscogee (Creek) Nation poet, musician, and author who served three terms as U.S. Poet Laureate (2019–2022), weaving Indigenous cosmology, jazz rhythms, and historical witness."
+  },
+  "Louise Glück": {
+    "dates": "1943–2023",
+    "origin": "United States",
+    "tradition": "Contemporary American Lyric",
+    "gender": "Female",
+    "bio": "American Nobel laureate and former U.S. Poet Laureate (2003–2004) celebrated for stripped-down, mythically resonant lyrics examining grief, family, and mortality."
+  },
+  "Billy Collins": {
+    "dates": "b. 1941",
+    "origin": "United States",
+    "tradition": "Contemporary American Lyric",
+    "gender": "Male",
+    "bio": "American poet who served two terms as U.S. Poet Laureate (2001–2003), known for conversational wit, everyday domestic subjects, and sudden surreal turns."
+  },
+  "Tracy K. Smith": {
+    "dates": "b. 1972",
+    "origin": "United States",
+    "tradition": "Contemporary American Lyric",
+    "gender": "Female",
+    "bio": "American poet and two-term U.S. Poet Laureate (2017–2019) whose Pulitzer Prize-winning verse bridges intimate elegy, African American history, and speculative cosmology."
+  },
+  "Natasha Trethewey": {
+    "dates": "b. 1966",
+    "origin": "United States",
+    "tradition": "Contemporary American / Southern Lyric",
+    "gender": "Female",
+    "bio": "American poet and two-term U.S. Poet Laureate (2012–2014) whose formal and historical verse investigates racial memory, the American South, and personal grief."
+  },
+  "Ocean Vuong": {
+    "dates": "b. 1988",
+    "origin": "Vietnam / United States",
+    "tradition": "Contemporary Asian American / Lyric Poetry",
+    "gender": "Male",
+    "bio": "Vietnamese-born American poet and novelist whose debut collection Night Sky with Exit Wounds won the T. S. Eliot Prize and Whiting Award for its luminous, tender lyrics of war, queer desire, and exile."
+  },
+  "Ada Limón": {
+    "dates": "b. 1976",
+    "origin": "United States",
+    "tradition": "Contemporary American Lyric",
+    "gender": "Female",
+    "bio": "Mexican-American poet and two-term U.S. Poet Laureate (2022–2025) celebrated for accessible, attentive lyrics grounded in the natural world, embodiment, and resilience."
+  },
+  "Natalie Diaz": {
+    "dates": "b. 1978",
+    "origin": "United States (Mojave / Gila River Indian Community)",
+    "tradition": "Contemporary Indigenous / American Lyric",
+    "gender": "Female",
+    "bio": "Mojave and Akimel O'odham poet, MacArthur Fellow, and Pulitzer Prize winner whose sensuous, politically charged verse explores Indigenous language, desire, water, and survival."
+  },
+  "Jericho Brown": {
+    "dates": "b. 1976",
+    "origin": "United States",
+    "tradition": "Contemporary African American Lyric",
+    "gender": "Male",
+    "bio": "American poet and Pulitzer Prize winner born in Shreveport, Louisiana, known for formal invention—including the 'duplex'—and unflinching meditations on race, queerness, and survival."
+  },
+  "Amanda Gorman": {
+    "dates": "b. 1998",
+    "origin": "United States",
+    "tradition": "Contemporary Spoken Word / American Civic Poetry",
+    "gender": "Female",
+    "bio": "American poet and activist who served as the first National Youth Poet Laureate and became the youngest inaugural poet in U.S. history in 2021."
+  },
+  "Jupiter Hammon": {
+    "dates": "1711–c. 1806",
+    "origin": "United States",
+    "tradition": "Early African American Verse",
+    "gender": "Male",
+    "bio": "Enslaved African American poet of Long Island, New York, whose 1761 broadside 'An Evening Thought' made him the first published Black poet in North America."
+  },
+  "Thomas Gray": {
+    "dates": "1716–1771",
+    "origin": "England",
+    "tradition": "Eighteenth-Century Sensibility",
+    "gender": "Male",
+    "bio": "English scholar and pre-Romantic poet whose Elegy Written in a Country Churchyard (1751) and personal sonnets shaped eighteenth-century sensibility."
+  },
+  "Lady Mary Wortley Montagu": {
+    "dates": "1689–1762",
+    "origin": "England",
+    "tradition": "Augustan Epigram",
+    "gender": "Female",
+    "bio": "English aristocrat, essayist, traveler, and poet celebrated for sharp Augustan wit, her Turkish Embassy Letters, and satirical verse."
+  },
+  "Anna Laetitia Barbauld": {
+    "dates": "1743–1825",
+    "origin": "England",
+    "tradition": "Late Eighteenth-Century / Romantic",
+    "gender": "Female",
+    "bio": "English Dissenting poet, essayist, and educator celebrated for Poems (1773) and politically incisive, philosophically radiant verse."
+  },
+  "Joanna Baillie": {
+    "dates": "1762–1851",
+    "origin": "Scotland",
+    "tradition": "Scottish Pre-Romantic",
+    "gender": "Female",
+    "bio": "Scottish poet and dramatist admired by Wordsworth and Scott for natural diction and vivid domestic and Scots-vernacular songs."
+  },
+  "Alexander Pushkin": {
+    "dates": "1799–1837",
+    "origin": "Russia",
+    "tradition": "Russian Romanticism",
+    "gender": "Male",
+    "bio": "Foundational Russian poet, playwright, and novelist of the Romantic era, widely regarded as the father of modern Russian literature."
+  },
+  "Mikhail Lermontov": {
+    "dates": "1814–1841",
+    "origin": "Russia",
+    "tradition": "Russian Romanticism",
+    "gender": "Male",
+    "bio": "Russian Romantic poet, novelist, and painter, author of A Hero of Our Time, famed for restless lyrics of exile, storm, and Caucasus landscapes."
+  },
+  "Fyodor Tyutchev": {
+    "dates": "1803–1873",
+    "origin": "Russia",
+    "tradition": "Russian Philosophical Romanticism",
+    "gender": "Male",
+    "bio": "Russian diplomat and philosophical lyric poet admired by Symbolists for compressed meditations on cosmos, night, and human silence."
+  },
+  "Giacomo Leopardi": {
+    "dates": "1798–1837",
+    "origin": "Italy",
+    "tradition": "Italian Romanticism",
+    "gender": "Male",
+    "bio": "Italian poet, philologist, and philosopher whose Canti rank among the supreme lyrical and existential works of nineteenth-century Europe."
+  },
+  "Gustavo Adolfo Bécquer": {
+    "dates": "1836–1870",
+    "origin": "Spain",
+    "tradition": "Spanish Romanticism",
+    "gender": "Male",
+    "bio": "Spanish post-Romantic poet and writer whose intimate, musical Rimas profoundly influenced modern Hispanic poetry."
+  },
+  "Rosalía de Castro": {
+    "dates": "1837–1885",
+    "origin": "Galicia, Spain",
+    "tradition": "Galician & Spanish Romanticism",
+    "gender": "Female",
+    "bio": "Galician-Spanish poet and novelist, central figure of the Galician Rexurdimento whose haunting verses express existential solitude and homeland."
+  },
+  "José Martí": {
+    "dates": "1853–1895",
+    "origin": "Cuba",
+    "tradition": "Cuban Modernismo",
+    "gender": "Male",
+    "bio": "Cuban poet, essayist, journalist, and independence hero whose Versos Sencillos (1891) helped inaugurate Spanish-American Modernismo."
+  },
+  "Mirza Ghalib": {
+    "dates": "1797–1869",
+    "origin": "Delhi, India",
+    "tradition": "Classical Urdu & Persian Ghazal",
+    "gender": "Male",
+    "bio": "Preeminent Urdu and Persian poet of Mughal Delhi, revered for philosophical depth, ironic wit, and the perfection of the classical ghazal."
+  },
+  "Masaoka Shiki": {
+    "dates": "1867–1902",
+    "origin": "Japan",
+    "tradition": "Modern Japanese Haiku",
+    "gender": "Male",
+    "bio": "Meiji-era Japanese poet, critic, and reformer who revitalized traditional hokku into modern haiku through direct visual observation."
+  },
+  "Jean Toomer": {
+    "dates": "1894–1967",
+    "origin": "United States",
+    "tradition": "Harlem Renaissance / Modernism",
+    "gender": "Male",
+    "bio": "American poet and novelist whose genre-blending Harlem Renaissance masterwork Cane (1923) fuses Southern Black folk song with modernist lyric."
+  },
+  "Carl Sandburg": {
+    "dates": "1878–1967",
+    "origin": "United States",
+    "tradition": "American Modernism / Chicago Renaissance",
+    "gender": "Male",
+    "bio": "Three-time Pulitzer Prize–winning American poet, biographer, and folklorist from Illinois, celebrated for Whitmanesque free verse capturing industrial Midwest life."
+  },
+  "Edgar Lee Masters": {
+    "dates": "1868–1950",
+    "origin": "United States",
+    "tradition": "American Modernism / Midwestern Realism",
+    "gender": "Male",
+    "bio": "American poet and lawyer whose Spoon River Anthology (1915) revolutionized modern verse through stark, candid free-verse epitaphs spoken by small-town Midwestern ghosts."
+  },
+  "Hart Crane": {
+    "dates": "1899–1932",
+    "origin": "United States",
+    "tradition": "American High Modernism",
+    "gender": "Male",
+    "bio": "American modernist poet celebrated for visionary, densely metaphorical lyrics and his 1930 epic sequence The Bridge."
+  },
+  "Allen Ginsberg": {
+    "dates": "1926–1997",
+    "origin": "United States",
+    "tradition": "Beat Generation",
+    "gender": "Male",
+    "bio": "Leading American Beat poet whose ecstatic, Whitman-inspired breath-lines in Howl (1956) and Kaddish (1961) transformed post-war countercultural verse."
+  },
+  "Robert Lowell": {
+    "dates": "1917–1977",
+    "origin": "United States",
+    "tradition": "Confessional Poetry",
+    "gender": "Male",
+    "bio": "American Confessional poet and Pulitzer Prize winner whose Life Studies (1959) and For the Union Dead (1964) turned personal and civic history into lyric."
+  },
+  "Okot p'Bitek": {
+    "dates": "1931–1982",
+    "origin": "Uganda",
+    "tradition": "East African Post-Colonial Verse",
+    "gender": "Male",
+    "bio": "Ugandan poet and social anthropologist whose Acoli-rooted Song of Lawino (1966) became a landmark of post-colonial East African literature."
+  },
+  "Anne Carson": {
+    "dates": "b. 1950",
+    "origin": "Canada",
+    "tradition": "Contemporary Canadian / Essayistic Verse",
+    "gender": "Female",
+    "bio": "Canadian poet, essayist, and classicist celebrated for genre-defying verse-essays and translations from Ancient Greek."
+  },
+  "John Berryman": {
+    "dates": "1914–1972",
+    "origin": "United States",
+    "tradition": "Middle Generation / Confessional",
+    "gender": "Male",
+    "bio": "American poet and scholar celebrated for The Dream Songs, a 385-poem sequence blending vernacular blues, fractured syntax, and tragicomic persona."
+  },
+  "Charles Olson": {
+    "dates": "1910–1970",
+    "origin": "United States",
+    "tradition": "Black Mountain / Projective Verse",
+    "gender": "Male",
+    "bio": "American modernist poet and theorist of 'Projective Verse,' rector of Black Mountain College and author of the epic Maximus Poems."
+  },
+  "Kamau Brathwaite": {
+    "dates": "1930–2020",
+    "origin": "Barbados",
+    "tradition": "Caribbean Nation Language",
+    "gender": "Male",
+    "bio": "Barbadian poet and historian who pioneered 'nation language' in Caribbean verse across his epic trilogy The Arrivants (1967–1969)."
+  },
+  "Claudia Rankine": {
+    "dates": "b. 1963",
+    "origin": "Jamaica / United States",
+    "tradition": "Contemporary Hybrid Lyric",
+    "gender": "Female",
+    "bio": "Jamaican-born American poet, playwright, and essayist whose book-length lyric Citizen (2014) won the National Book Critics Circle Award."
+  },
+  "Layli Long Soldier": {
+    "dates": "b. 1974",
+    "origin": "United States (Oglala Lakota)",
+    "tradition": "Contemporary Indigenous Poetry",
+    "gender": "Female",
+    "bio": "Oglala Lakota poet, writer, and visual artist whose National Book Award–finalist Whereas (2017) interrogates legal language and Indigenous survival."
+  },
+  "John Ashbery": {
+    "dates": "1927–2017",
+    "origin": "United States",
+    "tradition": "New York School",
+    "gender": "Male",
+    "bio": "Pulitzer Prize–winning American poet and central figure of the New York School, celebrated for fluid, associative meditations on art and consciousness."
+  },
+  "Philip Larkin": {
+    "dates": "1922–1985",
+    "origin": "England",
+    "tradition": "The Movement / Post-War British",
+    "gender": "Male",
+    "bio": "English poet, novelist, and university librarian at Hull, central figure of 'The Movement' famed for wry, formal clarity on ordinary British life."
+  },
+  "Christopher Marlowe": {
+    "dates": "1564–1593",
+    "origin": "England",
+    "tradition": "Elizabethan Pastoral",
+    "gender": "Male",
+    "bio": "Elizabethan playwright and poet whose 'mighty line' transformed English drama and whose pastoral lyric 'The Passionate Shepherd' sparked generations of replies."
+  },
+  "Arthur Hugh Clough": {
+    "dates": "1819–1861",
+    "origin": "England",
+    "tradition": "Victorian Lyric",
+    "gender": "Male",
+    "bio": "English Victorian poet and educator, friend of Matthew Arnold, remembered for skeptical, resilient lyrics including 'Say Not the Struggle Nought Availeth.'"
+  },
+  "Dante Gabriel Rossetti": {
+    "dates": "1828–1882",
+    "origin": "England",
+    "tradition": "Victorian / Pre-Raphaelite",
+    "gender": "Male",
+    "bio": "English poet, painter, and co-founder of the Pre-Raphaelite Brotherhood, celebrated for the sensuous, painterly sonnet sequence The House of Life."
+  },
+  "A. E. Housman": {
+    "dates": "1859–1936",
+    "origin": "England",
+    "tradition": "Late Victorian / Edwardian Lyric",
+    "gender": "Male",
+    "bio": "English classical scholar and poet whose slim, crystalline volume A Shropshire Lad (1896) captures youth, mortality, and English pastoral stoicism."
+  },
+  "Thomas Hardy": {
+    "dates": "1840–1928",
+    "origin": "England",
+    "tradition": "Late Victorian / Early Modernist",
+    "gender": "Male",
+    "bio": "English novelist and poet of Wessex whose austere, deeply musical verses bridge Victorian doubt and twentieth-century modernism."
+  },
+  "Rudyard Kipling": {
+    "dates": "1865–1936",
+    "origin": "India / England",
+    "tradition": "Late Victorian Ballad",
+    "gender": "Male",
+    "bio": "British writer, poet, and 1907 Nobel laureate born in Bombay, famed for rhythmic ballads, Barrack-Room verse, and imperial-era storytelling."
+  },
+  "Vachel Lindsay": {
+    "dates": "1879–1931",
+    "origin": "United States",
+    "tradition": "American Modernism / Performance Poetry",
+    "gender": "Male",
+    "bio": "American poet from Springfield, Illinois, celebrated for chant-like, jazz- and gospel-inflected performance poetry such as 'General William Booth Enters into Heaven' (1913)."
+  },
+  "Ted Hughes": {
+    "dates": "1930–1998",
+    "origin": "England",
+    "tradition": "Post-War British Poetry",
+    "gender": "Male",
+    "bio": "English poet and British Poet Laureate (1984–1998) whose visceral animal and landscape poems draw on Yorkshire nature and myth."
+  },
+  "Homer": {
+    "dates": "fl. c. 8th century BCE",
+    "origin": "Ancient Greece (Ionia)",
+    "tradition": "Ancient Greek Epic",
+    "gender": "Male",
+    "bio": "Ancient Greek epic poet traditionally credited with the Iliad and the Odyssey, the foundational oral epics of Western literature composed around the eighth century BCE."
+  },
+  "Valmiki": {
+    "dates": "fl. c. 5th–4th century BCE",
+    "origin": "Ancient India",
+    "tradition": "Sanskrit Epic Poetry (Adi Kavya)",
+    "gender": "Male",
+    "bio": "Revered in Hindu tradition as the Adi Kavi ('First Poet'), the ancient Sanskrit sage credited with composing the Ramayana."
+  },
+  "Vyasa": {
+    "dates": "c. 4th century BCE – 4th century CE",
+    "origin": "Ancient India",
+    "tradition": "Sanskrit Philosophical Epic",
+    "gender": "Male",
+    "bio": "Legendary sage of ancient India revered as the compiler of the Mahabharata, the monumental Sanskrit epic containing the philosophical dialogue of the Bhagavad Gita."
+  },
+  "Kālidāsa": {
+    "dates": "fl. 4th–5th century CE",
+    "origin": "Classical India",
+    "tradition": "Classical Sanskrit Verse Drama",
+    "gender": "Male",
+    "bio": "Classical Sanskrit poet and dramatist of the Gupta era, celebrated as India's foremost playwright and master of Meghaduta and Abhijnanashakuntalam."
+  },
+  "Aeschylus": {
+    "dates": "c. 525–456 BCE",
+    "origin": "Ancient Greece (Athens)",
+    "tradition": "Athenian Tragedy",
+    "gender": "Male",
+    "bio": "Early fifth-century BCE Athenian dramatist often called the father of tragedy, author of the Oresteia trilogy and Prometheus Bound."
+  },
+  "Sophocles": {
+    "dates": "c. 497–406 BCE",
+    "origin": "Ancient Greece (Athens)",
+    "tradition": "Athenian Tragedy",
+    "gender": "Male",
+    "bio": "Athenian tragedian of the fifth century BCE who introduced a third actor to Greek drama and authored enduring tragedies including Antigone, Oedipus Rex, and Oedipus at Colonus."
+  },
+  "Euripides": {
+    "dates": "c. 480–406 BCE",
+    "origin": "Ancient Greece (Athens)",
+    "tradition": "Athenian Tragedy",
+    "gender": "Male",
+    "bio": "Classical Athenian playwright celebrated for psychological realism, fierce tragic heroines, and haunting choral odes in plays such as Medea and The Bacchae."
+  },
+  "Aristophanes": {
+    "dates": "c. 446–386 BCE",
+    "origin": "Ancient Greece (Athens)",
+    "tradition": "Old Comedy Verse Chorus",
+    "gender": "Male",
+    "bio": "Master comic playwright of classical Athens whose eleven surviving comedies pair political satire with dazzling lyric choral verse."
+  },
+  "Lucretius": {
+    "dates": "c. 99–55 BCE",
+    "origin": "Ancient Rome",
+    "tradition": "Classical Latin Didactic Epic",
+    "gender": "Male",
+    "bio": "Roman poet and Epicurean philosopher whose six-book didactic epic De Rerum Natura explains atomism and mortality in luminous Latin hexameters."
+  },
+  "Virgil": {
+    "dates": "70–19 BCE",
+    "origin": "Ancient Rome",
+    "tradition": "Classical Latin Epic",
+    "gender": "Male",
+    "bio": "Roman poet of the Augustan Age whose Aeneid, Georgics, and Eclogues defined classical Latin hexameter verse and shaped European epic and pastoral traditions."
+  },
+  "Ovid": {
+    "dates": "43 BCE – 17/18 CE",
+    "origin": "Ancient Rome",
+    "tradition": "Classical Latin Mythological Epic",
+    "gender": "Male",
+    "bio": "Roman poet whose Metamorphoses, Amores, and Heroides became an inexhaustible sourcebook of classical myth for European art and literature."
+  },
+  "Anonymous (Old English)": {
+    "dates": "c. 8th–10th century",
+    "origin": "Anglo-Saxon England",
+    "tradition": "Old English Alliterative Epic",
+    "gender": "Unknown",
+    "bio": "Anonymous Anglo-Saxon scop who composed Beowulf, the great Old English alliterative epic preserved in the tenth-century Nowell Codex."
+  },
+  "Old Norse Eddic Tradition": {
+    "dates": "c. 10th–13th century",
+    "origin": "Iceland / Norway",
+    "tradition": "Old Norse Eddic Poetry",
+    "gender": "Unknown",
+    "bio": "Anonymous Old Norse oral poets and skaldic preservers of the Poetic Edda, compiled in medieval Iceland in the thirteenth-century Codex Regius."
+  },
+  "Egill Skallagrímsson": {
+    "dates": "c. 904–995",
+    "origin": "Iceland",
+    "tradition": "Old Norse Skaldic Elegy / Icelandic Saga",
+    "gender": "Male",
+    "bio": "Tenth-century Icelandic Viking warrior and master skaldic poet, central figure of Egils Saga and author of the profound elegy Sonatorrek."
+  },
+  "Turoldus": {
+    "dates": "fl. late 11th century",
+    "origin": "France (Normandy / Île-de-France)",
+    "tradition": "Old French Chanson de Geste",
+    "gender": "Male",
+    "bio": "Medieval poet named in the final line of the Oxford manuscript of La Chanson de Roland, the oldest surviving major chanson de geste."
+  },
+  "Ferdowsi": {
+    "dates": "940–c. 1020",
+    "origin": "Persia (Tus, Khorasan)",
+    "tradition": "Classical Persian National Epic",
+    "gender": "Male",
+    "bio": "Persian poet who spent thirty years composing the Shahnameh ('Book of Kings'), preserving pre-Islamic Iranian myth and epic history in over 50,000 couplets."
+  },
+  "Zeami Motokiyo": {
+    "dates": "c. 1363–c. 1443",
+    "origin": "Japan (Muromachi Period)",
+    "tradition": "Classical Japanese Nō Theatre",
+    "gender": "Male",
+    "bio": "Japanese actor, theorist, and playwright who, alongside his father Kan'ami, brought classic Nō theatre and its aesthetics of yūgen to perfection."
+  },
+  "Elias Lönnrot (Finnish Oral Tradition)": {
+    "dates": "1802–1884",
+    "origin": "Finland / Karelia",
+    "tradition": "Finnish-Karelian Trochaic Oral Epic",
+    "gender": "Male",
+    "bio": "Finnish and Karelian oral runo-singers whose mythological epics were collected and woven into The Kalevala by Elias Lönnrot in the nineteenth century."
+  },
+  "Ludovico Ariosto": {
+    "dates": "1474–1533",
+    "origin": "Italy (Ferrara)",
+    "tradition": "Italian Renaissance Ottava Rima Epic",
+    "gender": "Male",
+    "bio": "Italian Renaissance poet of the Este court at Ferrara, celebrated for his sparkling chivalric epic Orlando Furioso."
+  },
+  "Torquato Tasso": {
+    "dates": "1544–1595",
+    "origin": "Italy",
+    "tradition": "Italian Renaissance Ottava Rima Epic",
+    "gender": "Male",
+    "bio": "Late-Renaissance Italian poet whose epic Gerusalemme Liberata exerted immense influence on Spenser, Milton, and European opera."
+  },
+  "Luís de Camões": {
+    "dates": "c. 1524–1580",
+    "origin": "Portugal",
+    "tradition": "Portuguese Renaissance Epic",
+    "gender": "Male",
+    "bio": "Soldier, traveler, and national poet of Portugal, author of the Renaissance maritime epic Os Lusíadas (1572)."
+  },
+  "Thomas Nashe": {
+    "dates": "1567–c. 1601",
+    "origin": "England",
+    "tradition": "Elizabethan Dramatic Lyric",
+    "gender": "Male",
+    "bio": "Elizabethan satirist, pamphleteer, and playwright remembered for The Unfortunate Traveller and his haunting plague lyric 'Adieu, farewell earth's bliss.'"
+  },
+  "John Webster": {
+    "dates": "c. 1580–c. 1634",
+    "origin": "England",
+    "tradition": "Jacobean Revenge Tragedy",
+    "gender": "Male",
+    "bio": "Jacobean dramatist renowned for the dark poetic intensity of The White Devil and The Duchess of Malfi."
+  },
+  "Tang Xianzu": {
+    "dates": "1550–1616",
+    "origin": "China (Ming Dynasty)",
+    "tradition": "Kunqu Opera / Classical Chinese Verse Drama",
+    "gender": "Male",
+    "bio": "Foremost playwright of China's late Ming dynasty, whose masterpiece The Peony Pavilion (1598) remains the pinnacle of Kunqu musical drama."
+  },
+  "Pedro Calderón de la Barca": {
+    "dates": "1600–1681",
+    "origin": "Spain",
+    "tradition": "Spanish Golden Age Verse Drama",
+    "gender": "Male",
+    "bio": "Supreme dramatist of Spain's Golden Age after Lope de Vega, author of the philosophical verse drama La vida es sueño (Life Is a Dream)."
+  },
+  "Jean Racine": {
+    "dates": "1639–1699",
+    "origin": "France",
+    "tradition": "French Neoclassical Tragedy",
+    "gender": "Male",
+    "bio": "Master of French neoclassical tragedy whose Phèdre and Andromaque pair crystalline psychological torment with strict classical restraint."
+  },
+  "Molière (Jean-Baptiste Poquelin)": {
+    "dates": "1622–1673",
+    "origin": "France",
+    "tradition": "French Neoclassical Verse Comedy",
+    "gender": "Male",
+    "bio": "French comic dramatist and actor whose verse satires Tartuffe and The Misanthrope lampooned religious hypocrisy and social vanity."
+  },
+  "Chikamatsu Monzaemon": {
+    "dates": "1653–1725",
+    "origin": "Japan (Osaka)",
+    "tradition": "Jōruri Puppet & Kabuki Verse Drama",
+    "gender": "Male",
+    "bio": "Foremost dramatist of Edo-period Japan, famed for both historical plays and domestic tragedies written for the bunraku puppet theatre."
+  },
+  "Joseph Addison": {
+    "dates": "1672–1719",
+    "origin": "England",
+    "tradition": "Eighteenth-Century Neoclassical Tragedy",
+    "gender": "Male",
+    "bio": "English essayist, poet, and statesman who co-founded The Spectator and achieved European fame with his blank-verse tragedy Cato."
+  },
+  "Samuel Johnson": {
+    "dates": "1709–1784",
+    "origin": "England",
+    "tradition": "Augustan Juvenalian Satire",
+    "gender": "Male",
+    "bio": "Poet, critic, moralist, and lexicographer of eighteenth-century London whose Vanity of Human Wishes remains a monument of English moral verse."
+  },
+  "Henrik Ibsen": {
+    "dates": "1828–1906",
+    "origin": "Norway",
+    "tradition": "Norwegian Dramatic Poem",
+    "gender": "Male",
+    "bio": "Norwegian playwright who revolutionized European theatre, moving from sweeping dramatic poems like Brand and Peer Gynt to landmark realist prose plays."
+  },
+  "Edmond Rostand": {
+    "dates": "1868–1918",
+    "origin": "France",
+    "tradition": "French Neo-Romantic Verse Drama",
+    "gender": "Male",
+    "bio": "French poet and Neo-Romantic playwright whose heroic comedy in Alexandrine couplets, Cyrano de Bergerac (1897), won enduring world acclaim."
+  },
+  "Stephen Vincent Benét": {
+    "dates": "1898–1943",
+    "origin": "United States",
+    "tradition": "American Historical Verse Epic",
+    "gender": "Male",
+    "bio": "American poet and short-story writer who won two Pulitzer Prizes, celebrated for his sweeping Civil War verse epic John Brown's Body (1928)."
+  },
+  "Bertolt Brecht": {
+    "dates": "1898–1956",
+    "origin": "Germany (Weimar Republic)",
+    "tradition": "Epic Theatre / Cabaret Ballad",
+    "gender": "Male",
+    "bio": "German playwright, poet, and pioneer of Epic Theatre whose Mother Courage and The Threepenny Opera reshaped modern world drama."
+  },
+  "Federico García Lorca": {
+    "dates": "1898–1936",
+    "origin": "Spain (Andalusia)",
+    "tradition": "Spanish Surrealist Verse Tragedy",
+    "gender": "Male",
+    "bio": "Andalusian poet and playwright of Spain's Generation of '27 whose verse tragedies Blood Wedding and Yerma fused folk balladry with modernist surrealism."
+  },
+  "Christopher Fry": {
+    "dates": "1907–2005",
+    "origin": "England",
+    "tradition": "Mid-Century British Verse Comedy",
+    "gender": "Male",
+    "bio": "English playwright who sparked a mid-century revival of poetic theatre with witty, verbally exuberant comedies such as The Lady's Not for Burning."
+  },
+  "Wole Soyinka": {
+    "dates": "b. 1934",
+    "origin": "Nigeria",
+    "tradition": "Yoruba-English Tragic Verse Drama",
+    "gender": "Male",
+    "bio": "Nigerian Nobel laureate playwright, poet, and essayist whose dramas weave Yoruba ritual, myth, music, and English poetic tragedy."
+  },
+  "Tony Harrison": {
+    "dates": "b. 1937",
+    "origin": "England (Leeds)",
+    "tradition": "Contemporary British Public-Verse Elegy",
+    "gender": "Male",
+    "bio": "English poet and dramatist from Leeds noted for his muscular, rhymed Yorkshire vernacular in v. and his theatrical versions of the Oresteia and Trackers of Oxyrhynchus."
+  },
+  "Alice Oswald": {
+    "dates": "b. 1966",
+    "origin": "England",
+    "tradition": "Contemporary Oral Epic / Homeric Excavation",
+    "gender": "Female",
+    "bio": "British poet and T. S. Eliot Prize winner known for her elemental long poems Dart and Memorial: An Excavation of the Iliad."
+  },
+  "James Joyce": {
+    "dates": "1882–1941",
+    "origin": "Ireland",
+    "tradition": "Irish Symbolist / Modernist Lyric",
+    "gender": "Male",
+    "bio": "Irish modernist writer whose lyric collections Chamber Music and Pomes Penyeach, alongside Ulysses and Finnegans Wake, reshaped twentieth-century musicality and narrative prose."
+  },
+  "J. M. Synge": {
+    "dates": "1871–1909",
+    "origin": "Ireland",
+    "tradition": "Irish Literary Revival Folk Ballad",
+    "gender": "Male",
+    "bio": "Irish dramatist and poet of the Irish Literary Revival whose Riders to the Sea and The Playboy of the Western World distilled the speech and grief of the Aran Islands."
+  },
+  "Samuel Beckett": {
+    "dates": "1906–1989",
+    "origin": "Ireland / France",
+    "tradition": "Theatre of the Absurd / Poetic Dialogue",
+    "gender": "Male",
+    "bio": "Irish Nobel laureate playwright, novelist, and poet writing in English and French, pioneer of absurdist theatre and minimalist late verse through Waiting for Godot, Endgame, and Comment dire."
+  },
+  "Gertrude Stein": {
+    "dates": "1874–1946",
+    "origin": "United States / France",
+    "tradition": "Avant-Garde Opera Libretto / Prose Poetry",
+    "gender": "Female",
+    "bio": "American modernist writer, librettist, and salon host in Paris whose Tender Buttons and Four Saints in Three Acts radicalized syntax, repetition, and sound."
+  },
+  "Louis MacNeice": {
+    "dates": "1907–1963",
+    "origin": "Northern Ireland / England",
+    "tradition": "Modernist Long Poem / Autobiographical Verse",
+    "gender": "Male",
+    "bio": "Belfast-born poet, classicist, and BBC radio dramatist whose Autumn Journal, 'Snow,' and verse plays bridge lucid formal craft and modern disillusion."
+  },
+  "Flann O'Brien": {
+    "dates": "1911–1966",
+    "origin": "Ireland",
+    "tradition": "Irish Postmodern Satire / Comic Ballad",
+    "gender": "Male",
+    "bio": "Pseudonym of Irish novelist, playwright, and satirist Brian O'Nolan, author of At Swim-Two-Birds and The Third Policeman."
+  },
+  "Patrick Kavanagh": {
+    "dates": "1904–1967",
+    "origin": "Ireland (Monaghan)",
+    "tradition": "Mid-Century Irish Realist Long Poem",
+    "gender": "Male",
+    "bio": "Irish poet from County Monaghan whose landmark long poem The Great Hunger and lyrics like 'On Raglan Road' transformed post-Yeatsian Irish poetry."
+  }
+}

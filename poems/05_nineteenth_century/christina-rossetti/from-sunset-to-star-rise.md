@@ -1,0 +1,42 @@
+---
+title: "From Sunset to Star Rise"
+author: "Christina Rossetti"
+author_dates: "1830–1894"
+era: "Nineteenth Century (1800 – 1900 CE)"
+date: "1862–1881"
+origin: "England"
+tradition: "Victorian / Pre-Raphaelite"
+gender: "Female"
+original_language: "English"
+translator: ""
+source: "Public Domain (PoetryDB)"
+copyright_status: "public_domain"
+is_collection: false
+is_excerpt: false
+verse_lines: 14
+---
+
+# From Sunset to Star Rise
+
+**Poet:** Christina Rossetti (1830–1894)  
+**Origin:** England · **Date:** 1862–1881  
+**Source:** Public Domain (PoetryDB)
+
+Go from me, summer friends, and tarry not:  
+I am no summer friend, but wintry cold,  
+A silly sheep benighted from the fold,  
+A sluggard with a thorn-choked garden plot.  
+Take counsel, sever from my lot your lot,  
+Dwell in your pleasant places, hoard your gold;  
+Lest you with me should shiver on the wold,  
+Athirst and hungering on a barren spot.  
+For I have hedged me with a thorny hedge,  
+I live alone, I look to die alone:  
+Yet sometimes, when a wind sighs through the sedge,  
+Ghosts of my buried years, and friends come back,  
+My heart goes sighing after swallows flown  
+On sometime summer's unreturning track.
+
+---
+
+**About the Poet:** English devotional, romantic, and children's poet associated with the Pre-Raphaelite circle, acclaimed for lyric purity and formal mastery.
