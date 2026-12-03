@@ -332,6 +332,26 @@ a time of war, and a time of peace.
 
 **Editorial Note:** Excerpt from Ecclesiastes 3:1–8 in the King James Version (1611/1769), broken at semicolons into 15 poetic lines.
 
+**Modern translation: Ecclesiastes 3:1–8 ("Everything Has Its Hour")** · Claude (Anthropic), AI translation, 2026
+
+Everything has its hour, and every venture under the sky its time:  
+a time to give birth, and a time to die;  
+a time to plant, and a time to pull up what was planted;  
+a time to kill, and a time to heal;  
+a time to knock down, and a time to build;  
+a time to cry, and a time to laugh;  
+a time to lament, and a time to dance;  
+a time to throw stones away, and a time to gather stones up;  
+a time to embrace, and a time to stay clear of embraces;  
+a time to search, and a time to lose;  
+a time to keep, and a time to throw away;  
+a time to tear, and a time to stitch;  
+a time to say nothing, and a time to speak;  
+a time to love, and a time to hate;  
+a time for war, and a time for peace.  
+
+*Translator's note: The Hebrew opens with "a time to give birth", an act someone performs, rather than "a time to be born", and I keep it so the list starts with a mother's labour. The fourteen pairs keep one unvarying pattern, since the poem's effect is its relentless repetition.*
+
 ### 0013. Psalm 1
 
 **Poet:** Anonymous (Ancient Israel) (c. 8th–4th c. BCE) · **Origin:** Ancient Israel / Judah · **Date:** c. 8th–4th c. BCE · **Translation:** From Biblical Hebrew by King James Version (1611)  
@@ -349,6 +369,27 @@ For the LORD knoweth the way of the righteous: but the way of the ungodly shall 
 
 **Editorial Note:** King James Version (1611/1769), complete six-verse text of Psalm 1 formatted into poetic lines at natural clause boundaries.
 
+**Modern translation: Psalm 1** · Claude (Anthropic), AI translation, 2026
+
+Fortunate is the one  
+who does not walk by the advice of the wicked,  
+or stand on the road that sinners take,  
+or sit down among the mockers,  
+but whose delight is the teaching of the LORD,  
+who murmurs it over day and night.  
+He will be like a tree set out beside channels of water  
+that gives its fruit when its time comes  
+and whose leaves do not wilt;  
+and everything he does will thrive.  
+The wicked are nothing like this;  
+they are like chaff the wind blows off.  
+So the wicked will not stand firm at the judgment,  
+nor sinners where the righteous gather.  
+For the LORD knows the road the righteous take,  
+but the road the wicked take will be lost.  
+
+*Translator's note: The Hebrew *torah* here means "teaching" rather than a legal code, and the verb for studying it means to murmur aloud, so the happy man is someone who keeps the words in his mouth. The divine name YHWH is rendered "the LORD", as English tradition does.*
+
 ### 0014. Psalm 121
 
 **Poet:** Anonymous (Ancient Israel) (c. 10th–5th c. BCE) · **Origin:** Ancient Israel / Judah · **Date:** c. 8th–5th c. BCE · **Translation:** From Biblical Hebrew by King James Version (1611)  
@@ -365,6 +406,27 @@ The LORD shall preserve thy going out and thy coming in from this time forth, an
 
 **Editorial Note:** King James Version (1611/1769), omitting the superscription 'A Song of degrees.'
 
+**Modern translation: Psalm 121** · Claude (Anthropic), AI translation, 2026
+
+I turn my eyes up to the mountains:  
+where is my help to come from?  
+My help is from the LORD,  
+who made the skies and the earth.  
+May he not let your foot give way;  
+may the one who guards you not doze.  
+Look, he neither dozes nor sleeps,  
+the guardian of Israel.  
+The LORD is your guardian;  
+the LORD is the shade at your right side.  
+By day the sun will not beat on you,  
+or the moon at night.  
+The LORD will guard you against all harm;  
+he will guard your life.  
+The LORD will guard your leaving and your coming home  
+from now and for all time.  
+
+*Translator's note: The second line is a question, as in the Hebrew, so the help does not come from the mountains but from the one who made them; and one Hebrew verb, "guard", is repeated six times and kept the same each time. The divine name YHWH is rendered "the LORD", as English tradition does.*
+
 ### 0015. Psalm 130
 
 **Poet:** Anonymous (Ancient Israel) (c. 10th–5th c. BCE) · **Origin:** Ancient Israel / Judah · **Date:** c. 6th–4th c. BCE · **Translation:** From Biblical Hebrew by King James Version (1611)  
@@ -380,6 +442,28 @@ Let Israel hope in the LORD: for with the LORD there is mercy, and with him is p
 And he shall redeem Israel from all his iniquities.
 
 **Editorial Note:** King James Version (1611/1769), omitting the superscription 'A Song of degrees.'
+
+**Modern translation: Psalm 130** · Claude (Anthropic), AI translation, 2026
+
+From down in the depths I call to you, LORD.  
+Lord, listen to my voice;  
+let your ears be alert  
+to the sound of my pleading.  
+If you kept watch on wrongdoing, LORD,  
+Lord, who would be left standing?  
+But forgiveness lies with you,  
+so that you will be held in awe.  
+I wait for the LORD; with every breath I wait,  
+and I hold out hope for his word.  
+With every breath I look to the Lord  
+more than sentries wait for morning, sentries for morning.  
+Let Israel hold out hope for the LORD,  
+for faithful love lies with the LORD,  
+and he has ransom in plenty.  
+He is the one who will buy Israel back  
+from all its wrongdoing.  
+
+*Translator's note: "Keep watch" and "sentries" translate the same Hebrew root, so the God who might watch for our wrongs is answered by a speaker who watches for him like a guard waiting for dawn. The divine name YHWH (and its short form Yah) is rendered "the LORD", as English tradition does, while "Lord" translates the title *Adonai*.*
 
 ### 0016. Psalm 137:1–6 ("By the rivers of Babylon")
 
@@ -400,6 +484,27 @@ if I prefer not Jerusalem above my chief joy.
 
 **Editorial Note:** Excerpt consisting of verses 1–6 of Psalm 137 in the King James Version (1611/1769), broken into poetic lines at natural clause boundaries.
 
+**Modern translation: Psalm 137:1–6 ("Beside the Rivers of Babylon")** · Claude (Anthropic), AI translation, 2026
+
+Beside the rivers of Babylon,  
+there we sat, and yes, we wept,  
+remembering Zion.  
+On the poplars in that land  
+we hung up our lyres.  
+For there the ones who took us captive asked us for the words of songs,  
+and those who tormented us wanted cheer:  
+"Sing us something from the songs of Zion!"  
+How are we to sing the song of the LORD  
+on foreign ground?  
+If I forget you, Jerusalem,  
+may my right hand forget.  
+May my tongue stick to my palate  
+if I fail to remember you,  
+if I do not lift Jerusalem  
+above the crown of my joy.  
+
+*Translator's note: The Hebrew curse "may my right hand forget" has no object, and rather than supply one ("its skill") I leave it bare, so the hand that would play the lyre forgets just as the speaker would forget Jerusalem. The trees are the poplars of the Euphrates, not the willows of tradition, and the divine name YHWH is rendered "the LORD", as English tradition does.*
+
 ### 0017. Psalm 150
 
 **Poet:** Anonymous (Ancient Israel) (c. 6th–3rd c. BCE) · **Origin:** Ancient Israel / Judah · **Date:** c. 6th–3rd c. BCE · **Translation:** From Biblical Hebrew by King James Version (1611)  
@@ -413,6 +518,24 @@ Praise him upon the loud cymbals: praise him upon the high sounding cymbals.
 Let every thing that hath breath praise the LORD. Praise ye the LORD.
 
 **Editorial Note:** King James Version (1611/1769), complete six-verse text of Psalm 150.
+
+**Modern translation: Psalm 150** · Claude (Anthropic), AI translation, 2026
+
+Hallelujah!  
+Praise God in his holy place;  
+praise him in his mighty vault of sky.  
+Praise him for his feats of power;  
+praise him as his vast greatness deserves.  
+Praise him with a blast on the ram's horn;  
+praise him on harp and lyre.  
+Praise him with hand drum and dancing;  
+praise him on strings and flute.  
+Praise him with ringing cymbals;  
+praise him with cymbals that shout.  
+Let every breath praise the LORD.  
+Hallelujah!  
+
+*Translator's note: The Hebrew closes with "all breath", which I keep short rather than expanding to "everything that has breath", so the psalm ends on the breath that every instrument and every singer needs. "Hallelujah" means "praise Yah", a short form of the divine name, which elsewhere is rendered "the LORD", as English tradition does.*
 
 ### 0018. Psalm 23
 
@@ -433,6 +556,28 @@ Surely goodness and mercy shall follow me all the days of my life:
 and I will dwell in the house of the LORD for ever.
 
 **Editorial Note:** King James Version (1611/1769), omitting the Hebrew superscription 'A Psalm of David'; formatted into poetic lines at natural clause boundaries.
+
+**Modern translation: Psalm 23** · Claude (Anthropic), AI translation, 2026
+
+The LORD is my shepherd; I will not go without.  
+In fields of new grass he settles me down;  
+he leads me to water where I can rest.  
+He gives me back my life;  
+he guides me down the right tracks, true to his name.  
+Even when I walk through a valley dark as death,  
+I am not afraid of harm,  
+because you are there with me;  
+your club and your staff,  
+it is these that comfort me.  
+You lay a table for me  
+in full view of my foes;  
+you drench my head with oil;  
+my cup is brimming.  
+Only goodness and faithful love will chase me  
+every day of my life,  
+and I will come back to the house of the LORD for the length of my days.  
+
+*Translator's note: The Hebrew verb in the last verse means "pursue" or "chase", the word used for enemies hunting someone down, so here goodness and love become the hunters; and the Hebrew text as vowelled says "come back to" the LORD's house, not "dwell in" it. The divine name YHWH is rendered "the LORD", as English tradition does.*
 
 ### 0019. Psalm 8
 
@@ -458,6 +603,31 @@ O LORD our Lord, how excellent is thy name in all the earth!
 
 **Editorial Note:** King James Version (1611/1769), omitting the superscription 'To the chief Musician upon Gittith, A Psalm of David.'; formatted into 16 poetic lines at natural clause boundaries.
 
+**Modern translation: Psalm 8** · Claude (Anthropic), AI translation, 2026
+
+LORD, our master,  
+how mighty your name is across the whole earth,  
+you who have spread your majesty over the skies!  
+From the mouths of children and babies at the breast you have built a stronghold  
+on account of your foes,  
+to put a stop to enemy and avenger.  
+When I look up at your skies, the work of your fingers,  
+the moon and the stars that you fixed in place,  
+what is a mortal, that you should remember him,  
+a child of Adam, that you should look after him?  
+Yet you made him barely less than God  
+and crowned him with glory and grandeur.  
+You give him rule over what your hands have made;  
+you laid everything beneath his feet:  
+flocks and herds, every one,  
+and the wild animals as well,  
+the birds of the sky and the fish of the sea,  
+whatever passes along the sea-lanes.  
+LORD, our master,  
+how mighty your name is across the whole earth!  
+
+*Translator's note: The Hebrew says humans were made a little less than *elohim*, "God"; the old Greek translation, and the King James after it, softened this to "the angels", but this version keeps the bolder reading. The divine name YHWH is rendered "the LORD", as English tradition does.*
+
 ### 0020. Song of Songs 2:10–14 ("Rise up, my love, my fair one")
 
 **Poet:** Anonymous (Ancient Israel) (c. 10th–3rd c. BCE) · **Origin:** Ancient Israel / Judah · **Date:** c. 6th–3rd c. BCE · **Translation:** From Biblical Hebrew by King James Version (1611)  
@@ -476,6 +646,26 @@ let me see thy countenance, let me hear thy voice;
 for sweet is thy voice, and thy countenance is comely.
 
 **Editorial Note:** Excerpt from Song of Solomon 2:10–14 in the King James Version (1611/1769), formatted into poetic lines at natural clause boundaries.
+
+**Modern translation: Song of Songs 2:10–14 ("Get Up, My Dearest")** · Claude (Anthropic), AI translation, 2026
+
+My love spoke up and said to me:  
+"Get up, my dearest, my beauty, and come along.  
+Look, the winter is behind us;  
+the rain has moved on and gone its way.  
+Blossoms are showing across the land,  
+the season of song has arrived,  
+and in our land you can hear the turtledove.  
+The fig tree is sweetening its green figs,  
+and the vines in flower give off their scent.  
+Get up, my dearest, my beauty, and come along.  
+My dove in the cracks of the cliff,  
+in the hidden ledges of the crag,  
+let me catch sight of you,  
+let me hear your voice,  
+for your voice is sweet, and the sight of you is lovely."  
+
+*Translator's note: The Hebrew word *zamir* can mean either "pruning" or "song"; I chose "song" because the next line brings in the turtledove's call, the bird the King James Version simply called "the turtle". The lover's call is repeated word for word, as in the Hebrew.*
 
 ### 0021. Burial Songs
 
