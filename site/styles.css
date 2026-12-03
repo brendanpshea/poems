@@ -960,3 +960,80 @@ body.dark .compare-verse .hl-variant {
   font-size: 0.8rem;
   color: var(--muted);
 }
+
+.game-progress-line {
+  font-size: 0.82rem;
+  color: var(--accent);
+  margin-top: 0.25rem;
+}
+
+.result-banner {
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #c88a2b;
+  background: #fdf3dc;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.result-banner.is-pass {
+  border-color: #4c8c5b;
+  background: #e8f4ea;
+}
+
+body.dark .result-banner {
+  background: #3a2d15;
+  color: #f7d99c;
+}
+
+body.dark .result-banner.is-pass {
+  background: #1d3523;
+  color: #bfe8c8;
+}
+
+.recite-input {
+  width: 100%;
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  padding: 0.8rem 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  resize: vertical;
+  margin-bottom: 1rem;
+}
+
+.diff-miss {
+  background: #f6d5d0;
+  color: #8a2a1c;
+  border-radius: 3px;
+  padding: 0 0.15em;
+}
+
+body.dark .diff-miss {
+  background: #4a211c;
+  color: #f3b9b0;
+}
+
+.diff-key {
+  font-weight: 400;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.diff-extras {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0.75rem 0 0;
+}
+
+.diff-extra {
+  text-decoration: line-through;
+}
+
+.progress-heading {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.6rem;
+}
