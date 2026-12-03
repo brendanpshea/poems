@@ -310,8 +310,8 @@ def validate(strict_total: bool = False) -> int:
     total = sum(author_counts.values())
     post_1900 = era_counts["06_early_twentieth_century"] + era_counts["07_mid_to_contemporary"]
 
-    if strict_total and total != 1399:
-        errors.append(f"Total poems is {total}, expected 1399")
+    if strict_total and total != 1431:
+        errors.append(f"Total poems is {total}, expected 1431")
 
     print(f"Total poems: {total}")
     print(f"Unique authors: {len(author_counts)}")

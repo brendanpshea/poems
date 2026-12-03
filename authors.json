@@ -2574,5 +2574,110 @@
     "tradition": "American Modernist / New England Realist",
     "gender": "Male",
     "bio": "Edwin Arlington Robinson (1869–1935) was an American poet from Gardiner, Maine, famed for his character sketches of small-town New England life, and winner of three Pulitzer Prizes for poetry."
+  },
+  "Rubén Darío": {
+    "dates": "1867–1916",
+    "origin": "Nicaragua",
+    "tradition": "Spanish-American Modernismo",
+    "gender": "Male",
+    "bio": "Rubén Darío (1867–1916) was a Nicaraguan poet, the leading figure of Spanish-language Modernismo."
+  },
+  "Antonio Machado": {
+    "dates": "1875–1939",
+    "origin": "Spain",
+    "tradition": "Spanish Generation of '98 / Late Modernism",
+    "gender": "Male",
+    "bio": "Antonio Machado (1875–1939) was a Spanish poet of the Generation of '98 whose plain, meditative verse made him one of the most loved poets in Spanish."
+  },
+  "Hugo von Hofmannsthal": {
+    "dates": "1874–1929",
+    "origin": "Austria",
+    "tradition": "Viennese Modernism",
+    "gender": "Male",
+    "bio": "Hugo von Hofmannsthal was a Viennese poet, dramatist and librettist, a prodigy who wrote his best-known lyric poems as a teenager and young man."
+  },
+  "Stefan George": {
+    "dates": "1868–1933",
+    "origin": "Germany",
+    "tradition": "German Symbolism",
+    "gender": "Male",
+    "bio": "Stefan George was a German poet and the leader of the George-Kreis, known for his austere lowercase style and his journal Blätter für die Kunst."
+  },
+  "Stéphane Mallarmé": {
+    "dates": "1842–1898",
+    "origin": "France",
+    "tradition": "French Symbolism",
+    "gender": "Male",
+    "bio": "Stéphane Mallarmé was a French Symbolist poet whose difficult, musical poems and Tuesday salons shaped modern poetry."
+  },
+  "Alexander Blok": {
+    "dates": "1880–1921",
+    "origin": "Russia",
+    "tradition": "Russian Symbolism",
+    "gender": "Male",
+    "bio": "Leading poet of Russian Symbolism, whose lyric cycles and the revolutionary poem The Twelve made him the defining voice of the Silver Age."
+  },
+  "Boris Pasternak": {
+    "dates": "1890–1960",
+    "origin": "Russia",
+    "tradition": "Russian Modernism",
+    "gender": "Male",
+    "bio": "Russian poet, translator and novelist, author of My Sister, Life and Doctor Zhivago, awarded the Nobel Prize in 1958."
+  },
+  "Else Lasker-Schüler": {
+    "dates": "1869–1945",
+    "origin": "Germany",
+    "tradition": "German Expressionism",
+    "gender": "Female",
+    "bio": "Else Lasker-Schüler was a German-Jewish poet and playwright of the Expressionist generation who died in exile in Jerusalem."
+  },
+  "Eugenio Montale": {
+    "dates": "1896–1981",
+    "origin": "Italy",
+    "tradition": "Italian Modernism",
+    "gender": "Male",
+    "bio": "Eugenio Montale was a Genoese poet and critic, author of Ossi di seppia, and winner of the 1975 Nobel Prize in Literature."
+  },
+  "Georg Trakl": {
+    "dates": "1887–1914",
+    "origin": "Austria",
+    "tradition": "German Expressionism",
+    "gender": "Male",
+    "bio": "Georg Trakl was an Austrian Expressionist poet from Salzburg who died of a cocaine overdose in 1914 while serving as a medical officer in the First World War."
+  },
+  "Giuseppe Ungaretti": {
+    "dates": "1888–1970",
+    "origin": "Italy",
+    "tradition": "Italian Hermeticism",
+    "gender": "Male",
+    "bio": "Giuseppe Ungaretti was an Italian poet born in Alexandria, Egypt, whose spare trench poems of the First World War opened modern Italian poetry."
+  },
+  "Osip Mandelstam": {
+    "dates": "1891–1938",
+    "origin": "Russia",
+    "tradition": "Russian Acmeism",
+    "gender": "Male",
+    "bio": "Russian Acmeist poet of Petersburg, author of Kamen (Stone) and Tristia, who died in a Soviet transit camp."
+  },
+  "Paul Valéry": {
+    "dates": "1871–1945",
+    "origin": "France",
+    "tradition": "French Symbolism",
+    "gender": "Male",
+    "bio": "Paul Valéry was a French poet, essayist and philosopher, a disciple of Mallarmé whose poems La Jeune Parque and Charmes define late French Symbolism."
+  },
+  "Sergei Yesenin": {
+    "dates": "1895–1925",
+    "origin": "Russia",
+    "tradition": "Russian Peasant Poetry and Imagism",
+    "gender": "Male",
+    "bio": "Russian lyric poet of peasant origin, a leading figure of the Imagists, beloved for his songs of village Russia and tavern life."
+  },
+  "Vladimir Mayakovsky": {
+    "dates": "1893–1930",
+    "origin": "Russia",
+    "tradition": "Russian Futurism",
+    "gender": "Male",
+    "bio": "Pioneering Russian Futurist poet whose declamatory, boldly inventive verse became the voice of the early Soviet avant-garde."
   }
 }
