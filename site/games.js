@@ -56,6 +56,7 @@
     reciteShowText: false,
     reciteMsg: "",
     close: { phase: "read" },
+    afterRead: "cloze", // practice mode to offer once the poem has been read
     ghostEntries: {}, // lineIdx -> typed line
     ghostReveal: {},  // lineIdx -> bool
     ghostCompare: false,
@@ -1132,6 +1133,81 @@
     });
   }
 
+  // ---------- Read first, then practice ----------
+  //
+  // A poem the reader has never met opens in Close Reading. Once it has been
+  // read (or the reader chooses to skip ahead), it opens in the warm-ups or
+  // at its step on the ladder from the next day on.
+  const READ_KEY = "anthology_read_v1"; // file -> { first: day, how: "close" | "skip" }
+  const MODE_LABELS = {
+    close: "Close Reading",
+    cloze: "Gentle Cloze",
+    scramble: "Line Scramble",
+    ghost: "Ghost Letters",
+    recite: "Full Recitation",
+  };
+  const PRACTICE_MODES = ["cloze", "scramble", "ghost", "recite"];
+
+  function loadReadLog() {
+    try {
+      const log = JSON.parse(localStorage.getItem(READ_KEY) || "{}");
+      return log && typeof log === "object" ? log : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function markRead(source, how) {
+    try {
+      const log = loadReadLog();
+      if (log[source.file]) return;
+      log[source.file] = { first: dayString(), how };
+      localStorage.setItem(READ_KEY, JSON.stringify(log));
+    } catch (e) {
+      /* storage unavailable: the poem simply stays "unread" */
+    }
+  }
+
+  function ladderRecordFor(source) {
+    const all = loadProgress();
+    return Object.values(all).find((r) => r && r.file === source.file) || null;
+  }
+
+  // The day this poem was first read, or "" if never. Older close-reading
+  // logs and ladder records count too, so returning readers aren't sent back.
+  function firstReadDay(source) {
+    const entry = loadReadLog()[source.file];
+    if (entry && entry.first) return entry.first;
+    const rec = ladderRecordFor(source);
+    if (rec) return rec.last || "0000-00-00";
+    const closeDays = Object.entries(loadCloseLog())
+      .filter(([, v]) => v && v.file === source.file)
+      .map(([day]) => day)
+      .sort();
+    return closeDays[0] || "";
+  }
+
+  function nextPracticeMode(source) {
+    const rec = ladderRecordFor(source);
+    if (rec) return LADDER[rec.step] === "recite" ? "recite" : "ghost";
+    return "cloze";
+  }
+
+  // Pick the mode a newly opened poem should start in.
+  function openPoem(source) {
+    const first = firstReadDay(source);
+    const current = gameState.mode;
+    if (PRACTICE_MODES.includes(current)) gameState.afterRead = current;
+    if (!first) {
+      if (current !== "close") setMode("close");
+    } else if (current === "close" && first < dayString()) {
+      setMode(nextPracticeMode(source));
+    } else if (!PRACTICE_MODES.includes(current) && current !== "close") {
+      setMode(first < dayString() ? nextPracticeMode(source) : "close");
+    }
+    preparePoem(source);
+  }
+
   // ---------- Close Reading ----------
   //
   // Read the poem once, carefully; then it is hidden and three short rounds,
@@ -1327,6 +1403,7 @@
       log[today] = { file: gameState.source.file, title: p.title, author: p.author, pct: c.pct };
       localStorage.setItem(CLOSE_KEY, JSON.stringify(log));
     }
+    markRead(gameState.source, "close");
     c.phase = "done";
   }
 
@@ -1346,13 +1423,21 @@
 
     if (c.phase === "read" || c.phase === "tooshort") {
       const isDaily = daily.file === gameState.source.file;
+      const unread = !firstReadDay(gameState.source);
+      const skipTo = MODE_LABELS[gameState.afterRead] ? gameState.afterRead : "cloze";
+      const intro = c.phase === "tooshort"
+        ? "This one is too short for the reading rounds. Read it slowly, then move on to practice."
+        : `${unread ? "New poem: read it closely before the memory games. " : ""}Read slowly, as often as you like. Then three short rounds: changed words, missing words, and lines that don't belong.`;
       body = `
         <div class="game-controls">
-          <button id="closeStartBtn" class="btn btn-primary btn-sm" ${c.phase === "tooshort" ? "disabled" : ""}>I've Read It — Hide the Poem</button>
+          ${c.phase === "tooshort"
+            ? `<button id="closeReadDoneBtn" class="btn btn-primary btn-sm">I've Read It — Start Practicing</button>`
+            : `<button id="closeStartBtn" class="btn btn-primary btn-sm">I've Read It — Hide the Poem</button>
+               <button id="closeSkipBtn" class="btn btn-ghost btn-sm" title="Skip the reading rounds for this poem">Skip Ahead to ${MODE_LABELS[skipTo]}</button>`}
           ${isDaily ? `<span class="badge badge-accent">Today's poem</span>` : `<button id="closeDailyBtn" class="btn btn-ghost btn-sm">Go to Today's Poem</button>`}
         </div>
         <div class="status-banner">
-          <span>${c.phase === "tooshort" ? "This one is too short for the reading rounds. Pick a longer poem." : "Read slowly, as often as you like. Then three short rounds: changed words, missing words, and lines that don't belong."}</span>
+          <span>${intro}</span>
           ${streakHtml}
         </div>
         <div class="close-verse">${escapeHtml(p.verse)}</div>
@@ -1480,9 +1565,12 @@
         <div class="result-banner is-pass"><strong>${c.pct}%</strong> on this reading. ${escapeHtml(streakHtml.replace(/<[^>]+>/g, ""))}</div>
         <ul class="close-summary">${parts}</ul>
         <div class="game-controls">
+          <button id="closeToClozeBtn" class="btn btn-primary btn-sm">Warm Up: Gentle Cloze</button>
+          <button id="closeToGhostBtn" class="btn btn-ghost btn-sm">Start Memorizing: Ghost Letters</button>
           <button id="closeAgainBtn" class="btn btn-ghost btn-sm">Read It Again</button>
           ${daily.file === gameState.source.file ? "" : `<button id="closeDailyBtn" class="btn btn-ghost btn-sm">Go to Today's Poem</button>`}
         </div>
+        <p style="color:var(--muted)">Move on now, or come back tomorrow: from then on this poem opens in the practice games.</p>
         <div class="close-verse">${escapeHtml(p.verse)}</div>
       `;
     }
@@ -1494,6 +1582,15 @@
       renderGame();
     });
     bind("closeDailyBtn", () => preparePoem(daily));
+    const goPractice = (mode, how) => {
+      markRead(gameState.source, how);
+      setMode(mode);
+      renderGame();
+    };
+    bind("closeSkipBtn", () => goPractice(MODE_LABELS[gameState.afterRead] ? gameState.afterRead : "cloze", "skip"));
+    bind("closeReadDoneBtn", () => goPractice(MODE_LABELS[gameState.afterRead] ? gameState.afterRead : "cloze", "close"));
+    bind("closeToClozeBtn", () => goPractice("cloze", "close"));
+    bind("closeToGhostBtn", () => goPractice("ghost", "close"));
     bind("closeAgainBtn", () => {
       resetClose();
       renderGame();
@@ -1652,7 +1749,12 @@
   // Wire controls
   document.querySelectorAll(".mode-pill").forEach((pill) => {
     pill.addEventListener("click", () => {
-      setMode(pill.dataset.mode);
+      const mode = pill.dataset.mode;
+      if (PRACTICE_MODES.includes(mode)) {
+        gameState.afterRead = mode;
+        if (gameState.source) markRead(gameState.source, "skip");
+      }
+      setMode(mode);
       renderGame();
     });
   });
@@ -1660,24 +1762,23 @@
   playSearchInput.addEventListener("input", (e) => populatePlaySelect(e.target.value));
   playPoemSelect.addEventListener("change", (e) => {
     const p = poems.find((x) => x.id === Number(e.target.value));
-    if (p) preparePoem(p);
+    if (p) openPoem(p);
   });
   playRandomBtn.addEventListener("click", () => {
     const p = poems[Math.floor(Math.random() * poems.length)];
-    if (p) preparePoem(p);
+    if (p) openPoem(p);
   });
   playShortBtn.addEventListener("click", () => {
     const shorts = poems.filter((p) => p.verse_lines <= 10);
     const p = shorts[Math.floor(Math.random() * shorts.length)] || poems[0];
-    if (p) preparePoem(p);
+    if (p) openPoem(p);
   });
 
   window.AnthologyGames = {
     loadPoem(poemId) {
       const p = poems.find((x) => x.id === poemId);
       if (p) {
-        if (gameState.mode === "notebook" || gameState.mode === "progress") setMode("cloze");
-        preparePoem(p);
+        openPoem(p);
       }
     },
   };
@@ -1685,5 +1786,5 @@
   updateRemixBadge();
   updateDueBadge();
   populatePlaySelect();
-  preparePoem(gameState.poem);
+  openPoem(gameState.poem);
 })();
