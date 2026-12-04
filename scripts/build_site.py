@@ -21,6 +21,33 @@ def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+THEMES_PATH = ROOT / "themes.json"
+THEMES = json.loads(THEMES_PATH.read_text(encoding="utf-8")) if THEMES_PATH.exists() else {}
+THEMES_USED: set[str] = set()
+
+
+def themes_for(poem: dict) -> list[str]:
+    """Themes (from themes.json) that list this poem's author or its file."""
+    stem = poem["file"][: -len(".md")]
+    found = []
+    for key, spec in THEMES.items():
+        if poem["author"] in spec.get("authors", []):
+            THEMES_USED.add(f"{key}:author:{poem['author']}")
+            found.append(key)
+        elif stem in spec.get("files", []):
+            THEMES_USED.add(f"{key}:file:{stem}")
+            found.append(key)
+    return found
+
+
+def unused_theme_entries() -> list[str]:
+    out = []
+    for key, spec in THEMES.items():
+        out += [f"{key}: author {a}" for a in spec.get("authors", []) if f"{key}:author:{a}" not in THEMES_USED]
+        out += [f"{key}: file {f}" for f in spec.get("files", []) if f"{key}:file:{f}" not in THEMES_USED]
+    return out
+
+
 def build_site_data() -> None:
     authors_db = json.loads(AUTHORS_FILE.read_text(encoding="utf-8"))
     poems: list[dict] = []
@@ -89,13 +116,17 @@ def build_site_data() -> None:
                 poems[-1]["modern"] = modern
             if meta.get("modern_only"):
                 poems[-1]["modern_only"] = True
+            themes = themes_for(poems[-1])
+            if themes:
+                poems[-1]["themes"] = themes
 
     payload = {
         "meta": {
-            "title": "A Global Anthology of 1,431 Lyric Poems (1000 BCE – Present)",
+            "title": "A Global Anthology of 1,445 Lyric Poems (1000 BCE – Present)",
             "total_poems": len(poems),
             "total_authors": len(authors_db),
             "eras": [{"id": e, "title": ERA_TITLES[e]} for e in ERA_DIRS],
+            "themes": [{"id": k, "label": v.get("label", k)} for k, v in THEMES.items()],
         },
         "authors": authors_db,
         "poems": poems,
@@ -108,6 +139,10 @@ def build_site_data() -> None:
         "window.ANTHOLOGY_DATA = " + json_str + ";\n", encoding="utf-8"
     )
     print(f"Modern translations included: {sum(1 for p in poems if 'modern' in p)}")
+    for key in THEMES:
+        print(f"Theme {key}: {sum(1 for p in poems if key in p.get('themes', []))} poems")
+    for entry in unused_theme_entries():
+        print(f"WARNING: themes.json entry matches no poem -> {entry}")
     print(f"Built site data: {len(poems)} poems, {len(authors_db)} authors -> {SITE_DATA_DIR}")
 
 

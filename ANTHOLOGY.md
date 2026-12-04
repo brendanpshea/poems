@@ -1,10 +1,10 @@
-# A Global Anthology of 1,431 Lyric Poems (1000 BCE – Present)
+# A Global Anthology of 1,445 Lyric Poems (1000 BCE – Present)
 
 > *Compiled from individual poem files across seven historical eras, representing diverse global traditions, languages (in English or verified English translation), and voices.*
 
 ## Editorial Principles
 
-- **Scope:** 1,431 lyric poems and substantial long-poem, saga, and verse-drama excerpts spanning ~1000 BCE to the 21st century.
+- **Scope:** 1,445 lyric poems and substantial long-poem, saga, and verse-drama excerpts spanning ~1000 BCE to the 21st century.
 - **Brevity:** Every entry is at most 20 verse lines (including short-form sets of ~3 haiku, tanka, or fragments).
 - **Breadth:** No author appears more than 20 times (with an explicit allowance up to 35 for William Shakespeare's sonnets and dramatic speeches), reserved only for major canonical figures.
 - **Copyright & Fair Use:** Pre-1931 publications and verified public-domain/open-license works appear in full; post-1930 copyrighted works appear strictly as brief, clearly safe fair-use excerpts with editorial context.
@@ -12,23 +12,23 @@
 
 ## Anthology Statistics
 
-- **Total Poems:** 1431
-- **Unique Poets:** 383
-- **Post-1900 Poems:** 524 (36.6%)
+- **Total Poems:** 1445
+- **Unique Poets:** 387
+- **Post-1900 Poems:** 524 (36.3%)
 - **Original Languages Represented:** 42
-- **Cultures / Regions Represented:** 140
-- **Gender Breakdown:** Male: 1068, Female: 324, Unknown: 37, Mixed: 2
+- **Cultures / Regions Represented:** 143
+- **Gender Breakdown:** Male: 1082, Female: 324, Unknown: 37, Mixed: 2
 
 | Era | Poems |
 | --- | ---: |
-| [Part I: Ancient & Classical World (c. 1000 BCE – 500 CE)](#part-i-ancient-classical-world-c-1000-bce-500-ce) | 121 |
-| [Part II: Medieval Global Traditions (500 – 1500 CE)](#part-ii-medieval-global-traditions-500-1500-ce) | 152 |
+| [Part I: Ancient & Classical World (c. 1000 BCE – 500 CE)](#part-i-ancient-classical-world-c-1000-bce-500-ce) | 127 |
+| [Part II: Medieval Global Traditions (500 – 1500 CE)](#part-ii-medieval-global-traditions-500-1500-ce) | 154 |
 | [Part III: Early Modern & Renaissance (1500 – 1700 CE)](#part-iii-early-modern-renaissance-1500-1700-ce) | 170 |
 | [Part IV: The Eighteenth Century (1700 – 1800 CE)](#part-iv-the-eighteenth-century-1700-1800-ce) | 119 |
-| [Part V: The Nineteenth Century (1800 – 1900 CE)](#part-v-the-nineteenth-century-1800-1900-ce) | 345 |
+| [Part V: The Nineteenth Century (1800 – 1900 CE)](#part-v-the-nineteenth-century-1800-1900-ce) | 351 |
 | [Part VI: Early Twentieth Century (1901 – 1930 CE)](#part-vi-early-twentieth-century-1901-1930-ce) | 401 |
 | [Part VII: Mid-Twentieth Century to Contemporary (1931 – Present)](#part-vii-mid-twentieth-century-to-contemporary-1931-present) | 123 |
-| [Biographical Index of Poets](#biographical-index-of-poets) | 383 |
+| [Biographical Index of Poets](#biographical-index-of-poets) | 387 |
 
 ---
 
@@ -1642,7 +1642,64 @@ the double-edged, blazing, ever-living thunderbolt.
 
 *Translator's note: For a Stoic like Cleanthes, Zeus is also the reason and law that run through the universe, so "steers all things by law" and "willingly accepts your rule" carry the philosophy as well as the praise. Line 4 follows a scholar's long-accepted correction of a damaged manuscript ("the likeness of god").*
 
-### 0048. The Autumn Wind
+### 0048. Prayer to Zeus and Destiny
+
+**Poet:** Cleanthes (c. 331 – c. 232 BCE) · **Origin:** Assos, Troad (worked in Athens) · **Date:** c. 260 BCE · **Translation:** From Ancient Greek by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Ancient Greek original (https://el.wikisource.org/wiki/Εγχειρίδιον (Greek Wikisource, Epictetus, Enchiridion 53))*
+
+Lead me, Zeus, and you too, Destiny,  
+wherever it is you have posted me;  
+I will follow and not falter. And if I refuse,  
+I will be a bad man, and follow all the same.
+
+**Editorial Note:** A four-line prayer of Cleanthes preserved by Epictetus, Enchiridion 53 (the Greek lines only; Seneca's Latin version in Epistle 107 is not included).
+
+### 0049. On Nature: Famous Fragments
+
+**Poet:** Empedocles (c. 494 – c. 434 BCE) · **Origin:** Akragas (Agrigento), Sicily · **Date:** c. 450 BCE · **Translation:** From Ancient Greek by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Ancient Greek original (https://archive.org/download/poetarumphilosop00diel/poetarumphilosop00diel_djvu.txt (Diels, Poetarum philosophorum fragmenta, 1901, Greek text from the Internet Archive OCR, spelling normalised; checked against Fairbanks, The First Philosophers of Greece, 1898))*
+
+Hear first the four roots of all things:  
+shining Zeus, and Hera who brings life, and Aidoneus,  
+and Nestis, who wets with her tears the springs of mortals.
+
+And I will tell you another thing: there is no birth of any  
+mortal thing at all, and no end in ruinous death;  
+there is only mixing, and the interchange of what was mixed,  
+and "birth" is the name that human beings give to these.
+
+For I have already been a boy, and a girl,  
+a bush, a bird, and a mute fish leaping from the sea.
+
+Friends, who live in the great town above the yellow Acragas,  
+up on the citadel, careful of good deeds,  
+honoured havens for strangers, with no experience of wrong:  
+greetings! And I, a god undying in your eyes, no longer mortal —
+
+**Editorial Note:** Four fragments of On Nature in Diels-Kranz numbering, separated by blank lines: B6 (the four roots), B8 (no birth, only mixing), B117 (I have been a boy and a girl) and B112, lines 1-4 (the opening address to Akragas).
+
+### 0050. On Nature: The Twofold Tale
+
+**Poet:** Empedocles (c. 494 – c. 434 BCE) · **Origin:** Akragas (Agrigento), Sicily · **Date:** c. 450 BCE · **Translation:** From Ancient Greek by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Ancient Greek original (https://archive.org/download/poetarumphilosop00diel/poetarumphilosop00diel_djvu.txt (Diels, Poetarum philosophorum fragmenta, 1901, Greek text from the Internet Archive OCR, spelling normalised; checked against Fairbanks, The First Philosophers of Greece, 1898))*
+
+I will tell a twofold tale. At one time a One grew to be alone  
+out of many; at another it grew apart again, many out of one.  
+Twofold is the birth of mortal things, and twofold their passing:  
+the coming together of all things begets the first and destroys it;  
+the other, as they grow apart again, is shattered and flies off.  
+And these things never cease from their constant interchange,  
+at one time all converging into one through Love,  
+at another each carried off apart by the hatred of Strife.  
+So, in so far as one has learned to grow from many,  
+and many come to be again when the one grows apart,  
+in that way they come into being, and their life is not steady;  
+but in so far as they never cease from their constant interchange,  
+in that way they always are, unmoving in the cycle.
+
+**Editorial Note:** From On Nature (Peri physeos), fragment 17 in Diels-Kranz numbering, lines 1-13 of the fragment: the opening of the account of the cycle of Love and Strife; excerpt.
+
+### 0051. The Autumn Wind
 
 **Poet:** Emperor Wu of Han (156–87 BCE) · **Origin:** Han Dynasty China · **Date:** c. 113 BCE · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -1673,7 +1730,7 @@ How long are we young and strong? And what can we do about age?
 
 *Translator's note: Each line of the original turns on the sighing particle xi; I let it fall as a comma, so every line breathes in two halves, building to the one-line question about age.*
 
-### 0049. Three Epigrams (AP 6.352, 7.710, 7.712)
+### 0052. Three Epigrams (AP 6.352, 7.710, 7.712)
 
 **Poet:** Erinna (fl. c. 4th century BCE) · **Origin:** Ancient Greece (Telos) · **Date:** c. 350 BCE · **Translation:** From Ancient Greek by W. R. Paton (1916–1917)  
 *Source: Public Domain (The Greek Anthology, Loeb Classical Library, 1916–1917 / ToposText)*
@@ -1718,7 +1775,7 @@ into the wailing voice of grief.
 
 *Translator's note: Hymenaeus is both the wedding song and its god, and the poem's last turn is that the god himself "retunes" the song into a lament; I kept that musical verb (Meleager borrows it in his "Clearista"). I call the dead girl Baucis throughout, although the third poem uses a pet form of her name.*
 
-### 0050. Medea: Chorus on Athens ('The sons of Erechtheus')
+### 0053. Medea: Chorus on Athens ('The sons of Erechtheus')
 
 **Poet:** Euripides (c. 480–406 BCE) · **Origin:** Ancient Greece (Athens) · **Date:** 431 BCE · **Translation:** From Ancient Greek by Gilbert Murray  
 *Source: The Medea of Euripides, translated by Gilbert Murray (1906)*
@@ -1752,7 +1809,7 @@ to the nine pure Muses of Pieria.
 
 *Translator's note: The Greek of the last two lines can mean either that the Muses produced Harmony or that Harmony gave birth to the Muses; I follow most modern editors in making Harmony their mother. The ode is seven lines in Greek, and it stays seven here, without the rhymes and extra scenery of the older version.*
 
-### 0051. The Bacchae: Chorus ('What else is Wisdom?')
+### 0054. The Bacchae: Chorus ('What else is Wisdom?')
 
 **Poet:** Euripides (c. 480–406 BCE) · **Origin:** Ancient Greece (Athens) · **Date:** 405 BCE (posthumous) · **Translation:** From Ancient Greek by Gilbert Murray  
 *Source: The Bacchae of Euripides, translated by Gilbert Murray (1906) (Wikisource)*
@@ -1796,7 +1853,7 @@ anything above the laws.
 
 *Translator's note: The opening question is not a gentle maxim: the chorus of Dionysus's followers is asking whether anything is finer than standing over a beaten enemy, and they are about to see their god's revenge on King Pentheus. I kept that edge, along with the irony of maenads condemning "mad" conceit.*
 
-### 0052. A Gentle Wind
+### 0055. A Gentle Wind
 
 **Poet:** Fu Xuan (217–278 CE) · **Origin:** Western Jin China · **Date:** 3rd c. CE · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -1829,7 +1886,7 @@ to me they're as cheap as weeds.
 
 *Translator's note: Fu Xuan calls wealth and rank the matchmaker that brings disaster home, and I kept that image; the wine that does not fill a cup is read as scarcity, not abstinence.*
 
-### 0053. The Iliad, Book I: Invocation (Lines 1–16)
+### 0056. The Iliad, Book I: Invocation (Lines 1–16)
 
 **Poet:** Homer (fl. c. 8th century BCE) · **Origin:** Ancient Greece (Ionia) · **Date:** c. 8th century BCE · **Translation:** From Ancient Greek by Alexander Pope  
 *Source: The Iliad of Homer, translated by Alexander Pope (1715), Book I (Wikisource)*
@@ -1871,7 +1928,7 @@ to buy back his daughter, carrying an untold ransom,
 
 *Translator's note: The Greek poem opens with the word for Achilles' anger, so this version starts with "Fury" and repeats it, as Homer does. It keeps his contrast between the souls sent down to Hades and "the men themselves", the bodies left for dogs and birds, which Pope's couplets blur.*
 
-### 0054. The Iliad, Book VI: Hector's Farewell to Andromache
+### 0057. The Iliad, Book VI: Hector's Farewell to Andromache
 
 **Poet:** Homer (fl. c. 8th century BCE) · **Origin:** Ancient Greece (Ionia) · **Date:** c. 8th century BCE · **Translation:** From Ancient Greek by Alexander Pope  
 *Source: The Iliad of Homer, translated by Alexander Pope (1715), Book VI (Wikisource)*
@@ -1912,7 +1969,7 @@ before I hear you cry out as they drag you away.
 
 *Translator's note: The passage begins in the middle of Hector's sentence: just before it, he says that no one's suffering troubles him as much as Andromache's, so the first line picks up "your pain" from that sentence. Homer's paired phrases "day of freedom" and "day of slavery" are kept word for word, because the speech turns on the difference between them.*
 
-### 0055. The Odyssey, Book I: Invocation to the Muse
+### 0058. The Odyssey, Book I: Invocation to the Muse
 
 **Poet:** Homer (fl. c. 8th century BCE) · **Origin:** Ancient Greece (Ionia) · **Date:** c. 8th century BCE · **Translation:** From Ancient Greek by Alexander Pope  
 *Source: The Odyssey of Homer, translated by Alexander Pope (1725), Book I (Wikisource)*
@@ -1953,7 +2010,7 @@ were at home, escaped from both the war and the sea;
 
 *Translator's note: Homer calls Odysseus "polytropos", a man of many turns: it means both that he was driven far and wide and that he could turn his mind any way he needed, and this version keeps a phrase that holds both senses rather than choosing one.*
 
-### 0056. The Odyssey, Book XII: Circe's Warning of the Sirens
+### 0059. The Odyssey, Book XII: Circe's Warning of the Sirens
 
 **Poet:** Homer (fl. c. 8th century BCE) · **Origin:** Ancient Greece (Ionia) · **Date:** c. 8th century BCE · **Translation:** From Ancient Greek by Alexander Pope  
 *Source: The Odyssey of Homer, translated by Alexander Pope (1725), Book XII (Wikisource)*
@@ -1998,7 +2055,7 @@ then they must bind you with still more ropes.
 
 *Translator's note: Homer's Greek uses a dual form for the Sirens near the end, so there are exactly two of them, and this version says so. It also leaves out the chains and gore that Pope added, keeping Circe's plain, practical instructions.*
 
-### 0057. Odes — Book 1, Ode X: Mercuri facunde.
+### 0060. Odes — Book 1, Ode X: Mercuri facunde.
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2053,7 +2110,7 @@ and the gods below.
 
 *Translator's note: Horace says Mercury civilised the first humans through speech and the wrestling-ground (the palaestra, where Greek boys learned discipline and grace), so I kept both rather than turning them into "song". The poem's wit is that the thief, the trickster and the guide of the dead are one god, so I let the infant cattle-thief stay cunning, not innocent.*
 
-### 0058. Odes — Book 1, Ode XI: Tu ne quæsieris
+### 0061. Odes — Book 1, Ode XI: Tu ne quæsieris
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2088,7 +2145,7 @@ will have slipped away. Pluck the day, and trust tomorrow as little as you can.
 
 *Translator's note: *Carpe* means to pluck or pick, as you would fruit or flowers, so I wrote "pluck the day" rather than the familiar "seize the day": Horace's image is a harvest, and it belongs with the straining of wine and the pruning of hope ("cut back long hope") just before it.*
 
-### 0059. Odes — Book 1, Ode XIII: Cum tu, Lydia
+### 0062. Odes — Book 1, Ode XIII: Cum tu, Lydia
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2143,7 +2200,7 @@ will not let them go before their final day.
 
 *Translator's note: Horace says his liver swells with bile, the Roman seat of passion and anger, and I kept the liver: his jealousy is described like a medical symptom, half in pain and half in self-mockery, and the comedy is part of the poem.*
 
-### 0060. Odes — Book 1, Ode XIV: O navis, referent
+### 0063. Odes — Book 1, Ode XIV: O navis, referent
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2198,7 +2255,7 @@ between the shining Cyclades.
 
 *Translator's note: Ancient readers took this ode as an allegory of the Roman state heading back into civil war, but Horace never says so; I translated it simply as a ship, so the reader can feel the double meaning without being told it.*
 
-### 0061. Odes — Book 1, Ode XIX: Mater sæva Cupidinum
+### 0064. Odes — Book 1, Ode XIX: Mater sæva Cupidinum
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2244,7 +2301,7 @@ she will come more gently once the victim is sacrificed.
 
 *Translator's note: Horace pretends that Venus has invaded him and stopped him writing about wars on the frontier; I kept his deadpan "anything beside the point" for *quae nihil attinent*, because the joke is that Scythians and Parthians, the great subjects of the day, are now what is irrelevant.*
 
-### 0062. Odes — Book 1, Ode XX: Vile potabis
+### 0065. Odes — Book 1, Ode XX: Vile potabis
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2281,7 +2338,7 @@ or by Formian hills.
 
 *Translator's note: Each place-name is a vintage: Caecuban, Calenian, Falernian and Formian were among the finest Italian wines, while Sabine was ordinary local wine. Horace is offering his rich patron something cheap but full of memory, so I kept the names instead of explaining them.*
 
-### 0063. Odes — Book 1, Ode XXI: Dianam teneræ
+### 0066. Odes — Book 1, Ode XXI: Dianam teneræ
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2328,7 +2385,7 @@ moved by your prayer.
 
 *Translator's note: This is a hymn for two choirs, girls singing Diana and boys singing her twin Apollo, so I kept every "girls" and "boys" in place. The "brother's lyre" is the lyre invented by Mercury, Apollo's half-brother, as told in Ode I.10.*
 
-### 0064. Odes — Book 1, Ode XXIII: Vitas hinnuleo
+### 0067. Odes — Book 1, Ode XXIII: Vitas hinnuleo
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2365,7 +2422,7 @@ you are ready for a man.
 
 *Translator's note: Horace calls Chloe *tempestiva viro*, "ripe for a man", and I translated it plainly as "ready for a man" rather than softening it, since the whole poem turns on her being old enough to stop clinging to her mother.*
 
-### 0065. Odes — Book 1, Ode XXIV: Quis desiderio
+### 0068. Odes — Book 1, Ode XXIV: Quis desiderio
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2420,7 +2477,7 @@ whatever we are not allowed to set right.
 
 *Translator's note: Horace is consoling Virgil for their friend Quintilius. The Latin *non ita creditum* can mean that Virgil entrusted his friend to the gods' keeping, or that the gods only lent him; I left "not entrusted on these terms" open so that both readings stand.*
 
-### 0066. Odes — Book 1, Ode XXVI: Musis amicus
+### 0069. Odes — Book 1, Ode XXVI: Musis amicus
 
 **Poet:** Horace (65–8 BCE) · **Origin:** Ancient Rome · **Date:** c. 23 BCE · **Translation:** From Latin by John Conington (1863)  
 *Source: Public Domain (Wikisource / The Odes and Carmen Saeculare)*
@@ -2457,7 +2514,7 @@ for you and your sisters to make him sacred.
 
 *Translator's note: "New strings" and "the Lesbian plectrum" stand for the lyric metres of Sappho and Alcaeus of Lesbos, which Horace was proud to bring into Latin; this ode is itself in the Alcaic stanza, so I kept both phrases rather than flattening them into "song".*
 
-### 0067. Spring and Love (Fragment 286 PMG)
+### 0070. Spring and Love (Fragment 286 PMG)
 
 **Poet:** Ibycus (c. 6th century BCE) · **Origin:** Ancient Greece (Rhegium / Samos) · **Date:** c. 540 BCE · **Translation:** From Ancient Greek by J. M. Edmonds (1924)  
 *Source: Public Domain (Lyra Graeca, Vol. II, Loeb Classical Library, 1924)*
@@ -2482,7 +2539,7 @@ my heart.
 
 *Translator's note: The poem sets one long, slow sentence of spring growth against a few violent bursts of wind, and I kept that contrast in the line lengths. The verb in the next-to-last line is damaged in the Greek; I followed the usual correction, "shakes". The Cyprian is Aphrodite.*
 
-### 0068. The Seasons: Summer (Opening Stanza)
+### 0071. The Seasons: Summer (Opening Stanza)
 
 **Poet:** Kalidasa (c. 4th–5th c. CE) · **Origin:** Ancient India · **Date:** c. 4th–5th c. CE · **Translation:** From Sanskrit by Arthur W. Ryder (1912)  
 *Source: Public Domain (Internet Sacred Text Archive / Translations of Shakuntala and Other Works, 1912)*
@@ -2505,7 +2562,7 @@ the end of the day is lovely, and the god of love has gone quiet: the hot season
 
 *Translator's note: The Sanskrit is a single chain of epithets for the season, which English breaks into short clauses; the god of love is kept as a god, because in Indian poetry the heat really does calm him, and "my dearest" stays at the end, where the poet turns to the woman he is speaking to.*
 
-### 0069. Purananuru 192: To Us All Towns Are One
+### 0072. Purananuru 192: To Us All Towns Are One
 
 **Poet:** Kaniyan Pungundranar (c. 100 BCE – 300 CE) · **Origin:** Ancient Tamilakam (South India) · **Date:** c. 100 BCE – 300 CE · **Translation:** From Classical Tamil by G. U. Pope (1906)  
 *Source: Public Domain (G. U. Pope, Tamil Heroic Poems / The Indian Antiquary, 1906)*
@@ -2543,7 +2600,7 @@ and still less do we look down on the small.
 
 *Translator's note: The old version said our pains come "from within"; the Tamil says only that they do not come from others, and the poem's calm rests on that plainer claim. The repeated "is carried" follows a repeated Tamil verb that ties the raft to the human life.*
 
-### 0070. Purananuru 86: A Mother's Reply (Excerpt)
+### 0073. Purananuru 86: A Mother's Reply (Excerpt)
 
 **Poet:** Kavarppendu (c. 100 BCE – 300 CE) · **Origin:** Ancient Tamilakam (South India) · **Date:** c. 100 BCE – 300 CE · **Translation:** From Classical Tamil by A. K. Ramanujan (1985)  
 *Source: A. K. Ramanujan, Poems of Love and War (1985)*
@@ -2567,7 +2624,7 @@ He will show himself, you can be sure, on the battlefield.
 
 *Translator's note: The visitor's question sits inside the mother's own sentence, and her answer turns her body into a tiger's empty den: the tone is pride, not grief. The whole five-line poem is given here, where the old version had only its closing lines.*
 
-### 0071. Shakuntala: Benediction Upon the Audience
+### 0074. Shakuntala: Benediction Upon the Audience
 
 **Poet:** Kālidāsa (fl. 4th–5th century CE) · **Origin:** Classical India · **Date:** c. 4th–5th century CE · **Translation:** From Sanskrit by Arthur W. Ryder  
 *Source: Shakuntala, translated by Arthur W. Ryder (1912), Prologue*
@@ -2592,7 +2649,7 @@ may the Lord, who comes to us in these eight bodies we can see, keep you safe.
 
 *Translator's note: Kalidasa writes the blessing as a riddle and never names the eight forms of the Lord (Shiva): they are water, fire, the sacrificing priest, the sun and moon, the sky or ether, the earth and the air. The old version spelled out the answers; this one keeps the riddle and holds the prayer back to the last line, as the Sanskrit does.*
 
-### 0072. Tao Te Ching, Chapter 11: The Hollow Makes the Use
+### 0075. Tao Te Ching, Chapter 11: The Hollow Makes the Use
 
 **Poet:** Laozi (traditionally 6th century BCE) · **Origin:** China (Zhou dynasty) · **Date:** compiled c. 4th century BCE · **Translation:** From Classical Chinese by James Legge (1891)  
 *Source: Laozi, Tâo Teh King, trans. James Legge, The Sacred Books of the East, vol. 39 (1891), via English Wikisource (en.wikisource.org/wiki/Tâo_Teh_King); Chinese text from zh.wikisource.org/wiki/道德經_(王弼本)*
@@ -2621,7 +2678,7 @@ and we use what is not.
 
 *Translator's note: Laozi's word is simply 'nothing' (無), not 'empty space', so I kept it bare and repeated the same refrain line three times, as the Chinese does, to let the last couplet name the principle without explanation.*
 
-### 0073. Tao Te Ching, Chapter 33: He Who Knows Himself Is Intelligent
+### 0076. Tao Te Ching, Chapter 33: He Who Knows Himself Is Intelligent
 
 **Poet:** Laozi (traditionally 6th century BCE) · **Origin:** China (Zhou dynasty) · **Date:** compiled c. 4th century BCE · **Translation:** From Classical Chinese by James Legge (1891)  
 *Source: Laozi, Tâo Teh King, trans. James Legge, The Sacred Books of the East, vol. 39 (1891), via English Wikisource (en.wikisource.org/wiki/Tâo_Teh_King); Chinese text from zh.wikisource.org/wiki/道德經_(王弼本)*
@@ -2648,7 +2705,7 @@ To die and not be gone is to live long.
 
 *Translator's note: Each line pairs a lesser quality with a greater one, so I chose plain contrasting words (cleverness and clear sight, force and strength) and dropped the old 'he who' openings to keep the sayings short enough to remember.*
 
-### 0074. Tao Te Ching, Chapter 78: Nothing in the World Is Softer than Water
+### 0077. Tao Te Ching, Chapter 78: Nothing in the World Is Softer than Water
 
 **Poet:** Laozi (traditionally 6th century BCE) · **Origin:** China (Zhou dynasty) · **Date:** compiled c. 4th century BCE · **Translation:** From Classical Chinese by James Legge (1891)  
 *Source: Laozi, Tâo Teh King, trans. James Legge, The Sacred Books of the East, vol. 39 (1891), via English Wikisource (en.wikisource.org/wiki/Tâo_Teh_King); Chinese text from zh.wikisource.org/wiki/道德經_(王弼本)*
@@ -2687,7 +2744,7 @@ Straight words sound like their reverse.
 
 *Translator's note: 'Soil and grain' translates the altars to the gods of earth and harvest that stood for the state itself in ancient China; I kept the image rather than reducing it to 'the nation', and left the sage's saying as two unrhymed parallel lines instead of an English ballad stanza.*
 
-### 0075. Tao Te Ching, Chapter 81: Sincere Words Are Not Fine
+### 0078. Tao Te Ching, Chapter 81: Sincere Words Are Not Fine
 
 **Poet:** Laozi (traditionally 6th century BCE) · **Origin:** China (Zhou dynasty) · **Date:** compiled c. 4th century BCE · **Translation:** From Classical Chinese by James Legge (1891)  
 *Source: Laozi, Tâo Teh King, trans. James Legge, The Sacred Books of the East, vol. 39 (1891), via English Wikisource (en.wikisource.org/wiki/Tâo_Teh_King); Chinese text from zh.wikisource.org/wiki/道德經_(王弼本)*
@@ -2722,7 +2779,7 @@ The Way of the sage: he acts and does not compete.
 
 *Translator's note: The chapter turns each phrase back on itself (true/beautiful, beautiful/true), and I kept those mirror-image lines exact rather than adding the bracketed explanations of the older version.*
 
-### 0076. Lament of Hsi-chün
+### 0079. Lament of Hsi-chün
 
 **Poet:** Liu Xijun (fl. 105 BCE) · **Origin:** Han Dynasty China · **Date:** c. 105 BCE · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -2753,7 +2810,7 @@ I wish I were a yellow swan, flying back home.
 
 *Translator's note: Liu Xijun, a Han princess, was married to the old king of the Wusun nomads around 105 BCE; I have kept her plain list of tent, felt, meat and milk without adding the "raw" flesh and "mare's" milk of older versions.*
 
-### 0077. On the Nature of Things, Book I: Invocation to Venus
+### 0080. On the Nature of Things, Book I: Invocation to Venus
 
 **Poet:** Lucretius (c. 99–55 BCE) · **Origin:** Ancient Rome · **Date:** c. 55 BCE · **Translation:** From Latin by William Ellery Leonard  
 *Source: Of the Nature of Things, translated by William Ellery Leonard (1916), Book I*
@@ -2787,7 +2844,28 @@ and the sky, made calm, shines with light spread wide.
 
 *Translator's note: Lucretius opens his poem about atoms with a hymn, and his word for Venus, *voluptas*, is the key term of his Epicurean philosophy, so she is called "pleasure" here rather than "delight". The repeated "from you... for you" follows his Latin, which keeps turning back to address the goddess directly.*
 
-### 0078. Three Epigrams on Folly and Procrastination (I.32, VIII.69 & V.58)
+### 0081. On the Nature of Things, Book III: Death Is Nothing to Us
+
+**Poet:** Lucretius (c. 99–55 BCE) · **Origin:** Ancient Rome · **Date:** c. 55 BCE · **Translation:** From Latin by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Latin original (https://www.thelatinlibrary.com/lucretius/lucretius3.shtml (The Latin Library))*
+
+So death is nothing to us, and matters to us not one bit,  
+since the nature of the mind is held to be mortal.  
+And just as in the time before, we felt no distress  
+when the Carthaginians came from every side to fight,  
+when everything, shaken by the frightened uproar of war,  
+shuddered in horror under the high winds of the upper air,  
+and it was in doubt to whose rule all human beings  
+would have to fall, by land and sea;  
+so, when we have ceased to be, when the parting of body and spirit  
+has come, those two that are fitted together to make us one,  
+then surely nothing at all can happen to us, who will not be,  
+or stir any feeling in us,  
+not even if earth is mixed with sea, and sea with sky.
+
+**Editorial Note:** From De Rerum Natura, Book III, lines 830-842 (the argument that death is nothing to us, ending at the sentence break); excerpt.
+
+### 0082. Three Epigrams on Folly and Procrastination (I.32, VIII.69 & V.58)
 
 **Poet:** Martial (c. 38–104 CE) · **Origin:** Ancient Rome · **Date:** c. 86–93 CE · **Translation:** From Latin by Robert Fletcher (1656), William Hay (1755) & Abraham Cowley (1668)  
 *Source: Public Domain (Internet Archive / Epigrams of Martial; Select Epigrams of Martial; Essays of Abraham Cowley)*
@@ -2834,7 +2912,7 @@ The wise one, Postumus, is whoever lived yesterday.
 
 *Translator's note: Martial's jokes depend on what comes last and on what gets repeated, so every "tomorrow" and every "Postumus" is kept, and each poem ends on its sting. The old versions rhymed and padded; these keep his line count and his bare, spoken tone.*
 
-### 0079. Three Epigrams on Grief and Mortality (I.33, II.80 & X.61)
+### 0083. Three Epigrams on Grief and Mortality (I.33, II.80 & X.61)
 
 **Poet:** Martial (c. 38–104 CE) · **Origin:** Ancient Rome · **Date:** c. 86–98 CE · **Translation:** From Latin by William Hay (1755) & Leigh Hunt (1819)  
 *Source: Public Domain (Select Epigrams of Martial, 1755; The Indicator / Project Gutenberg Australia, 1819)*
@@ -2881,7 +2959,7 @@ and on your land may this stone be the only one that's mourned.
 
 *Translator's note: The epitaph for Erotion, a slave girl not yet six in Martial's household, calls the next owner of his tiny farm its "lord", a grand word that is half a joke and half a plea. The translation keeps that word and the Latin's six lines; the older versions doubled the poem's length.*
 
-### 0080. Clearista
+### 0084. Clearista
 
 **Poet:** Meleager (c. 130–60 BCE) · **Origin:** Hellenistic Syria (Gadara) · **Date:** c. 90 BCE · **Translation:** From Ancient Greek by Andrew Lang (1888)  
 *Source: Public Domain (Grass of Parnassus, 1888 / Project Gutenberg)*
@@ -2908,7 +2986,7 @@ showed the dead girl her road down below.
 
 *Translator's note: The poem is four Greek couplets, kept here as eight unrhymed long and shorter lines, with every detail (flutes, clattering doors, dawn wail, torches) that the old rhymed version cut. Hymenaeus is the wedding song and its god; "retuned" echoes the same Greek verb in Erinna's epitaph for Baucis, which Meleager is imitating.*
 
-### 0081. Two Epigrams (AP 6.119, 6.189) and Fragment of Mnemosyne
+### 0085. Two Epigrams (AP 6.119, 6.189) and Fragment of Mnemosyne
 
 **Poet:** Moero of Byzantium (fl. c. 300 BCE) · **Origin:** Ancient Greece (Byzantium) · **Date:** c. 300 BCE · **Translation:** From Ancient Greek by W. R. Paton (1916) and C. D. Yonge (1854)  
 *Source: Public Domain (Paton, Greek Anthology, 1916; Yonge, Athenaeus Deipnosophists, 1854)*
@@ -2963,7 +3041,7 @@ who are the messengers of summer and of winter.
 
 *Translator's note: The epigrams keep their couplet shape and the Mnemosyne fragment its long epic line, all unrhymed. The doves "who are the messengers of summer and of winter" are a pun in Greek, where "doves" (peleiades) sounds like the Pleiades, the star cluster whose rising and setting marked the seasons; I kept the plain word "doves" and left the pun unexplained in the verse.*
 
-### 0082. Three Epigrams (AP 5.170, 6.353, 7.718)
+### 0086. Three Epigrams (AP 5.170, 6.353, 7.718)
 
 **Poet:** Nossis (fl. c. 300 BCE) · **Origin:** Ancient Greece (Locri, Magna Graecia) · **Date:** c. 300 BCE · **Translation:** From Ancient Greek by W. R. Paton (1916–1917)  
 *Source: Public Domain (The Greek Anthology, Loeb Classical Library, 1916–1917 / ToposText)*
@@ -3000,7 +3078,7 @@ Sappho's equal, and that her name is Nossis. Go.
 
 *Translator's note: In the first poem the Greek says specifically "the woman" Aphrodite has not kissed, and I kept that, since Nossis writes for and about women. In the last she claims to be Sappho's equal outright, and the poem ends on a single command, "Go."*
 
-### 0083. Metamorphoses I: Apollo and Daphne
+### 0087. Metamorphoses I: Apollo and Daphne
 
 **Poet:** Ovid (43 BCE – 17/18 CE) · **Origin:** Ancient Rome · **Date:** 8 CE · **Translation:** From Latin by Brookes More (1922)  
 *Source: Ovid's Metamorphoses, Book I, translated by Brookes More (1922); Perseus Digital Library (http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028)*
@@ -3046,7 +3124,7 @@ and kisses the wood. And still the wood shrinks from his kisses.
 
 *Translator's note: I kept Ovid's switch into the present tense as the change takes hold, and his closing mirror, where Apollo kisses the wood and the wood shrinks from his kisses. "Only her shine remains" stands for the glossy leaf of the laurel, the one trace of her beauty left.*
 
-### 0084. Metamorphoses III: Narcissus at the Pool
+### 0088. Metamorphoses III: Narcissus at the Pool
 
 **Poet:** Ovid (43 BCE – 17/18 CE) · **Origin:** Ancient Rome · **Date:** 8 CE · **Translation:** From Latin by Brookes More (1922)  
 *Source: Ovid's Metamorphoses, Book III, translated by Brookes More (1922); Perseus Digital Library (http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028)*
@@ -3091,7 +3169,7 @@ he seeks and is sought, he lights the fire and burns in it.
 
 *Translator's note: Ovid ends the passage with a run of mirrored pairs (admires and admirable, approves and approved, seeks and is sought), so that the grammar itself reflects Narcissus back at himself. I kept each pair intact rather than smoothing them out.*
 
-### 0085. Metamorphoses VIII: The Flight and Fall of Icarus
+### 0089. Metamorphoses VIII: The Flight and Fall of Icarus
 
 **Poet:** Ovid (43 BCE – 17/18 CE) · **Origin:** Ancient Rome · **Date:** 8 CE · **Translation:** From Latin by Brookes More (1922)  
 *Source: Ovid's Metamorphoses, Book VIII, translated by Brookes More (1922); Perseus Digital Library (http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028)*
@@ -3131,7 +3209,7 @@ is swallowed by the blue water, which took its name from him.
 
 *Translator's note: The excerpt begins mid-sentence: a watching fisherman or shepherd "took them for gods". I left that fragment as it stands. Ovid passes no judgment on Icarus, and I added none; I kept his image of wings as oars, so that without them the boy has "nothing to row with".*
 
-### 0086. Metamorphoses XV: Epilogue (Iamque opus exegi)
+### 0090. Metamorphoses XV: Epilogue (Iamque opus exegi)
 
 **Poet:** Ovid (43 BCE – 17/18 CE) · **Origin:** Ancient Rome · **Date:** 8 CE · **Translation:** From Latin by Brookes More (1922)  
 *Source: Ovid's Metamorphoses, Book XV, translated by Brookes More (1922); Perseus Digital Library (http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028)*
@@ -3167,7 +3245,7 @@ if the prophecies of poets have any truth, I will live.
 
 *Translator's note: Ovid saves the single word *vivam*, "I will live", for the very end of his epic, so the English ends on it too. I kept his legal language: death's day has "rights" only over the body.*
 
-### 0087. Metamorphoses, Book I: Opening Invocation
+### 0091. Metamorphoses, Book I: Opening Invocation
 
 **Poet:** Ovid (43 BCE – 17/18 CE) · **Origin:** Ancient Rome · **Date:** 8 CE · **Translation:** From Latin by John Dryden  
 *Source: Ovid's Metamorphoses, Book I, translated by John Dryden (1717)*
@@ -3190,7 +3268,7 @@ spin out one unbroken song down to my own time.
 
 *Translator's note: Ovid makes the first line end on "new" and holds back "bodies" for the next, so the line break itself performs a change of shape, and this version keeps that break. "Spin out" renders *deducite*, a word for drawing out a fine thread, his image for a long poem made with a light touch.*
 
-### 0088. Proem: The Gates of Night and Day
+### 0092. Proem: The Gates of Night and Day
 
 **Poet:** Parmenides (c. 515 – c. 450 BCE) · **Origin:** Elea, Magna Graecia · **Date:** c. 475 BCE · **Translation:** From Ancient Greek by Arthur Fairbanks (1898)  
 *Source: The First Philosophers of Greece, edited and translated by Arthur Fairbanks, Parmenides, Proem (1898); Internet Archive (https://archive.org/details/cu31924029013162)*
@@ -3243,7 +3321,7 @@ and the opinions of mortals, which hold no true assurance."
 
 *Translator's note: The Greek calls both the guides and the traveller by the same word, "young woman" and "young man", and I kept that echo. The goddess's last two lines set up the whole poem: a path of Truth and a path of mortal opinion. I rendered them as plainly as I could, because everything after them depends on that distinction.*
 
-### 0089. The Fox and the Crow
+### 0093. The Fox and the Crow
 
 **Poet:** Phaedrus (c. 15 BCE – c. 50 CE) · **Origin:** Ancient Rome · **Date:** c. 30 CE · **Translation:** From Latin by Frederick Toller (1854)  
 *Source: A Poetical Version of the Fables of Phaedrus, Fable XII, translated by Rev. Frederick Toller (1854); Internet Archive (https://archive.org/details/poeticalversiono00phae)*
@@ -3286,7 +3364,7 @@ At last the crow's stupidity, outwitted, groaned.
 
 *Translator's note: Phaedrus's last line makes the crow's "stupidity" the thing that groans, a mock-grand touch I kept rather than turning it into a plain "the foolish crow". The verse is loose blank verse, standing in for his conversational Latin iambics.*
 
-### 0090. The Wolf and the Lamb
+### 0094. The Wolf and the Lamb
 
 **Poet:** Phaedrus (c. 15 BCE – c. 50 CE) · **Origin:** Ancient Rome · **Date:** c. 30 CE · **Translation:** From Latin by Frederick Toller (1854)  
 *Source: A Poetical Version of the Fables of Phaedrus, Fable I, translated by Rev. Frederick Toller (1854); Internet Archive (https://archive.org/details/poeticalversiono00phae)*
@@ -3331,7 +3409,7 @@ And with that he seized the lamb and mauled him to an unjust death.
 
 *Translator's note: The excerpt opens mid-sentence, after the wolf and lamb have come to the same stream, "driven by thirst". Phaedrus calls the wolf a "bandit" and the lamb "the wool-bearer", in mock-heroic style; I kept both the bandit and a plain "woolly one" so the courtroom farce still shows.*
 
-### 0091. Fragment 104a ("Evening Star" / Hesperus)
+### 0095. Fragment 104a ("Evening Star" / Hesperus)
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by John Addington Symonds (1883)  
 *Source: Public Domain (Wharton, Sappho, 1885 / Symonds, 1883)*
@@ -3352,7 +3430,7 @@ you bring the child away from its mother.
 
 *Translator's note: The Greek says the evening star brings the child "away from" its mother, which most readers connect with a wedding song: evening takes the bride from her home. I kept the same verb all the way through so that the last line turns quietly against the three before it.*
 
-### 0092. Fragment 16 ("To Anactoria" — Excerpt)
+### 0096. Fragment 16 ("To Anactoria" — Excerpt)
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by Edwin Marion Cox (1924)  
 *Source: Public Domain (The Poems of Sappho, 1924 / Wikisource)*
@@ -3409,7 +3487,7 @@ fighting in full armour.
 
 *Translator's note: The poem argues a case, so I made its opening thesis as plain as possible: the loveliest thing is "whatever you love". Line 14 survives only as a single word, and I have left the gap visible rather than filling it.*
 
-### 0093. Fragment 168B ("The Moon Has Set" / Midnight Poem)
+### 0097. Fragment 168B ("The Moon Has Set" / Midnight Poem)
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by Henry Thornton Wharton (1885)  
 *Source: Public Domain (Sappho: Memoir, Text, Selected Renderings, and a Literal Translation, 1885/1887)*
@@ -3429,7 +3507,7 @@ and I sleep alone.
 
 *Translator's note: The Greek word for "hour" can also mean the right time or season, and I left it plain so the reader can hear that undertone without having it spelled out. The last line is as bare as the Greek: "I alone sleep."*
 
-### 0094. Fragment 31 ("That man seems to me peer of gods")
+### 0098. Fragment 31 ("That man seems to me peer of gods")
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by Henry Thornton Wharton (1885)  
 *Source: Public Domain (Sappho: Memoir, Text, Selected Renderings, and a Literal Translation, 1885)*
@@ -3475,7 +3553,7 @@ But everything can be endured …
 
 *Translator's note: Sappho says she is "greener than grass", and I kept that strange, physical colour rather than the "paler" of older versions. Each stanza ends on a short line, the one feature of her metre that English can clearly echo.*
 
-### 0095. Fragment 94 ("Parting from Atthis" — Excerpt)
+### 0099. Fragment 94 ("Parting from Atthis" — Excerpt)
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by J. M. Edmonds (1922)  
 *Source: Public Domain (Lyra Graeca, Vol. I, 1922)*
@@ -3519,7 +3597,7 @@ you hung, made out of flowers,
 
 *Translator's note: The papyrus does not say who wishes to be dead in the first line, so I left the line unattributed, as it stands. The poem breaks off mid-sentence, and the final comma marks where the papyrus is torn.*
 
-### 0096. Hymn to Aphrodite (An Hymn to Venus — Excerpt)
+### 0100. Hymn to Aphrodite (An Hymn to Venus — Excerpt)
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by Ambrose Philips (1711)  
 *Source: Public Domain (The Spectator, 1711 / Wikisource)*
@@ -3566,7 +3644,7 @@ through the open air.
 
 *Translator's note: These are the first three of the hymn's seven stanzas. I kept Sappho's unrhymed stanza with its short closing line, and kept her surprising detail that the goddess's chariot is drawn by small, fast sparrows.*
 
-### 0097. Three Fragments on Beauty and Night (Fragments 105a, 105c, 34)
+### 0101. Three Fragments on Beauty and Night (Fragments 105a, 105c, 34)
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by Dante Gabriel Rossetti (1870) and John Addington Symonds (1883)  
 *Source: Public Domain (Rossetti, Poems, 1870; Symonds, 1883 / Wharton, 1885)*
@@ -3602,7 +3680,7 @@ over the earth
 
 *Translator's note: The first fragment corrects itself in mid-sentence ("they forgot it, no, they did not forget it"), and I kept that turn as the heart of the poem. The second and third break off in the sources, and I let them stop where the Greek stops.*
 
-### 0098. Three Fragments on Eros and Memory (Fragments 47, 49, 130)
+### 0102. Three Fragments on Eros and Memory (Fragments 47, 49, 130)
 
 **Poet:** Sappho (c. 630–570 BCE) · **Origin:** Ancient Greece (Lesbos) · **Date:** c. 600 BCE · **Translation:** From Ancient Greek by Henry Thornton Wharton (1885)  
 *Source: Public Domain (Sappho: Memoir, Text, Selected Renderings, and a Literal Translation, 1885)*
@@ -3627,7 +3705,48 @@ bittersweet, impossible, a creeping thing.
 
 *Translator's note: Sappho's Eros is a force, not a winged boy, so I kept the Greek name. "Impossible" renders a word meaning that there is no way to fight or manage it.*
 
-### 0099. Epitaph on the Spartans at Thermopylae
+### 0103. Thyestes: Let Whoever Wants It Stand in Power
+
+**Poet:** Seneca the Younger (c. 4 BCE – 65 CE) · **Origin:** Ancient Rome (born in Corduba, Hispania) · **Date:** c. 60 CE · **Translation:** From Latin by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Latin original (https://www.thelatinlibrary.com/sen/sen.thyestes.shtml (The Latin Library))*
+
+Let whoever wants it stand in power  
+on the slippery peak of the palace:  
+let sweet quiet fill me.  
+Set down somewhere obscure,  
+I will enjoy a gentle leisure,  
+and, known to no citizen of Rome,  
+my life will flow by in silence.  
+So when my days have passed  
+without any noise,  
+I will die an old commoner.  
+Death lies heavy on the man  
+who, too well known to everyone,  
+dies unknown to himself.
+
+**Editorial Note:** From the tragedy Thyestes, the second choral ode, the closing lines of the chorus on the quiet life (lines 391-403); excerpt.
+
+### 0104. Trojan Women: Nothing Is After Death
+
+**Poet:** Seneca the Younger (c. 4 BCE – 65 CE) · **Origin:** Ancient Rome (born in Corduba, Hispania) · **Date:** c. 60 CE · **Translation:** From Latin by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Latin original (https://la.wikisource.org/wiki/Troades (Latin Wikisource, Troades))*
+
+After death there is nothing; death itself is nothing,  
+the last turning-post of a fast race.  
+Let the greedy give up their hope, the anxious their fear:  
+greedy time and chaos devour us.  
+Death cannot be divided: it harms the body  
+and does not spare the soul. Taenarus, the kingdom  
+under its harsh lord, its threshold, and the guard  
+Cerberus, blocking the gate that is hard to pass,  
+are empty rumours, words with nothing in them,  
+a story like a troubled dream.  
+You ask where you will lie when you are dead?  
+Where the unborn lie.
+
+**Editorial Note:** From the tragedy Troades, the second choral ode, the close of the chorus (lines 397-408: 'Post mortem nihil est ipsaque mors nihil'); excerpt.
+
+### 0105. Epitaph on the Spartans at Thermopylae
 
 **Poet:** Simonides of Ceos (c. 556–468 BCE) · **Origin:** Ancient Greece (Ceos) · **Date:** 480 BCE · **Translation:** From Ancient Greek by William Lisle Bowles (1833)  
 *Source: Public Domain (Blackwood's Magazine, 1833 / Wikiquote)*
@@ -3642,7 +3761,7 @@ we lie, doing as they told us.
 
 *Translator's note: This version of the Greek says the dead obeyed Sparta's "words", what they were told, not its "laws" as in the best-known English version; and the verb is in the present, so lying here is itself the act of obedience.*
 
-### 0100. On Those Who Died at Thermopylae
+### 0106. On Those Who Died at Thermopylae
 
 **Poet:** Simonides of Ceos (c. 556–468 BCE) · **Origin:** Ancient Greece (Ceos) · **Date:** c. 480 BCE · **Translation:** From Ancient Greek by John Sterling (1902)  
 *Source: Public Domain (Wikisource / Masterpieces of Greek Literature, 1902)*
@@ -3674,7 +3793,7 @@ and ever-flowing fame.
 
 *Translator's note: Simonides treats the grave as a home: the shrine takes the good name of Greece into its household to live with it, so I kept that image, and the image of fame that flows forever like a spring.*
 
-### 0101. Antigone: Chorus on Humanity ('Many the forms of life')
+### 0107. Antigone: Chorus on Humanity ('Many the forms of life')
 
 **Poet:** Sophocles (c. 497–406 BCE) · **Origin:** Ancient Greece (Athens) · **Date:** c. 441 BCE · **Translation:** From Ancient Greek by E. H. Plumptre  
 *Source: Antigone, translated by E. H. Plumptre (1865), First Stasimon (Wikisource)*
@@ -3708,7 +3827,7 @@ turning her over with the breed of horses.
 
 *Translator's note: The Greek word *deinos* means wonderful, terrible and dangerously clever all at once; I have used "uncanny" so that the ode's praise of human skill keeps the edge of dread it will turn to later.*
 
-### 0102. Antigone: The Unwritten Laws of Heaven
+### 0108. Antigone: The Unwritten Laws of Heaven
 
 **Poet:** Sophocles (c. 497–406 BCE) · **Origin:** Ancient Greece (Athens) · **Date:** c. 441 BCE · **Translation:** From Ancient Greek by E. H. Plumptre  
 *Source: Antigone, translated by E. H. Plumptre (1865), Lines 450–464 (Wikisource)*
@@ -3747,7 +3866,7 @@ even if you had proclaimed nothing. But if my time—
 
 *Translator's note: Antigone throws Creon's own word, "proclamation", back at him three times, and I kept that repetition because it is the sharpest thing in the speech. The excerpt stops mid-sentence, as the speech runs on in the play, so the last line is left broken off.*
 
-### 0103. Oedipus at Colonus: Praise of Colonus
+### 0109. Oedipus at Colonus: Praise of Colonus
 
 **Poet:** Sophocles (c. 497–406 BCE) · **Origin:** Ancient Greece (Athens) · **Date:** 401 BCE (posthumous) · **Translation:** From Ancient Greek by F. Storr  
 *Source: Sophocles: Oedipus at Colonus, translated by F. Storr (Loeb Classical Library, 1912), First Stasimon*
@@ -3777,7 +3896,7 @@ attending the goddesses who nursed him.
 
 *Translator's note: The old version gave only the opening sentence; this is the whole first strophe of the chorus's welcome to Oedipus (lines 668–680), one long sentence that moves from the horses and the white ground to the nightingale's grove and Dionysus. The "god" whose untrodden leaves shelter the bird is Dionysus himself, lord of the ivy and the vine.*
 
-### 0104. Oedipus the King: Final Chorus
+### 0110. Oedipus the King: Final Chorus
 
 **Poet:** Sophocles (c. 497–406 BCE) · **Origin:** Ancient Greece (Athens) · **Date:** c. 429 BCE · **Translation:** From Ancient Greek by Gilbert Murray  
 *Source: Oedipus, King of Thebes, translated by Gilbert Murray (1911)*
@@ -3804,7 +3923,7 @@ the boundary of life and has suffered nothing painful.
 
 *Translator's note: These long lines answer the Greek's long, falling trochaic verse, and I kept them unrhymed and unpadded; the closing maxim, an old saying attributed to Solon, is rendered as plainly as possible so it can be remembered as a saying.*
 
-### 0105. Sulpicia to Cerinthus (Corpus Tibullianum III.17)
+### 0111. Sulpicia to Cerinthus (Corpus Tibullianum III.17)
 
 **Poet:** Sulpicia (fl. late 1st c. BCE) · **Origin:** Ancient Rome · **Date:** c. 20 BCE · **Translation:** From Latin by James Grainger (1759)  
 *Source: Public Domain (Internet Archive / A Poetical Translation of the Elegies of Tibullus; and of the Poems of Sulpicia, 1759)*
@@ -3827,7 +3946,7 @@ can bear my suffering with an indifferent heart?
 
 *Translator's note: The poem is half plea and half accusation. Sulpicia holds back "if you" at the end of the fifth line so that the charge of indifference falls in the last line, and this version keeps that order.*
 
-### 0106. Sulpicia's Avowal (Corpus Tibullianum III.13)
+### 0112. Sulpicia's Avowal (Corpus Tibullianum III.13)
 
 **Poet:** Sulpicia (fl. late 1st c. BCE) · **Origin:** Ancient Rome · **Date:** c. 20 BCE · **Translation:** From Latin by James Grainger (1759)  
 *Source: Public Domain (Internet Archive / A Poetical Translation of the Elegies of Tibullus; and of the Poems of Sulpicia, 1759)*
@@ -3862,7 +3981,7 @@ is tiresome. Let it be said: a worthy woman, with a worthy man.
 
 *Translator's note: Sulpicia, one of the very few Roman women whose poems survive, says outright that hiding this love would shame her more than baring it, and the older version buried that defiance under invented scenes. This translation keeps her ten lines, her image of covering and baring, and her blunt "I'm glad I sinned".*
 
-### 0107. Drinking Wine, V ("I built my hut in a zone of human habitation")
+### 0113. Drinking Wine, V ("I built my hut in a zone of human habitation")
 
 **Poet:** Tao Yuanming (365–427 CE) · **Origin:** Eastern Jin China · **Date:** c. 417 CE · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -3893,7 +4012,7 @@ I would explain it, but I've already lost the words.
 
 *Translator's note: Tao Yuanming "sees" the southern hills rather than gazing at them: the mountain arrives unlooked-for while he picks flowers, and "catch sight of" keeps that unforced moment.*
 
-### 0108. Purananuru 243: The Instability of Youth
+### 0114. Purananuru 243: The Instability of Youth
 
 **Poet:** Thodithalai Vizhuthandinar (c. 100 BCE – 300 CE) · **Origin:** Ancient Tamilakam (South India) · **Date:** c. 100 BCE – 300 CE · **Translation:** From Classical Tamil by G. U. Pope (1899)  
 *Source: Public Domain (G. U. Pope, Journal of the Royal Asiatic Society / The Indian Antiquary, 1899)*
@@ -3936,7 +4055,7 @@ who have become such very old men?
 
 *Translator's note: The Tamil is one long sentence that holds every memory in suspense until "that youth", then asks where it has gone; I have kept that single breath. The poet is known only by a phrase from this poem, "the man of the stout staff with the ringed top", which is why that staff has to be exact.*
 
-### 0109. The Ramayana, Book I: Valmiki's Question to Narada
+### 0115. The Ramayana, Book I: Valmiki's Question to Narada
 
 **Poet:** Valmiki (fl. c. 5th–4th century BCE) · **Origin:** Ancient India · **Date:** c. 5th–4th century BCE · **Translation:** From Sanskrit by Ralph T. H. Griffith  
 *Source: The Ramayana of Valmiki, translated by Ralph T. H. Griffith (1870), Book I, Canto I (Wikisource)*
@@ -3973,7 +4092,7 @@ And whom do even the gods fear when his fury rises in battle?
 
 *Translator's note: These three verses are only a question, and its force lies in the repeated "who"; the answer, which the sage Narada gives next, is Rama. The old version stretched them to sixteen lines with praise taken from later verses; this one keeps to what the three verses ask.*
 
-### 0110. Rigveda 10.127: Hymn to Night (Ratri)
+### 0116. Rigveda 10.127: Hymn to Night (Ratri)
 
 **Poet:** Vedic Rishis (Rigveda) (c. 1500–1000 BCE) · **Origin:** Ancient India · **Date:** c. 1200–1000 BCE · **Translation:** From Vedic Sanskrit by Ralph T. H. Griffith (1896)  
 *Source: Public Domain (Wikisource / The Hymns of the Rigveda, 1896)*
@@ -4023,7 +4142,7 @@ Night, like a song of praise for a winner.
 
 *Translator's note: This Night is bright, not dark: her "eyes" are the stars, and her light drives darkness back. The old version left one of her names untranslated ("O Urmya"); it means something like "billowing" or "rolling", so here she is "rolling Night", a darkness the speaker hopes to cross safely like a river.*
 
-### 0111. Rigveda 10.129: Hymn of Creation (Nasadiya Sukta)
+### 0117. Rigveda 10.129: Hymn of Creation (Nasadiya Sukta)
 
 **Poet:** Vedic Rishis (Rigveda) (c. 1500–1000 BCE) · **Origin:** Ancient India · **Date:** c. 1200–1000 BCE · **Translation:** From Vedic Sanskrit by Ralph T. H. Griffith (1896)  
 *Source: Public Domain (Wikisource / The Hymns of the Rigveda, 1896)*
@@ -4068,7 +4187,7 @@ the one who watches over it in the highest heaven surely knows. Or maybe he does
 
 *Translator's note: The hymn ends in real doubt, not a pious flourish, so the last line is left as bare as the Sanskrit. The old version made "he, the first origin" the maker of the world; the Sanskrit only asks whether creation was set in place at all, and leaves open by whom.*
 
-### 0112. Rigveda 7.77: Hymn to Dawn (Ushas)
+### 0118. Rigveda 7.77: Hymn to Dawn (Ushas)
 
 **Poet:** Vedic Rishis (Rigveda) (c. 1500–1000 BCE) · **Origin:** Ancient India · **Date:** c. 1500–1000 BCE · **Translation:** From Vedic Sanskrit by Ralph T. H. Griffith (1896)  
 *Source: Public Domain (Wikisource / The Hymns of the Rigveda, 1896)*
@@ -4108,7 +4227,7 @@ give us wealth, high and wide. And you, gods, keep us safe with your blessings a
 
 *Translator's note: "Shine the enemy far away" keeps a pun: the verb is the one that gives Dawn (Ushas) her name, so she dawns the enemy away. The Vasishthas are the family of poets who made the hymn, and the "eye of the gods" she brings is the sun.*
 
-### 0113. The Aeneid, Book I: Arms and the Man
+### 0119. The Aeneid, Book I: Arms and the Man
 
 **Poet:** Virgil (70–19 BCE) · **Origin:** Ancient Rome · **Date:** c. 29–19 BCE · **Translation:** From Latin by John Dryden  
 *Source: The Works of Virgil: Aeneis, translated by John Dryden (1697), Book I (Wikisource)*
@@ -4144,7 +4263,7 @@ Can heavenly minds hold so much anger?
 
 *Translator's note: Virgil's first word, *arma*, is rendered "war" rather than the traditional "arms", which a modern ear can hear as limbs. His *pietas* becomes "devotion", the hero's duty to gods, family and people. The passage keeps all eleven Latin lines so that it ends, as Virgil's does, on the unanswered question about divine anger.*
 
-### 0114. The Aeneid, Book VI: The Two Gates of Sleep
+### 0120. The Aeneid, Book VI: The Two Gates of Sleep
 
 **Poet:** Virgil (70–19 BCE) · **Origin:** Ancient Rome · **Date:** c. 29–19 BCE · **Translation:** From Latin by John Dryden  
 *Source: The Works of Virgil: Aeneis, translated by John Dryden (1697), Book VI (Wikisource)*
@@ -4178,7 +4297,7 @@ The anchor drops from the prow; the sterns stand on the shore.
 
 *Translator's note: Why Anchises sends his son out through the gate of false dreams is one of the great unsolved puzzles of Latin poetry, so the translation states it exactly and adds nothing that points to an answer. The last three lines stay as flat and practical as Virgil's, a sudden return from the underworld to the business of sailing.*
 
-### 0115. The Georgics, Book II: Praise of Country Life
+### 0121. The Georgics, Book II: Praise of Country Life
 
 **Poet:** Virgil (70–19 BCE) · **Origin:** Ancient Rome · **Date:** 29 BCE · **Translation:** From Latin by John Dryden  
 *Source: The Works of Virgil: Georgics, translated by John Dryden (1697), Book II (Wikisource)*
@@ -4216,7 +4335,7 @@ and the use of their clear olive oil is not corrupted with cassia;
 
 *Translator's note: Virgil calls the rich man's purple dye "poison" and says his great house "vomits" its crowd of morning callers. I kept that harshness ("poison", "spews out") because it carries the passage's moral point. The excerpt ends mid-sentence, as the Latin does, just before Virgil turns to the farmer's untroubled rest.*
 
-### 0116. The Bhagavad Gita, Book II: Never the Spirit Was Born
+### 0122. The Bhagavad Gita, Book II: Never the Spirit Was Born
 
 **Poet:** Vyasa (c. 4th century BCE – 4th century CE) · **Origin:** Ancient India · **Date:** c. 2nd century BCE · **Translation:** From Sanskrit by Edwin Arnold  
 *Source: The Song Celestial (The Bhagavad Gita), translated by Edwin Arnold (1885), Chapter 2 (Wikisource)*
@@ -4253,7 +4372,7 @@ so the one who lives in the body throws off its worn-out bodies and goes into ot
 
 *Translator's note: Krishna is speaking to the warrior Arjuna, "son of Pritha", on the eve of battle. The Sanskrit never says "soul" or "spirit" here, only "it" and "the one who lives in the body", and I have kept that plainness, along with the exact repetition of "worn-out" and "new" in the clothing image.*
 
-### 0117. The Bhagavad Gita, Book XI: Sunburst of a Thousand Suns
+### 0123. The Bhagavad Gita, Book XI: Sunburst of a Thousand Suns
 
 **Poet:** Vyasa (c. 4th century BCE – 4th century CE) · **Origin:** Ancient India · **Date:** c. 2nd century BCE · **Translation:** From Sanskrit by Edwin Arnold  
 *Source: The Song Celestial (The Bhagavad Gita), translated by Edwin Arnold (1885), Chapter 11 (Wikisource)*
@@ -4285,7 +4404,7 @@ gathered in one place there, in the body of the God of gods.
 
 *Translator's note: The narrator Sanjaya is describing what Arjuna, "the son of Pandu", sees when Krishna reveals his universal form. The comparison is carefully hedged in the Sanskrit (it "might" be like that), and I have kept the hedge rather than turn it into a flat claim.*
 
-### 0118. Fragments on the Gods
+### 0124. Fragments on the Gods
 
 **Poet:** Xenophanes (c. 570 – c. 475 BCE) · **Origin:** Colophon, Ionia (later Elea) · **Date:** c. 500 BCE · **Translation:** From Ancient Greek by Arthur Fairbanks (1898)  
 *Source: The First Philosophers of Greece, edited and translated by Arthur Fairbanks, Xenophanes frr. 1-7 (1898); Internet Archive (https://archive.org/details/cu31924029013162)*
@@ -4342,7 +4461,7 @@ theft and adultery and cheating one another.
 
 *Translator's note: These are seven separate fragments, kept apart and in order. They survive because later writers quoted them. They are in verse, though the older version here turned them into prose, so I gave each Greek hexameter its own long English line. The first line of the oxen-and-lions fragment has no horses in this edition of the Greek, so they appear only in its last line.*
 
-### 0119. Ch'in Chia's Wife's Reply
+### 0125. Ch'in Chia's Wife's Reply
 
 **Poet:** Xu Shu (fl. 2nd c. CE) · **Origin:** Eastern Han China · **Date:** c. 150 CE · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -4368,7 +4487,7 @@ And high flying could follow you.
 Long I sob and long I cry:  
 The tears fall down and wet my skirt.
 
-### 0120. Zhuangzi, Chapter 2: The Butterfly Dream
+### 0126. Zhuangzi, Chapter 2: The Butterfly Dream
 
 **Poet:** Zhuangzi (c. 369-286 BCE) · **Origin:** China (Zhou dynasty) · **Date:** c. 4th-3rd century BCE · **Translation:** From Classical Chinese by Herbert A. Giles (1889)  
 *Source: Chuang Tzŭ: Mystic, Moralist, and Social Reformer, trans. Herbert A. Giles (1889), via English Wikisource (en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_2); Chinese text from zh.wikisource.org/wiki/莊子/齊物論*
@@ -4400,7 +4519,7 @@ This is what is called the changing of things.
 
 *Translator's note: Zhuangzi tells the story about himself in the third person, by his own name, and I kept that, letting the pronoun slip between 'he' and 'it' as the dreamer becomes the butterfly; 'the changing of things' renders his key term 物化 without importing the Greek idea of reincarnation.*
 
-### 0121. Zhuangzi, Chapter 4: The Madman of Chu's Song to Confucius
+### 0127. Zhuangzi, Chapter 4: The Madman of Chu's Song to Confucius
 
 **Poet:** Zhuangzi (c. 369-286 BCE) · **Origin:** China (Zhou dynasty) · **Date:** c. 4th-3rd century BCE · **Translation:** From Classical Chinese by Herbert A. Giles (1889)  
 *Source: Chuang Tzŭ: Mystic, Moralist, and Social Reformer, trans. Herbert A. Giles (1889), via English Wikisource (en.wikisource.org/wiki/Chuang_Tzŭ_(Giles)/Chapter_4); Chinese text from zh.wikisource.org/wiki/莊子/人間世*
@@ -4441,7 +4560,7 @@ My path twists and turns: do not hurt my feet!"
 
 ## Part II: Medieval Global Traditions (500 – 1500 CE)
 
-### 0122. Ho! A Cup, and Fill It Up
+### 0128. Ho! A Cup, and Fill It Up
 
 **Poet:** Abū Nuwās (c. 756–814) · **Origin:** Iraq · **Date:** 8th–9th century · **Translation:** From Arabic by R. A. Nicholson  
 *Source: A Literary History of the Arabs (1907)*
@@ -4471,7 +4590,7 @@ So we spent the night, God watching us, the worst gang there is, trailing the sk
 
 *Translator's note: This is the whole poem, including the line about unbelief and the night visit to the tavern that the Victorian version left out. I have kept Abū Nuwās's frankness and his blasphemous joke about breaking the fast, but made nothing more explicit than the Arabic does.*
 
-### 0123. Three Tanka of Sorrow and Solitude (Akazome Emon, Sagami & Suō no Naishi)
+### 0129. Three Tanka of Sorrow and Solitude (Akazome Emon, Sagami & Suō no Naishi)
 
 **Poet:** Akazome Emon, Sagami & Suō no Naishi (11th c. CE) · **Origin:** Japan · **Date:** 11th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -4516,7 +4635,7 @@ for nothing: that I would regret.
 
 *Translator's note: Each tanka is set as five unrhymed lines following the five phrases of the Japanese, without counting syllables. Suō no Naishi's poem hides the word for "arm" inside the word for "in vain"; English cannot do both at once, so the arm comes first and the futility ("for nothing") last.*
 
-### 0124. He bartered my heart (Excerpt)
+### 0130. He bartered my heart (Excerpt)
 
 **Poet:** Akka Mahadevi (c. 1130–c. 1160) · **Origin:** Karnataka, India · **Date:** 12th century (trans. 1973) · **Translation:** From Kannada by A. K. Ramanujan  
 *Source: Speaking of Śiva (Penguin Classics, 1973)*
@@ -4528,7 +4647,7 @@ took over all of me.
 
 **Editorial Note:** Opening 4 lines (fair-use excerpt) from A. K. Ramanujan's 1973 translation in Speaking of Śiva, employing mercantile imagery to portray total mystical surrender to Shiva.
 
-### 0125. You can confiscate money in hand (Excerpt)
+### 0131. You can confiscate money in hand (Excerpt)
 
 **Poet:** Akka Mahadevi (c. 1130–c. 1160) · **Origin:** Karnataka, India · **Date:** 12th century (trans. 1973) · **Translation:** From Kannada by A. K. Ramanujan  
 *Source: Speaking of Śiva (Penguin Classics, 1973)*
@@ -4542,7 +4661,7 @@ that covers and veils?
 
 **Editorial Note:** Opening 6 lines (fair-use excerpt) from A. K. Ramanujan's 1973 translation in Speaking of Śiva, expressing Akka Mahadevi's radical renunciation of worldly possessions and clothing.
 
-### 0126. Elegy for Ṣakhr (Death's Messenger)
+### 0132. Elegy for Ṣakhr (Death's Messenger)
 
 **Poet:** Al-Khansāʾ (c. 575–645) · **Origin:** Arabia · **Date:** 7th century · **Translation:** From Arabic by R. A. Nicholson  
 *Source: A Literary History of the Arabs (1907)*
@@ -4571,7 +4690,7 @@ I called on Sakhr the generous, and found he had wealth enough to drive the whol
 
 *Translator's note: Arabic calls a generous man the "brother of dew", which I render as "open-handed". The "who will now...?" questions follow the traditional list of what a dead chief used to do for his people, and his "calm" is the Arabic virtue of self-command, set against another man's hot-headed "rage".*
 
-### 0127. Elegy for Ṣakhr (Sleepless Vigil)
+### 0133. Elegy for Ṣakhr (Sleepless Vigil)
 
 **Poet:** Al-Khansāʾ (c. 575–645) · **Origin:** Arabia · **Date:** 7th century · **Translation:** From Arabic by A. J. Arberry  
 *Source: Arabic Poetry: A Primer for Students (Cambridge University Press, 1965)*
@@ -4593,7 +4712,7 @@ He said, "Your mother's son is lying in the grave, and they've levelled boards a
 
 *Translator's note: Al-Khansāʾ uses a shepherd's verb for watching the stars, so I translate it as "herd" and keep the image. Her eye is "lined" as if with kohl, the eye make-up, but with grit, not with the "pus" of the older translation.*
 
-### 0128. To Sayf al-Dawla (What! 'Fore Thy Fierce Attack)
+### 0134. To Sayf al-Dawla (What! 'Fore Thy Fierce Attack)
 
 **Poet:** Al-Mutanabbī (915–965) · **Origin:** Iraq / Syria · **Date:** 10th century · **Translation:** From Arabic by R. A. Nicholson  
 *Source: A Literary History of the Arabs (1907)*
@@ -4630,7 +4749,7 @@ I sleep my fill, unbothered by my runaway lines, while everyone else stays up ov
 
 *Translator's note: The poet is accusing his patron of favouring puffed-up rivals, and "fat" against "tumour" is his image for real merit against mere swelling. In the last line his verses are "runaways" that spread by themselves, so he sleeps soundly while others lose sleep arguing over them.*
 
-### 0129. Foweles in the Frith
+### 0135. Foweles in the Frith
 
 **Poet:** Anonymous (Middle English) (c. 13th century) · **Origin:** England · **Date:** c. 1275 · **Translation:** From Middle English by Original Middle English  
 *Source: Bodleian Library, MS Douce 139 (c. 1275)*
@@ -4651,7 +4770,7 @@ for the best of bone and blood.
 
 *Translator's note: The last line, "the best of bone and blood," is kept as open as the original, which never says whether the speaker grieves for a lost beloved or for Christ on the cross; the poem's power lies in that uncertainty.*
 
-### 0130. I Sing of a Maiden (I Syng of a Mayden)
+### 0136. I Sing of a Maiden (I Syng of a Mayden)
 
 **Poet:** Anonymous (Middle English) (c. 15th century) · **Origin:** England · **Date:** c. 1400 · **Translation:** From Middle English by Original Middle English  
 *Source: British Library, Sloane MS 2593, f. 10v*
@@ -4710,7 +4829,7 @@ be God's mother.
 
 *Translator's note: The Middle English "makeles" means both "matchless" and "without a mate"; "has no match" keeps both senses, since a match is also a marriage. The grammar of the first stanza makes Mary the one who chooses, and the translation keeps her as the subject.*
 
-### 0131. Sumer Is Icumen In
+### 0137. Sumer Is Icumen In
 
 **Poet:** Anonymous (Middle English) (c. 13th century) · **Origin:** England · **Date:** c. 1250 · **Translation:** From Middle English by Original Middle English  
 *Source: British Library, Harley MS 978 (c. 1260)*
@@ -4755,7 +4874,7 @@ sing cuckoo, sing cuckoo now!
 
 *Translator's note: "The bullock starts, the buck farts" keeps both the meaning and the jingle of the original "bulluc sterteþ, bucke uerteþ": the young bull jumps and the buck breaks wind, and the song's earthy joy does not need cleaning up.*
 
-### 0132. Western Wind (Westron Wynde)
+### 0138. Western Wind (Westron Wynde)
 
 **Poet:** Anonymous (Middle English) (c. 15th–early 16th century) · **Origin:** England · **Date:** c. 1500 · **Translation:** From Middle English by Original Middle English  
 *Source: British Library, Royal Appendix MS 58 (c. 1520–1530)*
@@ -4774,7 +4893,7 @@ and I in my bed again!
 
 *Translator's note: The rain/again rhyme could not be kept without adding words, so it was given up. The doubled "rain ... rain" of the second line stays, and so does "Christ," which works as both an oath and a prayer.*
 
-### 0133. Beowulf: Prologue — Scyld Scefing
+### 0139. Beowulf: Prologue — Scyld Scefing
 
 **Poet:** Anonymous (Old English) (c. 8th–10th century) · **Origin:** Anglo-Saxon England · **Date:** c. 8th–10th century · **Translation:** From Old English by Francis Barton Gummere  
 *Source: Beowulf, translated by Francis Barton Gummere (1910), Prelude (Wikisource)*
@@ -4821,7 +4940,7 @@ the Ruler of Glory, gave him honour in the world.
 
 *Translator's note: The poem opens with *Hwæt*, a call for the hall's attention, rendered here as "Hear this!" Each line keeps the Old English four-beat shape, with a pause in the middle and alliteration where English allows it, so that the verse can be read aloud as a performance.*
 
-### 0134. Beowulf: The Coming of Grendel
+### 0140. Beowulf: The Coming of Grendel
 
 **Poet:** Anonymous (Old English) (c. 8th–10th century) · **Origin:** Anglo-Saxon England · **Date:** c. 8th–10th century · **Translation:** From Old English by Francis Barton Gummere  
 *Source: Beowulf, translated by Francis Barton Gummere (1910), Section XI (Wikisource)*
@@ -4868,7 +4987,7 @@ most like a flame, an ugly light.
 
 *Translator's note: The poet calls Grendel a "warrior" who is "shut out from joy", not simply a monster, and says he never met harder men "before or after", a grim joke, since he is about to die; both are kept as written, without explanation.*
 
-### 0135. The Wanderer: Ubi Sunt ('Where is the horse gone?')
+### 0141. The Wanderer: Ubi Sunt ('Where is the horse gone?')
 
 **Poet:** Anonymous (Old English) (c. 9th–10th century) · **Origin:** Anglo-Saxon England · **Date:** c. 10th century · **Translation:** From Old English by Michael Alexander  
 *Source: Fair-use excerpt from The Earliest English Poems, translated by Michael Alexander (1966)*
@@ -4892,7 +5011,7 @@ all this fabric of the earth turns empty!
 
 *Translator's note: The key word *lǣne* is the ancestor of English "loan": everything in this world is borrowed and must be given back, so it is rendered "on loan" and repeated four times, as the original hammers it.*
 
-### 0136. Three Tanka of Love and Night (Ariwara no Narihira, Tadamine & Motoyoshi)
+### 0142. Three Tanka of Love and Night (Ariwara no Narihira, Tadamine & Motoyoshi)
 
 **Poet:** Ariwara no Narihira & Heian Circle (9th–10th c. CE) · **Origin:** Japan · **Date:** 9th–10th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -4937,7 +5056,7 @@ to see you.
 
 *Translator's note: Narihira's river is not singing but "tie-dyeing" itself: the floating maple leaves pattern the water like knotted dyed silk, and that conceit is the poem. In Motoyoshi's tanka the Japanese for "channel markers" also means "spending oneself utterly", so the markers stay as a simile beside "spend my life".*
 
-### 0137. A Dream of Mountaineering
+### 0143. A Dream of Mountaineering
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -4982,7 +5101,7 @@ what is gained or lost between the two?
 
 *Translator's note: The middle of the poem states plainly what the old man learns on waking, and only the last line asks a question; I have kept that order, so the poem moves from report to argument to a shrug.*
 
-### 0138. After Lunch
+### 0144. After Lunch
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -5009,7 +5128,7 @@ lets life be long or short, as it comes.
 
 *Translator's note: The last four lines are a strict pair of parallels in the Chinese (the happy and their short days, the sad and their long years), and I have kept them as matching sentences so the quiet third way in the final couplet can stand out.*
 
-### 0139. Being Visited by a Friend During Illness
+### 0145. Being Visited by a Friend During Illness
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Arthur Waley, A Hundred and Seventy Chinese Poems, 1918; archive.org)*
@@ -5046,7 +5165,7 @@ little by little I find I have some heart again.
 
 *Translator's note: Line 8 is a small joke: the sick man has only tottered out into the courtyard, but his timing makes it look as if he came out to greet his friend. I kept it plain, and kept the walking stick and fur coat that the older version turned into a bed and a rug.*
 
-### 0140. Ease
+### 0146. Ease
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -5058,7 +5177,7 @@ In the little tower, at the low window, sitting over the sunken brazier.
 Body at rest, heart at peace; no need to rise early.  
 I wonder if the courtiers at the Western Capital know of these things, or not?
 
-### 0141. Eating Bamboo-shoots
+### 0147. Eating Bamboo-shoots
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -5101,7 +5220,7 @@ the south wind will blow them into bamboo.
 
 *Translator's note: The last line is a warning, not a boast of plenty: shoots are only good to eat for a short time before the warm south wind turns them into tall, woody bamboo, so the poem ends on a cheerful "eat while you can".*
 
-### 0142. Madly Singing in the Mountains
+### 0148. Madly Singing in the Mountains
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -5148,7 +5267,7 @@ I go where there is no one else.
 
 *Translator's note: The Chinese title means "singing alone", and the poem is about privacy as much as passion, so I have used that title and kept the "wild" chanting for the one line where it appears. Bai Juyi wrote this in exile by the Yangtze, which the poem only hints at in "a guest beside the river".*
 
-### 0143. Rejoicing at the Arrival of Ch'ēn Hsiung
+### 0149. Rejoicing at the Arrival of Ch'ēn Hsiung
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -5185,7 +5304,7 @@ with it we can talk over our whole lives.
 
 *Translator's note: The Chinese calls the friend Chen xiong, "elder brother Chen", a warm courtesy title rather than his given name, so the older rendering "Ch'ēn Hsiung" mistakes it for a name; "Brother Chen" keeps the affection.*
 
-### 0144. The Old Harp
+### 0150. The Old Harp
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Arthur Waley, A Hundred and Seventy Chinese Poems, 1918; archive.org)*
@@ -5222,7 +5341,7 @@ The Qiang flute and the zheng of Qin.
 
 *Translator's note: The instrument is the qin, a seven-string zither, not a harp; its fashionable rivals in the last line are the flute of the Qiang, a western frontier people, and the zheng, a louder zither from the old state of Qin. I kept the names and let the poem's food words, "flavour" and "taste", carry its complaint about fashion.*
 
-### 0145. The Red Cockatoo
+### 0151. The Red Cockatoo
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -5245,7 +5364,7 @@ in what year will they ever get out of the cage?
 
 *Translator's note: The poem is a four-line quatrain that ends on an open question, and I have kept both its length and the question rather than spelling out the fate of caged talent. "They" covers the bird and the gifted people it stands for, as the Chinese leaves the subject open.*
 
-### 0146. Winter Night
+### 0152. Winter Night
 
 **Poet:** Bai Juyi (772–846 CE) · **Origin:** Tang Dynasty China · **Date:** c. 810–840 · **Translation:** From Classical Chinese by Arthur Waley (1918)  
 *Source: Public Domain (Wikisource / A Hundred and Seventy Chinese Poems, 1918)*
@@ -5255,7 +5374,58 @@ As the cold increases, the night-wind begins to blow.
 It rustles the curtains, making a noise like the sea:  
 Oh that those were waves which could carry me back to you!
 
-### 0147. Three Tanka of Flowing Water & Mist (Bunya no Asayasu, Harumichi & Sosei)
+### 0153. Consolation of Philosophy II, Metrum 8: Love That Rules the World
+
+**Poet:** Boethius (c. 477–524 CE) · **Origin:** Ostrogothic Italy (Rome) · **Date:** c. 524 CE · **Translation:** From Latin by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Latin original (https://la.wikisource.org/wiki/De_philosophiae_consolatione/Liber_Secundus (Latin Wikisource))*
+
+This chain of things is bound  
+by love, which rules the earth and sea  
+and gives commands to heaven.  
+If love should slacken the reins,  
+whatever loves each other now  
+would go to war at once,  
+and the machine that now, in shared trust,  
+they drive with beautiful motions  
+they would strive to tear apart.  
+Love also holds peoples  
+joined in a sacred pact,  
+love ties the sacred bond of marriage  
+with chaste affections,  
+love also lays down its laws  
+for faithful friends.  
+O happy human race,  
+if the love by which heaven is ruled  
+should rule your minds!
+
+**Editorial Note:** From The Consolation of Philosophy, Book II, metrum 8 (the hymn to the love that governs the cosmos), lines 13-30 of 30, from 'Hanc rerum seriem ligat' to the close; the first twelve lines (Quod mundus stabili fide ... latos tendere terminos) are omitted to fit the length limit; excerpt.
+
+### 0154. Consolation of Philosophy III, Metrum 9: O You Who Govern the World
+
+**Poet:** Boethius (c. 477–524 CE) · **Origin:** Ostrogothic Italy (Rome) · **Date:** c. 524 CE · **Translation:** From Latin by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the Latin original (https://la.wikisource.org/wiki/De_philosophiae_consolatione/Liber_Tertius (Latin Wikisource))*
+
+O you who govern the world by everlasting reason,  
+sower of earth and sky, who order time to go out from eternity,  
+and, staying fixed yourself, give all things their motion:  
+no outside causes drove you to shape  
+this work of flowing matter, but the form of the highest good  
+that dwells in you, free of envy. You lead all things  
+from the pattern above; most beautiful yourself, you carry  
+the beautiful world in your mind, and shape it in that likeness,  
+and command its perfect parts to complete a perfect whole.  
+You bind the elements by numbers, so that cold and flame,  
+dry and wet agree, so that the purer fire does not fly off  
+and weight does not drag the earth down and sink it.  
+You set the soul of threefold nature in the middle, moving all things,  
+join it, and spread it through limbs that sound in concord;  
+and when, cut in two, it has gathered its motion into two circles,  
+it moves to return into itself, circles the deep mind,  
+and turns the heavens round in the same likeness.
+
+**Editorial Note:** From The Consolation of Philosophy, Book III, metrum 9 (the prayer to the creator), lines 1-17 of 28, ending at a sentence break; excerpt.
+
+### 0155. Three Tanka of Flowing Water & Mist (Bunya no Asayasu, Harumichi & Sosei)
 
 **Poet:** Bunya no Asayasu, Harumichi & Sosei (9th–10th c. CE) · **Origin:** Japan · **Date:** 9th–10th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -5300,7 +5470,7 @@ was the moon before dawn.
 
 *Translator's note: The first poem here is by Sakanoue no Korenori (Hyakunin Isshu No. 31), not Bunya no Asayasu, so the title names him. Each poem keeps its surprise for the last line, as the Japanese does: the snow, the leaves, and the moon that arrives instead of the lover.*
 
-### 0148. A Message to Censor Tu Fu at His Office in the Left Court
+### 0156. A Message to Censor Tu Fu at His Office in the Left Court
 
 **Poet:** Cen Shen (715–770 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -5327,7 +5497,7 @@ so I find I have few protests left to write.
 
 *Translator's note: Du Fu's post was "Remembrancer" (literally "picker-up of omissions") and Cen Shen's was "Rectifier of Omissions", so the claim that the court commits no oversights is a dry joke at both their expense; I kept the line deadpan rather than turning it into open complaint.*
 
-### 0149. A Song of Running-Horse River
+### 0157. A Song of Running-Horse River
 
 **Poet:** Cen Shen (715–770 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -5372,7 +5542,7 @@ At Jushi's western gate we stand and wait for word of victory.
 
 *Translator's note: The Chinese rhymes in sets of three lines, a hammering pattern that English could only copy with heavy padding, so I kept the seventeen lines unrhymed and tried to carry the drive in long, weighted lines instead. "Han" is the Tang poets' usual name for their own dynasty, and the Xiongnu stand for the steppe peoples in general.*
 
-### 0150. A Buddhist Retreat behind Broken-Mountain Temple
+### 0158. A Buddhist Retreat behind Broken-Mountain Temple
 
 **Poet:** Chang Jian (c. 708–765 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -5399,7 +5569,7 @@ and I hear only the bell and the chime-stone.
 
 *Translator's note: The key verb of the poem is "empty": the still pool does not merely calm the mind but clears it, in the Buddhist sense of emptiness, so I kept the word plain and active.*
 
-### 0151. Ballad I (My lady, and my sovereign, flower most rare) (Excerpt)
+### 0159. Ballad I (My lady, and my sovereign, flower most rare) (Excerpt)
 
 **Poet:** Christine de Pizan (1364–c. 1430) · **Origin:** France · **Date:** c. 1403–1405 · **Translation:** From Middle French by Laurence Binyon and Eric R. D. Maclagan  
 *Source: The Book of the Duke of True Lovers, trans. Alice Kemp-Welch, ballads by Laurence Binyon and Eric R. D. Maclagan (1908)*
@@ -5446,7 +5616,7 @@ I'm bound to serve you till my dying day.
 
 *Translator's note: Christine's ballade depends on its refrain and its few recurring rhyme sounds, so I kept the refrain identical in both stanzas and kept her rhyme scheme, using slant rhymes where full rhyme would have bent the sense. "Mistress" here has its old meaning of a woman who commands a servant's loyalty, the role this young knight gives his lady.*
 
-### 0152. Roundel (When you are come, joy is so all complete)
+### 0160. Roundel (When you are come, joy is so all complete)
 
 **Poet:** Christine de Pizan (1364–c. 1430) · **Origin:** France · **Date:** c. 1403–1405 · **Translation:** From Middle French by Laurence Binyon and Eric R. D. Maclagan  
 *Source: The Book of the Duke of True Lovers, trans. Alice Kemp-Welch, ballads by Laurence Binyon and Eric R. D. Maclagan (1908)*
@@ -5483,7 +5653,7 @@ your coming fills my heart with such delight.
 
 *Translator's note: A rondeau is built on two rhyme sounds and a returning first line, so I kept both. The refrain has to sound natural each time it comes back, and that mattered more to me than matching every word of the French.*
 
-### 0153. Three Imperial Autumn Tanka (Tenji, Jitō & Sarumaru)
+### 0161. Three Imperial Autumn Tanka (Tenji, Jitō & Sarumaru)
 
 **Poet:** Classical Japanese Poets (Hyakunin Isshu) (7th–9th c. CE) · **Origin:** Japan · **Date:** 7th–9th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -5528,7 +5698,7 @@ that is when autumn is sad.
 
 *Translator's note: These are the first, second and fifth poems of the Hyakunin Isshu, set as five unrhymed lines each. Emperor Tenji's sleeves are wet with dew through the loose thatch, not with rain, and Empress Jitō only reports that white robes are "said" to be drying on the mountain; nothing more is added.*
 
-### 0154. Three Early Heian Tanka (Hitomaro, Yakamochi & Nakamaro)
+### 0162. Three Early Heian Tanka (Hitomaro, Yakamochi & Nakamaro)
 
 **Poet:** Classical Japanese Poets (Man'yōshū Circle) (7th–8th c. CE) · **Origin:** Japan · **Date:** 7th–8th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -5573,7 +5743,7 @@ over Mount Mikasa?
 
 *Translator's note: Hitomaro spends three of his five phrases on the pheasant's tail before reaching the night, and the translation keeps that slow, stretching delay. The magpie bridge is the legendary bridge of birds across the Milky Way; it is left unexplained, as in the Japanese.*
 
-### 0155. A chantar m'er de so qu'eu no volria (Excerpt)
+### 0163. A chantar m'er de so qu'eu no volria (Excerpt)
 
 **Poet:** Comtessa de Dia (fl. late 12th century) · **Origin:** Occitania (France) · **Date:** c. 1175 · **Translation:** From Old Occitan by Meg Bogin  
 *Source: Meg Bogin, The Women Troubadours (Paddington Press, 1976)*
@@ -5600,7 +5770,7 @@ as I'd deserve to be if I had no charm.
 
 *Translator's note: The last line is the sting. She is not calling herself unlovable: she says she is being treated exactly as she would deserve if she were, which turns the blame onto him. Mercy and Courtesy are capitalised because they are the personified virtues of courtly love.*
 
-### 0156. Estat ai en greu cossirier (Excerpt)
+### 0164. Estat ai en greu cossirier (Excerpt)
 
 **Poet:** Comtessa de Dia (fl. late 12th century) · **Origin:** Occitania (France) · **Date:** c. 1175 · **Translation:** From Old Occitan by Meg Bogin  
 *Source: Meg Bogin, The Women Troubadours (Paddington Press, 1976)*
@@ -5629,7 +5799,7 @@ both in bed and when I'm dressed.
 
 *Translator's note: The Countess says only that she "did not give him my love". I have left that as veiled as she does rather than spell it out, and I kept her blunt "in bed and when I'm dressed". Her word *error* means both anguish and mistake. I chose "torment", since the rest of the stanza already makes her regret clear.*
 
-### 0157. A Song of Ch'ang-kan (Tell me, where do you live)
+### 0165. A Song of Ch'ang-kan (Tell me, where do you live)
 
 **Poet:** Cui Hao (c. 704–754 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -5660,7 +5830,7 @@ yet we never knew each other growing up.
 
 *Translator's note: The first song is spoken by a young woman on the river who boldly hails a stranger's boat, and the second is his reply; Hengtang is a place name near Changgan, not a "fishing-pool", and I kept both voices as plain as talk.*
 
-### 0158. Inferno, Canto I: The Dark Wood
+### 0166. Inferno, Canto I: The Dark Wood
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy (Florence) · **Date:** c. 1308–1321 · **Translation:** From Italian by Henry Wadsworth Longfellow  
 *Source: The Divine Comedy, translated by Henry Wadsworth Longfellow (1867), Inferno I (Wikisource)*
@@ -5707,7 +5877,7 @@ which had pierced my heart with fear so deep,
 
 *Translator's note: This keeps Dante's terza rima, the chain in which each tercet's middle line sets the rhyme for the next, with slant rhymes where English needs them. Dante's "mi ritrovai" means both "I found myself" and "I came to", so I chose "I came to myself", which points ahead to the sleep he says he was sunk in when he lost his way.*
 
-### 0159. Inferno, Canto III: The Gate of Hell
+### 0167. Inferno, Canto III: The Gate of Hell
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy (Florence) · **Date:** c. 1308–1321 · **Translation:** From Italian by Henry Wadsworth Longfellow  
 *Source: The Divine Comedy, translated by Henry Wadsworth Longfellow (1867), Inferno III (Wikisource)*
@@ -5754,7 +5924,7 @@ here every cowardice must be dead.
 
 *Translator's note: This keeps Dante's terza rima, the interlocking chain of rhymes, using slant rhyme where English needs it. Power, Wisdom and Love are the three persons of the Trinity, so they are capitalized, and "leave" is used both on the gate and in Virgil's reply, as Dante does, so that his answer turns the command to give up hope into a command to give up doubt.*
 
-### 0160. Inferno, Canto V: Francesca da Rimini
+### 0168. Inferno, Canto V: Francesca da Rimini
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy (Florence) · **Date:** c. 1308–1321 · **Translation:** From Italian by Henry Wadsworth Longfellow  
 *Source: The Divine Comedy, translated by Henry Wadsworth Longfellow (1867), Inferno V (Wikisource)*
@@ -5801,7 +5971,7 @@ this man, who will never be parted from my side,
 
 *Translator's note: This keeps Dante's terza rima, the interlocking chain of rhymes, with slant rhymes where English needs them. Francesca says she and Paolo read "suspecting nothing", not "without fear" as in the older version, because her whole defence rests on their innocence until the moment that "undid" them.*
 
-### 0161. La Vita Nuova: Sonnet I (To every heart which the sweet pain doth move)
+### 0169. La Vita Nuova: Sonnet I (To every heart which the sweet pain doth move)
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy · **Date:** c. 1294 · **Translation:** From Italian by Dante Gabriel Rossetti  
 *Source: Dante Gabriel Rossetti, The Early Italian Poets (1861)*
@@ -5843,7 +6013,7 @@ and after that I saw him go off weeping.
 
 *Translator's note: Dante sent this rhymed sonnet to other poets asking them to interpret his dream, so it opens with a formal greeting to souls "captive" to Love, and the rhymes here follow his pattern loosely, with slant rhymes where English needs them. I kept his roundabout way of naming the night ("the time in which every star is bright") instead of simplifying it.*
 
-### 0162. La Vita Nuova: Sonnet XI (My lady carries love within her eyes)
+### 0170. La Vita Nuova: Sonnet XI (My lady carries love within her eyes)
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy · **Date:** c. 1294 · **Translation:** From Italian by Dante Gabriel Rossetti  
 *Source: Dante Gabriel Rossetti, The Early Italian Poets (1861)*
@@ -5885,7 +6055,7 @@ it is a miracle so new and noble.
 
 *Translator's note: This is a rhymed sonnet on Dante's pattern, with slant rhymes, and his word "gentile" is rendered "noble" (noble of heart, not mild) both where her gaze ennobles things and in the last line. The poem says pride and anger flee from her; the old version's "Hate loves" is not in the Italian.*
 
-### 0163. La Vita Nuova: Sonnet XV (My lady looks so gentle and so pure)
+### 0171. La Vita Nuova: Sonnet XV (My lady looks so gentle and so pure)
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy · **Date:** c. 1294 · **Translation:** From Italian by Dante Gabriel Rossetti  
 *Source: Dante Gabriel Rossetti, The Early Italian Poets (1861)*
@@ -5927,7 +6097,7 @@ that keeps on saying to the soul: Sigh.
 
 *Translator's note: "Onesta" does not mean "honest" or "pure" but dignified and modest in bearing, and her "air" is how she visibly appears to everyone. The sonnet keeps a rhyme scheme modelled on Dante's, so that, as in his poem, the last rhyme falls on the single word "Sigh".*
 
-### 0164. Paradiso, Canto XXXIII: St. Bernard's Prayer
+### 0172. Paradiso, Canto XXXIII: St. Bernard's Prayer
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy (Florence) · **Date:** c. 1316–1321 · **Translation:** From Italian by Henry Wadsworth Longfellow  
 *Source: The Divine Comedy, translated by Henry Wadsworth Longfellow (1867), Paradiso XXXIII (Wikisource)*
@@ -5974,7 +6144,7 @@ wants his longing to fly without wings.
 
 *Translator's note: This keeps Dante's terza rima, the interlocking chain of rhymes, with slant rhymes where English needs them, and it keeps each of the prayer's paradoxes exact: a mother who is her son's daughter, a maker who becomes his own creature. "This flower" is the great rose of the saints that Bernard and Dante are looking at, which is why it blooms "as you see".*
 
-### 0165. Paradiso, Canto XXXIII: The Love That Moves the Sun
+### 0173. Paradiso, Canto XXXIII: The Love That Moves the Sun
 
 **Poet:** Dante Alighieri (1265–1321) · **Origin:** Italy (Florence) · **Date:** c. 1316–1321 · **Translation:** From Italian by Henry Wadsworth Longfellow  
 *Source: The Divine Comedy, translated by Henry Wadsworth Longfellow (1867), Paradiso XXXIII (Wikisource)*
@@ -6017,7 +6187,7 @@ by the Love that moves the sun and the other stars.
 
 *Translator's note: This keeps Dante's terza rima, with slant rhymes, so that the closing line, as in the Italian, rhymes back into the last tercet ("desires", "stars"). Dante says the geometer tries to "measure" the circle, not to "square" it, and "moved" and "moves" are kept in the last two lines, so that Dante's will turns by the same motion that turns the sun.*
 
-### 0166. A Farewell at Fêng-chi Station
+### 0174. A Farewell at Fêng-chi Station
 
 **Poet:** Du Fu (712–770 CE) · **Origin:** Tang Dynasty China · **Date:** c. 755–768 · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6044,7 +6214,7 @@ to tend in silence what is left of my life.
 
 *Translator's note: Title follows the Chinese, a second farewell to the general Yan Wu. Line 2, literally "green hills, in vain, again feeling", keeps the idea that the landscape's sympathy changes nothing.*
 
-### 0167. A Hearty Welcome
+### 0175. A Hearty Welcome
 
 **Poet:** Du Fu (712–770 CE) · **Origin:** Tang Dynasty China · **Date:** c. 755–768 · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6071,7 +6241,7 @@ I'll call him across the hedge, and we'll finish what's left.
 
 *Translator's note: The Chinese title is simply "A Guest Arrives". I kept the host's apologies for plain food and old wine as plain speech, since their modesty is the poem's warmth.*
 
-### 0168. A Long Climb
+### 0176. A Long Climb
 
 **Poet:** Du Fu (712–770 CE) · **Origin:** Tang Dynasty China · **Date:** c. 755–768 · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6098,7 +6268,7 @@ worn out, I have just had to give up my cup of cloudy wine.
 
 *Translator's note: Every line of the original is a parallel couplet; I kept the paired syntax and the doubled sounds (rustling, rustling; rolling, rolling) that mimic the Chinese reduplications. The last line means he has given up drinking through illness, not that his wine is spoiled.*
 
-### 0169. A Night Abroad
+### 0177. A Night Abroad
 
 **Poet:** Du Fu (712–770 CE) · **Origin:** Tang Dynasty China · **Date:** c. 755–768 · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6125,7 +6295,7 @@ A single gull on the sand between earth and sky.
 
 *Translator's note: Lines 5 and 6 are ironic: Du Fu knows his poems will not make him famous in his lifetime, and he had in fact been pushed out of office, so "I ought to quit" is said through his teeth.*
 
-### 0170. A Night in the Watch-Tower
+### 0178. A Night in the Watch-Tower
 
 **Poet:** Du Fu (712–770 CE) · **Origin:** Tang Dynasty China · **Date:** c. 755–768 · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6152,7 +6322,7 @@ let the world's affairs and the letters fall silent as they will.
 
 *Translator's note: Sleeping Dragon is Zhuge Liang and Leaping Horse is Gongsun Shu, two famous men once powerful in this region; I kept their nicknames as Du Fu uses them rather than explain them in the verse.*
 
-### 0171. A Night-Vigil in the Left Court of the Palace
+### 0179. A Night-Vigil in the Left Court of the Palace
 
 **Poet:** Du Fu (712–770 CE) · **Origin:** Tang Dynasty China · **Date:** c. 755–768 · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6179,7 +6349,7 @@ and again and again I ask how late it is.
 
 *Translator's note: The "jade bridle-bells" are the ornaments on officials' horses arriving for the dawn audience; the anxious official keeps imagining morning has come.*
 
-### 0172. A Song of Sobbing by the River
+### 0180. A Song of Sobbing by the River
 
 **Poet:** Du Fu (712–770 CE) · **Origin:** Tang Dynasty China · **Date:** c. 755–768 · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6230,7 +6400,7 @@ I set out for the city's south, and can't tell south from north.
 
 *Translator's note: The lady is Yang Guifei, killed near the Wei river while the emperor fled through Sword Pass; the pair of birds shot down foreshadows the separated lovers. The last line follows this text's reading, "forget south and north": in his grief the poet loses his way.*
 
-### 0173. A Confession
+### 0181. A Confession
 
 **Poet:** Du Mu (803–852 CE) · **Origin:** Tang Dynasty China · **Date:** 9th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6249,7 +6419,7 @@ with only this to show: the pleasure houses call me heartless.
 
 *Translator's note: Slim waists and lightness in the palm allude to famous court beauties; I kept the images bare, as Du Mu does, so the last line's self-mockery lands on its own.*
 
-### 0174. A Message to Han Cho the Yang-chou Magistrate
+### 0182. A Message to Han Cho the Yang-chou Magistrate
 
 **Poet:** Du Mu (803–852 CE) · **Origin:** Tang Dynasty China · **Date:** 9th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6268,7 +6438,7 @@ where is the one fair as jade teaching the flute?
 
 *Translator's note: "The one fair as jade" may be a courtesan or, teasingly, Han himself; I left it open, as the Chinese does.*
 
-### 0175. A Mooring on the Ch'in-huai River
+### 0183. A Mooring on the Ch'in-huai River
 
 **Poet:** Du Mu (803–852 CE) · **Origin:** Tang Dynasty China · **Date:** 9th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6287,7 +6457,7 @@ across the river they are still singing "Flowers in the Back Court".
 
 *Translator's note: "Flowers in the Back Court" was the favourite song of the last Chen emperor, whose dynasty fell in this very city; the girls sing it unaware, which is the poem's quiet warning.*
 
-### 0176. A Night at the Tavern
+### 0184. A Night at the Tavern
 
 **Poet:** Du Mu (803–852 CE) · **Origin:** Tang Dynasty China · **Date:** 9th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -6314,7 +6484,7 @@ a fishing boat is tied up at the door.
 
 *Translator's note: The poem ends on a plain image with no comment; the fishing boat at the door can be read as an easy way out that the traveller does not take, and I left that unsaid.*
 
-### 0177. Sonatorrek (From Egils Saga, Chapter 81)
+### 0185. Sonatorrek (From Egils Saga, Chapter 81)
 
 **Poet:** Egill Skallagrímsson (c. 904–995) · **Origin:** Iceland · **Date:** c. 961 · **Translation:** From Old Norse by W. C. Green  
 *Source: The Story of Egil Skallagrimsson, translated by W. C. Green (1893), Chapter 81 (Wikisource)*
@@ -6339,7 +6509,7 @@ from the mind's hiding place.
 
 *Translator's note: Egill packs the opening with kennings: the tongue as a scale weighing out verse, and poetry as "Odin's plunder", the mead of poetry the god stole. I kept both images rather than explaining them, so that the reader feels how hard each word is for the grieving father to bring up.*
 
-### 0178. The Kalevala, Rune I: Ilmatar, Daughter of the Ether
+### 0186. The Kalevala, Rune I: Ilmatar, Daughter of the Ether
 
 **Poet:** Elias Lönnrot (Finnish Oral Tradition) (1802–1884) · **Origin:** Finland / Karelia · **Date:** 1835 / 1849 (traditional) · **Translation:** From Finnish by John Martin Crawford  
 *Source: The Kalevala, translated by John Martin Crawford (1888), Rune I (Wikisource)*
@@ -6380,7 +6550,7 @@ lifted her onto the sea-foam, tossed her out onto the waves.
 
 *Translator's note: The Finnish ilma means both "air" and "weather". So the storm that carries the maiden off rises from her own element, and I used "daughter of the air" and "angry weather" to keep that link. I also kept the repeated line about "the long yards of the air", which brings out her loneliness.*
 
-### 0179. The Kalevala: Proem ('Mastered by desire impulsive')
+### 0187. The Kalevala: Proem ('Mastered by desire impulsive')
 
 **Poet:** Elias Lönnrot (Finnish Oral Tradition) (1802–1884) · **Origin:** Finland / Karelia · **Date:** 1835 / 1849 (traditional) · **Translation:** From Finnish by John Martin Crawford  
 *Source: The Kalevala, translated by John Martin Crawford (1888), Proem (Wikisource)*
@@ -6420,7 +6590,7 @@ on these poor and wretched borders, in these sorry lands of the North.
 
 *Translator's note: Each line here is two short Kalevala verses, and the second always echoes the first in other words. I kept these paired echoes in a loose falling rhythm, because the repetition is how the runo-singers composed and how listeners remembered.*
 
-### 0180. Shahnameh: Invocation, In the Name of the Lord of Wisdom and Mind
+### 0188. Shahnameh: Invocation, In the Name of the Lord of Wisdom and Mind
 
 **Poet:** Ferdowsi (940–c. 1020) · **Origin:** Persia (Tus, Khorasan) · **Date:** c. 1010 · **Translation:** From Persian by Arthur George Warner and Edmond Warner (1905)  
 *Source: The Shahnama of Firdausi, done into English by Arthur George Warner and Edmond Warner, vol. 1 (Kegan Paul, Trench, Trübner, 1905), The Prelude; archive.org/details/in.ernet.dli.2015.69622*
@@ -6470,7 +6640,7 @@ it chooses only what it sees.
 
 *Translator's note: Ferdowsi's metre has four strong beats to the line, so the English uses short four-beat lines without rhyme to keep its steady, hymn-like tread. The opening pair, jan and kherad, is rendered "soul and wisdom" and the same words return in the seventh couplet, where "these essences" most likely points back to them.*
 
-### 0181. Shahnameh: Prelude to the Story of Sohrab
+### 0189. Shahnameh: Prelude to the Story of Sohrab
 
 **Poet:** Ferdowsi (940–c. 1020) · **Origin:** Persia (Tus, Khorasan) · **Date:** c. 1010 · **Translation:** From Persian by James Atkinson  
 *Source: The Shah Nameh of Firdausi, translated by James Atkinson (1832): Story of Sohráb*
@@ -6486,7 +6656,7 @@ Finds in the worthless dust its last repose.
 
 **Editorial Note:** Opening reflective lines preceding the tragic encounter of Rustem and his son Sohrab.
 
-### 0182. Sonnet 131 (Ways apt and new to sing of love I'd find)
+### 0190. Sonnet 131 (Ways apt and new to sing of love I'd find)
 
 **Poet:** Francesco Petrarca (Petrarch) (1304–1374) · **Origin:** Italy · **Date:** c. 1340–1374 · **Translation:** From Italian by Robert Guthrie Macgregor  
 *Source: Robert Guthrie Macgregor, Indian Leisure (1854) / The Odes of Petrarch (1851)*
@@ -6528,7 +6698,7 @@ in being kept until the later days.
 
 *Translator's note: The whole sonnet is one long daydream of "I would", kept here as a single rhymed Petrarchan sentence; the roses, snow and ivory are Petrarch's code for lips, skin and teeth, left uncoded as he left them. "The later days" stays as open as the Italian: it may mean old age or simply a later time.*
 
-### 0183. Sonnet XIV: From Petrarch (Loose to the wind her golden tresses stream'd)
+### 0191. Sonnet XIV: From Petrarch (Loose to the wind her golden tresses stream'd)
 
 **Poet:** Francesco Petrarca (Petrarch) (1304–1374) · **Origin:** Italy · **Date:** c. 1340–1374 · **Translation:** From Italian by Charlotte Smith  
 *Source: Charlotte Smith, Elegiac Sonnets (1784)*
@@ -6570,7 +6740,7 @@ a wound does not heal because the bow's unstrung.
 
 *Translator's note: This is a rhymed Petrarchan sonnet, with slant rhymes standing in for the easy Italian ones, and the turn to "now" in the last lines still carries the weight: she may have changed, but the wound remains. The Italian for "breeze", l'aura, is also a pun on Laura's name, which English cannot keep.*
 
-### 0184. Whoso List to Hunt (After Petrarch, Rima 190)
+### 0192. Whoso List to Hunt (After Petrarch, Rima 190)
 
 **Poet:** Francesco Petrarca (Petrarch) (1304–1374) · **Origin:** Italy · **Date:** c. 1340–1374 · **Translation:** From Italian by Sir Thomas Wyatt  
 *Source: Sir Thomas Wyatt, Tottel's Miscellany (1557) / Egerton MS 2711*
@@ -6612,7 +6782,7 @@ when I fell into the water, and she vanished.
 
 *Translator's note: This is Petrarch's own vision, not Wyatt's famous hunting poem, which borrows its motto, set here as a rhymed Petrarchan sonnet with slant rhymes. I kept "my Caesar" unexplained, though readers have long taken it to mean God, and let the fall into the water stand without interpretation, as Petrarch does.*
 
-### 0185. The Ballad of Dead Ladies (Excerpt)
+### 0193. The Ballad of Dead Ladies (Excerpt)
 
 **Poet:** François Villon (c. 1431–after 1463) · **Origin:** France · **Date:** c. 1461 · **Translation:** From Middle French by Dante Gabriel Rossetti  
 *Source: Dante Gabriel Rossetti, Poems (1870)*
@@ -6651,7 +6821,7 @@ But where are the snows of last year?
 
 *Translator's note: Villon's word *antan* means simply "last year". I chose that over the familiar "yesteryear", because it makes the point sharper: even last winter's snow has already vanished. "Archipiada" is Villon's own mistake (medieval writers took the Athenian Alcibiades for a beautiful woman), and I have left it as he wrote it.*
 
-### 0186. Three Shinkokinshū Tanka (Fujiwara no Teika, Shunzei & Princess Shikishi)
+### 0194. Three Shinkokinshū Tanka (Fujiwara no Teika, Shunzei & Princess Shikishi)
 
 **Poet:** Fujiwara no Teika, Shunzei & Princess Shikishi (12th–13th c. CE) · **Origin:** Japan · **Date:** 12th–13th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -6696,7 +6866,7 @@ I go on burning too.
 
 *Translator's note: Princess Shikishi's poem is not about growing old but about a secret love she fears she can no longer conceal. In Teika's poem "Matsuho" contains the word for "wait", so "waiting" is placed right beside the name to let the echo be heard.*
 
-### 0187. Merciles Beaute: I. Captivity
+### 0195. Merciles Beaute: I. Captivity
 
 **Poet:** Geoffrey Chaucer (c. 1340–1400) · **Origin:** England · **Date:** c. 1380s · **Translation:** From Middle English by Original Middle English  
 *Source: The Complete Works of Geoffrey Chaucer (public domain Middle English edition)*
@@ -6735,7 +6905,7 @@ it wounds my heart right through, it is so keen.
 
 *Translator's note: This is a roundel, a French form in which the opening lines come back as a refrain, so the refrain is repeated word for word and the poem keeps Chaucer's two rhyme sounds. A "green" wound is a fresh one, as in the original.*
 
-### 0188. The Canterbury Tales: General Prologue (Lines 1–18)
+### 0196. The Canterbury Tales: General Prologue (Lines 1–18)
 
 **Poet:** Geoffrey Chaucer (c. 1340s–1400) · **Origin:** England · **Date:** c. 1387–1400 · **Translation:** From Middle English by Original Middle English  
 *Source: The Complete Works of Geoffrey Chaucer, ed. W. W. Skeat (1900): General Prologue (Wikisource)*
@@ -6784,7 +6954,7 @@ who has helped them when they were sick.
 
 *Translator's note: The passage is one long sentence that holds back its main verb ("people long") until the twelfth line, and the translation keeps that delayed arrival rather than breaking it up. Palmers were pilgrims who had already been to the Holy Land; the word is kept because Chaucer singles them out.*
 
-### 0189. Truth (Balade de Bon Conseyl) (Excerpt)
+### 0197. Truth (Balade de Bon Conseyl) (Excerpt)
 
 **Poet:** Geoffrey Chaucer (c. 1340–1400) · **Origin:** England · **Date:** c. 1386–1390 · **Translation:** From Middle English by Original Middle English  
 *Source: The Complete Works of Geoffrey Chaucer (public domain Middle English edition)*
@@ -6827,7 +6997,7 @@ and truth will set you free, there is no doubt.
 
 *Translator's note: The refrain is rendered "truth will set you free" so that its echo of the Gospel of John can be heard. "Her who spins round like a ball" is Fortune and her wheel, left unnamed as Chaucer leaves her, and the crock is a clay pot that breaks when it fights the wall.*
 
-### 0190. An If Yon Turk of Shiraz Land
+### 0198. An If Yon Turk of Shiraz Land
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Walter Leaf  
 *Source: Versions from Hafiz: An Essay in Persian Metre (Grant Richards, 1898)*
@@ -6874,7 +7044,7 @@ for the sky scatters the necklace of the Pleiades over your verse.
 
 *Translator's note: The Persian calls the beloved's mole "Hindu", meaning dark, and plays it against the fair "Turk" of the first line (in Hafez's world, master and slave); that contrast cannot survive in English, so the verse says "that dark mole" and keeps the pointing "that" of the original. The beloved has no gender in Persian, and the translation avoids pronouns to keep it that way.*
 
-### 0191. Arise, Oh Cup-bearer, Rise (Bell I)
+### 0199. Arise, Oh Cup-bearer, Rise (Bell I)
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Gertrude Lowthian Bell (1897)  
 *Source: Poems from the Divan of Hafiz (William Heinemann, 1897), Poem I; gutenberg.org ebook 74883 (mirrorservice.org/.../74883-h/74883-h.htm)*
@@ -6911,7 +7081,7 @@ the traveller knows the roads and customs of the stopping places.
 
 *Translator's note: The first half-line is in Arabic, the language of scripture and prayer, before the poem turns to Persian; English cannot mark the switch, so it is given a slightly ceremonial ring. The old Magian, a Zoroastrian elder who in Hafez keeps the tavern and gives spiritual advice, is left unexplained, as he is in the Persian.*
 
-### 0192. Last Night I Dreamed (Bell XXXIV)
+### 0200. Last Night I Dreamed (Bell XXXIV)
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Gertrude Lowthian Bell (1897)  
 *Source: Poems from the Divan of Hafiz (William Heinemann, 1897), Poem XXXIV; gutenberg.org ebook 74883 (mirrorservice.org/.../74883-h/74883-h.htm)*
@@ -6946,7 +7116,7 @@ the Sufis, dancing, raised the cup of thanksgiving.
 
 *Translator's note: The Trust is the burden in the Quran (33:72) that the heavens, the earth and the mountains refused and humankind took on; Hafez makes himself, the madman, the one who accepts it, and the verse leaves the allusion unexplained. The word for the wine cup, peymane, also echoes peyman, the covenant God made with souls before creation, a pun English cannot carry.*
 
-### 0193. New Nightingale, New Rose (Ode VII)
+### 0201. New Nightingale, New Rose (Ode VII)
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Richard Le Gallienne  
 *Source: Odes from the Divan of Hafiz (Duckworth & Co. / L. C. Page & Co., 1905)*
@@ -6962,7 +7132,7 @@ New nightingale, new rose.
 
 **Editorial Note:** Opening eight-line stanza of Ode VII from Richard Le Gallienne's 1905 public-domain rendering.
 
-### 0194. Not All the Sum of Earthly Happiness
+### 0202. Not All the Sum of Earthly Happiness
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Richard Le Gallienne  
 *Source: Odes from the Divan of Hafiz (Duckworth & Co. / L. C. Page & Co., 1905)*
@@ -6977,7 +7147,7 @@ Enchained; else Pars were but a barren soil
 Not worth the journey over land and sea,  
 Not worth the toil!
 
-### 0195. The Bird of Gardens Sang unto the Rose
+### 0203. The Bird of Gardens Sang unto the Rose
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Gertrude Lowthian Bell  
 *Source: Poems from the Divan of Hafiz (William Heinemann, 1897)*
@@ -7013,7 +7183,7 @@ What could he do? The burning grief of love would not stay hidden.
 
 *Translator's note: The older version kept only the opening exchange between bird and rose; this is the whole ghazal, whose couplets move on to the tavern, the lost cup of the legendary king Jamshid, and the poet's tears. The pearls pierced with eyelashes are tears, and the image is left for the reader to see rather than explained.*
 
-### 0196. Where Are the Tidings of Union?
+### 0204. Where Are the Tidings of Union?
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Gertrude Lowthian Bell  
 *Source: Poems from the Divan of Hafiz (William Heinemann, 1897)*
@@ -7051,7 +7221,7 @@ so that, like Hafez, I can let go of life and the world and rise.
 
 *Translator's note: Every second line of the Persian ends on the same word, *barkhizam*, "I will rise", which means getting up, giving something up, and rising from the grave all at once. The translation keeps "rise" as a refrain at the end of those lines, because it carries the whole poem.*
 
-### 0197. Wind from the East, Oh Lapwing of the Day
+### 0205. Wind from the East, Oh Lapwing of the Day
 
 **Poet:** Hafez (c. 1315–1390) · **Origin:** Persia (Shiraz) · **Date:** 14th century · **Translation:** From Persian by Gertrude Lowthian Bell  
 *Source: Poems from the Divan of Hafiz (William Heinemann, 1897)*
@@ -7104,7 +7274,7 @@ Hurry, come! A horse and a robe are what I'm sending you.
 
 *Translator's note: The first line puns on *saba*, the morning breeze that carries lovers' messages, and *Saba*, the kingdom of Sheba to which Solomon's hoopoe flew; both words are kept. The Persian ends every second line with "I send you", and the translation keeps that refrain as "I'm sending you".*
 
-### 0198. Ave, generosa (Excerpt)
+### 0206. Ave, generosa (Excerpt)
 
 **Poet:** Hildegard of Bingen (1098–1179) · **Origin:** Germany · **Date:** c. 1150 · **Translation:** From Medieval Latin by Barbara Newman  
 *Source: Barbara Newman, Symphonia: A Critical Edition of the Symphonia Armonie Celestium Revelationum (Cornell University Press, 1988)*
@@ -7135,7 +7305,7 @@ gazed upon.
 
 *Translator's note: Hildegard's word *pupilla* means both the pupil of the eye and a young girl. "Apple of the eye" keeps both, because it originally meant the pupil and now means a dearly loved person. I kept her line breaks, including the single closing phrase.*
 
-### 0199. Tarjumán al-Ashwáq, VI (When They Departed)
+### 0207. Tarjumán al-Ashwáq, VI (When They Departed)
 
 **Poet:** Ibn ʿArabī (1165–1240) · **Origin:** Al-Andalus / Syria · **Date:** c. 1215 · **Translation:** From Arabic by R. A. Nicholson  
 *Source: The Tarjumán al-Ashwáq: A Collection of Mystical Odes (Royal Asiatic Society, 1911)*
@@ -7154,7 +7324,7 @@ and take them greetings from a man of grief, whose heart holds the griefs of par
 
 *Translator's note: In Arabic, "they left" (*bānū*) sounds like the name of the ben tree (*bān*), a pun English cannot keep. To keep some of its sound, I repeat "left" four times in the first line, as the original repeats its verb.*
 
-### 0200. Tarjumán al-Ashwáq, XI (O Doves That Haunt the Arák and Bán Trees)
+### 0208. Tarjumán al-Ashwáq, XI (O Doves That Haunt the Arák and Bán Trees)
 
 **Poet:** Ibn ʿArabī (1165–1240) · **Origin:** Al-Andalus / Syria · **Date:** c. 1215 · **Translation:** From Arabic by R. A. Nicholson  
 *Source: The Tarjumán al-Ashwáq: A Collection of Mystical Odes (Royal Asiatic Society, 1911)*
@@ -7196,7 +7366,7 @@ We have our models: Bishr, with Hind and her sister; Qays and Layla; and then Ma
 
 *Translator's note: Lines 4 and 5 play on one Arabic word that means both "branches" and "kinds", and it echoes the verb for "destroyed me". I keep "branches" in both lines so that some of the pun survives. The place names are stations on the pilgrimage to Mecca, and the last line names famous pairs of Arab lovers.*
 
-### 0201. Three Tanka of Parting and Dawn (Izumi Shikibu, Sei Shōnagon & Murasaki Shikibu)
+### 0209. Three Tanka of Parting and Dawn (Izumi Shikibu, Sei Shōnagon & Murasaki Shikibu)
 
 **Poet:** Izumi Shikibu, Sei Shōnagon & Murasaki Shikibu (c. 966–c. 1030 CE) · **Origin:** Japan · **Date:** c. 966–c. 1030 CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -7241,7 +7411,7 @@ like the moon at midnight.
 
 *Translator's note: Sei Shōnagon alludes to a Chinese story of a mountain pass opened at night by a man imitating a rooster; her barrier, Ōsaka, means "Meeting Hill", so the name is translated to keep her witty refusal readable.*
 
-### 0202. He Comes, a Moon Whose Like the Sky Ne'er Saw
+### 0210. He Comes, a Moon Whose Like the Sky Ne'er Saw
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by R. A. Nicholson  
 *Source: Selected Poems from the Dīvāni Shamsi Tabrīz (Cambridge University Press, 1898)*
@@ -7264,7 +7434,7 @@ Leaped headlong in, with 'Find me now who may!'
 As, the sun moving, clouds behind him run,  
 All hearts attend thee, O Tabriz's Sun!
 
-### 0203. I Died as a Mineral
+### 0211. I Died as a Mineral
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by E. H. Whinfield  
 *Source: Masnavi i Ma'navi: The Spiritual Couplets of Maulána Jalálu-'d-Dín Muhammad Rúmí (Trübner & Co., 1887)*
@@ -7304,7 +7474,7 @@ will tell me: "To Him we are returning."
 
 *Translator's note: The Victorian version left out the couplet about leaping "the stream" even beyond the angels, with its quotation from the Quran ("Everything perishes except His face"); I have restored it, because the poem turns on that verse and on the second quotation that ends it ("To Him we are returning", the words Muslims say at a death).*
 
-### 0204. Lo, for I to Myself Am Unknown
+### 0212. Lo, for I to Myself Am Unknown
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by R. A. Nicholson  
 *Source: Selected Poems from the Dīvāni Shamsi Tabrīz (Cambridge University Press, 1898)*
@@ -7320,7 +7490,7 @@ Not from Eden and Rizwan I fell, not from Adam my lineage I drew.
 In a place beyond uttermost Place, in a tract without shadow or trace,  
 Soul and body transcending, I live in the soul of my Loved One anew!
 
-### 0205. The Eye of Sense and the Sea of Foam (Masnavi III)
+### 0213. The Eye of Sense and the Sea of Foam (Masnavi III)
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by E. H. Whinfield (1898)  
 *Source: Masnavi I Ma'navi, abridged translation by E. H. Whinfield (Trübner, 1898), Book III, Story V; en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_III*
@@ -7372,7 +7542,7 @@ God fitted this string to the bow?
 
 *Translator's note: Rumi's word kaf means both "the palm of the hand" and "foam", so the first two couplets turn on a pun that English cannot keep; I give each sense in its own line and let the images carry the link. "The water's water" is left as plainly strange as it is in the Persian.*
 
-### 0206. The Lover at the Beloved's Door (Masnavi I)
+### 0214. The Lover at the Beloved's Door (Masnavi I)
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by E. H. Whinfield (1898)  
 *Source: Masnavi I Ma'navi, abridged translation by E. H. Whinfield (Trübner, 1898), Book I, Story XI; en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I*
@@ -7426,7 +7596,7 @@ There isn't room in this house for two of me."
 
 *Translator's note: The parable turns on the plainest word in Persian, man, "me": it is the visitor's first answer and the friend's last word, so the English keeps "me" bare and even a little awkward ("come in, me") rather than smoothing it into "I" or "self". The Persian word for the friend, yar, also means the beloved.*
 
-### 0207. The Song of the Reed (Masnavi I, Prologue)
+### 0215. The Song of the Reed (Masnavi I, Prologue)
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by E. H. Whinfield (1898)  
 *Source: Masnavi I Ma'navi, abridged translation by E. H. Whinfield (Trübner, 1898), Book I Prologue; en.wikisource.org/wiki/Masnavi_I_Ma'navi/Book_I*
@@ -7483,7 +7653,7 @@ Whoever lacks this fire, let them be nothing.
 
 *Translator's note: The last couplet ends twice on the same words, nist bad, which mean "is not wind" in the first line and "may he be nothing" in the second; English cannot repeat the phrase with both meanings, so the translation keeps the sense of each and loses the echo. "Laid open" is repeated in the third couplet to keep a smaller pun on sharh, "a strip" and "an explanation".*
 
-### 0208. This Is Love: To Fly Heavenward
+### 0216. This Is Love: To Fly Heavenward
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by R. A. Nicholson  
 *Source: Selected Poems from the Dīvāni Shamsi Tabrīz (Cambridge University Press, 1898)*
@@ -7535,7 +7705,7 @@ How can I describe that drawing?
 
 *Translator's note: Every couplet of the Persian ends in a verb of action ("to fly", "to tear", "to run"), so the poem reads like a definition of love made of movements; I kept those verbs up front instead of a rhyme. In the last two lines, "drew" and "drawing" mean both being pulled along and making a picture, as the Persian verb does, and the Persian word for breath can also mean the self, which is why the first breath breaks free of "self".*
 
-### 0209. Thou and I
+### 0217. Thou and I
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by R. A. Nicholson  
 *Source: Selected Poems from the Dīvāni Shamsi Tabrīz (Cambridge University Press, 1898)*
@@ -7583,7 +7753,7 @@ in the endless paradise, the land of sugar, you and I.
 
 *Translator's note: The Persian ends every couplet with the refrain "me and you", so I end each one with "you and I" rather than vary it. Iraq and Khorasan are the western and eastern ends of the Persian world: the lovers sit in one corner and are everywhere at once.*
 
-### 0210. When My Bier Moveth on the Day of Death
+### 0218. When My Bier Moveth on the Day of Death
 
 **Poet:** Jalal al-Din Rumi (1207–1273) · **Origin:** Persia / Anatolia · **Date:** 13th century · **Translation:** From Persian by R. A. Nicholson  
 *Source: Selected Poems from the Dīvāni Shamsi Tabrīz (Cambridge University Press, 1898)*
@@ -7630,7 +7800,7 @@ for your shouts will ring in the air beyond all place.
 
 *Translator's note: The old version stopped after four couplets; this is the whole ghazal, whose later images (the setting sun, the seed, the bucket lowered into Joseph's well) carry the argument that death is a rising. The Persian word for "sun" is also the name of Rumi's beloved teacher, Shams, a double meaning English cannot keep.*
 
-### 0211. I: O servant, where dost thou seek Me?
+### 0219. I: O servant, where dost thou seek Me?
 
 **Poet:** Kabir (c. 1440–1518) · **Origin:** Varanasi, India · **Date:** 15th century (trans. 1915) · **Translation:** From Hindi by Rabindranath Tagore (assisted by Evelyn Underhill)  
 *Source: One Hundred Poems of Kabir / Songs of Kabîr (Macmillan, 1915), Poem I*
@@ -7654,7 +7824,7 @@ Kabir says: listen, brother sadhus, I am in the breath of every breath.
 
 *Translator's note: Kabir's original strings eight lines on a single rhyme. I let the rhyme go and kept every item in his list instead, including the goat, sheep and cleaver of animal sacrifice and the line about his hideout outside the town, all of which the 1915 version left out.*
 
-### 0212. II: It is needless to ask of a saint
+### 0220. II: It is needless to ask of a saint
 
 **Poet:** Kabir (c. 1440–1518) · **Origin:** Varanasi, India · **Date:** 15th century (trans. 1915) · **Translation:** From Hindi by Rabindranath Tagore (assisted by Evelyn Underhill)  
 *Source: One Hundred Poems of Kabir / Songs of Kabîr (Macmillan, 1915), Poem II*
@@ -7678,7 +7848,7 @@ Hindu and Turk were made into two faiths, and there is nothing to tell them apar
 
 *Translator's note: I have named each caste by its trade, which is what the Hindi names mean, so that Kabir's point lands: holiness turns up at every level, down to the sweeper. "Turk" is Kabir's own word for a Muslim, and the last line says the two faiths were made by people, not that both have reached God.*
 
-### 0213. IV: Do not go to the garden of flowers!
+### 0221. IV: Do not go to the garden of flowers!
 
 **Poet:** Kabir (c. 1440–1518) · **Origin:** Varanasi, India · **Date:** 15th century (trans. 1915) · **Translation:** From Hindi by Rabindranath Tagore (assisted by Evelyn Underhill)  
 *Source: One Hundred Poems of Kabir / Songs of Kabîr (Macmillan, 1915), Poem IV*
@@ -7688,7 +7858,7 @@ O Friend! go not there;
 In your body is the garden of flowers.  
 Take your seat on the thousand petals of the lotus, and there gaze on the Infinite Beauty.
 
-### 0214. VIII: Within this earthen vessel
+### 0222. VIII: Within this earthen vessel
 
 **Poet:** Kabir (c. 1440–1518) · **Origin:** Varanasi, India · **Date:** 15th century (trans. 1915) · **Translation:** From Hindi by Rabindranath Tagore (assisted by Evelyn Underhill)  
 *Source: One Hundred Poems of Kabir / Songs of Kabîr (Macmillan, 1915), Poem VIII*
@@ -7709,7 +7879,7 @@ Kabir says: listen, brother sadhus, in here is our Lord.
 
 *Translator's note: Kabir's word for the jar also means the human body, and I have left that double meaning for the reader to feel rather than spelling it out. The "unstruck sound" is the yogis' inner music, which is heard without anything being struck.*
 
-### 0215. XIV: The river and its waves
+### 0223. XIV: The river and its waves
 
 **Poet:** Kabir (c. 1440–1518) · **Origin:** Varanasi, India · **Date:** 15th century (trans. 1915) · **Translation:** From Hindi by Rabindranath Tagore (assisted by Evelyn Underhill)  
 *Source: One Hundred Poems of Kabir / Songs of Kabîr (Macmillan, 1915), Poem XIV*
@@ -7721,7 +7891,7 @@ Because it has been named as wave, shall it no longer be considered as water?
 Within the Supreme Brahma, the worlds are being told like beads:  
 Look upon that rosary with the eyes of wisdom.
 
-### 0216. XVI: Between the poles of the conscious and the unconscious
+### 0224. XVI: Between the poles of the conscious and the unconscious
 
 **Poet:** Kabir (c. 1440–1518) · **Origin:** Varanasi, India · **Date:** 15th century (trans. 1915) · **Translation:** From Hindi by Rabindranath Tagore (assisted by Evelyn Underhill)  
 *Source: One Hundred Poems of Kabir / Songs of Kabîr (Macmillan, 1915), Poem XVI*
@@ -7747,7 +7917,7 @@ Hari himself takes a body and swings: this is what his servant Kabir sees.
 
 *Translator's note: I kept all nine lines and the hypnotic repetition of "swing", which the 1915 version cut to six lines. The final line says that Kabir witnesses God swinging along with everything else, not that the sight made him a servant.*
 
-### 0217. Three Kokinshū Nature Tanka (Tsurayuki, Mitsune & Tomonori)
+### 0225. Three Kokinshū Nature Tanka (Tsurayuki, Mitsune & Tomonori)
 
 **Poet:** Ki no Tsurayuki & Kokinshū Circle (c. 905 CE) · **Origin:** Japan · **Date:** c. 905 CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -7792,7 +7962,7 @@ the same scent as before.
 
 *Translator's note: The poems appear in the order of the original: Tomonori, Mitsune, then Tsurayuki. Tsurayuki's reply to a host who hinted he had stayed away says "people" rather than "you", and the translation keeps that sideways jab rather than making it direct.*
 
-### 0218. Three Tanka of Memory and Longing (Lady Koshikibu, Ise no Taifu & Lady Horikawa)
+### 0226. Three Tanka of Memory and Longing (Lady Koshikibu, Ise no Taifu & Lady Horikawa)
 
 **Poet:** Koshikibu no Naishi, Ise no Taifu & Horikawa (11th–12th c. CE) · **Origin:** Japan · **Date:** 11th–12th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -7837,7 +8007,7 @@ and so are my thoughts.
 
 *Translator's note: Koshikibu, teased that her mother wrote her poems, answers with a pun: "fumi" means both "to set foot" and "a letter", and since the pun is the whole retort, both senses are given. Ise no Taifu's "eightfold" cherry and "ninefold" palace (a standard name for the court) are kept literal so the play on numbers shows.*
 
-### 0219. Whatsoever thing of toil I did
+### 0227. Whatsoever thing of toil I did
 
 **Poet:** Lal Ded (c. 1320–1392) · **Origin:** Kashmir, India · **Date:** 14th century (trans. 1924) · **Translation:** From Kashmiri by Sir Richard Carnac Temple  
 *Source: The Word of Lalla the Prophetess (Cambridge University Press, 1924)*
@@ -7851,7 +8021,7 @@ When I saw the Spirit of my Dream,
 Then I knew the Scriptures had not spoiled  
 Me of life with Shiva the Supreme.
 
-### 0220. With a thin rope of untwisted thread
+### 0228. With a thin rope of untwisted thread
 
 **Poet:** Lal Ded (c. 1320–1392) · **Origin:** Kashmir, India · **Date:** 14th century (trans. 1924) · **Translation:** From Kashmiri by Sir Richard Carnac Temple  
 *Source: The Word of Lalla the Prophetess (Cambridge University Press, 1924)*
@@ -7865,7 +8035,7 @@ Whirling and wasting, my dizzy soul
 Slowly is filling to melt away.  
 Oh, how fain would I reach my goal!
 
-### 0221. A Bitter Love
+### 0229. A Bitter Love
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -7884,7 +8054,7 @@ you can't tell who it is her heart resents.
 
 *Translator's note: The last line says only that we cannot know whom she resents; older versions turned her resentment into love for an absent man. I have kept the poem's refusal to explain her.*
 
-### 0222. A Farewell to a Friend
+### 0230. A Farewell to a Friend
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -7911,7 +8081,7 @@ our horses, pulled apart, neigh and neigh.
 
 *Translator's note: Lines five and six set two images beside two people with no verb between them, and I have kept them that bare: the drifting cloud is the friend who travels, the slow setting sun is the friend left behind.*
 
-### 0223. A Farewell to Mêng Hao-jan on His Way to Yang-chou
+### 0231. A Farewell to Mêng Hao-jan on His Way to Yang-chou
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -7930,7 +8100,7 @@ all I can see is the Yangtze flowing along the edge of the sky.
 
 *Translator's note: Many editions say the sail vanishes into the "blue sky"; the text printed here says "green hills", and I have translated the text as given. "Late spring" renders the Chinese "third month" of the lunar calendar.*
 
-### 0224. A Farewell to Secretary Shu-yün at the Hsieh T'iao Villa in Hsüan-chou
+### 0232. A Farewell to Secretary Shu-yün at the Hsieh T'iao Villa in Hsüan-chou
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -7965,7 +8135,7 @@ tomorrow morning I'll untie my hair and take a small boat out.
 
 *Translator's note: Lines five and six name three literary peaks: the prose of the Han court library (Penglai), the vigorous poetry of the Jian'an era, and the "Lesser Xie", Xie Tiao, the fifth-century poet who built this tower. I kept the names rather than explaining them in the verse, and kept the doubled words of the opening and of the blade-and-cup couplet.*
 
-### 0225. A Message to Mêng Hao-jan
+### 0233. A Message to Mêng Hao-jan
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -7992,7 +8162,7 @@ Here I can only breathe in its pure scent.
 
 *Translator's note: Line five contains an old drinkers' joke: "hitting the sage" was slang for getting drunk on clear wine. The pun cannot survive in English, so I kept its sense and the line's balance with the next.*
 
-### 0226. A Sigh from a Staircase of Jade
+### 0234. A Sigh from a Staircase of Jade
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8011,7 +8181,7 @@ and through its glitter watches the autumn moon.
 
 *Translator's note: The poem never says why she waits or for whom; I have added no question or explanation, so the dew, the curtain and the moon carry the feeling as they do in the Chinese.*
 
-### 0227. A Song of an Autumn Midnight
+### 0235. A Song of an Autumn Midnight
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8034,7 +8204,7 @@ and my husband end his far campaign?
 
 *Translator's note: Women beat cloth on stones to make winter clothes for the soldiers at the frontier, so the sound of pounding fills the city; I kept the sound and left the custom unexplained. The Jade Gate Pass is the far western frontier where the husbands are.*
 
-### 0228. A Song of Pure Happiness
+### 0236. A Song of Pure Happiness
 
 **Poet:** Li Bai (701–762 CE) · **Origin:** Tang Dynasty China · **Date:** c. 740s · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8077,7 +8247,7 @@ she leans on the railing north of Aloeswood Pavilion.
 
 *Translator's note: Written for Emperor Xuanzong's consort Yang Guifei among the peonies, the songs compare her to goddesses and to Flying Swallow, a famous Han beauty. I kept the barb in the second song: that earlier beauty needed fresh makeup, while this one does not.*
 
-### 0229. A Cicada
+### 0237. A Cicada
 
 **Poet:** Li Shangyin (c. 813–858 CE) · **Origin:** Tang Dynasty China · **Date:** 9th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8104,7 +8274,7 @@ my whole household, too, is clean and poor.
 
 *Translator's note: The cicada was thought to live on dew alone, a figure for the honest official who goes hungry; the last word of the Chinese means both "pure" and "poor", so I split it into "clean and poor" to keep both senses.*
 
-### 0230. A Message to Secretary Ling-hu
+### 0238. A Message to Secretary Ling-hu
 
 **Poet:** Li Shangyin (c. 813–858 CE) · **Origin:** Tang Dynasty China · **Date:** 9th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8123,7 +8293,7 @@ Xiangru lies sick at Maoling in the autumn rain.
 
 *Translator's note: "A pair of carp" is an old phrase for a letter. The poet casts himself as Sima Xiangru, once a guest of the Prince of Liang and later sick and out of office at Maoling, just as Li Shangyin had been the protégé of Linghu's father; I left the names in the verse and explain them only here.*
 
-### 0231. A Message from Lake Tung-t'ing
+### 0239. A Message from Lake Tung-t'ing
 
 **Poet:** Meng Haoran (c. 689–740 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8150,7 +8320,7 @@ and all I have is envy of their catch.
 
 *Translator's note: The poem is a discreet request for a post: "crossing" means entering public service and the missing boat is a patron, while the last line recalls the proverb that it is better to go home and weave a net than to stand by the water envying fish. I kept the images literal and let the request stay unspoken.*
 
-### 0232. A Night-Mooring on the Chien-tê River
+### 0240. A Night-Mooring on the Chien-tê River
 
 **Poet:** Meng Haoran (c. 689–740 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8169,7 +8339,7 @@ the river is so clear the moon comes close to me.
 
 *Translator's note: The last two lines are a matched pair in the Chinese, and I kept them parallel in English; the sorrow is "new", freshly stirred by evening, not a return of old memories.*
 
-### 0233. A Spring Morning
+### 0241. A Spring Morning
 
 **Poet:** Meng Haoran (c. 689–740 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8188,7 +8358,7 @@ who knows how many blossoms fell?
 
 *Translator's note: This is perhaps the best-known short poem in Chinese, learned by every schoolchild, so I kept it as bare as the original, with no added feeling and the light, unanswered question at the end.*
 
-### 0234. All I Was Doing Was Breathing (Excerpt)
+### 0242. All I Was Doing Was Breathing (Excerpt)
 
 **Poet:** Mirabai (c. 1498–c. 1547) · **Origin:** Rajasthan, India · **Date:** 16th century (trans. 2004) · **Translation:** From Rajasthani / Braj Bhasha by Robert Bly  
 *Source: Mirabai: Ecstatic Poems (Beacon Press, 2004)*
@@ -8201,7 +8371,7 @@ His face looks curiously like the moon, I saw it from the side, smiling.
 
 **Editorial Note:** Opening 5 lines (fair-use excerpt) from Robert Bly's English version in Mirabai: Ecstatic Poems (2004), capturing the sudden onset of mystical longing.
 
-### 0235. I'm colored with the color of dusk (Excerpt)
+### 0243. I'm colored with the color of dusk (Excerpt)
 
 **Poet:** Mirabai (c. 1498–c. 1547) · **Origin:** Rajasthan, India · **Date:** 16th century (trans. 1988) · **Translation:** From Rajasthani / Braj Bhasha by John Stratton Hawley and Mark Juergensmeyer  
 *Source: Songs of the Saints of India (Oxford University Press, 1988)*
@@ -8214,7 +8384,7 @@ Colored with the color of my Lord.
 
 **Editorial Note:** Opening 5 lines (fair-use excerpt) from Hawley and Juergensmeyer's 1988 translation in Songs of the Saints of India, recounting Mirabai's ecstatic dancing and survival of the rana's poison cup.
 
-### 0236. Life without Hari is no life, friend (Excerpt)
+### 0244. Life without Hari is no life, friend (Excerpt)
 
 **Poet:** Mirabai (c. 1498–c. 1547) · **Origin:** Rajasthan, India · **Date:** 16th century (trans. 1988) · **Translation:** From Rajasthani / Braj Bhasha by John Stratton Hawley and Mark Juergensmeyer  
 *Source: Songs of the Saints of India (Oxford University Press, 1988)*
@@ -8228,7 +8398,7 @@ Why would I want anyone else?
 
 **Editorial Note:** Fair-use excerpt (6 lines) from Hawley and Juergensmeyer's 1988 translation in Songs of the Saints of India, illustrating Mirabai's defiance of royal confinement in devotion to Krishna.
 
-### 0237. Why Mira Can't Go Back to Her Old House (Excerpt)
+### 0245. Why Mira Can't Go Back to Her Old House (Excerpt)
 
 **Poet:** Mirabai (c. 1498–c. 1547) · **Origin:** Rajasthan, India · **Date:** 16th century (trans. 2004) · **Translation:** From Rajasthani / Braj Bhasha by Robert Bly  
 *Source: Mirabai: Ecstatic Poems (Beacon Press, 2004)*
@@ -8242,7 +8412,7 @@ I take the path that ecstatic human beings have taken for centuries.
 
 **Editorial Note:** Opening 6 lines (fair-use excerpt) from Robert Bly's English version in Mirabai: Ecstatic Poems (2004), depicting Mirabai's renunciation of palace luxury for ascetic devotion.
 
-### 0238. Three Tanka of Sea and Pine (Nōin, Tsunenobu & Yoshitaka)
+### 0246. Three Tanka of Sea and Pine (Nōin, Tsunenobu & Yoshitaka)
 
 **Poet:** Nōin, Tsunenobu & Yoshitaka (10th–11th c. CE) · **Origin:** Japan · **Date:** 10th–11th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -8287,7 +8457,7 @@ could last a long time.
 
 *Translator's note: Tsunenobu's poem holds back its subject, the autumn wind, until the very end, and the translation does the same. Yoshitaka's tanka, written after a first night with a lover, is left as a bare paradox: the life he would have thrown away is now the life he wants to keep.*
 
-### 0239. Hávamál: Odin on the Windy Tree (Rúnatal)
+### 0247. Hávamál: Odin on the Windy Tree (Rúnatal)
 
 **Poet:** Old Norse Eddic Tradition (c. 10th–13th century) · **Origin:** Iceland / Norway · **Date:** c. 10th century · **Translation:** From Old Norse by Henry Adams Bellows  
 *Source: The Poetic Edda, translated by Henry Adams Bellows (1923): Hávamál, stanzas 138–140 (Wikisource)*
@@ -8330,7 +8500,7 @@ and fell back from there.
 
 *Translator's note: Odin speaks in short, flat statements, and I have kept him plain, with no "I ween". One word in the manuscript, sældu, may mean "cheered" or "gave" (seldu). I took the simpler "gave", so the line reads as a bare record of the god's fast.*
 
-### 0240. Hávamál: Stanzas 76–77 ('Cattle die, and kinsmen die')
+### 0248. Hávamál: Stanzas 76–77 ('Cattle die, and kinsmen die')
 
 **Poet:** Old Norse Eddic Tradition (c. 10th–13th century) · **Origin:** Iceland / Norway · **Date:** c. 10th century · **Translation:** From Old Norse by Henry Adams Bellows  
 *Source: The Poetic Edda, translated by Henry Adams Bellows (1923): Hávamál (Wikisource)*
@@ -8364,7 +8534,7 @@ the verdict on each of the dead.
 
 *Translator's note: The Norse fé means both livestock and wealth, so "herds" keeps the sense of property that a farmer loses. The refrain stays word-for-word the same in both stanzas, and the second stanza ends on "verdict", because the word dómr is a judgement passed on the dead, not just their fame.*
 
-### 0241. Völuspá: The New Earth Rising After Ragnarök
+### 0249. Völuspá: The New Earth Rising After Ragnarök
 
 **Poet:** Old Norse Eddic Tradition (c. 10th–13th century) · **Origin:** Iceland / Norway · **Date:** c. 10th century · **Translation:** From Old Norse by Henry Adams Bellows  
 *Source: The Poetic Edda, translated by Henry Adams Bellows (1923): Völuspá, stanzas 59–62 (Wikisource)*
@@ -8408,7 +8578,7 @@ of the Mighty God.
 
 *Translator's note: The poem calls the World Serpent moldþinurr, "earth-rope". I wrote "serpent that ringed the earth" so the reader knows which monster the gods are remembering. "The Mighty God" (Fimbultýr) is Odin, who has died at Ragnarök.*
 
-### 0242. Völuspá: The Seeress's Opening Prophecy
+### 0250. Völuspá: The Seeress's Opening Prophecy
 
 **Poet:** Old Norse Eddic Tradition (c. 10th–13th century) · **Origin:** Iceland / Norway · **Date:** c. 10th century · **Translation:** From Old Norse by Henry Adams Bellows  
 *Source: The Poetic Edda, translated by Henry Adams Bellows (1923): Völuspá (Wikisource)*
@@ -8454,7 +8624,7 @@ still under the soil.
 
 *Translator's note: The seeress speaks straight to Odin ("Father of the Slain") and keeps saying "I remember", as the Norse does. The last line shows the World Tree ("measuring tree") before it has grown, still under the soil, not spreading its roots as older versions have it.*
 
-### 0243. Quatrains of Omar Khayyam (Whinfield): Pagodas and Mosques (XXXIII-XXXV)
+### 0251. Quatrains of Omar Khayyam (Whinfield): Pagodas and Mosques (XXXIII-XXXV)
 
 **Poet:** Omar Khayyam (1048–1131) · **Origin:** Persia (Nishapur) · **Date:** 11th–12th century · **Translation:** From Persian by E. H. Whinfield (1883)  
 *Source: The Quatrains of Omar Khayyám, Persian text with an English verse translation by E. H. Whinfield (Trübner, 1883), quatrains 33-35; en.wikisource.org/wiki/Quatrains_of_Omar_Khayyam_(tr._Whinfield,_1883)/Quatrains_1-100*
@@ -8495,7 +8665,7 @@ our worrying and our striving are in vain.
 
 *Translator's note: In the middle quatrain three lines end on the same Persian word, bandegi, the service a slave owes a master and so the worship people owe God; the English repeats "worship" in the same places so that the refrain, which is the argument, can still be heard. Whinfield's "pagodas" is replaced by the literal "idol temple".*
 
-### 0244. Quatrains of Omar Khayyam (Whinfield): Seek a Heart (XVIII-XX)
+### 0252. Quatrains of Omar Khayyam (Whinfield): Seek a Heart (XVIII-XX)
 
 **Poet:** Omar Khayyam (1048–1131) · **Origin:** Persia (Nishapur) · **Date:** 11th–12th century · **Translation:** From Persian by E. H. Whinfield (1883)  
 *Source: The Quatrains of Omar Khayyám, Persian text with an English verse translation by E. H. Whinfield (Trübner, 1883), quatrains 18-20; en.wikisource.org/wiki/Quatrains_of_Omar_Khayyam_(tr._Whinfield,_1883)/Quatrains_1-100*
@@ -8536,7 +8706,7 @@ you too, by night and day, be ruined with wine.
 
 *Translator's note: The Persian word kharab means both "in ruins" and "dead drunk", and the last quatrain sets the ruined world beside the ruined drinker; the English keeps "ruin" and "ruined" in both places so the joke survives. In the first quatrain the repeated "win" stands for the Persian refrain daryab, "reach, take hold of".*
 
-### 0245. Rubáiyát of Omar Khayyám: Dawn and the Wine of Spring (I, II, VII)
+### 0253. Rubáiyát of Omar Khayyám: Dawn and the Wine of Spring (I, II, VII)
 
 **Poet:** Omar Khayyam (1048–1131) · **Origin:** Persia (Nishapur) · **Date:** 11th–12th century · **Translation:** From Persian by Edward FitzGerald  
 *Source: Rubáiyát of Omar Khayyám (Bernard Quaritch, 1859 First Edition)*
@@ -8558,7 +8728,7 @@ To fly—and Lo! the Bird is on the Wing.
 
 **Editorial Note:** Selected quatrains (I, II, VII) from Edward FitzGerald's 1859 first edition.
 
-### 0246. Rubáiyát of Omar Khayyám: Heart's Desire and the Empty Glass (LXXII, LXXIII, LXXV)
+### 0254. Rubáiyát of Omar Khayyám: Heart's Desire and the Empty Glass (LXXII, LXXIII, LXXV)
 
 **Poet:** Omar Khayyam (1048–1131) · **Origin:** Persia (Nishapur) · **Date:** 11th–12th century · **Translation:** From Persian by Edward FitzGerald  
 *Source: Rubáiyát of Omar Khayyám (Bernard Quaritch, 1859 First Edition)*
@@ -8580,7 +8750,7 @@ Where I made one—turn down an empty Glass!
 
 **Editorial Note:** Selected quatrains (LXXII, LXXIII, LXXV) from Edward FitzGerald's 1859 first edition.
 
-### 0247. Rubáiyát of Omar Khayyám: Paradise Enow and the Fleeting Hour (XI, XII, XXVI)
+### 0255. Rubáiyát of Omar Khayyám: Paradise Enow and the Fleeting Hour (XI, XII, XXVI)
 
 **Poet:** Omar Khayyam (1048–1131) · **Origin:** Persia (Nishapur) · **Date:** 11th–12th century · **Translation:** From Persian by Edward FitzGerald  
 *Source: Rubáiyát of Omar Khayyám (Bernard Quaritch, 1859 First Edition)*
@@ -8621,7 +8791,7 @@ a tulip, once it withers, never blooms again.
 
 *Translator's note: Persian quatrains often repeat a word after the rhyme, and in the second poem that word is "sweet", so I kept the repetition rather than inventing English rhymes. The cash-and-credit image is the poet's own: pleasure now is money in hand, while paradise is only a promise, like a drum that sounds best from a distance.*
 
-### 0248. Rubáiyát of Omar Khayyám: The Muezzín and the Moving Finger (XXIV, XXVII, LI)
+### 0256. Rubáiyát of Omar Khayyám: The Muezzín and the Moving Finger (XXIV, XXVII, LI)
 
 **Poet:** Omar Khayyam (1048–1131) · **Origin:** Persia (Nishapur) · **Date:** 11th–12th century · **Translation:** From Persian by Edward FitzGerald  
 *Source: Rubáiyát of Omar Khayyám (Bernard Quaritch, 1859 First Edition)*
@@ -8643,7 +8813,7 @@ Nor all thy Tears wash out a Word of it.
 
 **Editorial Note:** Selected quatrains (XXIV, XXVII, LI) from Edward FitzGerald's 1859 first edition.
 
-### 0249. Three Heian Women's Tanka (Ono no Komachi, Lady Ise & Ukon)
+### 0257. Three Heian Women's Tanka (Ono no Komachi, Lady Ise & Ukon)
 
 **Poet:** Ono no Komachi, Lady Ise & Ukon (9th–10th c. CE) · **Origin:** Japan · **Date:** 9th–10th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -8688,7 +8858,7 @@ I fear for your life.
 
 *Translator's note: Komachi's poem turns on two puns, "furu" (to pass time / rain falling) and "nagame" (gazing in thought / long rains); the translation keeps both by letting the rain fall while her life passes. Her faded flowers also stand for her looks, which the poem never says outright, so neither does the English.*
 
-### 0250. A Boat in Spring on Jo-ya Lake
+### 0258. A Boat in Spring on Jo-ya Lake
 
 **Poet:** Qiwu Qian (692–c. 749 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8719,7 +8889,7 @@ I would rather be an old man holding a fishing rod.
 
 *Translator's note: Ruoye is a creek, not a lake, and the journey follows its windings by night; I kept the moon "behind me" so the reader feels the boat moving forward into the dark.*
 
-### 0251. I Have Made Thee the Companion of My Heart
+### 0259. I Have Made Thee the Companion of My Heart
 
 **Poet:** Rābiʿa al-ʿAdawiyya (c. 717–801) · **Origin:** Iraq · **Date:** 8th century · **Translation:** From Arabic by Margaret Smith  
 *Source: Rābiʿa the Mystic and Her Fellow-Saints in Islām (Cambridge University Press, 1928)*
@@ -8736,7 +8906,7 @@ my body keeps my visitors company, but the one my heart loves keeps me company i
 
 *Translator's note: The Arabic uses two words from the same root for "keeping company", and I repeat "company" to match. "You" is in lower case because Arabic has no capitals, and the poem reads both as a love lyric and as a prayer to God.*
 
-### 0252. Two Loves
+### 0260. Two Loves
 
 **Poet:** Rābiʿa al-ʿAdawiyya (c. 717–801) · **Origin:** Iraq · **Date:** 8th century · **Translation:** From Arabic by Margaret Smith  
 *Source: Rābiʿa the Mystic and Her Fellow-Saints in Islām (Cambridge University Press, 1928)*
@@ -8759,7 +8929,7 @@ No praise is mine for this or that: the praise for this and that is due to you.
 
 *Translator's note: Every line of the Arabic rhymes on *-ka*, which is the word "you", so every English line ends on "you" as well. The older version called the first love "selfish", but the Arabic word means passionate longing, with no blame attached.*
 
-### 0253. Bani Adam (The Children of Adam)
+### 0261. Bani Adam (The Children of Adam)
 
 **Poet:** Saadi of Shiraz (c. 1210–c. 1291) · **Origin:** Persia (Shiraz) · **Date:** 1258 · **Translation:** From Persian by Edward Backhouse Eastwick  
 *Source: The Gulistān; or, Rose-Garden of Shekh Muslihu'd-dīn Sādī of Shīrāz (Stephen Austin, 1852)*
@@ -8786,7 +8956,7 @@ do not deserve the name of human.
 
 *Translator's note: This text says the children of Adam are "limbs of one another", not the better-known "limbs of one body", and the translation keeps that sense of mutual belonging. The Persian word for "human", *ādami*, echoes Adam's name, so the last line turns back on the first.*
 
-### 0254. The Raindrop and the Pearl
+### 0262. The Raindrop and the Pearl
 
 **Poet:** Saadi of Shiraz (c. 1210–c. 1291) · **Origin:** Persia (Shiraz) · **Date:** 1257 · **Translation:** From Persian by George S. Davie  
 *Source: The Garden of Fragrance: Being a Complete Translation of the Bostán of Sádi (Kegan Paul, Trench & Co., 1882)*
@@ -8824,7 +8994,7 @@ the branch heavy with fruit bows its head to the ground.
 
 *Translator's note: The heart of the parable is a play on "being" and "not being". The drop says that beside the sea it does not exist, and it comes to exist by knocking "at the door of nothing", so I kept those words plain and linked. Older verse versions stop at the pearl; this one keeps Saadi's two closing couplets, which draw the moral.*
 
-### 0255. Three Mountain & Moon Tanka (Saigyō, Jakuren & Shun'e)
+### 0263. Three Mountain & Moon Tanka (Saigyō, Jakuren & Shun'e)
 
 **Poet:** Saigyō & Shinkokinshū Monk Poets (12th c. CE) · **Origin:** Japan · **Date:** 12th c. CE · **Translation:** From Classical Japanese by William N. Porter (1909)  
 *Source: Public Domain (Wikisource / A Hundred Verses from Old Japan, 1909)*
@@ -8869,7 +9039,7 @@ are heartless to me.
 
 *Translator's note: Saigyō's question expects the answer "no": the moon is not the cause of his grief, yet his tears behave as if it were. Jakuren's poem ends on a bare noun phrase, a still picture rather than a statement, and the translation keeps it as a fragment.*
 
-### 0256. The Song of Roland: The Death of Roland (Laisse CLXXV)
+### 0264. The Song of Roland: The Death of Roland (Laisse CLXXV)
 
 **Poet:** Turoldus (fl. late 11th century) · **Origin:** France (Normandy / Île-de-France) · **Date:** c. 1100 · **Translation:** From Old French by C. K. Scott Moncrieff  
 *Source: The Song of Roland, translated by C. K. Scott Moncrieff (1919), Laisse CLXXV (Wikisource)*
@@ -8900,7 +9070,7 @@ Angels come down from heaven to him.
 
 *Translator's note: Roland holds out his right glove to God as a vassal hands his glove to his lord, giving himself up to God's service. I kept the plain, abrupt sentences and the poem's shifts between "feels" and "has struck", and did not force the single vowel-sound that ends every line in the Old French.*
 
-### 0257. Verses Embroidered on Her Garment
+### 0265. Verses Embroidered on Her Garment
 
 **Poet:** Wallāda bint al-Mustakfī (c. 1001–1091) · **Origin:** Al-Andalus (Spain) · **Date:** 11th century · **Translation:** From Arabic by A. R. Nykl  
 *Source: Hispano-Arabic Poetry and its Relations with the Old Provençal Troubadours (1946)*
@@ -8919,7 +9089,7 @@ I let my lover have the open field of my cheek, and give my kiss to anyone who w
 
 *Translator's note: Tradition says that each of these two lines was embroidered on one side of the princess's robe. "The open field of my cheek" translates an Arabic word for an open courtyard, which suggests a cheek offered freely and in full view.*
 
-### 0258. When the Evening Descends
+### 0266. When the Evening Descends
 
 **Poet:** Wallāda bint al-Mustakfī (c. 1001–1091) · **Origin:** Al-Andalus (Spain) · **Date:** 11th century · **Translation:** From Arabic by A. R. Nykl  
 *Source: Hispano-Arabic Poetry and its Relations with the Old Provençal Troubadours (1946)*
@@ -8938,7 +9108,7 @@ What you've stirred in me, if the sun felt it, she would not shine, the full moo
 
 *Translator's note: Wallāda never names what she feels ("what you've stirred in me"), and I leave it unnamed. The Arabic verb for the stars' movement means specifically "to travel by night", which is the journey she is about to make herself.*
 
-### 0259. A Sigh in the Court of Perpetual Faith
+### 0267. A Sigh in the Court of Perpetual Faith
 
 **Poet:** Wang Changling (698–756 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8957,7 +9127,7 @@ which still flies in carrying the light of the morning sun.
 
 *Translator's note: The speaker recalls Lady Ban, a Han consort who lost the emperor's favour and compared herself to a round fan put away in autumn. The crow is black and ugly, but it comes from where the sun, the emperor's favour, is shining, and that is the bitter point I kept.*
 
-### 0260. A Song of the Spring Palace
+### 0268. A Song of the Spring Palace
 
 **Poet:** Wang Changling (698–756 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -8976,7 +9146,7 @@ spring is cold outside the blinds, and she is given a brocade robe.
 
 *Translator's note: The new favourite is the singer and dancer from Princess Pingyang's household who caught the Han emperor's eye, not the princess herself. The poem never names the neglected woman who watches all this, and neither do I.*
 
-### 0261. A Farmhouse on the Wêi River
+### 0269. A Farmhouse on the Wêi River
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9007,7 +9177,7 @@ and sadly hum the old song "Why Not Go Home?"
 
 *Translator's note: The song in the last line is an ode from the ancient Book of Songs whose refrain asks "why not go home?"; naming it by that refrain lets English readers hear the official's longing to give up his post without a footnote in the verse.*
 
-### 0262. A Green Stream
+### 0270. A Green Stream
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9042,7 +9212,7 @@ dropping a line, and let that be all.
 
 *Translator's note: The ninth line says the poet's heart is at ease, not pure, as older versions have it: the stream and the mind are matched in calm, and the closing "let that be all" is a quiet wish to end his days fishing there.*
 
-### 0263. A Message from My Lodge at Wang-ch'üan
+### 0271. A Message from My Lodge at Wang-ch'üan
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9069,7 +9239,7 @@ singing wild songs in front of Five Willows.
 
 *Translator's note: In the last couplet Wang Wei casts his friend Pei Di as Jieyu, the madman of Chu who sang mocking songs at Confucius, and himself as "Mr Five Willows", the recluse-poet Tao Yuanming; it is a scene happening now, not a wish, so the names stay and the tense stays present.*
 
-### 0264. A Message to Commissioner Li at Tsü-chou
+### 0272. A Message to Commissioner Li at Tsü-chou
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9096,7 +9266,7 @@ you can't simply rest on the great men of the past.
 
 *Translator's note: Wen Weng was a Han-dynasty governor who civilised this remote region by founding schools; the last line tells the new prefect not to lean on that famous legacy but to earn his own, the reverse of how it has sometimes been read.*
 
-### 0265. A Parting
+### 0273. A Parting
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9115,7 +9285,7 @@ will you come back, my noble friend, or not?
 
 *Translator's note: "Noble friend" renders wangsun, "a prince's grandson", which echoes an ancient song in which the young lord wanders off and does not return while the spring grass grows thick; the poem leaves its final question open, and so does the translation.*
 
-### 0266. A Song at Wêi-ch'êng
+### 0274. A Song at Wêi-ch'êng
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9134,7 +9304,7 @@ west of the Yang Pass there are no old friends.
 
 *Translator's note: The third line is the speaker urging his friend to drink, not a shared toast; the Yang Pass was the gateway to the western frontier, so the last line is both the reason for that last cup and a plain statement of how alone the traveller will be.*
 
-### 0267. A Song of a Girl from Lo-yang
+### 0275. A Song of a Girl from Lo-yang
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9185,7 +9355,7 @@ poor and humble, washing silk herself at the riverside?
 
 *Translator's note: Shi Chong was a byword for extravagance, "Jade" is the name of a low-born concubine in an old song, and the girl from Yue recalls Xi Shi, the great beauty found washing silk by a river; the names are kept because the satire depends on that final turn from pampered luxury to unseen worth.*
 
-### 0268. A Song of an Autumn Night
+### 0276. A Song of an Autumn Night
 
 **Poet:** Wang Wei (c. 699–761 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9204,7 +9374,7 @@ afraid of the empty room, unable to bear going back.
 
 *Translator's note: The poem never says she is lonely; it shows her ignoring the cold and playing late to avoid the empty room, and the translation keeps that indirection, adding only the "she" that English needs.*
 
-### 0269. A Farewell in the Evening Rain
+### 0277. A Farewell in the Evening Rain
 
 **Poet:** Wei Yingwu (737–792 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9231,7 +9401,7 @@ the tears on my collar are like loose threads of rain.
 
 *Translator's note: The poem was written on a set topic, "evening rain", so the rain runs through every line until the farewell tears become part of it; I kept the middle couplets in matched pairs as the Chinese has them.*
 
-### 0270. A Greeting on the Huai River to My Old Friends from Liang-ch'üan
+### 0278. A Greeting on the Huai River to My Old Friends from Liang-ch'üan
 
 **Poet:** Wei Yingwu (737–792 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9258,7 +9428,7 @@ when here on the Huai I face the autumn hills?
 
 *Translator's note: The last couplet is a question and its answer: the poet asks why he should leave, and the autumn hills on the Huai are his reason to stay. The old version turned it into an invitation to travel together, which the Chinese does not say.*
 
-### 0271. A Poem to a Taoist Hermit on Ch'üan-chiao Mountain
+### 0279. A Poem to a Taoist Hermit on Ch'üan-chiao Mountain
 
 **Poet:** Wei Yingwu (737–792 CE) · **Origin:** Tang Dynasty China · **Date:** 8th c. CE · **Translation:** From Classical Chinese by Witter Bynner and Jiang Kanghu (1929)  
 *Source: Public Domain (Wikisource / The Jade Mountain, 1929)*
@@ -9285,7 +9455,7 @@ where would I look for his tracks?
 
 *Translator's note: Boiling white stones for food is a Daoist recluse's practice, after a legendary immortal who lived on them; I left it unexplained in the poem, as the Chinese does, rather than turning it into ordinary cooking.*
 
-### 0272. Atsumori (Nō Play): Final Chorus
+### 0280. Atsumori (Nō Play): Final Chorus
 
 **Poet:** Zeami Motokiyo (c. 1363–c. 1443) · **Origin:** Japan (Muromachi Period) · **Date:** c. 1400 · **Translation:** From Japanese by Arthur Waley  
 *Source: The No Plays of Japan, translated by Arthur Waley (1921): Atsumori (Wikisource)*
@@ -9319,7 +9489,7 @@ the priest calls on the Buddha's name to mourn him, and so—
 
 *Translator's note: The ghost of Atsumori relives his death and meets the man who killed him, now a priest praying for his soul. I render 因果 as "cause and effect" rather than a "wheel of fate", since the point is Buddhist karma, and I let the excerpt break off mid-sentence, as the Japanese does.*
 
-### 0273. The Damask Drum (Nō Play): The Evening Bell
+### 0281. The Damask Drum (Nō Play): The Evening Bell
 
 **Poet:** Zeami Motokiyo (c. 1363–c. 1443) · **Origin:** Japan (Muromachi Period) · **Date:** c. 1400 · **Translation:** From Japanese by Arthur Waley  
 *Source: The No Plays of Japan, translated by Arthur Waley (1921): The Damask Drum (Wikisource)*
@@ -9345,7 +9515,7 @@ The echo of the drum shall roll.
 
 ## Part III: Early Modern & Renaissance (1500 – 1700 CE)
 
-### 0274. The Garden (Stanza VI)
+### 0282. The Garden (Stanza VI)
 
 **Poet:** Andrew Marvell (1621–1678) · **Origin:** England · **Date:** 1681  
 *Source: Public Domain (Miscellaneous Poems, 1681; LitCharts / Wikisource)*
@@ -9361,7 +9531,7 @@ To a green thought in a green shade.
 
 **Editorial Note:** Stanza VI (lines 41–48) of 'The Garden' from Miscellaneous Poems (1681), excerpted to fit the anthology length limit.
 
-### 0275. The Mower to the Glow-Worms
+### 0283. The Mower to the Glow-Worms
 
 **Poet:** Andrew Marvell (1621–1678) · **Origin:** England · **Date:** 1681  
 *Source: Public Domain (Miscellaneous Poems, 1681; Poetry Archive / Wikisource)*
@@ -9386,7 +9556,7 @@ Since Juliana here is come,
 For she my mind hath so displac'd  
 That I shall never find my home.
 
-### 0276. To His Coy Mistress (Opening)
+### 0284. To His Coy Mistress (Opening)
 
 **Poet:** Andrew Marvell (1621–1678) · **Origin:** England · **Date:** c. 1650 (pub. 1681)  
 *Source: Public Domain (Wikisource / Miscellaneous Poems, 1681)*
@@ -9414,7 +9584,7 @@ Nor would I love at lower rate.
 
 **Editorial Note:** Opening 20 lines (Part I) of Marvell's 46-line carpe diem masterpiece (1681).
 
-### 0277. To Her Father with Some Verses
+### 0285. To Her Father with Some Verses
 
 **Poet:** Anne Bradstreet (1612–1672) · **Origin:** Colonial America · **Date:** c. 1650–1678  
 *Source: Public Domain (PoetryDB)*
@@ -9434,7 +9604,7 @@ But as I can, I'll pay it while I live;
 Such is my bond, none can discharge but I,  
 Yet paying is not paid until I die.
 
-### 0278. To My Dear and Loving Husband
+### 0286. To My Dear and Loving Husband
 
 **Poet:** Anne Bradstreet (1612–1672) · **Origin:** Colonial America · **Date:** c. 1650–1678  
 *Source: Public Domain (PoetryDB)*
@@ -9452,7 +9622,7 @@ The heavens reward thee manifold, I pray.
 Then while we live, in love let's so persever  
 That when we live no more, we may live ever.
 
-### 0279. Herodias Daughter presenting to her Mother St. John's Head in a Charger, also Painted by her self
+### 0287. Herodias Daughter presenting to her Mother St. John's Head in a Charger, also Painted by her self
 
 **Poet:** Anne Killigrew (1660–1685) · **Origin:** England · **Date:** 1686  
 *Source: Public Domain (PoetryDB)*
@@ -9471,7 +9641,7 @@ See how his Head reposes in my Arms.
 Come, joyn then with me in my just Transport,  
 Who thus have brought the Hermite to the Court.
 
-### 0280. St. John Baptist Painted by her self in the Wilderness, with Angels appearing to him, and with a Lamb by him
+### 0288. St. John Baptist Painted by her self in the Wilderness, with Angels appearing to him, and with a Lamb by him
 
 **Poet:** Anne Killigrew (1660–1685) · **Origin:** England · **Date:** 1686  
 *Source: Public Domain (PoetryDB)*
@@ -9485,7 +9655,7 @@ My Pallet the kind Earth doth lend:
 Excess and Grandure I decline,  
 M'Associates onely are Divine.
 
-### 0281. Love Armed
+### 0289. Love Armed
 
 **Poet:** Aphra Behn (1640–1689) · **Origin:** England · **Date:** 1676  
 *Source: Public Domain (Abdelazer, 1676; Luminarium)*
@@ -9508,7 +9678,7 @@ And set him up a deity;
 But my poor heart alone is harm'd,  
 Whilst thine the victor is, and free.
 
-### 0282. Song: On Her Loving Two Equally
+### 0290. Song: On Her Loving Two Equally
 
 **Poet:** Aphra Behn (1640–1689) · **Origin:** England · **Date:** 1682  
 *Source: Public Domain (The False Count, 1682; Poetry Archive / Best-Poems)*
@@ -9534,7 +9704,7 @@ But which, O Cupid, wilt thou take?
 If Damon's, all my hopes are crost;  
 Or that of my Alexis, I am lost.
 
-### 0283. The Willing Mistress
+### 0291. The Willing Mistress
 
 **Poet:** Aphra Behn (1640–1689) · **Origin:** England · **Date:** 1684  
 *Source: Public Domain (Poems upon Several Occasions, 1684; Wikisource)*
@@ -9559,7 +9729,7 @@ That which I dare not name.
 
 **Editorial Note:** Opening 16 lines (of 24) of 'The Willing Mistress' (Poems upon Several Occasions, 1684), excerpted to fit the 20-line anthology limit.
 
-### 0284. It Is Not Growing Like a Tree
+### 0292. It Is Not Growing Like a Tree
 
 **Poet:** Ben Jonson (1572–1637) · **Origin:** England · **Date:** 1616  
 *Source: Public Domain (PoetryDB)*
@@ -9575,7 +9745,7 @@ It was the plant and flower of light.
 In small proportions we just beauties see;  
 And in short measures life may perfect be.
 
-### 0285. Song from the Silent Woman
+### 0293. Song from the Silent Woman
 
 **Poet:** Ben Jonson (1572–1637) · **Origin:** England · **Date:** 1616  
 *Source: Public Domain (PoetryDB)*
@@ -9594,7 +9764,7 @@ Such sweet neglect more taketh me
 Than all th' adulteries of art:  
 They strike mine eyes, but not my heart.
 
-### 0286. Song to Celia - II
+### 0294. Song to Celia - II
 
 **Poet:** Ben Jonson (1572–1637) · **Origin:** England · **Date:** 1616  
 *Source: Public Domain (PoetryDB)*
@@ -9617,7 +9787,7 @@ But thou thereon didst only breathe,
 Since when it grows, and smells, I swear,  
    Not of itself, but thee.
 
-### 0287. Song to Diana
+### 0295. Song to Diana
 
 **Poet:** Ben Jonson (1572–1637) · **Origin:** England · **Date:** 1616  
 *Source: Public Domain (PoetryDB)*
@@ -9643,7 +9813,7 @@ Space to breathe, how short soever:
 Thou that mak'st a day of night,  
 Goddess excellently bright.
 
-### 0288. Volpone: Hymn to Gold (Act I, Scene 1)
+### 0296. Volpone: Hymn to Gold (Act I, Scene 1)
 
 **Poet:** Ben Jonson (1572–1637) · **Origin:** England · **Date:** 1606  
 *Source: Volpone; or, The Fox (1607), Act I, Scene 1 (Wikisource)*
@@ -9664,7 +9834,7 @@ Of sacred treasure in this blessed room.
 
 **Editorial Note:** Volpone's opening blank-verse adoration of his hoard of gold.
 
-### 0289. Doctor Faustus: 'Was this the face that launched a thousand ships'
+### 0297. Doctor Faustus: 'Was this the face that launched a thousand ships'
 
 **Poet:** Christopher Marlowe (1564–1593) · **Origin:** England · **Date:** c. 1592  
 *Source: The Tragical History of Doctor Faustus (1604), Act V, Scene 1*
@@ -9686,7 +9856,7 @@ And none but thou shalt be my paramour!
 
 **Editorial Note:** Faustus's ecstatic apostrophe to the spirit of Helen of Troy before his final hour.
 
-### 0290. Doctor Faustus: Final Soliloquy
+### 0298. Doctor Faustus: Final Soliloquy
 
 **Poet:** Christopher Marlowe (1564–1593) · **Origin:** England · **Date:** c. 1592  
 *Source: The Tragical History of Doctor Faustus (1604), Act V, Scene 2*
@@ -9704,7 +9874,7 @@ O lente, lente currite, noctis equi!
 
 **Editorial Note:** Opening lines of Faustus's closing midnight soliloquy as the clock strikes eleven.
 
-### 0291. The Passionate Shepherd to His Love (Stanzas I–IV)
+### 0299. The Passionate Shepherd to His Love (Stanzas I–IV)
 
 **Poet:** Christopher Marlowe (1564–1593) · **Origin:** England · **Date:** 1599  
 *Source: Public Domain (PoetryDB / The Passionate Pilgrim, 1599)*
@@ -9731,7 +9901,7 @@ With buckles of the purest gold;
 
 **Editorial Note:** Opening four quatrains (16 of 24 lines) of Marlowe's famous Elizabethan pastoral invitation.
 
-### 0292. Amoretti LXXIV: Most Happy Letters
+### 0300. Amoretti LXXIV: Most Happy Letters
 
 **Poet:** Edmund Spenser (1552–1599) · **Origin:** England · **Date:** 1595  
 *Source: Public Domain (PoetryDB)*
@@ -9751,7 +9921,7 @@ Of all alive most worthy to be praised.
 Ye three Elizabeths for ever live,  
 That three such graces did unto me give.
 
-### 0293. Amoretti LXXV: One Day I Wrote Her Name
+### 0301. Amoretti LXXV: One Day I Wrote Her Name
 
 **Poet:** Edmund Spenser (1552–1599) · **Origin:** England · **Date:** 1595  
 *Source: Public Domain (PoetryDB)*
@@ -9771,7 +9941,7 @@ And in the heavens write your glorious name:
 Where whenas death shall all the world subdue,  
 Our love shall live, and later life renew."
 
-### 0294. Sonnet 30 (Fire and Ice)
+### 0302. Sonnet 30 (Fire and Ice)
 
 **Poet:** Edmund Spenser (1552–1599) · **Origin:** England · **Date:** 1595  
 *Source: Public Domain (PoetryDB)*
@@ -9794,7 +9964,7 @@ should kindle fire by wonderful device?
 Such is the pow'r of love in gentle mind  
 that it can alter all the course of kind.
 
-### 0295. Sonnet 54
+### 0303. Sonnet 54
 
 **Poet:** Edmund Spenser (1552–1599) · **Origin:** England · **Date:** 1595  
 *Source: Public Domain (PoetryDB)*
@@ -9814,7 +9984,7 @@ She laughs and hardens evermore her heart.
 What then can move her? if nor merth nor mone,  
 She is no woman, but a senceless stone.
 
-### 0296. Sonnet 75
+### 0304. Sonnet 75
 
 **Poet:** Edmund Spenser (1552–1599) · **Origin:** England · **Date:** 1595  
 *Source: Public Domain (PoetryDB)*
@@ -9834,7 +10004,7 @@ And in the heavens wryte your glorious name.
 Where whenas death shall all the world subdew,  
 Our love shall live, and later life renew."
 
-### 0297. The Faerie Queene, Book I, Canto I: The Redcrosse Knight
+### 0305. The Faerie Queene, Book I, Canto I: The Redcrosse Knight
 
 **Poet:** Edmund Spenser (c. 1552–1599) · **Origin:** England · **Date:** 1590  
 *Source: The Faerie Queene (1590), Book I, Canto I, Stanzas 1–2 (Wikisource)*
@@ -9860,7 +10030,7 @@ Yet nothing did he dread, but euer was ydrad.
 
 **Editorial Note:** First two Spenserian stanzas of The Faerie Queene, introducing the Knight of Holiness.
 
-### 0298. Three Haiku of Owl, Moon & Dragon-Fly
+### 0306. Three Haiku of Owl, Moon & Dragon-Fly
 
 **Poet:** Enomoto Kikaku (1661–1707) · **Origin:** Japan · **Date:** 17th c. (trans. 1901–1914) · **Translation:** From Japanese by William N. Porter (1911), Yone Noguchi (1914) & Lafcadio Hearn (1901)  
 *Source: Public Domain (A Year of Japanese Epigrams, 1911; The Spirit of Japanese Poetry, 1914; A Japanese Miscellany, 1901)*
@@ -9877,7 +10047,7 @@ A red dragon-fly,—
 Tear off its wings,  
 A pimento!
 
-### 0299. Sonnet CCCXI (Deeply Repentant of My Sinful Ways)
+### 0307. Sonnet CCCXI (Deeply Repentant of My Sinful Ways)
 
 **Poet:** Gaspara Stampa (1523–1554) · **Origin:** Italy · **Date:** 1554 · **Translation:** From Italian by Lorna de' Lucchi  
 *Source: Public Domain (Lorna de' Lucchi, An Anthology of Italian Poems 13th–19th Century, 1922)*
@@ -9922,7 +10092,7 @@ sweet Lord, do not abandon me to die!
 
 *Translator's note: Stampa builds the whole octave as one long approach that only reaches its verb, "I turn", at line 9, and I kept that suspended sentence. Her image of drowning in the open sea, which older versions dropped, is kept in "the deep" and "never land".*
 
-### 0300. Sonnet VI (Ladies, Who of My Lord Would Fain Be Told)
+### 0308. Sonnet VI (Ladies, Who of My Lord Would Fain Be Told)
 
 **Poet:** Gaspara Stampa (1523–1554) · **Origin:** Italy · **Date:** 1554 · **Translation:** From Italian by Lorna de' Lucchi  
 *Source: Public Domain (Lorna de' Lucchi, An Anthology of Italian Poems 13th–19th Century, 1922)*
@@ -9967,7 +10137,7 @@ can't move her cruel lover to show grace.
 
 *Translator's note: The sonnet is a matched pair of portraits, his in the octave and hers in the sestet, and I kept that mirror and Stampa's wry "poor me" in the middle of the praise. "Show grace" is meant in the courtly sense: to grant mercy to a lover.*
 
-### 0301. Church Music
+### 0309. Church Music
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (PoetryDB)*
@@ -9987,7 +10157,7 @@ Sure I shall do so, and much more:
 But if I travel in your company,  
 You know the way to heaven's door.
 
-### 0302. Easter Wings
+### 0310. Easter Wings
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (PoetryDB)*
@@ -10014,7 +10184,7 @@ Lord, who createdst man in wealth and store,
      For, if I imp my wing on thine,  
    Affliction shall advance the flight in me.
 
-### 0303. H. Baptism
+### 0311. H. Baptism
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (PoetryDB)*
@@ -10034,7 +10204,7 @@ You taught the book of life my name, that so
 What ever future sins should me miscall,  
 Your first acquaintance might discredit all.
 
-### 0304. Life
+### 0312. Life
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (PoetryDB)*
@@ -10060,7 +10230,7 @@ I follow straight without complaints or grief,
 Since if my sent be good, I care not, if  
 It be as short as yours.
 
-### 0305. Love (III)
+### 0313. Love (III)
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (Wikisource / The Temple, 1633)*
@@ -10086,7 +10256,7 @@ My deare, then I will serve.
 You must sit down, sayes Love, and taste my meat:  
 So I did sit and eat.
 
-### 0306. Nature
+### 0314. Nature
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (PoetryDB)*
@@ -10112,7 +10282,7 @@ Is sapless grown,
 And a much fitter stone  
 To hide my dust, than thee to hold.
 
-### 0307. Prayer
+### 0315. Prayer
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (PoetryDB)*
@@ -10132,7 +10302,7 @@ The milkie way, the bird of Paradise,
 Church-bels beyond the starres heard, the souls bloud,  
 The land of spices; something understood.
 
-### 0308. Sin's Round
+### 0316. Sin's Round
 
 **Poet:** George Herbert (1593–1633) · **Origin:** Wales / England · **Date:** 1633  
 *Source: Public Domain (PoetryDB)*
@@ -10159,7 +10329,7 @@ New thoughts of sinning:
 wherefore, to my shame,  
 Sorry I am, my God, sorry I am.
 
-### 0309. Peace
+### 0317. Peace
 
 **Poet:** Henry Vaughan (1621–1695) · **Origin:** Wales · **Date:** 1650  
 *Source: Public Domain (PoetryDB)*
@@ -10185,7 +10355,7 @@ For none can thee secure,
 But One, who never changes,  
 Thy God, thy life, thy cure.
 
-### 0310. Blue-green stream (Sijo)
+### 0318. Blue-green stream (Sijo)
 
 **Poet:** Hwang Jini (c. 1506–1567) · **Origin:** Korea · **Date:** 16th century (trans. 1971) · **Translation:** From Korean by Richard Rutt  
 *Source: The Bamboo Grove: An Introduction to Sijo (University of California Press, 1971)*
@@ -10207,7 +10377,7 @@ A bright moon fills the empty hills. Why not rest awhile, then go?
 
 *Translator's note: I keep the sijo's three long lines rather than breaking them into six. The poem hides two names: "jade stream" is Byeokgyesu, a royal kinsman who boasted he would ride past Hwang Jini without a glance, and "bright moon" is her own professional name, Myeongwol; I left both in lower case so the poem reads first as a landscape, as it does in Korean.*
 
-### 0311. I cut in two a long November night (Sijo)
+### 0319. I cut in two a long November night (Sijo)
 
 **Poet:** Hwang Jini (c. 1506–1567) · **Origin:** Korea · **Date:** 16th century (trans. 2002) · **Translation:** From Korean by Peter H. Lee  
 *Source: The Columbia Anthology of Traditional Korean Poetry (Columbia University Press, 2002)*
@@ -10229,7 +10399,7 @@ then on the night my love comes, I'll unroll it, fold by fold.
 
 *Translator's note: Hwang Jini cuts out the night's "waist", its middle, and I kept that bodily word, along with the paired doublets that coil the night away and unwind it again. The night belongs to the eleventh lunar month, the month of the winter solstice, so I call it midwinter rather than November.*
 
-### 0312. Phaedra, Act I, Scene 3: Phaedra's Confession
+### 0320. Phaedra, Act I, Scene 3: Phaedra's Confession
 
 **Poet:** Jean Racine (1639–1699) · **Origin:** France · **Date:** 1677 · **Translation:** From French by Robert Bruce Boswell  
 *Source: The Dramatic Works of Jean Racine, translated by Robert Bruce Boswell (1890): Phaedra, Act I, Scene 3 (Wikisource)*
@@ -10275,7 +10445,7 @@ my eyes found him again in his father's features.
 
 *Translator's note: Racine wrote in rhymed twelve-syllable couplets; I used blank verse, the line of English classical drama, so the speech could keep every image in order without rhyme forcing extra words. "Worshipped" for "adorais" keeps his irony: at Venus's altar Phaedra is really praying to Hippolytus.*
 
-### 0313. A shadow strikes the water below (Sijo)
+### 0321. A shadow strikes the water below (Sijo)
 
 **Poet:** Jeong Cheol (1536–1593) · **Origin:** Korea · **Date:** 16th century · **Translation:** From Korean by Sejong Cultural Society  
 *Source: Sejong Cultural Society Sijo Anthology*
@@ -10294,7 +10464,7 @@ With his hand he points to the white clouds, and goes on without a word.
 
 *Translator's note: The monk's whole answer is a gesture: he points to the white clouds, an old Buddhist image of a life without fixed home, and I have left it unexplained, as Jeong Cheol does. The Korean word for "points" can also mean "teaches", which is the quiet joke of the last line.*
 
-### 0314. Les Regrets, Sonnet IX (France, Mother of Arts)
+### 0322. Les Regrets, Sonnet IX (France, Mother of Arts)
 
 **Poet:** Joachim du Bellay (c. 1522–1560) · **Origin:** France · **Date:** 1558 · **Translation:** From French by A. S. Kline  
 *Source: A. S. Kline, Joachim du Bellay: Les Regrets (Poetry in Translation)*
@@ -10328,7 +10498,7 @@ and yet I'm not the worst one of the flock.
 
 *Translator's note: Du Bellay's "querelle" in line 7 is a plea or formal complaint, not a quarrel. I kept the pastoral frame of lamb, wolves and flock exactly, since the sting of the last line, an exile's wounded pride, depends on it.*
 
-### 0315. Translation from du Bellay (Les Regrets XXXI)
+### 0323. Translation from du Bellay (Les Regrets XXXI)
 
 **Poet:** Joachim du Bellay (c. 1522–1560) · **Origin:** France · **Date:** 1558 · **Translation:** From French by G. K. Chesterton  
 *Source: Public Domain (G. K. Chesterton, Poems, 1915; Wikisource)*
@@ -10375,7 +10545,7 @@ and more than sea air, the sweetness of Anjou.
 
 *Translator's note: I kept Du Bellay's "more... more" at the head of the sestet's lines, which is how the poem builds its case for home, and used "bold-faced" for the palaces' "front audacieux", which means both their grand façades and their arrogance.*
 
-### 0316. A Hymn: To God the Father
+### 0324. A Hymn: To God the Father
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10401,7 +10571,7 @@ Shall shine as he shines now and heretofore;
 And, having done that, thou hast done,  
 I fear no more.
 
-### 0317. A Valediction: Forbidding Mourning (Stanzas I & VII–IX)
+### 0325. A Valediction: Forbidding Mourning (Stanzas I & VII–IX)
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** 1633  
 *Source: Public Domain (Wikisource / Poems of John Donne, 1633)*
@@ -10428,7 +10598,7 @@ And makes me end where I begun.
 
 **Editorial Note:** Opening stanza plus the famous compass-conceit closing three stanzas (16 of 36 lines).
 
-### 0318. Holy Sonnet I: Thou Hast Made Me
+### 0326. Holy Sonnet I: Thou Hast Made Me
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10448,7 +10618,7 @@ That not one hour myself I can sustain.
 Thy grace may wing me to prevent his art,  
 And thou like adamant draw mine iron heart.
 
-### 0319. Holy Sonnet IV: Oh My Black Soul! Now Art Thou Summoned
+### 0327. Holy Sonnet IV: Oh My Black Soul! Now Art Thou Summoned
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10468,7 +10638,7 @@ And red with blushing, as thou art with sin;
 Or wash thee in Christ's blood, which hath this might  
 That being red, it dyes red souls to white
 
-### 0320. Holy Sonnet VI: This Is My Play's Last Scene, Here Heavens Appoint
+### 0328. Holy Sonnet VI: This Is My Play's Last Scene, Here Heavens Appoint
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10488,7 +10658,7 @@ So fall my sins that all may have their right
 Impute me righteous, thus purged of evil,  
 For thus I leave the world, the flesh, the devil.
 
-### 0321. Holy Sonnet VII: At the Round Earth's Imagined Corners Blow
+### 0329. Holy Sonnet VII: At the Round Earth's Imagined Corners Blow
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10508,7 +10678,7 @@ When we are there. Here on this lowly ground
 Teach me how to repent; for that's as good  
 As if Thou'dst sealed my pardon, with Thy blood.
 
-### 0322. Holy Sonnet X: Death Be Not Proud
+### 0330. Holy Sonnet X: Death Be Not Proud
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10528,7 +10698,7 @@ And better than thy stroke; why swell'st thou then ?
 One short sleep past, we wake eternally,  
 And death shall be no more; death, thou shalt die.
 
-### 0323. Holy Sonnet XIII: What If This Present Were the World's Last Night?
+### 0331. Holy Sonnet XIII: What If This Present Were the World's Last Night?
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10548,7 +10718,7 @@ A sign of rigour: so I say to thee,
 To wicked spirits are horrid shapes assigned,  
 This beauteous form assures a piteous mind.
 
-### 0324. Holy Sonnet XVII: Since She Whom I Loved
+### 0332. Holy Sonnet XVII: Since She Whom I Loved
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10568,7 +10738,7 @@ My love to saints and angels, things divine,
 but in they tender jealousy dost doubt  
 lest the world, flesh, yea, devil put thee out.
 
-### 0325. Holy Sonnet XVIII: Show me, dear Christ, thy Spouse, so bright and clear
+### 0333. Holy Sonnet XVIII: Show me, dear Christ, thy Spouse, so bright and clear
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10588,7 +10758,7 @@ And let mine amorous soul court thy mild dove,
 Who is most true and pleasing to thee then  
 When she's embraced and open to most men.
 
-### 0326. The Sun Rising (Stanzas I–II)
+### 0334. The Sun Rising (Stanzas I–II)
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** 1633  
 *Source: Public Domain (Wikisource / Poems of John Donne, 1633)*
@@ -10617,7 +10787,7 @@ And thou shalt hear, "All here in one bed lay."
 
 **Editorial Note:** First two ten-line stanzas (20 of 30 lines) of Donne's celebrated aubade.
 
-### 0327. Woman's Constancy
+### 0335. Woman's Constancy
 
 **Poet:** John Donne (1572–1631) · **Origin:** England · **Date:** c. 1609–1623  
 *Source: Public Domain (PoetryDB)*
@@ -10640,7 +10810,7 @@ Vain lunatic, against these 'scapes I could
       Which I abstain to do,  
 For by tomorrow, I may think so too.
 
-### 0328. Happy the Man
+### 0336. Happy the Man
 
 **Poet:** John Dryden (1631–1700) · **Origin:** England · **Date:** 1680s  
 *Source: Public Domain (PoetryDB)*
@@ -10654,7 +10824,7 @@ The joys I have possessed, in spite of fate, are mine.
 Not Heaven itself upon the past has power,  
 But what has been, has been, and I have had my hour.
 
-### 0329. How Soon Hath Time
+### 0337. How Soon Hath Time
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** 1630s–1658  
 *Source: Public Domain (PoetryDB)*
@@ -10674,7 +10844,7 @@ Toward which Time leads me, and the will of Heaven;
 All is, if I have grace to use it so,  
 As ever in my great Taskmaster's eye.
 
-### 0330. On His Deceased Wife
+### 0338. On His Deceased Wife
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** 1630s–1658  
 *Source: Public Domain (PoetryDB)*
@@ -10694,7 +10864,7 @@ So clear, as in no face with more delight.
    But O as to embrace me she enclin'd  
    I wak'd, she fled, and day brought back my night.
 
-### 0331. On the Religious Memory of Mrs. Catherine Thomson, my Christian Friend, Deceased Dec. 16, 1646
+### 0339. On the Religious Memory of Mrs. Catherine Thomson, my Christian Friend, Deceased Dec. 16, 1646
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** 1630s–1658  
 *Source: Public Domain (PoetryDB)*
@@ -10714,7 +10884,7 @@ And speak the truth of thee on glorious themes
 Before the Judge; who henceforth bid thee rest,  
 And drink thy fill of pure immortal streams.
 
-### 0332. Paradise Lost, Book I: 'The mind is its own place'
+### 0340. Paradise Lost, Book I: 'The mind is its own place'
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** 1667  
 *Source: Paradise Lost, Book I, lines 253–263*
@@ -10733,7 +10903,7 @@ Better to reign in hell than serve in heav'n.
 
 **Editorial Note:** Satan's defiant assertion of mental autonomy upon rising from the burning lake.
 
-### 0333. Paradise Lost, Book I: Invocation ('Of Man's First Disobedience')
+### 0341. Paradise Lost, Book I: Invocation ('Of Man's First Disobedience')
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** 1667  
 *Source: Paradise Lost (1667), Book I, lines 1–16 (Wikisource)*
@@ -10757,7 +10927,7 @@ Things unattempted yet in Prose or Rhime.
 
 **Editorial Note:** Opening sixteen lines of Paradise Lost (first edition text, preserving 'OF Mans First Disobedience').
 
-### 0334. Paradise Lost, Book XII: The World Was All Before Them
+### 0342. Paradise Lost, Book XII: The World Was All Before Them
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** 1674  
 *Source: Paradise Lost (1674), Book XII, lines 645–649*
@@ -10770,7 +10940,7 @@ Through Eden took thir solitarie way.
 
 **Editorial Note:** Final five lines of Paradise Lost as Adam and Eve depart Eden.
 
-### 0335. Song on May Morning
+### 0343. Song on May Morning
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** 1630s–1658  
 *Source: Public Domain (PoetryDB)*
@@ -10786,7 +10956,7 @@ Hill and Dale, doth boast thy blessing.
 Thus we salute thee with our early Song,  
 And welcom thee, and wish thee long.
 
-### 0336. Sonnet 19 ("When I consider how my light is spent")
+### 0344. Sonnet 19 ("When I consider how my light is spent")
 
 **Poet:** John Milton (1608–1674) · **Origin:** England · **Date:** c. 1652–1655 (pub. 1673)  
 *Source: Public Domain (Wikisource / Poems, 1673)*
@@ -10806,7 +10976,7 @@ Is Kingly. Thousands at his bidding speed
 And post o're Land and Ocean without rest:  
 They also serve who only stand and waite.
 
-### 0337. The Duchess of Malfi: Bosola's Dirge ('Hark, now everything is still')
+### 0345. The Duchess of Malfi: Bosola's Dirge ('Hark, now everything is still')
 
 **Poet:** John Webster (c. 1580–c. 1634) · **Origin:** England · **Date:** 1613 (published 1623)  
 *Source: The Tragedy of the Duchess of Malfi (1623), Act IV, Scene 2*
@@ -10833,7 +11003,7 @@ End your groan and come away.
 
 **Editorial Note:** Bosola's funeral dirge sung to prepare the Duchess for her death.
 
-### 0338. Love and Life
+### 0346. Love and Life
 
 **Poet:** John Wilmot, Earl of Rochester (1647–1680) · **Origin:** England · **Date:** c. 1670s  
 *Source: Public Domain (PoetryDB)*
@@ -10856,7 +11026,7 @@ If I, by miracle, can be
 This live-long minute true to thee,  
 'Tis all that Heav'n allows.
 
-### 0339. To One Persuading a Lady to Marriage
+### 0347. To One Persuading a Lady to Marriage
 
 **Poet:** Katherine Philips (1632–1664) · **Origin:** Wales / England · **Date:** 1664  
 *Source: Public Domain (PoetryDB)*
@@ -10879,7 +11049,7 @@ But if of that you do despair,
 To strive to fix her beams which are  
   More bright and large than his.
 
-### 0340. Pamphilia to Amphilanthus, Sonnet 1 (When night's black mantle)
+### 0348. Pamphilia to Amphilanthus, Sonnet 1 (When night's black mantle)
 
 **Poet:** Lady Mary Wroth (1587–c. 1651) · **Origin:** England · **Date:** 1621  
 *Source: Public Domain (Pamphilia to Amphilanthus, 1621; Luminarium)*
@@ -10899,7 +11069,7 @@ He her obey'd, and martyr'd my poor heart.
 I waking hop'd as dreams it would depart,  
 Yet since, O me, a Lover have I been.
 
-### 0341. Pamphilia to Amphilanthus, Sonnet 77 (In this strange labyrinth)
+### 0349. Pamphilia to Amphilanthus, Sonnet 77 (In this strange labyrinth)
 
 **Poet:** Lady Mary Wroth (1587–c. 1651) · **Origin:** England · **Date:** 1621  
 *Source: Public Domain (Pamphilia to Amphilanthus, 1621; Poets.org / Northwestern University)*
@@ -10919,7 +11089,7 @@ Or help, but travail find for my best hire.
 Yet that which most my troubled sense doth move,  
 Is to leave all, and take the thread of love.
 
-### 0342. Sonnet II (O Clear Brown Eyes)
+### 0350. Sonnet II (O Clear Brown Eyes)
 
 **Poet:** Louise Labé (c. 1524–1566) · **Origin:** France · **Date:** 1555 · **Translation:** From French by A. S. Kline  
 *Source: A. S. Kline, The Sonnets of Louise Labé (Poetry in Translation, 2018)*
@@ -10953,7 +11123,7 @@ not one spark of them has flown your way.
 
 *Translator's note: Labé's word for herself in line 11 is "femelle", a blunt word normally used of animals; I kept its roughness with "female" rather than the politer "woman". The repeated "O" is the poem's engine, so it stays.*
 
-### 0343. Sonnet VIII (I Live, I Die)
+### 0351. Sonnet VIII (I Live, I Die)
 
 **Poet:** Louise Labé (c. 1524–1566) · **Origin:** France · **Date:** 1555 · **Translation:** From French by A. S. Kline  
 *Source: A. S. Kline, The Sonnets of Louise Labé (Poetry in Translation, 2018)*
@@ -10987,7 +11157,7 @@ he throws me back into my former plight.
 
 *Translator's note: The sonnet is a chain of contradictions, and I kept Labé's simple verbs and her "all at once", which in English, as in French, means both "suddenly" and "at the same time". "My good departs, and yet it lasts for good" keeps her paradox inside a single word.*
 
-### 0344. Sonnet XIV (As Long as My Eyes Can Shed Their Tears)
+### 0352. Sonnet XIV (As Long as My Eyes Can Shed Their Tears)
 
 **Poet:** Louise Labé (c. 1524–1566) · **Origin:** France · **Date:** 1555 · **Translation:** From French by A. S. Kline  
 *Source: A. S. Kline, The Sonnets of Louise Labé (Poetry in Translation, 2018)*
@@ -11021,7 +11191,7 @@ I'll ask Death to blacken my brightest day.
 
 *Translator's note: In line 8 Labé wants nothing but to "comprendre" her lover, a verb that means both to understand and to hold; "take you in" keeps both senses.*
 
-### 0345. Sonnet XVIII (Kiss Me, Kiss Me Again)
+### 0353. Sonnet XVIII (Kiss Me, Kiss Me Again)
 
 **Poet:** Louise Labé (c. 1524–1566) · **Origin:** France · **Date:** 1555 · **Translation:** From French by A. S. Kline  
 *Source: A. S. Kline, The Sonnets of Louise Labé (Poetry in Translation, 2018)*
@@ -11055,7 +11225,7 @@ unless I take some leap outside of me.
 
 *Translator's note: Labé's "discrettement" in line 12 means living with restraint, but its Latin root also suggests living apart; I chose "restraint" and let the closing "leap outside of me" carry the wish to escape the separate self.*
 
-### 0346. Orlando Furioso, Canto I: Opening Stanza
+### 0354. Orlando Furioso, Canto I: Opening Stanza
 
 **Poet:** Ludovico Ariosto (1474–1533) · **Origin:** Italy (Ferrara) · **Date:** 1532 · **Translation:** From Italian by William Stewart Rose  
 *Source: Orlando Furioso, translated by William Stewart Rose (1823), Canto I, Stanza 1*
@@ -11084,7 +11254,7 @@ upon King Charles, the emperor of Rome.
 
 *Translator's note: I kept Ariosto's opening list in its original order, ladies and loves framing knights and arms, and his ottava rima rhyme pattern in slant rhyme. Troiano was Agramante's father, killed in Charlemagne's wars; the poem does not explain this, so neither does the translation.*
 
-### 0347. The Lusiads, Canto I: Opening Stanza
+### 0355. The Lusiads, Canto I: Opening Stanza
 
 **Poet:** Luís de Camões (c. 1524–1580) · **Origin:** Portugal · **Date:** 1572 · **Translation:** From Portuguese by William Julius Mickle  
 *Source: The Lusiad; or, The Discovery of India, translated by William Julius Mickle (1776), Book I, Stanza 1*
@@ -11113,7 +11283,7 @@ a New Kingdom, which they raised to such renown;
 
 *Translator's note: I kept Camões' classical names, Lusitania for Portugal and Taprobana for Sri Lanka, because he uses them to present his sailors as heirs to Rome, and the opening "The arms, and the... men" deliberately echoes Virgil's *Aeneid*. The stanza ends on a semicolon, as in the original, because the sentence runs on into the next stanza.*
 
-### 0348. Three Autumn & Deathbed Haiku
+### 0356. Three Autumn & Deathbed Haiku
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 17th c. (trans. 1899) · **Translation:** From Japanese by William George Aston (1899)  
 *Source: Public Domain (Wikisource / Poets.org / A History of Japanese Literature, 1899)*
@@ -11146,7 +11316,7 @@ round the withered fields.
 
 *Translator's note: The third poem is Bashō's last, written in his final illness, and I kept its verb as "go running" rather than the usual "wander", because the Japanese kakemeguru means to rush restlessly about. The dream is not drifting but still travelling hard.*
 
-### 0349. Three Early Translations of 'Autumn Evening' & 'The Pond'
+### 0357. Three Early Translations of 'Autumn Evening' & 'The Pond'
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 17th c. (trans. 1910–1929) · **Translation:** From Japanese by Clara A. Walsh (1910), Yone Noguchi (1914) & J. Ingram Bryan (1929)  
 *Source: Public Domain (The Master-Singers of Japan, 1910; Through the Torii, 1914; The Literature of Japan, 1929)*
@@ -11175,7 +11345,7 @@ the water's sound.
 
 *Translator's note: Earlier English versions dressed these poems with sunsets, loneliness and hushed stillness; I give only what the Japanese names. The crow and the frog appear here in the same wording used elsewhere in this anthology.*
 
-### 0350. Three Early Translations of 'The Old Pond'
+### 0358. Three Early Translations of 'The Old Pond'
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 1686 (trans. 1898–1923) · **Translation:** From Japanese by Lafcadio Hearn (1898), William N. Porter (1911) & Curtis Hidden Page (1923)  
 *Source: Public Domain (Exotics and Retrospectives, 1898; A Year of Japanese Epigrams, 1911; Japanese Poetry, 1923)*
@@ -11200,7 +11370,7 @@ the water's sound.
 
 *Translator's note: The poem never mentions silence; the stillness is implied by the one sound. I left the sound unnamed ("the water's sound", not "splash") so the reader hears it for themselves.*
 
-### 0351. Three Early Translations of Travel, Grass & Pond
+### 0359. Three Early Translations of Travel, Grass & Pond
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 17th c. (trans. 1912–1930) · **Translation:** From Japanese by Yone Noguchi (1914), Inazō Nitobe (1912) & Asatarō Miyamori (1930)  
 *Source: Public Domain (The Spirit of Japanese Poetry, 1914; The Japanese Nation, 1912; One Thousand Haiku, Ancient and Modern, 1930)*
@@ -11233,7 +11403,7 @@ the water's sound.
 
 *Translator's note: Bashō wrote the summer-grass poem at Hiraizumi, where the warrior Yoshitsune died. The Japanese "yume no ato" means both what remains of their dreams and the place where they dreamed, and "the trace left behind" is meant to hold both.*
 
-### 0352. Three Haiku of Moon, Fire & Dragon-Fly
+### 0360. Three Haiku of Moon, Fire & Dragon-Fly
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 17th c. (trans. 1899–1911) · **Translation:** From Japanese by William George Aston (1899), William N. Porter (1911) & Lafcadio Hearn (1901)  
 *Source: Public Domain (A History of Japanese Literature, 1899; A Year of Japanese Epigrams, 1911; A Japanese Miscellany, 1901)*
@@ -11250,7 +11420,7 @@ A pimento,—
 Add wings to it,  
 Lo! a red dragon-fly!
 
-### 0353. Three Haiku of Pond, Wistaria & Dew
+### 0361. Three Haiku of Pond, Wistaria & Dew
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 17th c. (trans. 1899) · **Translation:** From Japanese by William George Aston (1899)  
 *Source: Public Domain (Wikisource / A History of Japanese Literature, 1899)*
@@ -11283,7 +11453,7 @@ the bush clover's swaying.
 
 *Translator's note: Bush clover (hagi) has long, arching stems heavy with autumn dew. I end on its swaying, as the Japanese does, so that the poem's small wonder (it moves, yet not a drop falls) lands last.*
 
-### 0354. Three Haiku of Snow, Moon & Cherry Blossoms
+### 0362. Three Haiku of Snow, Moon & Cherry Blossoms
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 17th c. (trans. 1899) · **Translation:** From Japanese by William George Aston (1899)  
 *Source: Public Domain (Wikisource / A History of Japanese Literature, 1899)*
@@ -11316,7 +11486,7 @@ Asakusa?
 
 *Translator's note: The flower bent by the first snow is the narcissus, not the gladiolus of the older version. The moon poem quietly recalls a Chinese line about a monk knocking at a temple gate by moonlight. I left that echo for readers to hear rather than spelling it out.*
 
-### 0355. Three Haiku of Summer, Leaves & Cicadas
+### 0363. Three Haiku of Summer, Leaves & Cicadas
 
 **Poet:** Matsuo Bashō (1644–1694) · **Origin:** Japan · **Date:** 17th c. (trans. 1902–1930) · **Translation:** From Japanese by Basil Hall Chamberlain (1902), Yone Noguchi (1914) & Asatarō Miyamori (1930)  
 *Source: Public Domain (Bashō and the Japanese Poetical Epigram, 1902; The Spirit of Japanese Poetry, 1914; One Thousand Haiku, Ancient and Modern, 1930)*
@@ -11349,7 +11519,7 @@ the cicada's voice.
 
 *Translator's note: The second poem was written at Nikkō, whose name means "sunlight", so the last line is also the place's name. English cannot keep that pun. In the third, the Japanese word is stillness, not silence: the cicada is loud, and its voice soaks into the rock.*
 
-### 0356. Sonnet LVI: When Like an Eaglet
+### 0364. Sonnet LVI: When Like an Eaglet
 
 **Poet:** Michael Drayton (1563–1631) · **Origin:** England · **Date:** 1594–1619  
 *Source: Public Domain (PoetryDB)*
@@ -11369,7 +11539,7 @@ To my Soul's Sun, those two celestial eyes.
 Thus from my breast, where it was bred alone,  
 It after thee is, like an eaglet, flown.
 
-### 0357. Sonnet LXI: Since There's No Help
+### 0365. Sonnet LXI: Since There's No Help
 
 **Poet:** Michael Drayton (1563–1631) · **Origin:** England · **Date:** 1594–1619  
 *Source: Public Domain (PoetryDB)*
@@ -11389,7 +11559,7 @@ And Innocence is closing up his eyes,
 Now, if thou wouldst, when all have giv'n him over,  
 From death to life thou might'st him yet recover.
 
-### 0358. Sonnet XXV: O Why Should Nature
+### 0366. Sonnet XXV: O Why Should Nature
 
 **Poet:** Michael Drayton (1563–1631) · **Origin:** England · **Date:** 1594–1619  
 *Source: Public Domain (PoetryDB)*
@@ -11409,7 +11579,7 @@ And mollify the slaught'ring Gallowglass;
 And when my flowing numbers they rehearse,  
 Let wolves and bears be charmed with my verse.
 
-### 0359. Sonnet XXXVI: Thou Purblind Boy
+### 0367. Sonnet XXXVI: Thou Purblind Boy
 
 **Poet:** Michael Drayton (1563–1631) · **Origin:** England · **Date:** 1594–1619  
 *Source: Public Domain (PoetryDB)*
@@ -11431,7 +11601,7 @@ By all the wounds that ever thou hast giv'n:
 I conjure thee by all that I have nam'd  
 To make her love, or, Cupid, be thou damn'd.
 
-### 0360. Love's Justification (Yes! Hope May with My Strong Desire Keep Pace)
+### 0368. Love's Justification (Yes! Hope May with My Strong Desire Keep Pace)
 
 **Poet:** Michelangelo Buonarroti (1475–1564) · **Origin:** Italy · **Date:** c. 1530s–1540s · **Translation:** From Italian by William Wordsworth  
 *Source: Public Domain (William Wordsworth, Poems, 1807)*
@@ -11473,7 +11643,7 @@ and here puts down a pledge on paradise.
 
 *Translator's note: Michelangelo ends on a businesslike image, a caparra or deposit paid in advance, so I kept "a pledge on paradise" rather than a prettier flower or light. The sonnet keeps his tight if-then argument, the turn at line 9, and a slant-rhymed Petrarchan scheme.*
 
-### 0361. On Dante Alighieri (From Heaven His Spirit Came)
+### 0369. On Dante Alighieri (From Heaven His Spirit Came)
 
 **Poet:** Michelangelo Buonarroti (1475–1564) · **Origin:** Italy · **Date:** c. 1545 · **Translation:** From Italian by John Addington Symonds  
 *Source: Public Domain (John Addington Symonds, The Sonnets of Michael Angelo Buonarroti and Tommaso Campanella, 1878; Project Gutenberg)*
@@ -11518,7 +11688,7 @@ would give the happiest state beneath the sky.
 
 *Translator's note: "The nest where I was born" is Florence, which exiled Dante, and I left it unnamed as Michelangelo does; "just hell and merciful hell" keeps his compressed reference to Hell and Purgatory. Line 11 keeps the bitter irony that Florence turns away only the just.*
 
-### 0362. The Misanthrope, Act I, Scene 1: Alceste's Resolution
+### 0370. The Misanthrope, Act I, Scene 1: Alceste's Resolution
 
 **Poet:** Molière (Jean-Baptiste Poquelin) (1622–1673) · **Origin:** France · **Date:** 1666 · **Translation:** From French by Richard Wilbur  
 *Source: Fair-use excerpt from The Misanthrope, translated by Richard Wilbur (Harcourt, 1955), Act I, Scene 1*
@@ -11532,7 +11702,7 @@ To have no further commerce with mankind.
 
 **Editorial Note:** Fair-use excerpt (6 lines) opening Act I in Richard Wilbur's rhymed-couplet translation.
 
-### 0363. Life Is a Dream: Segismundo's Soliloquy
+### 0371. Life Is a Dream: Segismundo's Soliloquy
 
 **Poet:** Pedro Calderón de la Barca (1600–1681) · **Origin:** Spain · **Date:** 1635 · **Translation:** From Spanish by Arthur Symons  
 *Source: La vida es sueño (1635), Act II finale, translated by Arthur Symons*
@@ -11561,7 +11731,7 @@ and dreams themselves are dreams.
 
 *Translator's note: The famous last line, *y los sueños sueño son*, says that even dreams are only dreams; I kept it short enough to remember and avoided adding anything to it. The rhymes of the décima are kept only as echoes (chains/state, illusion/fiction, dream/dreams).*
 
-### 0364. His Lady's Tomb
+### 0372. His Lady's Tomb
 
 **Poet:** Pierre de Ronsard (1524–1585) · **Origin:** France · **Date:** 1578 · **Translation:** From French by Andrew Lang  
 *Source: Public Domain (Andrew Lang, Ballads and Lyrics of Old France, 1872; Project Gutenberg)*
@@ -11604,7 +11774,7 @@ so, living and dead, your body is all roses.
 
 *Translator's note: This sonnet mourns the death of Ronsard's Marie rather than describing a tomb. I kept "embalming" in line 6, where Ronsard's word means both perfuming and preparing a body for burial, so the funeral is already present in the garden before the last line turns the dead woman into roses.*
 
-### 0365. Of His Lady's Old Age (When You Are Very Old)
+### 0373. Of His Lady's Old Age (When You Are Very Old)
 
 **Poet:** Pierre de Ronsard (1524–1585) · **Origin:** France · **Date:** 1578 · **Translation:** From French by Andrew Lang  
 *Source: Public Domain (Andrew Lang, Ballads and Lyrics of Old France, 1872; Project Gutenberg)*
@@ -11647,7 +11817,7 @@ begin at once to pick the roses of life.
 
 *Translator's note: Ronsard's advice in line 13 is "Vivez", "live", not "love me", and I kept it plain. The poem turns on names and fame: her servant wakes at the sound of his name and blesses hers because his verse celebrated her, which is the bargain he offers for living, and loving, now.*
 
-### 0366. Roses
+### 0374. Roses
 
 **Poet:** Pierre de Ronsard (1524–1585) · **Origin:** France · **Date:** 1555 · **Translation:** From French by Andrew Lang  
 *Source: Public Domain (Andrew Lang, Ballads and Lyrics of Old France, 1872; Project Gutenberg)*
@@ -11690,7 +11860,7 @@ so love me, then, while you are beautiful.
 
 *Translator's note: Ronsard's famous line 9-10 turns on one verb: time goes, no, we go. I kept the repetition and the reversal rather than smoothing them, since "go away" also quietly means to die; the "stone" of line 11 is a tombstone.*
 
-### 0367. The Rose (Ode à Cassandre)
+### 0375. The Rose (Ode à Cassandre)
 
 **Poet:** Pierre de Ronsard (1524–1585) · **Origin:** France · **Date:** 1550 · **Translation:** From French by Andrew Lang  
 *Source: Public Domain (Andrew Lang, Ballads and Lyrics of Old France, 1872; Project Gutenberg)*
@@ -11741,7 +11911,7 @@ will tarnish your loveliness.
 
 *Translator's note: I kept Ronsard's short lines and his repetitions ("alas, alas", "pick, pick"), which give the ode its spoken urgency. His "marâtre" is a stepmother in the fairy-tale sense, and I let the plain word do that work rather than adding "cruel".*
 
-### 0368. An Epitaph upon a Young Married Couple, Dead and Buried Together
+### 0376. An Epitaph upon a Young Married Couple, Dead and Buried Together
 
 **Poet:** Richard Crashaw (c. 1613–1649) · **Origin:** England · **Date:** 1646  
 *Source: Public Domain (PoetryDB)*
@@ -11763,7 +11933,7 @@ Then the curtains will be drawn,
 And they wake into a light  
 Whose day shall never die in night.
 
-### 0369. On the Miracle of the Multiplied Loaves
+### 0377. On the Miracle of the Multiplied Loaves
 
 **Poet:** Richard Crashaw (c. 1613–1649) · **Origin:** England · **Date:** 1646  
 *Source: Public Domain (PoetryDB)*
@@ -11773,7 +11943,7 @@ That under hunger's teeth will needs be sound;
 A subtle harvest of unbounded bread,  
 What would ye more? Here food itself is fed.
 
-### 0370. The Scrutiny
+### 0378. The Scrutiny
 
 **Poet:** Richard Lovelace (1618–1657) · **Origin:** England · **Date:** 1649  
 *Source: Public Domain (Lucasta, 1649; Wikisource / PoemHunter)*
@@ -11802,7 +11972,7 @@ With spoils of meaner beauties crowned,
 I laden will return to thee,  
 Ev'n sated with variety.
 
-### 0371. To Lucasta, Going Beyond the Seas
+### 0379. To Lucasta, Going Beyond the Seas
 
 **Poet:** Richard Lovelace (1618–1657) · **Origin:** England · **Date:** 1649  
 *Source: Public Domain (Lucasta, 1649; EnglishVerse / Wikisource)*
@@ -11830,7 +12000,7 @@ Unseen, unknown; and greet as Angels greet.
 
 **Editorial Note:** Opening three stanzas (18 of 24 lines) of 'To Lucasta, Going Beyond the Seas' from Lucasta (1649), excerpted to fit the 20-line anthology limit.
 
-### 0372. To Lucasta, Going to the Wars
+### 0380. To Lucasta, Going to the Wars
 
 **Poet:** Richard Lovelace (1618–1657) · **Origin:** England · **Date:** 1649  
 *Source: Public Domain (Lucasta, 1649; Poets.org)*
@@ -11850,7 +12020,7 @@ Yet this inconstancy is such
 I could not love thee, Dear, so much,  
   Loved I not Honour more.
 
-### 0373. Grace for a Child
+### 0381. Grace for a Child
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11863,7 +12033,7 @@ For a benison to fall
 On our meat, and on us all.  
 Amen.
 
-### 0374. How Springs Came First
+### 0382. How Springs Came First
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11877,7 +12047,7 @@ When of the banks their leave they take,
 Tells ye but this, they are the same,  
 In nothing changed but in their name.
 
-### 0375. The Primrose
+### 0383. The Primrose
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11896,7 +12066,7 @@ And bending, yet it doth not break?
 I will answer,--these discover  
 What fainting hopes are in a lover.
 
-### 0376. The Succession of the Four Sweet Months
+### 0384. The Succession of the Four Sweet Months
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11910,7 +12080,7 @@ Gems than those two that went before;
 Then, lastly, July comes, and she  
 More wealth brings in than all those three.
 
-### 0377. To Music: A Song
+### 0385. To Music: A Song
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11922,7 +12092,7 @@ With thy soul-melting lullabies;
 Fall down, down, down, from those thy chiming spheres  
 To charm our souls, as thou enchant'st our ears.
 
-### 0378. To the Virgins, to Make Much of Time
+### 0386. To the Virgins, to Make Much of Time
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11947,7 +12117,7 @@ And, while ye may, go marry;
 For, having lost but once your prime,  
 You may forever tarry.
 
-### 0379. To the Water-Nymphs Drinking at the Fountain
+### 0387. To the Water-Nymphs Drinking at the Fountain
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11962,7 +12132,7 @@ To th' glass your lips incline;
 And I shall see by that one kiss  
 The water turn'd to wine.
 
-### 0380. Upon Roses
+### 0388. Upon Roses
 
 **Poet:** Robert Herrick (1591–1674) · **Origin:** England · **Date:** 1648  
 *Source: Public Domain (PoetryDB)*
@@ -11978,7 +12148,7 @@ But of the heat of Julia's breast,
 Which, as a warm and moisten'd spring,  
 Gave them their ever-flourishing.
 
-### 0381. Out Upon It!
+### 0389. Out Upon It!
 
 **Poet:** Sir John Suckling (1609–1642) · **Origin:** England · **Date:** 1646  
 *Source: Public Domain (Fragmenta Aurea, 1646; Lieder.net)*
@@ -12003,7 +12173,7 @@ And that very face,
 There had been at least ere this  
 A dozen dozen in her place.
 
-### 0382. Why So Pale and Wan, Fond Lover?
+### 0390. Why So Pale and Wan, Fond Lover?
 
 **Poet:** Sir John Suckling (1609–1642) · **Origin:** England · **Date:** 1638  
 *Source: Public Domain (Aglaura, 1638; Wikisource / Poets.org)*
@@ -12026,7 +12196,7 @@ If of herself she will not love,
 Nothing can make her:  
 The devil take her!
 
-### 0383. Come Sleep, O Sleep! The Certain Knot of Peace
+### 0391. Come Sleep, O Sleep! The Certain Knot of Peace
 
 **Poet:** Sir Philip Sidney (1554–1586) · **Origin:** England · **Date:** c. 1582  
 *Source: Public Domain (PoetryDB)*
@@ -12046,7 +12216,7 @@ And if these things, as being thine in right,
 Move not thy heavy grace, thou shalt in me,  
 Livelier than elsewhere, Stella's image see.
 
-### 0384. Sonnet VII: When Nature
+### 0392. Sonnet VII: When Nature
 
 **Poet:** Sir Philip Sidney (1554–1586) · **Origin:** England · **Date:** c. 1582  
 *Source: Public Domain (PoetryDB)*
@@ -12069,7 +12239,7 @@ Both so and thus, she minding Love shoud be
 Placed ever there, gave him this mourning weed,  
 To honor all their deaths, who for her bleed.
 
-### 0385. Sonnet XLI: Having This Day My Horse
+### 0393. Sonnet XLI: Having This Day My Horse
 
 **Poet:** Sir Philip Sidney (1554–1586) · **Origin:** England · **Date:** c. 1582  
 *Source: Public Domain (PoetryDB)*
@@ -12089,7 +12259,7 @@ How far they shot awry! The true cause is,
 Stella look'd on, and from her heav'nly face  
 Sent forth the beams which made so fair my race.
 
-### 0386. Sonnet XVII: His Mother Dear Cupid
+### 0394. Sonnet XVII: His Mother Dear Cupid
 
 **Poet:** Sir Philip Sidney (1554–1586) · **Origin:** England · **Date:** c. 1582  
 *Source: Public Domain (PoetryDB)*
@@ -12112,7 +12282,7 @@ Oh how for joy he leaps, oh how he crows,
 And straight therewith like wags new got to play,  
 Falls to shrewd turns, and I was in his way.
 
-### 0387. Sonnet XXX: Whether the Turkish New Moon
+### 0395. Sonnet XXX: Whether the Turkish New Moon
 
 **Poet:** Sir Philip Sidney (1554–1586) · **Origin:** England · **Date:** c. 1582  
 *Source: Public Domain (PoetryDB)*
@@ -12135,7 +12305,7 @@ These questions busy wits to me do frame.
 I, cumber'd with good manners, answer do,  
 But know not how, for still I think of you.
 
-### 0388. Farewell Love and All Thy Laws Forever
+### 0396. Farewell Love and All Thy Laws Forever
 
 **Poet:** Sir Thomas Wyatt (1503–1542) · **Origin:** England · **Date:** c. 1530s  
 *Source: Public Domain (PoetryDB)*
@@ -12155,7 +12325,7 @@ And thereon spend thy many brittle darts,
 For hitherto though I have lost all my time,  
 Me lusteth no lenger rotten boughs to climb.
 
-### 0389. I Find No Peace
+### 0397. I Find No Peace
 
 **Poet:** Sir Thomas Wyatt (1503–1542) · **Origin:** England · **Date:** c. 1530s  
 *Source: Public Domain (PoetryDB)*
@@ -12175,7 +12345,7 @@ I feed me in sorrow and laugh in all my pain;
 Likewise displeaseth me both life and death,  
 And my delight is causer of this strife.
 
-### 0390. Unstable Dream
+### 0398. Unstable Dream
 
 **Poet:** Sir Thomas Wyatt (1503–1542) · **Origin:** England · **Date:** c. 1530s  
 *Source: Public Domain (PoetryDB)*
@@ -12195,7 +12365,7 @@ Returning, to leap into the fire?
 And where it was at wish, it could not remain,  
 Such mocks of dreams they turn to deadly pain.
 
-### 0391. Farewell to the Court
+### 0399. Farewell to the Court
 
 **Poet:** Sir Walter Raleigh (c. 1552–1618) · **Origin:** England · **Date:** c. 1590s  
 *Source: Public Domain (PoetryDB)*
@@ -12218,7 +12388,7 @@ Of all which pass'd only the sorrow stays.
 Whom care forewarns, ere age and winter cold,  
 To haste me hence to find my fortune's fold.
 
-### 0392. Life
+### 0400. Life
 
 **Poet:** Sir Walter Raleigh (c. 1552–1618) · **Origin:** England · **Date:** c. 1590s  
 *Source: Public Domain (PoetryDB)*
@@ -12234,7 +12404,7 @@ Are like drawn curtains when the play is done.
 Thus march we, playing, to our latest rest,  
 Only we die in earnest, that's no jest.
 
-### 0393. Hombres Necios (Foolish Men)
+### 0401. Hombres Necios (Foolish Men)
 
 **Poet:** Sor Juana Inés de la Cruz (1648–1695) · **Origin:** New Spain (Mexico) · **Date:** c. 1689 · **Translation:** From Spanish by Alan S. Trueblood  
 *Source: Alan S. Trueblood, A Sor Juana Anthology (Harvard University Press, 1988)*
@@ -12255,7 +12425,7 @@ of the very thing that you condemn;
 
 *Translator's note: Sor Juana's redondillas are quick, rhyming octosyllables, so I used four-beat lines with slant rhyme (blame/condemn, all/cause) to keep the jab of the argument. "Sois la ocasión" is rendered plainly as "you're the cause": the whole poem hangs on that charge.*
 
-### 0394. Stay, Shadow (Sonnet 165)
+### 0402. Stay, Shadow (Sonnet 165)
 
 **Poet:** Sor Juana Inés de la Cruz (1648–1695) · **Origin:** New Spain (Mexico) · **Date:** c. 1689 · **Translation:** From Spanish by Margaret Sayers Peden  
 *Source: Margaret Sayers Peden, Poems, Protest, and a Dream (Penguin Classics, 1997)*
@@ -12289,7 +12459,7 @@ if I have walled you in my fantasy.
 
 *Translator's note: The last line turns on *fantasía*, the faculty of imagination that can hold what arms cannot; I kept "fantasy" because it echoes the poem's "phantom form" (*forma fantástica*), just as the Spanish does. The rhymes are often slant so that the sonnet's ABBA ABBA CDC DCD pattern survives without padding.*
 
-### 0395. This Evening When I Spoke with You (Sonnet 164)
+### 0403. This Evening When I Spoke with You (Sonnet 164)
 
 **Poet:** Sor Juana Inés de la Cruz (1648–1695) · **Origin:** New Spain (Mexico) · **Date:** c. 1689 · **Translation:** From Spanish by Margaret Sayers Peden  
 *Source: Margaret Sayers Peden, Poems, Protest, and a Dream (Penguin Classics, 1997)*
@@ -12323,7 +12493,7 @@ my heart, undone, and running through your hands.
 
 *Translator's note: The poem's conceit is literal: her heart melts into tears that her lover can touch, so I kept "undone" (*deshecho*) in both places it occurs and let the closing line run liquid through his hands. The rhymes follow Sor Juana's ABBA ABBA CDC DCD, slant in the sestet.*
 
-### 0396. To Her Portrait (Sonnet 145)
+### 0404. To Her Portrait (Sonnet 145)
 
 **Poet:** Sor Juana Inés de la Cruz (1648–1695) · **Origin:** New Spain (Mexico) · **Date:** c. 1689 · **Translation:** From Spanish by Roderick Gill  
 *Source: Public Domain (Hispanic Anthology, ed. Thomas Walsh, 1920; Poets.org)*
@@ -12368,7 +12538,7 @@ is a corpse, is dust, is shadow, is nothing.
 
 *Translator's note: The sonnet is one sentence that slowly takes a flattering portrait apart, so I kept its hammering "is... is... is" and ended on the same four-step, five-beat collapse as the Spanish: corpse, dust, shadow, nothing. The octave rhymes on -ion and -ors sounds, slant where needed, to keep the ABBA pattern.*
 
-### 0397. World, in Hounding Me, What Do You Gain? (Sonnet 146)
+### 0405. World, in Hounding Me, What Do You Gain? (Sonnet 146)
 
 **Poet:** Sor Juana Inés de la Cruz (1648–1695) · **Origin:** New Spain (Mexico) · **Date:** c. 1689 · **Translation:** From Spanish by Alan S. Trueblood  
 *Source: Alan S. Trueblood, A Sor Juana Anthology (Harvard University Press, 1988)*
@@ -12402,7 +12572,7 @@ than to consume life in vanities.
 
 *Translator's note: Each part of this sonnet ends in a mirror-phrase (beauty into understanding, understanding into beauty), and I kept all three exactly, even repeating rhyme words as Sor Juana does. Rhyme is mostly slant, so that the chiasmus never has to bend.*
 
-### 0398. O Flame of Living Love (Stanzas I–III)
+### 0406. O Flame of Living Love (Stanzas I–III)
 
 **Poet:** St. John of the Cross (1542–1591) · **Origin:** Spain · **Date:** c. 1584 · **Translation:** From Spanish by Arthur Symons  
 *Source: Public Domain (Arthur Symons, Images of Good and Evil, 1899)*
@@ -12455,7 +12625,7 @@ give their Beloved warmth and light at once!
 
 *Translator's note: The flame wounds "tenderly" (*tiernamente*), not "eternally" as older versions have it, and it is asked to end things "since you no longer hold off" (*pues ya no eres esquiva*); both are the heart of the poem's intimacy. I kept the original's short-short-long line shape and its exclamations, with rhyme only where it fell naturally.*
 
-### 0399. Song of the Soul That Is Glad to Know God by Faith
+### 0407. Song of the Soul That Is Glad to Know God by Faith
 
 **Poet:** St. John of the Cross (1542–1591) · **Origin:** Spain · **Date:** c. 1578 · **Translation:** From Spanish by Roy Campbell  
 *Source: Roy Campbell, Poems of St. John of the Cross (1951)*
@@ -12480,7 +12650,7 @@ although it is night.
 
 *Translator's note: The refrain "although it is night" is the poem's whole argument (faith knows what the eye cannot see), so it stays short and unchanged each time. *Manida* is an animal's lair, so the hidden spring has a "den", which also gives a slant rhyme with "hidden".*
 
-### 0400. The Obscure Night of the Soul (Stanzas I–III)
+### 0408. The Obscure Night of the Soul (Stanzas I–III)
 
 **Poet:** St. John of the Cross (1542–1591) · **Origin:** Spain · **Date:** c. 1578–1584 · **Translation:** From Spanish by Arthur Symons  
 *Source: Public Domain (Arthur Symons, Images of Good and Evil, 1899)*
@@ -12527,7 +12697,7 @@ except the light that burned inside my heart.
 
 *Translator's note: *Dichosa ventura* is simply "happy chance", pure good fortune, so I kept it as a plain exclamation and repeated it exactly, as the poem does. The short and long lines of St John's lira are kept, but not its rhymes, so that the lover's escape can stay simple and quick.*
 
-### 0401. The Peony Pavilion, Scene 10: Aria to the Tune of Silk Robe
+### 0409. The Peony Pavilion, Scene 10: Aria to the Tune of Silk Robe
 
 **Poet:** Tang Xianzu (1550–1616) · **Origin:** China (Ming Dynasty) · **Date:** 1598 · **Translation:** From Classical Chinese by Cyril Birch  
 *Source: Fair-use excerpt adapted from The Peony Pavilion (Mudan Ting), Scene 10, translated by Cyril Birch*
@@ -12560,7 +12730,7 @@ we girls behind brocade screens have held this lovely season far too cheap!
 
 *Translator's note: Du Liniang, a sheltered girl, sees her family's neglected garden for the first time, and the aria turns on her shock ("so all this time"). I kept the spoken line about her parents because it stands in the text here, and left "flying at dawn, rolled up at dusk" without a subject, since it echoes a famous Tang couplet about clouds and window blinds.*
 
-### 0402. If, Lord, Thy Love for Me Is Strong
+### 0410. If, Lord, Thy Love for Me Is Strong
 
 **Poet:** Teresa of Ávila (1515–1582) · **Origin:** Spain · **Date:** 16th century · **Translation:** From Spanish by Arthur Symons  
 *Source: Public Domain (Arthur Symons, Images of Good and Evil, 1899 / Poems, Vol. 1)*
@@ -12611,7 +12781,7 @@ wherever suits it best.
 
 *Translator's note: Teresa's opening plays on *tener* (to hold) and *detener* (to hold back), so I built the first stanza on "hold" and "holding back". I kept her stanza order and her dialogue, which some older versions rearrange.*
 
-### 0403. Santa Teresa's Book-Mark (Let Nothing Disturb Thee)
+### 0411. Santa Teresa's Book-Mark (Let Nothing Disturb Thee)
 
 **Poet:** Teresa of Ávila (1515–1582) · **Origin:** Spain · **Date:** 16th century · **Translation:** From Spanish by Henry Wadsworth Longfellow  
 *Source: Public Domain (Henry Wadsworth Longfellow, The Poets and Poetry of Europe, 1845)*
@@ -12641,7 +12811,7 @@ God alone is enough.
 
 *Translator's note: Teresa's prayer is made of two-beat phrases meant to be repeated, so I kept every line short and plain and kept her nine lines as one block. The last line, *Solo Dios basta*, is given flatly as "God alone is enough".*
 
-### 0404. A Litany in Time of Plague (From Summer's Last Will and Testament)
+### 0412. A Litany in Time of Plague (From Summer's Last Will and Testament)
 
 **Poet:** Thomas Nashe (1567–c. 1601) · **Origin:** England · **Date:** 1592 (published 1600)  
 *Source: A Pleasant Comedie, Called Summers Last Will and Testament (1600) (Wikisource)*
@@ -12663,7 +12833,7 @@ Lord haue mercy on vs.
 
 **Editorial Note:** First two and a half stanzas of the plague song from Nashe's dramatic entertainment, containing the celebrated refrain 'I am sick, I must dye.'
 
-### 0405. Jerusalem Delivered, Canto I: Opening Stanza
+### 0413. Jerusalem Delivered, Canto I: Opening Stanza
 
 **Poet:** Torquato Tasso (1544–1595) · **Origin:** Italy · **Date:** 1581 · **Translation:** From Italian by Edward Fairfax  
 *Source: Godfrey of Bulloigne (Jerusalem Delivered), translated by Edward Fairfax (1600), Canto I, Stanza 1*
@@ -12692,7 +12862,7 @@ he brought his comrades back from where they'd wandered.
 
 *Translator's note: Tasso opens by echoing Virgil's "arms and the man", which "the pious arms and the man in command" tries to keep audible. His "wandering" companions have strayed both from the army and from their duty, and "where they'd wandered" holds both senses.*
 
-### 0406. I scribble and cancel it again (Excerpt)
+### 0414. I scribble and cancel it again (Excerpt)
 
 **Poet:** Tukaram (c. 1608–1650) · **Origin:** Maharashtra, India · **Date:** 17th century (trans. 1991) · **Translation:** From Marathi by Dilip Chitre  
 *Source: Says Tuka: Selected Poetry of Tukaram (Penguin Books, 1991)*
@@ -12706,7 +12876,7 @@ Lord, let not my words go waste.
 
 **Editorial Note:** Opening 6 lines (fair-use excerpt) of the 8-line abhang from Dilip Chitre's 1991 translation in Says Tuka, addressing the divine as a literary critic testing the poet's craft.
 
-### 0407. Words are the only jewels I possess (Excerpt)
+### 0415. Words are the only jewels I possess (Excerpt)
 
 **Poet:** Tukaram (c. 1608–1650) · **Origin:** Maharashtra, India · **Date:** 17th century (trans. 1991) · **Translation:** From Marathi by Dilip Chitre  
 *Source: Says Tuka: Selected Poetry of Tukaram (Penguin Books, 1991)*
@@ -12720,7 +12890,7 @@ I distribute among people.
 
 **Editorial Note:** Opening 6 lines (fair-use excerpt) of the abhang from Dilip Chitre's 1991 translation in Says Tuka, celebrating words as the devotee's sole jewels, clothing, and sustenance.
 
-### 0408. Three Haiku of Fuji, Blossoms & Life
+### 0416. Three Haiku of Fuji, Blossoms & Life
 
 **Poet:** Uejima Onitsura (1661–1738) · **Origin:** Japan · **Date:** Late 17th–early 18th c. (trans. 1902) · **Translation:** From Japanese by Basil Hall Chamberlain (1902)  
 *Source: Public Domain (Bashō and the Japanese Poetical Epigram, 1902)*
@@ -12735,7 +12905,7 @@ The surface of their skeletons!
 Together with one blossom more,  
 Oh! life, thou goest on thy way.
 
-### 0409. A Midsummer Night's Dream: Puck's Epilogue ('If we shadows have offended')
+### 0417. A Midsummer Night's Dream: Puck's Epilogue ('If we shadows have offended')
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1595  
 *Source: A Midsummer Night's Dream, Act V, Scene 1 closing epilogue*
@@ -12757,7 +12927,7 @@ So, good night unto you all.
 Give me your hands, if we be friends,  
 And Robin shall restore amends.
 
-### 0410. Blow, Blow, Thou Winter Wind
+### 0418. Blow, Blow, Thou Winter Wind
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -12785,7 +12955,7 @@ Most freindship if feigning, most loving mere folly:
 Then heigh-ho, the holly!  
 This life is most jolly.
 
-### 0411. Cymbeline, Act IV, Scene 2: 'Fear no more the heat o' the sun'
+### 0419. Cymbeline, Act IV, Scene 2: 'Fear no more the heat o' the sun'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1610  
 *Source: The Tragedy of Cymbeline, Act IV, Scene 2, Stanzas I–III*
@@ -12813,7 +12983,7 @@ Consign to thee, and come to dust.
 
 **Editorial Note:** First three stanzas of Guiderius and Arviragus's elegy sung over Fidele.
 
-### 0412. Hamlet, Act III, Scene 1: 'To be, or not to be'
+### 0420. Hamlet, Act III, Scene 1: 'To be, or not to be'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1600  
 *Source: The Tragedy of Hamlet, Prince of Denmark (Folger text), Act III, Scene 1*
@@ -12837,7 +13007,7 @@ Th' oppressor's wrong, the proud man's contumely,
 
 **Editorial Note:** Opening sixteen lines of Prince Hamlet's most famous blank-verse soliloquy.
 
-### 0413. Henry V: Prologue ('O for a Muse of fire')
+### 0421. Henry V: Prologue ('O for a Muse of fire')
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1599  
 *Source: The Life of King Henry the Fifth, Prologue, lines 1–14*
@@ -12859,7 +13029,7 @@ That did affright the air at Agincourt?
 
 **Editorial Note:** Opening fourteen lines of the Chorus introducing 'this wooden O' at the Globe.
 
-### 0414. Julius Caesar, Act III, Scene 2: 'Friends, Romans, countrymen'
+### 0422. Julius Caesar, Act III, Scene 2: 'Friends, Romans, countrymen'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1599  
 *Source: The Tragedy of Julius Caesar, Act III, Scene 2*
@@ -12882,7 +13052,7 @@ And Brutus is an honorable man.
 
 **Editorial Note:** Opening fifteen lines of Mark Antony's funeral oration over Julius Caesar.
 
-### 0415. King Lear, Act V, Scene 3: 'Come, let's away to prison'
+### 0423. King Lear, Act V, Scene 3: 'Come, let's away to prison'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1605  
 *Source: The Tragedy of King Lear (Folger text), Act V, Scene 3*
@@ -12902,7 +13072,7 @@ That ebb and flow by th' moon.
 
 **Editorial Note:** Lear's tender address to Cordelia as they are led captive after defeat.
 
-### 0416. Macbeth, Act V, Scene 5: 'Tomorrow, and tomorrow, and tomorrow'
+### 0424. Macbeth, Act V, Scene 5: 'Tomorrow, and tomorrow, and tomorrow'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1606  
 *Source: The Tragedy of Macbeth (Folger text), Act V, Scene 5*
@@ -12922,7 +13092,7 @@ Signifying nothing.
 
 **Editorial Note:** Macbeth's complete twelve-line speech upon hearing of the Queen's death.
 
-### 0417. Richard II, Act II, Scene 1: 'This royal throne of kings, this sceptred isle'
+### 0425. Richard II, Act II, Scene 1: 'This royal throne of kings, this sceptred isle'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1595  
 *Source: The Tragedy of King Richard the Second (First Folio text, 1623), Act II, Scene 1*
@@ -12946,7 +13116,7 @@ As is the sepulchre in stubborn Jewry
 
 **Editorial Note:** Opening sixteen lines of John of Gaunt's dying speech on England.
 
-### 0418. Romeo and Juliet, Act II, Scene 2: 'What light through yonder window breaks?'
+### 0426. Romeo and Juliet, Act II, Scene 2: 'What light through yonder window breaks?'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1595  
 *Source: Romeo and Juliet, Act II, Scene 2, lines 2–16*
@@ -12969,7 +13139,7 @@ Having some business, do entreat her eyes...
 
 **Editorial Note:** Opening fifteen lines of Romeo's balcony soliloquy beneath Juliet's window.
 
-### 0419. Sonnet 106: When in the chronicle of wasted time
+### 0427. Sonnet 106: When in the chronicle of wasted time
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -12989,7 +13159,7 @@ They had not skill enough your worth to sing:
   For we, which now behold these present days,  
   Have eyes to wonder, but lack tongues to praise.
 
-### 0420. Sonnet 116: Let me not to the marriage of true minds
+### 0428. Sonnet 116: Let me not to the marriage of true minds
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13009,7 +13179,7 @@ But bears it out even to the edge of doom.
   If this be error and upon me prov'd,  
   I never writ, nor no man ever lov'd.
 
-### 0421. Sonnet 129: The expense of spirit in a waste of shame
+### 0429. Sonnet 129: The expense of spirit in a waste of shame
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13029,7 +13199,7 @@ Before, a joy propos'd; behind a dream.
   All this the world well knows; yet none knows well  
   To shun the heaven that leads men to this hell.
 
-### 0422. Sonnet 12: When I do count the clock that tells the time
+### 0430. Sonnet 12: When I do count the clock that tells the time
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1609  
 *Source: Public Domain (PoetryDB / Sonnets, 1609)*
@@ -13049,7 +13219,7 @@ And die as fast as they see others grow;
   And nothing 'gainst Time's scythe can make defence  
   Save breed, to brave him when he takes thee hence.
 
-### 0423. Sonnet 130: My mistress' eyes are nothing like the sun
+### 0431. Sonnet 130: My mistress' eyes are nothing like the sun
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13069,7 +13239,7 @@ My mistress, when she walks, treads on the ground:
   And yet by heaven, I think my love as rare,  
   As any she belied with false compare.
 
-### 0424. Sonnet 138: When my love swears that she is made of truth
+### 0432. Sonnet 138: When my love swears that she is made of truth
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13089,7 +13259,7 @@ And age in love, loves not to have years told:
   Therefore I lie with her, and she with me,  
   And in our faults by lies we flatter'd be.
 
-### 0425. Sonnet 144: Two loves I have of comfort and despair
+### 0433. Sonnet 144: Two loves I have of comfort and despair
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13109,7 +13279,7 @@ I guess one angel in another's hell:
   Yet this shall I ne'er know, but live in doubt,  
   Till my bad angel fire my good one out.
 
-### 0426. Sonnet 146: Poor soul, the centre of my sinful earth
+### 0434. Sonnet 146: Poor soul, the centre of my sinful earth
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13129,7 +13299,7 @@ Within be fed, without be rich no more:
   So shall thou feed on Death, that feeds on men,  
   And Death once dead, there's no more dying then.
 
-### 0427. Sonnet 18: Shall I compare thee to a summer's day?
+### 0435. Sonnet 18: Shall I compare thee to a summer's day?
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13149,7 +13319,7 @@ When in eternal lines to time thou grow'st,
   So long as men can breathe, or eyes can see,  
   So long lives this, and this gives life to thee.
 
-### 0428. Sonnet 19: Devouring Time, blunt thou the lion's paws
+### 0436. Sonnet 19: Devouring Time, blunt thou the lion's paws
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1609  
 *Source: Public Domain (PoetryDB / Sonnets, 1609)*
@@ -13169,7 +13339,7 @@ For beauty's pattern to succeeding men.
   Yet, do thy worst old Time: despite thy wrong,  
   My love shall in my verse ever live young.
 
-### 0429. Sonnet 29: When in disgrace with fortune and men's eyes
+### 0437. Sonnet 29: When in disgrace with fortune and men's eyes
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13189,7 +13359,7 @@ From sullen earth, sings hymns at heaven's gate;
   For thy sweet love remember'd such wealth brings  
   That then I scorn to change my state with kings.
 
-### 0430. Sonnet 30: When to the sessions of sweet silent thought
+### 0438. Sonnet 30: When to the sessions of sweet silent thought
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13209,7 +13379,7 @@ Which I new pay as if not paid before.
   But if the while I think on thee, dear friend,  
   All losses are restor'd and sorrows end.
 
-### 0431. Sonnet 55: Not marble, nor the gilded monuments
+### 0439. Sonnet 55: Not marble, nor the gilded monuments
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13229,7 +13399,7 @@ That wear this world out to the ending doom.
   So, till the judgment that yourself arise,  
   You live in this, and dwell in lovers' eyes.
 
-### 0432. Sonnet 60: Like as the waves make towards the pebbled shore
+### 0440. Sonnet 60: Like as the waves make towards the pebbled shore
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13249,7 +13419,7 @@ And nothing stands but for his scythe to mow:
   And yet to times in hope, my verse shall stand.  
   Praising thy worth, despite his cruel hand.
 
-### 0433. Sonnet 64: When I have seen by Time's fell hand defac'd
+### 0441. Sonnet 64: When I have seen by Time's fell hand defac'd
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13269,7 +13439,7 @@ That Time will come and take my love away.
   This thought is as a death which cannot choose  
   But weep to have, that which it fears to lose.
 
-### 0434. Sonnet 65: Since brass, nor stone, nor earth, nor boundless sea
+### 0442. Sonnet 65: Since brass, nor stone, nor earth, nor boundless sea
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13289,7 +13459,7 @@ Or who his spoil of beauty can forbid?
   O! none, unless this miracle have might,  
   That in black ink my love may still shine bright.
 
-### 0435. Sonnet 71: No longer mourn for me when I am dead
+### 0443. Sonnet 71: No longer mourn for me when I am dead
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13309,7 +13479,7 @@ But let your love even with my life decay;
   Lest the wise world should look into your moan,  
   And mock you with me after I am gone.
 
-### 0436. Sonnet 73: That time of year thou mayst in me behold
+### 0444. Sonnet 73: That time of year thou mayst in me behold
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13329,7 +13499,7 @@ Consum'd with that which it was nourish'd by.
   This thou perceiv'st, which makes thy love more strong,  
   To love that well, which thou must leave ere long.
 
-### 0437. Sonnet 94: They that have power to hurt, and will do none
+### 0445. Sonnet 94: They that have power to hurt, and will do none
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** 1590s–1611  
 *Source: Public Domain (PoetryDB)*
@@ -13349,7 +13519,7 @@ The basest weed outbraves his dignity:
   For sweetest things turn sourest by their deeds;  
   Lilies that fester, smell far worse than weeds.
 
-### 0438. The Merchant of Venice, Act III, Scene 2: 'Tell me where is fancy bred'
+### 0446. The Merchant of Venice, Act III, Scene 2: 'Tell me where is fancy bred'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1596  
 *Source: The Merchant of Venice, Act III, Scene 2*
@@ -13365,7 +13535,7 @@ In the cradle where it lies.
 Let us all ring fancy's knell:  
 I'll begin it,—Ding, dong, bell.
 
-### 0439. The Merchant of Venice, Act IV, Scene 1: 'The quality of mercy'
+### 0447. The Merchant of Venice, Act IV, Scene 1: 'The quality of mercy'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1596  
 *Source: The Merchant of Venice, Act IV, Scene 1*
@@ -13387,7 +13557,7 @@ When mercy seasons justice.
 
 **Editorial Note:** Opening fourteen lines of Portia's courtroom plea for mercy.
 
-### 0440. The Tempest, Act I, Scene 2: Ariel's Song ('Full fathom five')
+### 0448. The Tempest, Act I, Scene 2: Ariel's Song ('Full fathom five')
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1611  
 *Source: The Tempest, Act I, Scene 2*
@@ -13401,7 +13571,7 @@ Into something rich and strange.
 Sea-nymphs hourly ring his knell:  
 Hark! now I hear them,—ding-dong, bell.
 
-### 0441. The Tempest, Act IV, Scene 1: 'Our revels now are ended'
+### 0449. The Tempest, Act IV, Scene 1: 'Our revels now are ended'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1611  
 *Source: The Tempest, Act IV, Scene 1*
@@ -13425,7 +13595,7 @@ To still my beating mind.
 
 **Editorial Note:** Prospero's famous meditation on theatrical illusion and mortality after dismissing the masque.
 
-### 0442. Twelfth Night, Act I, Scene 1: 'If music be the food of love, play on'
+### 0450. Twelfth Night, Act I, Scene 1: 'If music be the food of love, play on'
 
 **Poet:** William Shakespeare (1564–1616) · **Origin:** England · **Date:** c. 1601  
 *Source: Twelfth Night; or, What You Will, Act I, Scene 1*
@@ -13446,7 +13616,7 @@ But falls into abatement and low price,
 Even in a minute: so full of shapes is fancy  
 That it alone is high fantastical.
 
-### 0443. Song of Five Friends (Ouga) (Excerpt)
+### 0451. Song of Five Friends (Ouga) (Excerpt)
 
 **Poet:** Yun Seondo (1587–1671) · **Origin:** Korea · **Date:** 1642 (trans. 2000) · **Translation:** From Korean by David R. McCann  
 *Source: Early Korean Literature: Selections and Introductions (Columbia University Press, 2000)*
@@ -13477,7 +13647,7 @@ You see, and yet say nothing. I think you must be my friend.
 
 ## Part IV: The Eighteenth Century (1700 – 1800 CE)
 
-### 0444. An Essay on Man, Epistle II: 'The proper study of mankind is man'
+### 0452. An Essay on Man, Epistle II: 'The proper study of mankind is man'
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1733  
 *Source: An Essay on Man (1733), Epistle II, lines 1–18 (Wikisource)*
@@ -13503,7 +13673,7 @@ The glory, jest, and riddle of the world!
 
 **Editorial Note:** Opening verse paragraph of Epistle II examining humanity's divided 'middle state.'
 
-### 0445. Epitaph. Intended for Sir Isaac Newton, in Westminster Abbey.
+### 0453. Epitaph. Intended for Sir Isaac Newton, in Westminster Abbey.
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1710s–1740s  
 *Source: Public Domain (PoetryDB)*
@@ -13517,7 +13687,7 @@ TESTANTUR TEMPUS, NATURA, COELUM:
 Nature and Nature's laws lay hid in night  
 God said, Let Newton be! and all was light.
 
-### 0446. Epitaph. On Charles Earl of Dorset, in the Church of Withyam, in Sussex.
+### 0454. Epitaph. On Charles Earl of Dorset, in the Church of Withyam, in Sussex.
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1710s–1740s  
 *Source: Public Domain (PoetryDB)*
@@ -13541,7 +13711,7 @@ Reflecting, and reflected in his race;
 Where other Buckhursts, other Dorsets shine,  
 And patriots still, or poets, deck the line.
 
-### 0447. Epitaph. On Dr Francis Atterbury, Bishop of Rochester, Who Died in Exile at Paris, 1732.
+### 0455. Epitaph. On Dr Francis Atterbury, Bishop of Rochester, Who Died in Exile at Paris, 1732.
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1710s–1740s  
 *Source: Public Domain (PoetryDB)*
@@ -13561,7 +13731,7 @@ Is there on earth one care, one wish beside?
 Yes--Save my country, Heaven!  
                          --He said, and died.
 
-### 0448. Epitaph. On General Henry Withers, in Westminster Abbey, 1729.
+### 0456. Epitaph. On General Henry Withers, in Westminster Abbey, 1729.
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1710s–1740s  
 *Source: Public Domain (PoetryDB)*
@@ -13579,7 +13749,7 @@ Still leave some ancient virtues to our age:
 Nor let us say (those English glories gone)  
 The last true Briton lies beneath this stone.
 
-### 0449. Part of the Ninth Ode of the Fourth Book
+### 0457. Part of the Ninth Ode of the Fourth Book
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1710s–1740s  
 *Source: Public Domain (PoetryDB)*
@@ -13604,7 +13774,7 @@ Lest you should think that verse shall die,
   In vain they schemed, in vain they bled!  
     They had no poet, and are dead.
 
-### 0450. The Rape of the Lock, Canto I: Opening
+### 0458. The Rape of the Lock, Canto I: Opening
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1712 / 1714  
 *Source: The Rape of the Lock (1714, 2nd edition), Canto I, lines 1–16 (Wikisource)*
@@ -13628,7 +13798,7 @@ And Nymphs prepar'd their Chocolate to take;
 
 **Editorial Note:** Opening lines of Pope's sparkling mock-epic satire on fashionable London society.
 
-### 0451. Weeping
+### 0459. Weeping
 
 **Poet:** Alexander Pope (1688–1744) · **Origin:** England · **Date:** 1710s–1740s  
 *Source: Public Domain (PoetryDB)*
@@ -13656,7 +13826,7 @@ IMMITATION OF ENGLISH POETS. COWLEY
   Else might the ambitious nymph aspire,  
   To set, like him, Heaven too on fire.
 
-### 0452. Life (Closing Stanza: "Life! we've been long together")
+### 0460. Life (Closing Stanza: "Life! we've been long together")
 
 **Poet:** Anna Laetitia Barbauld (1743–1825) · **Origin:** England · **Date:** c. 1812 (pub. 1825)  
 *Source: Public Domain (The Works of Anna Lætitia Barbauld, 1825)*
@@ -13672,7 +13842,7 @@ Bid me Good morning.
 
 **Editorial Note:** Famous closing 8-line stanza of Barbauld's 30-line meditation 'Life'.
 
-### 0453. The Rights of Woman (Opening Stanzas)
+### 0461. The Rights of Woman (Opening Stanzas)
 
 **Poet:** Anna Laetitia Barbauld (1743–1825) · **Origin:** England · **Date:** c. 1792 (pub. 1825)  
 *Source: Public Domain (The Works of Anna Lætitia Barbauld, 1825)*
@@ -13692,7 +13862,7 @@ Blushes and fears thy magazine of war.
 
 **Editorial Note:** Opening 12 lines of Barbauld's 32-line response to debates on women's rights in the 1790s.
 
-### 0454. To a Little Invisible Being Who is Expected Soon to Become Visible
+### 0462. To a Little Invisible Being Who is Expected Soon to Become Visible
 
 **Poet:** Anna Laetitia Barbauld (1743–1825) · **Origin:** England · **Date:** c. 1795 (pub. 1825)  
 *Source: Public Domain (The Works of Anna Lætitia Barbauld, 1825)*
@@ -13712,7 +13882,7 @@ Fresh younglings shoot, and opening roses glow!
 Swarms of new life exulting fill the air,—  
 Haste, infant bud of being, haste to blow!
 
-### 0455. Friendship between Ephelia and Ardelia
+### 0463. Friendship between Ephelia and Ardelia
 
 **Poet:** Anne Finch, Countess of Winchilsea (1661–1720) · **Origin:** England · **Date:** 1713  
 *Source: Public Domain (PoetryDB)*
@@ -13738,7 +13908,7 @@ Can ARDELIA say no more?
 Ard. Words indeed no more can shew:  
 But 'tis to love, as I love you.
 
-### 0456. Glass
+### 0464. Glass
 
 **Poet:** Anne Finch, Countess of Winchilsea (1661–1720) · **Origin:** England · **Date:** 1713  
 *Source: Public Domain (PoetryDB)*
@@ -13758,7 +13928,7 @@ Its colour sparkles Motion, lets thee see,
 Tho' yet th' Excess the Preacher warns to flee,  
 Lest Men at length as clearly spy through Thee.
 
-### 0457. Hope
+### 0465. Hope
 
 **Poet:** Anne Finch, Countess of Winchilsea (1661–1720) · **Origin:** England · **Date:** 1713  
 *Source: Public Domain (PoetryDB)*
@@ -13773,7 +13943,7 @@ And Cordial only to the Human Mind.
 Receive it then, t'expel these mortal Cares,  
 Nor wave a Med'cine, which thy God prepares.
 
-### 0458. La Passion Vaincue
+### 0466. La Passion Vaincue
 
 **Poet:** Anne Finch, Countess of Winchilsea (1661–1720) · **Origin:** England · **Date:** 1713  
 *Source: Public Domain (PoetryDB)*
@@ -13793,7 +13963,7 @@ Some Scorn for the Shepherd, some Flashings of Pride
 At length pull'd her back, and she cry'd, Why this Strife,  
 Since the Swains are so Many, and I've but One Life?
 
-### 0459. On Myselfe
+### 0467. On Myselfe
 
 **Poet:** Anne Finch, Countess of Winchilsea (1661–1720) · **Origin:** England · **Date:** 1713  
 *Source: Public Domain (PoetryDB)*
@@ -13811,7 +13981,7 @@ And slight those aids, unequal chance does give.
 When in the Sun, my wings can be display'd,  
 And in retirement, I can bless the shade.
 
-### 0460. To a Husband
+### 0468. To a Husband
 
 **Poet:** Anne Finch, Countess of Winchilsea (1661–1720) · **Origin:** England · **Date:** 1713  
 *Source: Public Domain (PoetryDB)*
@@ -13834,7 +14004,7 @@ Many love well, though they express it ill;
 And I your censure could with pleasure bear,  
 Would you but soon return, and speak it here.
 
-### 0461. Sonnet XLIII: The Unhappy Exile
+### 0469. Sonnet XLIII: The Unhappy Exile
 
 **Poet:** Charlotte Smith (1749–1806) · **Origin:** England · **Date:** 1784  
 *Source: Public Domain (PoetryDB)*
@@ -13854,7 +14024,7 @@ While the lost hope but aggravates his woe!
 Ah! so for me delusive Fancy toils,  
 Then, from contrasted truth—my feeble soul recoils.
 
-### 0462. Sonnet XLIV: Press'd by the Moon
+### 0470. Sonnet XLIV: Press'd by the Moon
 
 **Poet:** Charlotte Smith (1749–1806) · **Origin:** England · **Date:** 1784  
 *Source: Public Domain (PoetryDB)*
@@ -13874,7 +14044,7 @@ They hear the warring elements no more:
 While I am doom'd—by life's long storm opprest,  
 To gaze with envy on their gloomy rest.
 
-### 0463. Written near a Port on a Dark Evening
+### 0471. Written near a Port on a Dark Evening
 
 **Poet:** Charlotte Smith (1749–1806) · **Origin:** England · **Date:** 1784  
 *Source: Public Domain (PoetryDB)*
@@ -13895,7 +14065,7 @@ Like wandering fairy fires, that oft on land
 Misled the pilgrim--such the dubious ray  
 That wavering reason lends in life's long darkling way.
 
-### 0464. The Love Suicides at Sonezaki: Michiyuki (Farewell Journey)
+### 0472. The Love Suicides at Sonezaki: Michiyuki (Farewell Journey)
 
 **Poet:** Chikamatsu Monzaemon (1653–1725) · **Origin:** Japan (Osaka) · **Date:** 1703 · **Translation:** From Japanese by Donald Keene  
 *Source: Fair-use excerpt from Four Major Plays of Chikamatsu, translated by Donald Keene (Columbia UP)*
@@ -13920,7 +14090,7 @@ and the one that is left is the last bell we will hear in this life.
 
 *Translator's note: Adashi Plain was a burial ground whose name also suggests "fleeting"; I translate it as "the plain of graves" so the image of frost melting underfoot carries both senses. The long lines stand in for the steady 7-5 chant of the puppet-theatre narrator.*
 
-### 0465. Half of Life (Excerpt)
+### 0473. Half of Life (Excerpt)
 
 **Poet:** Friedrich Hölderlin (1770–1843) · **Origin:** Germany · **Date:** c. 1803–1804 (trans. 1966) · **Translation:** From German by Michael Hamburger  
 *Source: Friedrich Hölderlin: Poems and Fragments (trans. Michael Hamburger, 1966)*
@@ -13954,7 +14124,7 @@ the weathervanes rattle.
 
 *Translator's note: Hölderlin's coinage *heilignüchtern* joins "holy" and "sober" into one word, set against the swans' drunkenness. I kept it as a single hyphenated compound rather than explaining it. The *Fahnen* of the last line are metal weathervanes, which is why they rattle.*
 
-### 0466. To the Fates (Excerpt)
+### 0474. To the Fates (Excerpt)
 
 **Poet:** Friedrich Hölderlin (1770–1843) · **Origin:** Germany · **Date:** 1798 (trans. 1966) · **Translation:** From German by Michael Hamburger  
 *Source: Friedrich Hölderlin: Poems and Fragments (trans. Michael Hamburger, 1966)*
@@ -13985,7 +14155,7 @@ once, as the gods live; nothing more is needed.
 
 *Translator's note: Hölderlin wrote this in alcaic stanzas, a Greek form of two long lines followed by two shorter ones. I kept that outline without rhyme. "Once" in the last line means a single time: one finished poem is enough for him to have lived like a god.*
 
-### 0467. Columbus
+### 0475. Columbus
 
 **Poet:** Friedrich Schiller (1759–1805) · **Origin:** Germany · **Date:** 1795 · **Translation:** From German by Henry Wadsworth Longfellow (attrib.)  
 *Source: Public Domain (Project Gutenberg)*
@@ -14014,7 +14184,7 @@ whatever the one promises, the other will surely keep.
 
 *Translator's note: Schiller wrote in classical elegiac couplets, and I give them as alternating long lines of six and five beats. Line 4 states a certainty: the coast is already plain to Columbus's mind. Older versions make it a condition ("if it but lie").*
 
-### 0468. Expectation and Fulfilment
+### 0476. Expectation and Fulfilment
 
 **Poet:** Friedrich Schiller (1759–1805) · **Origin:** Germany · **Date:** 1796 · **Translation:** From German by George MacDonald (1897)  
 *Source: Public Domain (Project Gutenberg / George MacDonald, Rampolli, 1897)*
@@ -14033,7 +14203,7 @@ quietly, in the boat he saved, the old man drifts into harbour.
 
 *Translator's note: Schiller's epigram is a single classical couplet, and it stays two lines here instead of being expanded into a rhymed stanza. "The boat he saved" implies the rest of the fleet was lost, as the German does.*
 
-### 0469. The Death of Wallenstein: Act V, Scene 3
+### 0477. The Death of Wallenstein: Act V, Scene 3
 
 **Poet:** Friedrich Schiller (1759–1805) · **Origin:** Germany (Weimar) · **Date:** 1799 · **Translation:** From German by Samuel Taylor Coleridge  
 *Source: The Death of Wallenstein, translated by Samuel Taylor Coleridge (1800), Act V, Scene 3 (Wikisource)*
@@ -14074,7 +14244,7 @@ My princely lord and master! May I speak?
 
 *Translator's note: The speeches are Wallenstein's, then the astrologer Seni's, then Wallenstein's, then Gordon's. The "house of life" is the astrological term for the part of the horoscope that governs life itself. The blank verse is loosened where Wallenstein's speech breaks off.*
 
-### 0470. William Tell: 'Through this ravine he needs must come'
+### 0478. William Tell: 'Through this ravine he needs must come'
 
 **Poet:** Friedrich Schiller (1759–1805) · **Origin:** Germany (Weimar) · **Date:** 1804 · **Translation:** From German by Sir Theodore Martin  
 *Source: Wilhelm Tell, Act IV, Scene 3, translated by Sir Theodore Martin*
@@ -14119,7 +14289,7 @@ the monstrous something I'm accustomed to —
 
 *Translator's note: The *hohle Gasse* is a sunken lane between high banks, not a ravine. It is still a landmark near Küssnacht. Schiller's "milk of a pious way of thinking" echoes Shakespeare's "milk of human kindness" without copying it, so I translate Schiller's words rather than borrow Shakespeare's.*
 
-### 0471. Three Famous Haiku: Cuckoo, Persimmon, Morning-Glory
+### 0479. Three Famous Haiku: Cuckoo, Persimmon, Morning-Glory
 
 **Poet:** Fukuda Chiyo-ni (1703–1775) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Curtis Hidden Page (1923)  
 *Source: Public Domain (Curtis Hidden Page, Japanese Poetry: An Historical Essay, 1923; archive.org)*
@@ -14154,7 +14324,7 @@ borrowed water
 
 *Translator's note: The persimmon haiku puns on "first picking" and "first vow", a marriage pledge, and is read as a wedding poem; English cannot hold both senses, so I kept the fruit and did not write the wedding into the verse. The cuckoo haiku leaves open whether the bird or the sleepless poet keeps saying "cuckoo".*
 
-### 0472. Three Haiku (Dragonflies & Morning-Glory)
+### 0480. Three Haiku (Dragonflies & Morning-Glory)
 
 **Poet:** Fukuda Chiyo-ni (1703–1775) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Yone Noguchi (1914) & Curtis Hidden Page (1923)  
 *Source: Public Domain (Yone Noguchi, The Spirit of Japanese Poetry, 1914; Curtis Hidden Page, Japanese Poetry, 1923)*
@@ -14183,7 +14353,7 @@ borrowed water
 
 *Translator's note: The first haiku is traditionally read as Chiyo-ni's elegy for her dead son, but the Japanese names neither child nor death, so this version keeps only the quiet "I wonder" of the original and leaves the grief to the reader. In the second, the poet borrows water from a neighbour rather than tear away the vine that has wound round her bucket; ending on the plain noun "borrowed water" keeps the original's understated close.*
 
-### 0473. Three Haiku (Morning Glory; Existence; Young Bamboos)
+### 0481. Three Haiku (Morning Glory; Existence; Young Bamboos)
 
 **Poet:** Fukuda Chiyo-ni (1703–1775) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Clara A. Walsh (1910) & William N. Porter (1911)  
 *Source: Public Domain (Clara A. Walsh, The Master-Singers of Japan, 1910; William N. Porter, A Year of Japanese Epigrams, 1911)*
@@ -14200,7 +14370,7 @@ The leaves but this year grown.
 
 **Editorial Note:** Three haiku by Fukuda Chiyo-ni ('Morning Glory', 'Existence', and 'Young Bamboos') in early 20th-century translations by Clara A. Walsh (1910) and William N. Porter (1911).
 
-### 0474. Three Haiku (Well-Bucket; Beggar's Bed; Chrysanthemum)
+### 0482. Three Haiku (Well-Bucket; Beggar's Bed; Chrysanthemum)
 
 **Poet:** Fukuda Chiyo-ni (1703–1775) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Peter Beilenson (1955)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955 — unrenewed U.S. copyright; Sacred Texts)*
@@ -14217,7 +14387,7 @@ A white chrysanthemum.
 
 **Editorial Note:** Three haiku by Fukuda Chiyo-ni from Peter Beilenson's unrenewed 1955 anthology Japanese Haiku.
 
-### 0475. Hymn 121
+### 0483. Hymn 121
 
 **Poet:** Isaac Watts (1674–1748) · **Origin:** England · **Date:** 1707–1719  
 *Source: Public Domain (PoetryDB)*
@@ -14246,7 +14416,7 @@ Thine ancient truth embrace;
 To thee their infant offspring bring,  
 And humbly claim the grace.
 
-### 0476. Hymn 122
+### 0484. Hymn 122
 
 **Poet:** Isaac Watts (1674–1748) · **Origin:** England · **Date:** 1707–1719  
 *Source: Public Domain (PoetryDB)*
@@ -14270,7 +14440,7 @@ Over our mortal flesh again;
 The various lusts we served before  
 Shall have dominion now no more.
 
-### 0477. Hymn 151
+### 0485. Hymn 151
 
 **Poet:** Isaac Watts (1674–1748) · **Origin:** England · **Date:** 1707–1719  
 *Source: Public Domain (PoetryDB)*
@@ -14297,7 +14467,7 @@ Be lost, and vanish in the wind;
 Here I can fix my hope secure;  
 This is thy word, and must endure.
 
-### 0478. Psalm XIX: The Heavens Declare Thy Glory, Lord
+### 0486. Psalm XIX: The Heavens Declare Thy Glory, Lord
 
 **Poet:** Isaac Watts (1674–1748) · **Origin:** England · **Date:** 1707–1719  
 *Source: Public Domain (PoetryDB)*
@@ -14327,7 +14497,7 @@ Bless the dark world with heavenly light:
 Thy gospel makes the simple wise;  
 Thy laws are pure, thy judgments right.
 
-### 0479. A Mother to Her Waking Infant
+### 0487. A Mother to Her Waking Infant
 
 **Poet:** Joanna Baillie (1762–1851) · **Origin:** Scotland · **Date:** 1790  
 *Source: Public Domain (Poems, 1790)*
@@ -14345,7 +14515,7 @@ Thy shapeless limbs nor step nor grace:
 A few short words thy feats may tell,  
 And yet I love thee well.
 
-### 0480. De Monfort, Act I, Scene 2: 'Think'st thou there are no serpents in the world'
+### 0488. De Monfort, Act I, Scene 2: 'Think'st thou there are no serpents in the world'
 
 **Poet:** Joanna Baillie (1762–1851) · **Origin:** Scotland / England · **Date:** 1798  
 *Source: Plays on the Passions (1798): De Monfort, Act I, Scene 2*
@@ -14361,7 +14531,7 @@ So deadly is the wound.
 
 **Editorial Note:** De Monfort's blank-verse speech on hidden malice from Baillie's Plays on the Passions.
 
-### 0481. Faust, Part I: Dedication ('Again ye come, ye hovering Forms!')
+### 0489. Faust, Part I: Dedication ('Again ye come, ye hovering Forms!')
 
 **Poet:** Johann Wolfgang von Goethe (1749–1832) · **Origin:** Germany (Weimar) · **Date:** 1797 (published 1808) · **Translation:** From German by Bayard Taylor  
 *Source: Goethe's Faust, translated by Bayard Taylor (1870), Dedication (Wikisource)*
@@ -14407,7 +14577,7 @@ of lovely hours, have vanished, gone before me.
 
 *Translator's note: Goethe wrote these stanzas in ottava rima. I kept the eight-line stanza and a loose five-beat line, but used slant rhyme where it came naturally instead of forcing the full rhyme scheme. "Delusion" renders Goethe's *Wahn*: the old obsession with Faust that comes over him again.*
 
-### 0482. Faust, Part I: Prologue in Heaven — Song of the Archangels
+### 0490. Faust, Part I: Prologue in Heaven — Song of the Archangels
 
 **Poet:** Johann Wolfgang von Goethe (1749–1832) · **Origin:** Germany (Weimar) · **Date:** 1808 · **Translation:** From German by Bayard Taylor  
 *Source: Goethe's Faust, translated by Bayard Taylor (1870), Prologue in Heaven (Wikisource)*
@@ -14453,7 +14623,7 @@ in the spheres' eternal, rapid course.
 
 *Translator's note: Goethe's *nach alter Weise* means both "in the old way" and "to the old tune", so the sun here rings out "its age-old note". I kept the four-beat line but rhymed only where it came without forcing, and kept the proverbial "glorious as on the first day" word for word.*
 
-### 0483. Heidenröslein (The Wild Rose — Excerpt)
+### 0491. Heidenröslein (The Wild Rose — Excerpt)
 
 **Poet:** Johann Wolfgang von Goethe (1749–1832) · **Origin:** Germany · **Date:** 1771 · **Translation:** From German by Edgar Alfred Bowring  
 *Source: Public Domain (Wikisource / The Works of J. W. von Goethe, Vol. 9)*
@@ -14495,7 +14665,7 @@ little rose upon the heath.
 
 *Translator's note: Goethe's boy threatens to "break" (pick) the rose and the rose threatens to "sting" (prick) him, in two nearly rhyming words. "Pick" and "prick" keep that echo. The refrain is kept word for word, because it carries the song.*
 
-### 0484. Mignon (Only Who Knows Longing)
+### 0492. Mignon (Only Who Knows Longing)
 
 **Poet:** Johann Wolfgang von Goethe (1749–1832) · **Origin:** Germany · **Date:** 1785 / 1795 · **Translation:** From German by Thomas Carlyle (1824)  
 *Source: Public Domain (Wikisource / Wilhelm Meister's Apprenticeship, trans. Thomas Carlyle, 1824)*
@@ -14532,7 +14702,7 @@ knows what I suffer!
 
 *Translator's note: Goethe uses a single pair of rhymes all the way through, which English cannot match without padding. I kept instead the alternating long and short lines and the returning refrain. Mignon's "Eingeweide" literally means her guts, so I kept the physical "my insides are burning".*
 
-### 0485. Wanderer's Nightsong I
+### 0493. Wanderer's Nightsong I
 
 **Poet:** Johann Wolfgang von Goethe (1749–1832) · **Origin:** Germany · **Date:** 1776 · **Translation:** From German by Henry Wadsworth Longfellow  
 *Source: Public Domain (Wikisource / The Works of J. W. von Goethe, Vol. 9)*
@@ -14561,7 +14731,7 @@ come, oh come into my heart!
 
 *Translator's note: Goethe's word *Treiben* means being driven this way and that by restless activity, so the speaker is "tired of being driven". The short seventh line and the four-beat lines follow the original.*
 
-### 0486. Wanderer's Nightsong II
+### 0494. Wanderer's Nightsong II
 
 **Poet:** Johann Wolfgang von Goethe (1749–1832) · **Origin:** Germany · **Date:** 1780 · **Translation:** From German by Henry Wadsworth Longfellow  
 *Source: Public Domain (Wikisource / The Works of J. W. von Goethe, Vol. 9)*
@@ -14590,7 +14760,7 @@ you too will rest.
 
 *Translator's note: The poem ends by turning its opening word, *Ruh* (rest), back on the reader, *ruhest du auch*. So "rest" is the word in both places, and the last line echoes the second.*
 
-### 0487. Advice to the Grub Street Verse-writers
+### 0495. Advice to the Grub Street Verse-writers
 
 **Poet:** Jonathan Swift (1667–1745) · **Origin:** Ireland · **Date:** 1720s  
 *Source: Public Domain (PoetryDB)*
@@ -14618,7 +14788,7 @@ Why then recall your loan;
 Sell them to Curll for fifty pound,  
 And swear they are your own.
 
-### 0488. Stella's Birthday March 13, 1719
+### 0496. Stella's Birthday March 13, 1719
 
 **Poet:** Jonathan Swift (1667–1745) · **Origin:** Ireland · **Date:** 1720s  
 *Source: Public Domain (PoetryDB)*
@@ -14643,7 +14813,7 @@ How should I beg of gentle Fate,
 (That either nymph might have her swain,)  
 To split my worship too in twain.
 
-### 0489. Cato, a Tragedy: Cato's Soliloquy on Immortality
+### 0497. Cato, a Tragedy: Cato's Soliloquy on Immortality
 
 **Poet:** Joseph Addison (1672–1719) · **Origin:** England · **Date:** 1713  
 *Source: Cato, a Tragedy (1713), Act V, Scene 1 (Wikisource)*
@@ -14669,7 +14839,7 @@ And that which he delights in must be happy.
 
 **Editorial Note:** Cato's celebrated meditation over Plato's Phaedo before his suicide in Utica.
 
-### 0490. An Address to Miss Phillis Wheatley (Stanzas I–IV)
+### 0498. An Address to Miss Phillis Wheatley (Stanzas I–IV)
 
 **Poet:** Jupiter Hammon (1711–c. 1806) · **Origin:** United States · **Date:** 1778  
 *Source: Public Domain (Wikisource / An Address to Miss Phillis Wheatly, 1778)*
@@ -14696,7 +14866,7 @@ Worth all the gold of Spain.
 
 **Editorial Note:** Opening four stanzas (16 of 84 lines) of Hammon's 1778 verse epistle honoring Phillis Wheatley.
 
-### 0491. Three Autumn Haiku (Graves, Chestnuts & Persimmons)
+### 0499. Three Autumn Haiku (Graves, Chestnuts & Persimmons)
 
 **Poet:** Kobayashi Issa (1763–1828) · **Origin:** Japan · **Date:** c. 1790–1827 · **Translation:** From Japanese by Peter Beilenson (1955)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955 — unrenewed U.S. copyright; Sacred Texts)*
@@ -14713,7 +14883,7 @@ Eats the bitter parts.
 
 **Editorial Note:** Three autumn haiku by Kobayashi Issa from Peter Beilenson's unrenewed 1955 anthology Japanese Haiku.
 
-### 0492. Three Famous Haiku: Sparrows, Lean Frog, Bamboo Dew
+### 0500. Three Famous Haiku: Sparrows, Lean Frog, Bamboo Dew
 
 **Poet:** Kobayashi Issa (1763–1828) · **Origin:** Japan · **Date:** c. 1790–1827 · **Translation:** From Japanese by Basil Hall Chamberlain (1902)  
 *Source: Public Domain (Basil Hall Chamberlain, Bashō and the Japanese Poetical Epigram, 1902, romaji beside each translation; archive.org)*
@@ -14745,7 +14915,7 @@ dew on the bamboo grass
 
 *Translator's note: "Issa is here" echoes the formal cry with which a samurai announced himself in battle; I kept it plain, so the mock-heroic joke rests on the poet cheering on a scrawny frog. In the last haiku, "a million measures of rice" is the wealth of a great lord's domain, set beside a drop of dew.*
 
-### 0493. Three Haiku on Transience & Moon
+### 0501. Three Haiku on Transience & Moon
 
 **Poet:** Kobayashi Issa (1763–1828) · **Origin:** Japan · **Date:** c. 1790–1827 · **Translation:** From Japanese by Peter Beilenson (1955)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955 — unrenewed U.S. copyright; Sacred Texts)*
@@ -14762,7 +14932,7 @@ On the flower-thief.
 
 **Editorial Note:** Three haiku on transience and moonlight by Kobayashi Issa from Peter Beilenson's unrenewed 1955 anthology Japanese Haiku.
 
-### 0494. Three Summer Haiku (Bullfrogs, Cherry & Flies)
+### 0502. Three Summer Haiku (Bullfrogs, Cherry & Flies)
 
 **Poet:** Kobayashi Issa (1763–1828) · **Origin:** Japan · **Date:** c. 1790–1827 · **Translation:** From Japanese by Peter Beilenson (1955)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955 — unrenewed U.S. copyright; Sacred Texts)*
@@ -14779,7 +14949,7 @@ Wringing their thin hands.
 
 **Editorial Note:** Three summer haiku by Kobayashi Issa from Peter Beilenson's unrenewed 1955 anthology Japanese Haiku.
 
-### 0495. Three Winter Haiku (Chestnut, Dogs & Icicle)
+### 0503. Three Winter Haiku (Chestnut, Dogs & Icicle)
 
 **Poet:** Kobayashi Issa (1763–1828) · **Origin:** Japan · **Date:** c. 1790–1827 · **Translation:** From Japanese by Peter Beilenson (1955)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955 — unrenewed U.S. copyright; Sacred Texts)*
@@ -14796,7 +14966,7 @@ Hangs an icicle.
 
 **Editorial Note:** Three late-autumn and winter haiku by Kobayashi Issa from Peter Beilenson's unrenewed 1955 anthology Japanese Haiku.
 
-### 0496. A Hymn to the Moon
+### 0504. A Hymn to the Moon
 
 **Poet:** Lady Mary Wortley Montagu (1689–1762) · **Origin:** England · **Date:** c. 1730s  
 *Source: Public Domain (Works of Lady Mary Wortley Montagu)*
@@ -14810,7 +14980,7 @@ To thee my tender grief confide;
 Serenely sweet you gild the silent grove,  
 My friend, my goddess, and my guide.
 
-### 0497. A Receipt to Cure the Vapors (Stanzas I–IV)
+### 0505. A Receipt to Cure the Vapors (Stanzas I–IV)
 
 **Poet:** Lady Mary Wortley Montagu (1689–1762) · **Origin:** England · **Date:** 1748  
 *Source: Public Domain (Six Town Eclogues / Works)*
@@ -14837,7 +15007,7 @@ Single, we have all the spleen.
 
 **Editorial Note:** Opening four stanzas (16 of 24 lines) of Montagu's witty eighteenth-century light verse.
 
-### 0498. Epigram, 1734
+### 0506. Epigram, 1734
 
 **Poet:** Lady Mary Wortley Montagu (1689–1762) · **Origin:** England · **Date:** 1734  
 *Source: Public Domain (Works of Lady Mary Wortley Montagu)*
@@ -14847,7 +15017,7 @@ And with their blood the precious treasure bought;
 We their mean offspring our own bondage plot,  
 And, born to freedom, for our chains we vote.
 
-### 0499. Verses, Written in a Garden
+### 0507. Verses, Written in a Garden
 
 **Poet:** Lady Mary Wortley Montagu (1689–1762) · **Origin:** England · **Date:** c. 1730s  
 *Source: Public Domain (Works of Lady Mary Wortley Montagu)*
@@ -14863,7 +15033,7 @@ Securely blest in Nature's care,
 While her dictates they pursue;  
 For constancy is Nature too.
 
-### 0500. Sonnet XVI: Delusive Hope
+### 0508. Sonnet XVI: Delusive Hope
 
 **Poet:** Mary Robinson (1757–1800) · **Origin:** England · **Date:** 1790s  
 *Source: Public Domain (PoetryDB)*
@@ -14883,7 +15053,7 @@ The task be mine all pleasures to forego;
 To hide, where meditation loves to dwell,  
 And feed my soul, with luxury of woe!
 
-### 0501. Sonnet XXIX: Farewell, Ye Tow'ring Cedars
+### 0509. Sonnet XXIX: Farewell, Ye Tow'ring Cedars
 
 **Poet:** Mary Robinson (1757–1800) · **Origin:** England · **Date:** 1790s  
 *Source: Public Domain (PoetryDB)*
@@ -14903,7 +15073,7 @@ Or your dank weeds, entwine her floating hair;
 As erst, when Venus in her sparry cell  
 Wept, to behold a brighter goddess there!
 
-### 0502. Sonnet XXVI: Where Antique Woods
+### 0510. Sonnet XXVI: Where Antique Woods
 
 **Poet:** Mary Robinson (1757–1800) · **Origin:** England · **Date:** 1790s  
 *Source: Public Domain (PoetryDB)*
@@ -14923,7 +15093,7 @@ And slumb'ring zephyrs moan, in caverns bound:
 Be these thy pleasures, dull Philosophy!  
 Nor vaunt the balm, to heal a lover's wound.
 
-### 0503. Sonnet XXXIII: I Wake
+### 0511. Sonnet XXXIII: I Wake
 
 **Poet:** Mary Robinson (1757–1800) · **Origin:** England · **Date:** 1790s  
 *Source: Public Domain (PoetryDB)*
@@ -14943,7 +15113,7 @@ Thaw the cold heart, and chain the wond'ring throng,
 Can find no balm, love's arrows to beguile;  
 Ah! Sorrows known too soon! and felt too long!
 
-### 0504. Sonnet XXXIV: Venus! To Thee
+### 0512. Sonnet XXXIV: Venus! To Thee
 
 **Poet:** Mary Robinson (1757–1800) · **Origin:** England · **Date:** 1790s  
 *Source: Public Domain (PoetryDB)*
@@ -14963,7 +15133,7 @@ So shall her warmest, tend'rest vows be thine!
 For Venus, Sappho shall a wreath prepare,  
 And Love be crown'd, immortal as the Nine!
 
-### 0505. Sonnet XXXVII: When, in the Gloomy Mansion
+### 0513. Sonnet XXXVII: When, in the Gloomy Mansion
 
 **Poet:** Mary Robinson (1757–1800) · **Origin:** England · **Date:** 1790s  
 *Source: Public Domain (PoetryDB)*
@@ -14983,7 +15153,7 @@ My breast shall bathe in endless rapture there!
 Ah! no!my restless shade would still deplore,  
 Nor taste that bliss, which Phaon did not share.
 
-### 0506. My Heart's Afflictions and Its Pain (Ghazal Excerpt)
+### 0514. My Heart's Afflictions and Its Pain (Ghazal Excerpt)
 
 **Poet:** Mir Taqi Mir (1723–1810) · **Origin:** India (Delhi / Lucknow) · **Date:** 18th century (trans. 1972) · **Translation:** From Urdu by D. J. Matthews & C. Shackle  
 *Source: An Anthology of Classical Urdu Love Lyrics (trans. D. J. Matthews & C. Shackle, Oxford University Press, 1972)*
@@ -15002,7 +15172,7 @@ See how, at last, this sickness of the heart has finished its work.
 
 *Translator's note: Mir's couplet turns on an Urdu idiom: medicine "did no work", while the heart's sickness "finished the work", which also means it finished the speaker off. I end both lines on "its work" to keep that grim echo, which also stands in for the ghazal's repeated refrain.*
 
-### 0507. When Lovely Woman Stoops to Folly
+### 0515. When Lovely Woman Stoops to Folly
 
 **Poet:** Oliver Goldsmith (1728–1774) · **Origin:** Ireland / England · **Date:** 1760s  
 *Source: Public Domain (PoetryDB)*
@@ -15017,7 +15187,7 @@ To hide her shame from every eye,
 To give repentance to her lover,  
 And wring his bosom, is—to die.
 
-### 0508. On Retirement
+### 0516. On Retirement
 
 **Poet:** Philip Freneau (1752–1832) · **Origin:** United States · **Date:** 1780s–1790s  
 *Source: Public Domain (PoetryDB)*
@@ -15046,7 +15216,7 @@ Vain, foolish man! how vast thy pride,
 You act as if you only had  
   To triumph--not to die!
 
-### 0509. Song of Thyrsis
+### 0517. Song of Thyrsis
 
 **Poet:** Philip Freneau (1752–1832) · **Origin:** United States · **Date:** 1780s–1790s  
 *Source: Public Domain (PoetryDB)*
@@ -15068,7 +15238,7 @@ And chance to die before 't was light,
 I would advise you -- and you might --  
 Love again to-morrow.
 
-### 0510. An Answer to a Rebus, by I. B.
+### 0518. An Answer to a Rebus, by I. B.
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America / Senegal · **Date:** 1773  
 *Source: Public Domain (Wikisource / Poems on Various Subjects, Religious and Moral, 1773)*
@@ -15094,7 +15264,7 @@ She too must annual tribute pay
 To Britain of immortal fame,  
 And add new glory to her name. 20
 
-### 0511. An Hymn to the Evening
+### 0519. An Hymn to the Evening
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America / Senegal · **Date:** 1773  
 *Source: Public Domain (Wikisource / Poems on Various Subjects, Religious and Moral, 1773)*
@@ -15122,7 +15292,7 @@ More pure, more guarded from the snares of sin.
 Night's leaden sceptre seals my drowsy eyes,  
 Then cease, my song, till fair Aurora rise.
 
-### 0512. An Hymn to the Morning
+### 0520. An Hymn to the Morning
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America / Senegal · **Date:** 1773  
 *Source: Public Domain (Wikisource / Poems on Various Subjects, Religious and Moral, 1773)*
@@ -15151,7 +15321,7 @@ His rising radiance drives the shades away—
 But Oh! I feel his fervid beams too strong,  
 And scarce begun, concludes th' abortive song. 20
 
-### 0513. Ode to Neptune (Excerpt)
+### 0521. Ode to Neptune (Excerpt)
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America / Senegal · **Date:** 1773  
 *Source: Public Domain (Wikisource / Poems on Various Subjects, Religious and Moral, 1773)*
@@ -15177,7 +15347,7 @@ To court thee to Britannia's arms
 
 **Editorial Note:** Opening 16 lines (of 22) from Wheatley's 1773 collection.
 
-### 0514. On Being Brought from Africa to America
+### 0522. On Being Brought from Africa to America
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America (Massachusetts) · **Date:** 1773  
 *Source: Public Domain (Poems on Various Subjects, Religious and Moral, 1773; Poets.org)*
@@ -15193,7 +15363,7 @@ May be refin'd, and join th' angelic train.
 
 **Editorial Note:** Verbatim 1773 text from Poems on Various Subjects, Religious and Moral.
 
-### 0515. On Virtue (Excerpt)
+### 0523. On Virtue (Excerpt)
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America (Massachusetts) · **Date:** 1773  
 *Source: Public Domain (Poems on Various Subjects, Religious and Moral, 1773; Poets.org)*
@@ -15218,7 +15388,7 @@ But guide my steps to endless life and bliss.
 
 **Editorial Note:** Excerpt (opening 17 of 21 lines) from Poems on Various Subjects, Religious and Moral (1773) to meet the 20-line anthology limit.
 
-### 0516. To Captain H. D. of the 65th Regiment
+### 0524. To Captain H. D. of the 65th Regiment
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America / Senegal · **Date:** 1773  
 *Source: Public Domain (Wikisource / Poems on Various Subjects, Religious and Moral, 1773)*
@@ -15234,7 +15404,7 @@ And add new glories to thine honour'd name,
 Still to the field, and still to virtue true:  
 Britannia glories in no son like you. 10
 
-### 0517. To the King's Most Excellent Majesty
+### 0525. To the King's Most Excellent Majesty
 
 **Poet:** Phillis Wheatley (c. 1753–1784) · **Origin:** Colonial America / Senegal · **Date:** 1773  
 *Source: Public Domain (Wikisource / Poems on Various Subjects, Religious and Moral, 1773)*
@@ -15256,7 +15426,7 @@ And from his head let ev'ry evil fly!
 And may each clime with equal gladness see  
 A monarch's smile can set his subjects free!
 
-### 0518. A Prayer in the Prospect of Death
+### 0526. A Prayer in the Prospect of Death
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15286,7 +15456,7 @@ Where with intention I have err’d,
 But, Thou art good; and Goodness still  
   Delighteth to forgive.
 
-### 0519. A Red, Red Rose
+### 0527. A Red, Red Rose
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1794  
 *Source: Public Domain (PoetryDB / 1794)*
@@ -15311,7 +15481,7 @@ And fare thee weel awhile!
 And I will come again, my Luve,  
 Tho' it ware ten thousand mile.
 
-### 0520. Ah, woe is me, my Mother dear
+### 0528. Ah, woe is me, my Mother dear
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15331,7 +15501,7 @@ Yet I, a coin-deniиd wight,
 Ye see how I am, day and night,  
   By lad and lass blackguarded!
 
-### 0521. Epitaph on my Ever Honoured Father
+### 0529. Epitaph on my Ever Honoured Father
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15347,7 +15517,7 @@ The friend of man-to vice alone a foe;
 
  Note 1. Goldsmith.—R. B. [back]
 
-### 0522. Here’s his Health in Water
+### 0530. Here’s his Health in Water
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15365,7 +15535,7 @@ But tho’ my back be at the wa’,
 But tho’ my back be at the wa’,  
   Yet here’s his health in water!
 
-### 0523. Lines to an Old Sweetheart
+### 0531. Lines to an Old Sweetheart
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15379,7 +15549,7 @@ And when you read the simple artless rhymes,
 Who, distant, burns in flaming torrid climes,  
   Or haply lies beneath th’ Atlantic roar.
 
-### 0524. My Girl she’s Airy: A Fragment
+### 0532. My Girl she’s Airy: A Fragment
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15391,7 +15561,7 @@ She’s always good natur’d, good humour’d, and free;
 She dances, she glances, she smiles upon me;  
     I never am happy when out of her sight.
 
-### 0525. Song: Farewell to the Highlands
+### 0533. Song: Farewell to the Highlands
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15412,7 +15582,7 @@ Farewell to the forests and wild-hanging woods,
 Farewell to the torrents and loud-pouring floods.  
     My heart’s in the Highlands, &c.
 
-### 0526. Song: The Flowery banks of Cree
+### 0534. Song: The Flowery banks of Cree
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15437,7 +15607,7 @@ And art thou come! and art thou true!
 And let us all our vows renew,  
   Along the flowery banks of Cree.
 
-### 0527. Song: The Winter it is Past
+### 0535. Song: The Winter it is Past
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15452,7 +15622,7 @@ The rose upon the breer, by the waters running clear,
 Their little loves are blest, and their little hearts at rest,  
   But my true love is parted from me.
 
-### 0528. Song: Thine am I, my faithful Fair
+### 0536. Song: Thine am I, my faithful Fair
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15475,7 +15645,7 @@ What is life when wanting Love?
 Love’s the cloudless summer sun,  
   Nature gay adorning.
 
-### 0529. Song: Ye Jacobites by Name
+### 0537. Song: Ye Jacobites by Name
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15504,7 +15674,7 @@ Then let your schemes alone in the state.
   Adore the rising sun,  
 And leave a man undone, to his fate.
 
-### 0530. Sonnet on the Author’s Birthday
+### 0538. Sonnet on the Author’s Birthday
 
 **Poet:** Robert Burns (1759–1796) · **Origin:** Scotland · **Date:** 1786–1796  
 *Source: Public Domain (PoetryDB)*
@@ -15527,7 +15697,7 @@ What wealth could never give nor take away!
 Yet come, thou child of poverty and care,  
 The mite high heav’n bestow’d, that mite with thee I’ll share.
 
-### 0531. The Vanity of Human Wishes: Opening ('Let Observation with extensive View')
+### 0539. The Vanity of Human Wishes: Opening ('Let Observation with extensive View')
 
 **Poet:** Samuel Johnson (1709–1784) · **Origin:** England · **Date:** 1749  
 *Source: The Vanity of Human Wishes (1749) (Wikisource)*
@@ -15551,7 +15721,7 @@ Each Gift of Nature, and each Grace of Art,
 
 **Editorial Note:** Opening lines of Samuel Johnson's imitation of Juvenal's Tenth Satire.
 
-### 0532. Sonnet on the Death of Mr Richard West
+### 0540. Sonnet on the Death of Mr Richard West
 
 **Poet:** Thomas Gray (1716–1771) · **Origin:** England · **Date:** 1742 (pub. 1775)  
 *Source: Public Domain (1775 posthumous edition)*
@@ -15571,7 +15741,7 @@ To warm their little loves the birds complain;
 I fruitless mourn to him that cannot hear,  
 And weep the more because I weep in vain.
 
-### 0533. The Epitaph (from Elegy Written in a Country Churchyard)
+### 0541. The Epitaph (from Elegy Written in a Country Churchyard)
 
 **Poet:** Thomas Gray (1716–1771) · **Origin:** England · **Date:** 1751  
 *Source: Public Domain (Elegy Written in a Country Churchyard, 1751)*
@@ -15593,7 +15763,7 @@ The bosom of his Father and his God.
 
 **Editorial Note:** Closing three-stanza Epitaph (lines 117–128) concluding Gray's 1751 Elegy.
 
-### 0534. While Summer Suns O'er the Gay Prospect Play'd
+### 0542. While Summer Suns O'er the Gay Prospect Play'd
 
 **Poet:** Thomas Warton (1728–1790) · **Origin:** England · **Date:** 1777  
 *Source: Public Domain (PoetryDB)*
@@ -15613,7 +15783,7 @@ Sad change, that Nature a congenial gloom
 Should wear, when most, my cheerless mood to chase,  
 I wish'd her green attire, and wonted bloom!
 
-### 0535. A Poison Tree
+### 0543. A Poison Tree
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15638,7 +15808,7 @@ When the night had veiled the pole;
 In the morning, glad, I see  
 My foe outstretched beneath the tree.
 
-### 0536. Auguries of Innocence (Opening)
+### 0544. Auguries of Innocence (Opening)
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** c. 1803  
 *Source: Public Domain (Wikisource / The Pickering Manuscript)*
@@ -15662,7 +15832,7 @@ A Cherubim does cease to sing
 
 **Editorial Note:** Opening 16 lines ('To see a World in a Grain of Sand...') of Blake's 132-line prophetic proverb poem.
 
-### 0537. Holy Thursday
+### 0545. Holy Thursday
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15687,7 +15857,7 @@ For where'er the sun does shine,
 Babes should never hunger there,  
   Nor poverty the mind appall.
 
-### 0538. London
+### 0546. London
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15712,7 +15882,7 @@ But most, through midnight streets I hear
 Blasts the new-born infant's tear,  
   And blights with plagues the marriage-hearse.
 
-### 0539. My Pretty Rose Tree
+### 0547. My Pretty Rose Tree
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15727,7 +15897,7 @@ Then I went to my pretty rose tree,
 But my rose turned away with jealousy,  
   And her thorns were my only delight.
 
-### 0540. Nurse's Song
+### 0548. Nurse's Song
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15750,7 +15920,7 @@ Besides, in the sky the little birds fly,
 The little ones leaped, and shouted, and laughed,  
   And all the hills echoed.
 
-### 0541. Songs of Experience: Introduction
+### 0549. Songs of Experience: Introduction
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15779,7 +15949,7 @@ The starry floor,
 The watery shore,  
 Are given thee till the break of day."
 
-### 0542. Songs of Innocence: Introduction
+### 0550. Songs of Innocence: Introduction
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15809,7 +15979,7 @@ And I made a rural pen,
 And I wrote my happy songs  
   Every child may joy to hear.
 
-### 0543. The Angel
+### 0551. The Angel
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15834,7 +16004,7 @@ I was armed, he came in vain;
 For the time of youth was fled,  
 And grey hairs were on my head.
 
-### 0544. The Chimney Sweeper
+### 0552. The Chimney Sweeper
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15854,7 +16024,7 @@ They think they have done me no injury,
 And are gone to praise God and his priest and king,  
 Who make up a heaven of our misery."
 
-### 0545. The Clod and the Pebble
+### 0553. The Clod and the Pebble
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15874,7 +16044,7 @@ But a pebble of the brook
 Joys in another's loss of ease,  
   And builds a hell in heaven's despite."
 
-### 0546. The Fly
+### 0554. The Fly
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15904,7 +16074,7 @@ A happy fly,
 If I live,  
 Or if I die.
 
-### 0547. The Garden of Love
+### 0555. The Garden of Love
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15934,7 +16104,7 @@ And I saw it was filled with graves,
 And priests in black gowns were walking their rounds,  
   And binding with briars my joys and desires.
 
-### 0548. The Lamb
+### 0556. The Lamb
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15961,7 +16131,7 @@ We are called by His name.
   Little Lamb, God bless thee!  
   Little Lamb, God bless thee!
 
-### 0549. The Lily
+### 0557. The Lily
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15971,7 +16141,7 @@ The humble sheep a threat'ning horn:
 While the Lily white shall in love delight,  
 Nor a thorn nor a threat stain her beauty bright.
 
-### 0550. The Little Boy Found
+### 0558. The Little Boy Found
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -15986,7 +16156,7 @@ He kissed the child, and by the hand led,
 Who in sorrow pale, through the lonely dale,  
   The little boy weeping sought.
 
-### 0551. The Little Boy Lost
+### 0559. The Little Boy Lost
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1789–1794  
 *Source: Public Domain (PoetryDB)*
@@ -16001,7 +16171,7 @@ The night was dark, no father was there,
 The mire was deep, and the child did weep,  
   And away the vapour flew.
 
-### 0552. The Tyger (Stanzas I, II, V & VI)
+### 0560. The Tyger (Stanzas I, II, V & VI)
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** 1794  
 *Source: Public Domain (PoetryDB / Songs of Experience, 1794)*
@@ -16028,7 +16198,7 @@ Dare frame thy fearful symmetry?
 
 **Editorial Note:** Four iconic quatrains (16 of 24 lines) from Blake's Songs of Experience (1794).
 
-### 0553. Jesus Hasting to Suffer
+### 0561. Jesus Hasting to Suffer
 
 **Poet:** William Cowper (1731–1800) · **Origin:** England · **Date:** 1779–1790s  
 *Source: Public Domain (PoetryDB)*
@@ -16058,7 +16228,7 @@ Engage our wondering eyes,
 We learn our lighter cross to bear,  
 And hasten to the skies.
 
-### 0554. Praise for Faith
+### 0562. Praise for Faith
 
 **Poet:** William Cowper (1731–1800) · **Origin:** England · **Date:** 1779–1790s  
 *Source: Public Domain (PoetryDB)*
@@ -16088,7 +16258,7 @@ To Thee our all we owe:
 The precious Saviour, and the power  
 That makes Him precious too.
 
-### 0555. Influence of Time on Grief
+### 0563. Influence of Time on Grief
 
 **Poet:** William Lisle Bowles (1762–1850) · **Origin:** England · **Date:** 1789  
 *Source: Public Domain (PoetryDB)*
@@ -16108,7 +16278,7 @@ Forgetful, though its wings are wet the while:--
    Yet ah! how much must this poor heart endure,  
    Which hopes from thee, and thee alone, a cure!
 
-### 0556. Three Famous Haiku: Kite, Spring Rain, Water-Fowl
+### 0564. Three Famous Haiku: Kite, Spring Rain, Water-Fowl
 
 **Poet:** Yosa Buson (1716–1784) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Basil Hall Chamberlain (1902)  
 *Source: Public Domain (Basil Hall Chamberlain, Bashō and the Japanese Poetical Epigram, 1902, romaji beside each translation; archive.org)*
@@ -16140,7 +16310,7 @@ two palanquins
 
 *Translator's note: The first haiku says only that the kite hangs at the whereabouts of yesterday's sky, as if the past sky were still up there; I kept that strangeness rather than smoothing it into "the same place as yesterday". In the second, the raincoat and umbrella stand for the two people walking under them.*
 
-### 0557. Three Famous Haiku: Nightingale, Distant Past, Snail-Seller
+### 0565. Three Famous Haiku: Nightingale, Distant Past, Snail-Seller
 
 **Poet:** Yosa Buson (1716–1784) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Basil Hall Chamberlain (1902)  
 *Source: Public Domain (Basil Hall Chamberlain, Bashō and the Japanese Poetical Epigram, 1902, romaji beside each translation; archive.org)*
@@ -16172,7 +16342,7 @@ the mud-snail seller
 
 *Translator's note: The bird older versions call a nightingale is the uguisu, the Japanese bush warbler, whose song marks early spring, so I have named it correctly. "The slow days" are the lengthening days of spring, left unexplained as in the original.*
 
-### 0558. Three Famous Haiku: Song at Dusk, Embers, Poison-Fish Soup
+### 0566. Three Famous Haiku: Song at Dusk, Embers, Poison-Fish Soup
 
 **Poet:** Yosa Buson (1716–1784) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Basil Hall Chamberlain (1902)  
 *Source: Public Domain (Basil Hall Chamberlain, Bashō and the Japanese Poetical Epigram, 1902, romaji beside each translation; archive.org)*
@@ -16204,7 +16374,7 @@ waking up
 
 *Translator's note: Blowfish (fugu) can be deadly if badly prepared, so the third haiku's joke is the eater's surprised relief at waking; I left it unexplained, as Buson does, and added no "last night".*
 
-### 0559. Three Haiku (Orchid, Shower & Butterfly)
+### 0567. Three Haiku (Orchid, Shower & Butterfly)
 
 **Poet:** Yosa Buson (1716–1784) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Peter Beilenson (1955) & Anonymous (Wikisource)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955; Wikisource, Japanese Literature)*
@@ -16221,7 +16391,7 @@ A butterfly.
 
 **Editorial Note:** Three haiku by Yosa Buson from Peter Beilenson's Japanese Haiku (1955) and Wikisource's Japanese Literature.
 
-### 0560. Three Hokku (Rain, Plum-Orchard & Spring Night)
+### 0568. Three Hokku (Rain, Plum-Orchard & Spring Night)
 
 **Poet:** Yosa Buson (1716–1784) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Yone Noguchi (1914)  
 *Source: Public Domain (Yone Noguchi, The Spirit of Japanese Poetry, 1914; Wikisource)*
@@ -16238,7 +16408,7 @@ And the dawn.
 
 **Editorial Note:** Three hokku by Yosa Buson translated by Yone Noguchi in The Spirit of Japanese Poetry (1914).
 
-### 0561. Three Peony Haiku
+### 0569. Three Peony Haiku
 
 **Poet:** Yosa Buson (1716–1784) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Peter Beilenson (1955)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955 — unrenewed U.S. copyright; Sacred Texts)*
@@ -16255,7 +16425,7 @@ One peony bloomed.
 
 **Editorial Note:** Three haiku by Yosa Buson from Peter Beilenson's unrenewed 1955 anthology Japanese Haiku.
 
-### 0562. Three Rain & Water Haiku
+### 0570. Three Rain & Water Haiku
 
 **Poet:** Yosa Buson (1716–1784) · **Origin:** Japan · **Date:** 18th century · **Translation:** From Japanese by Peter Beilenson (1955)  
 *Source: Public Domain (Peter Beilenson, Japanese Haiku, 1955 — unrenewed U.S. copyright; Sacred Texts)*
@@ -16276,7 +16446,7 @@ Cold evening rain.
 
 ## Part V: The Nineteenth Century (1800 – 1900 CE)
 
-### 0563. Bredon Hill (Opening)
+### 0571. Bredon Hill (Opening)
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16301,7 +16471,7 @@ But here my love would stay.
 
 **Editorial Note:** Opening 15 lines (of 35) from Housman's A Shropshire Lad (1896).
 
-### 0564. Into my heart an air that kills
+### 0572. Into my heart an air that kills
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16316,7 +16486,7 @@ I see it shining plain,
 The happy highways where I went  
 And cannot come again.
 
-### 0565. Is my team ploughing (Opening)
+### 0573. Is my team ploughing (Opening)
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16343,7 +16513,7 @@ Stands up to keep the goal.
 
 **Editorial Note:** Opening 16 lines (of 32) from Housman's A Shropshire Lad (1896).
 
-### 0566. Loveliest of trees, the cherry now
+### 0574. Loveliest of trees, the cherry now
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16363,7 +16533,7 @@ Fifty springs are little room,
 About the woodlands I will go  
 To see the cherry hung with snow.
 
-### 0567. Reveille (Opening)
+### 0575. Reveille (Opening)
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16390,7 +16560,7 @@ Lived to feast his heart with all.
 
 **Editorial Note:** Opening 16 lines (of 24) from Housman's A Shropshire Lad (1896).
 
-### 0568. To an Athlete Dying Young (Opening)
+### 0576. To an Athlete Dying Young (Opening)
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16417,7 +16587,7 @@ After earth has stopped the ears:
 
 **Editorial Note:** Opening 16 lines (of 28) from Housman's A Shropshire Lad (1896).
 
-### 0569. When I was one-and-twenty
+### 0577. When I was one-and-twenty
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16440,7 +16610,7 @@ And sold for endless rue.'
 And I am two-and-twenty,  
 And oh, 't is true, 't is true.
 
-### 0570. With rue my heart is laden
+### 0578. With rue my heart is laden
 
 **Poet:** A. E. Housman (1859–1936) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (Wikisource / A Shropshire Lad, 1896)*
@@ -16455,7 +16625,7 @@ The lightfoot boys are laid;
 The rose-lipt girls are sleeping  
 In fields where roses fade.
 
-### 0571. Boris Godunov: Pimen's Soliloquy in the Cell
+### 0579. Boris Godunov: Pimen's Soliloquy in the Cell
 
 **Poet:** Alexander Pushkin (1799–1837) · **Origin:** Russia · **Date:** 1825 (published 1831) · **Translation:** From Russian by Alfred Hayes  
 *Source: Boris Godunov, translated by Alfred Hayes (1918): Night, A Cell in the Chudov Monastery (Wikisource)*
@@ -16503,7 +16673,7 @@ The past is passing by in front of me—
 
 *Translator's note: Pushkin wrote the play in unrhymed blank verse, so this is loose pentameter, line for line. “Remember in their prayers” renders the liturgical verb Pimen uses for honouring the dead tsars.*
 
-### 0572. Eugene Onegin, Chapter One: Stanza I
+### 0580. Eugene Onegin, Chapter One: Stanza I
 
 **Poet:** Alexander Pushkin (1799–1837) · **Origin:** Russia · **Date:** 1825–1833 · **Translation:** From Russian by Anthony Briggs  
 *Source: Fair-use excerpt from Eugene Onegin, Chapter 1, Stanza 1, translated by Anthony Briggs (Pushkin Press, 2016)*
@@ -16544,7 +16714,7 @@ To sigh, and think, but never say:
 
 *Translator's note: I kept the Onegin stanza itself, four-beat lines rhyming AbAbCCddEffEgg, because its snapping final couplet is the joke. “Made us respect him” and “a better trick” hint, as Pushkin does, that the uncle’s cleverest move is dying, without saying so outright.*
 
-### 0573. The Birdlet
+### 0581. The Birdlet
 
 **Poet:** Alexander Pushkin (1799–1837) · **Origin:** Russia · **Date:** 1820s–1835 · **Translation:** From Russian by Ivan Panin (1888)  
 *Source: Public Domain (Wikisource / Poems by Alexander Pushkin, trans. Ivan Panin, 1888)*
@@ -16574,7 +16744,7 @@ Received its freedom from my hand?
 
 *Translator's note: Pushkin wrote this in exile in the south. The “bright feast of spring” is the church festival (the Annunciation) when Russians set caged birds free, so I kept its religious brightness instead of turning it into a generic holiday.*
 
-### 0574. The Cloud
+### 0582. The Cloud
 
 **Poet:** Alexander Pushkin (1799–1837) · **Origin:** Russia · **Date:** 1820s–1835 · **Translation:** From Russian by Ivan Panin (1888)  
 *Source: Public Domain (Wikisource / Poems by Alexander Pushkin, trans. Ivan Panin, 1888)*
@@ -16615,7 +16785,7 @@ Is driving you off from the skies, now at peace.
 
 *Translator's note: Pushkin’s couplets rock in a triple rhythm, and I kept that lilt with slant-rhymed pairs. The Russian word is a storm cloud, not just any cloud, hence the title, and I kept the triple “Alone” that opens lines two to four.*
 
-### 0575. The Floweret
+### 0583. The Floweret
 
 **Poet:** Alexander Pushkin (1799–1837) · **Origin:** Russia · **Date:** 1820s–1835 · **Translation:** From Russian by Ivan Panin (1888)  
 *Source: Public Domain (Wikisource / Poems by Alexander Pushkin, trans. Ivan Panin, 1888)*
@@ -16666,7 +16836,7 @@ Like this flower that no one knows?
 
 *Translator's note: The poem is almost all questions, so I kept them short and bare, as Pushkin does, and used only light rhyme. Their “little corner” in the Russian means their home, and that is how I translated it.*
 
-### 0576. The Three Springs
+### 0584. The Three Springs
 
 **Poet:** Alexander Pushkin (1799–1837) · **Origin:** Russia · **Date:** 1820s–1835 · **Translation:** From Russian by Ivan Panin (1888)  
 *Source: Public Domain (Wikisource / Poems by Alexander Pushkin, trans. Ivan Panin, 1888)*
@@ -16695,7 +16865,7 @@ It cools the heart’s heat more sweetly than the rest.
 
 *Translator's note: Pushkin’s landscape is a steppe, a vast grassland, not a desert, and he repeats “the world’s steppe”, so I did too. Castalia was the spring of the Muses at Delphi, and the “exiles” it waters include Pushkin himself.*
 
-### 0577. To the Poet
+### 0585. To the Poet
 
 **Poet:** Alexander Pushkin (1799–1837) · **Origin:** Russia · **Date:** 1820s–1835 · **Translation:** From Russian by Ivan Panin (1888)  
 *Source: Public Domain (Wikisource / Poems by Alexander Pushkin, trans. Ivan Panin, 1888)*
@@ -16741,7 +16911,7 @@ And shake your tripod, playful as a child.
 
 *Translator's note: This is a sonnet, and I kept Pushkin’s own rhyme scheme (ABAB ABBA CCD EED) in slant rhyme, in English pentameter instead of his longer lines. Line nine says the prizes the poet must not ask for are already inside him, a statement rather than a command.*
 
-### 0578. A Farewell
+### 0586. A Farewell
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16766,7 +16936,7 @@ A thousand suns will stream on thee,
 But not by thee my steps shall be,  
      For ever and for ever.
 
-### 0579. Cradle Song
+### 0587. Cradle Song
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16789,7 +16959,7 @@ Till thy little limbs are stronger.
 If she sleeps a little longer,  
 Baby too shall fly away.
 
-### 0580. Crossing the Bar
+### 0588. Crossing the Bar
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1889  
 *Source: Alfred Tennyson, Demeter and Other Poems (1889); text from en.wikisource.org/wiki/Demeter_and_other_poems/Crossing_the_Bar*
@@ -16814,7 +16984,7 @@ The flood may bear me far,
 I hope to see my Pilot face to face  
 When I have crost the bar.
 
-### 0581. Home They Brought Her Warrior Dead
+### 0589. Home They Brought Her Warrior Dead
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16839,7 +17009,7 @@ Set his child upon her knee—
 Like summer tempest came her tears—  
 ‘Sweet my child, I live for thee.’
 
-### 0582. Idylls of the King: 'The Passing of Arthur' ('The old order changeth')
+### 0590. Idylls of the King: 'The Passing of Arthur' ('The old order changeth')
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1842 / 1869  
 *Source: Idylls of the King (1869): The Passing of Arthur (Wikisource)*
@@ -16862,7 +17032,7 @@ Both for themselves and those who call them friend?
 
 **Editorial Note:** King Arthur's parting words to Sir Bedivere from the barge on the way to Avilion.
 
-### 0583. In Memoriam A.H.H.: 121. Sad Hesper o'er the buried sun
+### 0591. In Memoriam A.H.H.: 121. Sad Hesper o'er the buried sun
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16890,7 +17060,7 @@ For what is one, the first, the last,
 Thou, like my present and my past,  
 Thy place is changed; thou art the same.
 
-### 0584. In Memoriam A.H.H.: 131. O living will that shalt endure
+### 0592. In Memoriam A.H.H.: 131. O living will that shalt endure
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16908,7 +17078,7 @@ The truths that never can be proved
 Until we close with all we loved,  
 And all we flow from, soul in soul.
 
-### 0585. In Memoriam A.H.H.: 7. Dark house, by which once more I stand
+### 0593. In Memoriam A.H.H.: 7. Dark house, by which once more I stand
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16926,7 +17096,7 @@ The noise of life begins again,
 And ghastly thro' the drizzling rain  
 On the bald street breaks the blank day.
 
-### 0586. Memoriam A. H. H.: 44. How fares it with the happy dead?
+### 0594. Memoriam A. H. H.: 44. How fares it with the happy dead?
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16949,7 +17119,7 @@ O turn thee round, resolve the doubt;
 My guardian angel will speak out  
 In that high place, and tell thee all.
 
-### 0587. Move Eastward, Happy Earth
+### 0595. Move Eastward, Happy Earth
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16968,7 +17138,7 @@ Dip forward under starry light,
 And move me to my marriage-morn,  
 And round again to happy night.
 
-### 0588. O Beauty, Passing Beauty!
+### 0596. O Beauty, Passing Beauty!
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1830s–1889  
 *Source: Public Domain (PoetryDB)*
@@ -16988,7 +17158,7 @@ The bare word "kiss" hath made my inner soul
 To tremble like a lute string, ere the note  
 Hath melted in the silence that it broke.
 
-### 0589. The Charge of the Light Brigade
+### 0597. The Charge of the Light Brigade
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1854  
 *Source: Alfred Tennyson, Maud, and Other Poems (1855; first published in The Examiner, 1854); text from en.wikisource.org/wiki/Maud,_and_other_poems/The_Charge_of_the_Light_Brigade*
@@ -17016,7 +17186,7 @@ Rode the six hundred.
 
 **Editorial Note:** Excerpt: stanzas 1 and 2 of 5, in the 1855 book text (which differs from the 1854 Examiner printing).
 
-### 0590. The Lady of Shalott
+### 0598. The Lady of Shalott
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1842  
 *Source: Alfred Tennyson, Poems (1842 text, as in the 1843 reissue; first published 1832); text from en.wikisource.org/wiki/Poems_(Tennyson,_1843)/Volume_1/The_Lady_of_Shalott*
@@ -17043,7 +17213,7 @@ The Lady of Shalott.
 
 **Editorial Note:** Excerpt: the first two stanzas of Part I (of four parts) in the revised 1842 text.
 
-### 0591. Ulysses (Closing Passage)
+### 0599. Ulysses (Closing Passage)
 
 **Poet:** Alfred, Lord Tennyson (1809–1892) · **Origin:** England · **Date:** 1833 (pub. 1842)  
 *Source: Public Domain (Wikisource / Poems, 1842)*
@@ -17067,7 +17237,7 @@ To strive, to seek, to find, and not to yield.
 
 **Editorial Note:** Closing 16 lines ('Come, my friends, / 'Tis not too late to seek a newer world...') of Tennyson's 70-line monologue.
 
-### 0592. Concord
+### 0600. Concord
 
 **Poet:** Algernon Charles Swinburne (1837–1909) · **Origin:** England · **Date:** 1866–1890s  
 *Source: Public Domain (PoetryDB)*
@@ -17086,7 +17256,7 @@ Shine, twin stars above the storm-drifts piled,
 Dead and deathless, whom we saw not living  
 Reconciled.
 
-### 0593. On the Death of Robert Browning
+### 0601. On the Death of Robert Browning
 
 **Poet:** Algernon Charles Swinburne (1837–1909) · **Origin:** England · **Date:** 1866–1890s  
 *Source: Public Domain (PoetryDB)*
@@ -17106,7 +17276,7 @@ Yet know the sun subdued not of the sea,
 Nor weep nor doubt that still the spirit is whole,  
 And life and death but shadows of the soul.
 
-### 0594. Sorrow
+### 0602. Sorrow
 
 **Poet:** Algernon Charles Swinburne (1837–1909) · **Origin:** England · **Date:** 1866–1890s  
 *Source: Public Domain (PoetryDB)*
@@ -17125,7 +17295,7 @@ The link where yesterday frets to-morrow:
 All things pass in the world, but never  
 Sorrow.
 
-### 0595. A London Plane-Tree
+### 0603. A London Plane-Tree
 
 **Poet:** Amy Levy (1861–1889) · **Origin:** England · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -17150,7 +17320,7 @@ And hold the town in scorn;
 But she has listened to the voice  
 On city breezes borne.
 
-### 0596. A Wall Flower
+### 0604. A Wall Flower
 
 **Poet:** Amy Levy (1861–1889) · **Origin:** England · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -17174,7 +17344,7 @@ To move unto your motion, Love, were sweet;
 My spirit rises to the music's beat--  
 But, ah, the leaden demon in my feet!
 
-### 0597. In the Black Forest
+### 0605. In the Black Forest
 
 **Poet:** Amy Levy (1861–1889) · **Origin:** England · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -17204,7 +17374,7 @@ Not now they made me sad;
 My heart was full of sorrow  
 For joy it never had.
 
-### 0598. Sonnet
+### 0606. Sonnet
 
 **Poet:** Amy Levy (1861–1889) · **Origin:** England · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -17225,7 +17395,7 @@ Inevitable Law I recognise:
 Yet in my heart a hint of feeling lies  
 Which half a hope and half a despair.
 
-### 0599. The Birch-Tree at Loschwitz
+### 0607. The Birch-Tree at Loschwitz
 
 **Poet:** Amy Levy (1861–1889) · **Origin:** England · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -17250,7 +17420,7 @@ Let loose mine arms that cling:
 O God! the lonely hillside,  
 The passionate wind of spring!
 
-### 0600. The Lost Friend
+### 0608. The Lost Friend
 
 **Poet:** Amy Levy (1861–1889) · **Origin:** England · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -17278,7 +17448,7 @@ Unmoved within my heart she holds her place.
 And never shall I hail that other "friend,"  
 Who yet shall dog my footsteps to the end.
 
-### 0601. A Prayer
+### 0609. A Prayer
 
 **Poet:** Anne Brontë (1820–1849) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -17303,7 +17473,7 @@ Oh, TAKE the heart I cannot give!
 Do Thou my strength--my Saviour be,  
 And MAKE me to Thy glory live.
 
-### 0602. Oh, They have Robbed Me of the Hope
+### 0610. Oh, They have Robbed Me of the Hope
 
 **Poet:** Anne Brontë (1820–1849) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -17322,7 +17492,7 @@ One treasure still is mine, --
 A heart that loves to think on thee,  
 And feels the worth of thine.
 
-### 0603. Retirement
+### 0611. Retirement
 
 **Poet:** Anne Brontë (1820–1849) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -17341,7 +17511,7 @@ And quit this joyless sod,
 Bask in the sunshine of the sky,  
 And be alone with God!
 
-### 0604. Say Not the Struggle Nought Availeth
+### 0612. Say Not the Struggle Nought Availeth
 
 **Poet:** Arthur Hugh Clough (1819–1861) · **Origin:** England · **Date:** 1849 (pub. 1855)  
 *Source: Public Domain (Wikisource / Poems and Prose Remains, 1869)*
@@ -17366,7 +17536,7 @@ When daylight comes, comes in the light,
 In front, the sun climbs slow, how slowly,  
 But westward, look, the land is bright.
 
-### 0605. Sensation
+### 0613. Sensation
 
 **Poet:** Arthur Rimbaud (1854–1891) · **Origin:** France · **Date:** 1870 · **Translation:** From French by Jethro Bithell  
 *Source: Contemporary French Poetry (1912), trans. Jethro Bithell*
@@ -17392,7 +17562,7 @@ through Nature, — happy, as if with a woman.
 
 *Translator's note: Rimbaud's *bohémien* is both a wandering traveller and a footloose artist, and "bohemian" keeps both senses. Everything is in the future tense: the poem is a promise of summer, not a memory.*
 
-### 0606. The Sleeper in the Valley
+### 0614. The Sleeper in the Valley
 
 **Poet:** Arthur Rimbaud (1854–1891) · **Origin:** France · **Date:** 1870 · **Translation:** From French by Ludwig Lewisohn  
 *Source: The Poets of Modern France (1918), trans. Ludwig Lewisohn (Representative Poetry Online)*
@@ -17426,7 +17596,7 @@ still. In his right side there are two red holes.
 
 *Translator's note: The poem opens on a "green hole" in the landscape and closes on two holes in the soldier, so I kept the plain word both times and let the poem end on it. "Still" belongs to his chest, which is not breathing.*
 
-### 0607. Vowels
+### 0615. Vowels
 
 **Poet:** Arthur Rimbaud (1854–1891) · **Origin:** France · **Date:** 1871 · **Translation:** From French by Jethro Bithell  
 *Source: Contemporary French Poetry (1912), trans. Jethro Bithell (Representative Poetry Online)*
@@ -17460,7 +17630,7 @@ silences crossed by Worlds and by Angels:
 
 *Translator's note: Rimbaud's *candeur* in the E line means whiteness, not frankness, and his umbels are the white flower-heads of plants like cow parsley. The sonnet keeps his rhyme pattern through slant rhymes (vowels/smells, seas/creases, brows/Eyes) rather than bending the images to fit.*
 
-### 0608. Beauty
+### 0616. Beauty
 
 **Poet:** Charles Baudelaire (1821–1867) · **Origin:** France · **Date:** 1857 · **Translation:** From French by Cyril Scott  
 *Source: Baudelaire: The Flowers of Evil (1909), trans. Cyril Scott*
@@ -17494,7 +17664,7 @@ my eyes, my wide eyes, with their eternal light!
 
 *Translator's note: Baudelaire's rhymed alexandrines are rendered as unrhymed long lines so that nothing is added for the sake of rhyme. I kept the reflexive "bruised himself" in line 2: the lovers hurt themselves against her, as against stone.*
 
-### 0609. Correspondences (Echoes)
+### 0617. Correspondences (Echoes)
 
 **Poet:** Charles Baudelaire (1821–1867) · **Origin:** France · **Date:** 1857 · **Translation:** From French by Cyril Scott  
 *Source: Baudelaire: The Flowers of Evil (1909), trans. Cyril Scott*
@@ -17528,7 +17698,7 @@ singing the raptures of the spirit and the senses.
 
 *Translator's note: The key verb is "answer one another" (*se répondent*): scents, colours and sounds speak back to each other across the senses, which is the poem's whole idea. I kept "children's flesh" rather than softening it to "skin", because the odd physicality is Baudelaire's.*
 
-### 0610. Exotic Perfume
+### 0618. Exotic Perfume
 
 **Poet:** Charles Baudelaire (1821–1867) · **Origin:** France · **Date:** 1857 · **Translation:** From French by F. P. Sturm  
 *Source: Poems of Charles Baudelaire (1906), trans. F. P. Sturm (Wikisource)*
@@ -17562,7 +17732,7 @@ mingles in my soul with the sailors' song.
 
 *Translator's note: Baudelaire calls the tropical sun *monotone*; I rendered it as "a sun that never changes", since the point is its unvarying glare, not dullness. The poem is one long sentence across the quatrains, and the translation keeps it that way.*
 
-### 0611. Recueillement
+### 0619. Recueillement
 
 **Poet:** Charles Baudelaire (1821–1867) · **Origin:** France · **Date:** 1861 · **Translation:** From French by Lord Alfred Douglas  
 *Source: The Collected Poems of Lord Alfred Douglas (1919), trans. Lord Alfred Douglas*
@@ -17596,7 +17766,7 @@ listen, my dear, listen to the soft Night walking.
 
 *Translator's note: *Sois sage* is what a parent says to a restless child, so the poem opens "Be good, my Sorrow" rather than with a solemn command. The French title has no single English equivalent; "Meditation" stands for a quiet gathering-in of the self.*
 
-### 0612. Spleen
+### 0620. Spleen
 
 **Poet:** Charles Baudelaire (1821–1867) · **Origin:** France · **Date:** 1857 · **Translation:** From French by F. P. Sturm  
 *Source: Poems of Charles Baudelaire (1906), trans. F. P. Sturm (Wikisource)*
@@ -17631,7 +17801,7 @@ where, instead of blood, the green water of Lethe flows.
 
 *Translator's note: The rhymed couplets become unrhymed long lines, one for each line of the French, so that the catalogue of failed cures keeps its exact order and weight. "His other beasts" keeps Baudelaire's sneer that the fawning tutors are no better than the dogs.*
 
-### 0613. The Owls
+### 0621. The Owls
 
 **Poet:** Charles Baudelaire (1821–1867) · **Origin:** France · **Date:** 1857 · **Translation:** From French by F. P. Sturm  
 *Source: Baudelaire: His Prose and Poetry (1919), trans. F. P. Sturm (Project Gutenberg)*
@@ -17665,7 +17835,7 @@ for having wanted to change his place.
 
 *Translator's note: Baudelaire's short rhymed lines become loose four-beat lines without rhyme, which keeps the owls' stillness without forcing words in for sound. "Movement" is the same word Beauty hates in "Beauty", and both poems treat it as the enemy of wisdom.*
 
-### 0614. Speak of the North! A Lonely Moor
+### 0622. Speak of the North! A Lonely Moor
 
 **Poet:** Charlotte Brontë (1816–1855) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -17685,7 +17855,7 @@ A cold, white waste of snow-drifts lies,
 And one star, large and soft and lone,  
 Silently lights the unclouded skies.
 
-### 0615. A Birthday
+### 0623. A Birthday
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17708,7 +17878,7 @@ In leaves, and silver fleurs-de-lys;
 Because the birthday of my life  
 Is come, my love is come to me.
 
-### 0616. A Pause of Thought
+### 0624. A Pause of Thought
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17738,7 +17908,7 @@ For healthy joy and salutary pain:
 Thou knowest the chase useless, and again  
 Turnest to follow it.
 
-### 0617. A Triad
+### 0625. A Triad
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17758,7 +17928,7 @@ Took death for love and won him after strife;
 One droned in sweetness like a fattened bee:  
 All on the threshold, yet all short of life.
 
-### 0618. After Death
+### 0626. After Death
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17778,7 +17948,7 @@ He did not love me living; but once dead
 He pitied me; and very sweet it is  
 To know he still is warm though I am cold.
 
-### 0619. Echo
+### 0627. Echo
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17804,7 +17974,7 @@ Pulse for pulse, breath for breath:
 Speak low, lean low,  
 As long ago, my love, how long ago!
 
-### 0620. From Sunset to Star Rise
+### 0628. From Sunset to Star Rise
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862–1881  
 *Source: Public Domain (PoetryDB)*
@@ -17824,7 +17994,7 @@ Ghosts of my buried years, and friends come back,
 My heart goes sighing after swallows flown  
 On sometime summer's unreturning track.
 
-### 0621. Is it Well with the Child?
+### 0629. Is it Well with the Child?
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862–1881  
 *Source: Public Domain (PoetryDB)*
@@ -17840,7 +18010,7 @@ Safe where the seeds wait to grow
    One by one,  
    And to come back in blow.
 
-### 0622. Later life
+### 0630. Later life
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862–1881  
 *Source: Public Domain (PoetryDB)*
@@ -17860,7 +18030,7 @@ I am sick of self, and there is nothing new;
 Oh weary impatient patience of my lot!  
 Thus with myself: how fares it, Friends, with you?
 
-### 0623. Mirage
+### 0631. Mirage
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17880,7 +18050,7 @@ Lie still, lie still, my breaking heart;
 Life, and the world, and mine own self, are changed  
 ⁠For a dream's sake.
 
-### 0624. Remember
+### 0632. Remember
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17900,7 +18070,7 @@ A vestige of the thoughts that once I had,
 Better by far you should forget and smile  
 Than that you should remember and be sad.
 
-### 0625. Up-Hill
+### 0633. Up-Hill
 
 **Poet:** Christina Rossetti (1830–1894) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (Wikisource / Goblin Market and Other Poems, 1862)*
@@ -17925,7 +18095,7 @@ Of labour you shall find the sum.
 Will there be beds for me and all who seek?  
 Yea, beds for all who come.
 
-### 0626. Silent Noon (The House of Life, Sonnet XIX)
+### 0634. Silent Noon (The House of Life, Sonnet XIX)
 
 **Poet:** Dante Gabriel Rossetti (1828–1882) · **Origin:** England · **Date:** 1871 (rev. 1881)  
 *Source: Public Domain (Ballads and Sonnets, 1881)*
@@ -17946,7 +18116,7 @@ Oh! clasp we to our hearts, for deathless dower,
 This close-companioned inarticulate hour,  
 When twofold silence was the song of love.
 
-### 0627. The Sonnet ("A Sonnet is a moment's monument")
+### 0635. The Sonnet ("A Sonnet is a moment's monument")
 
 **Poet:** Dante Gabriel Rossetti (1828–1882) · **Origin:** England · **Date:** 1880 (book 1881)  
 *Source: Public Domain (Ballads and Sonnets, 1881)*
@@ -17967,7 +18137,7 @@ Of Life, or dower in Love’s high retinue,
 It serve; or, ’mid the dark wharf’s cavernous breath,  
 In Charon’s palm it pay the toll to Death.
 
-### 0628. A Dream
+### 0636. A Dream
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -17992,7 +18162,7 @@ What though that light, thro' storm and night,
 What could there be more purely bright  
   In Truth's day star?
 
-### 0629. Annabel Lee (Opening Two Stanzas)
+### 0637. Annabel Lee (Opening Two Stanzas)
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1849  
 *Source: Public Domain (PoetryDB / 1849)*
@@ -18013,7 +18183,7 @@ With a love that the winged seraphs of heaven
 
 **Editorial Note:** Opening two stanzas (12 of 41 lines) of Poe's last complete poem.
 
-### 0630. Eldorado
+### 0638. Eldorado
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1849  
 *Source: Edgar Allan Poe, first published 1849; text from The Works of the Late Edgar Allan Poe, vol. 2 (1859), en.wikisource.org/wiki/The_Works_of_the_Late_Edgar_Allan_Poe_(1859)/Volume_2/Eldorado*
@@ -18041,7 +18211,7 @@ The shade replied,—
 
 **Editorial Note:** Excerpt: stanzas 2 to 4 of the poem's four stanzas (the opening stanza, 'Gaily bedight, / A gallant knight', is omitted).
 
-### 0631. Hymn
+### 0639. Hymn
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -18059,7 +18229,7 @@ Darkly my Present and my Past,
 Let my future radiant shine  
 With sweet hopes of thee and thine!
 
-### 0632. Silence
+### 0640. Silence
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -18080,7 +18250,7 @@ But should some urgent fate (untimely lot!)
 That haunteth the lone regions where hath trod  
 No foot of man), commend thyself to God!
 
-### 0633. Sonnet: To Science
+### 0641. Sonnet: To Science
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -18100,7 +18270,7 @@ To seek a shelter in some happier star?
 The Elfin from the green grass, and from me  
 The summer dream beneath the tamarind tree?
 
-### 0634. The Raven (Opening Three Stanzas)
+### 0642. The Raven (Opening Three Stanzas)
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1845  
 *Source: Public Domain (PoetryDB / 1845)*
@@ -18128,7 +18298,7 @@ Some late visitor entreating entrance at my chamber door;--
 
 **Editorial Note:** Opening three six-line stanzas (18 of 108 lines) of Poe's 1845 narrative lyric.
 
-### 0635. To Marie Louise (Shew)
+### 0643. To Marie Louise (Shew)
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -18152,7 +18322,7 @@ And think that these weak lines are written by him--
 By him who, as he pens them, thrills to think  
 His spirit is communing with an angel's.
 
-### 0636. To My Mother
+### 0644. To My Mother
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -18172,7 +18342,7 @@ Are mother to the one I loved so dearly,
 By that infinity with which my wife  
   Was dearer to my soul than its soul-life.
 
-### 0637. To the River
+### 0645. To the River
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -18193,7 +18363,7 @@ For in his heart, as in thy stream,
 His heart which trembles at the beam  
   Of her soul-searching eyes.
 
-### 0638. To Zante
+### 0646. To Zante
 
 **Poet:** Edgar Allan Poe (1809–1849) · **Origin:** United States · **Date:** 1827–1849  
 *Source: Public Domain (PoetryDB)*
@@ -18214,7 +18384,7 @@ Thy memory _no more!_ Accursed ground
 O hyacinthine isle! O purple Zante!  
   "Isola d'oro! Fior di Levante!"
 
-### 0639. Cyrano de Bergerac, Act V: 'My White Plume'
+### 0647. Cyrano de Bergerac, Act V: 'My White Plume'
 
 **Poet:** Edmond Rostand (1868–1918) · **Origin:** France · **Date:** 1897 · **Translation:** From French by Brian Hooker  
 *Source: Cyrano de Bergerac, translated by Brian Hooker (1923), Act V*
@@ -18244,7 +18414,7 @@ My panache.
 
 *Translator's note: *Panache* is the plume on Cyrano's hat, which sweeps the floor of heaven when he bows, and also the flair he lived by. English has the word in the second sense, and the sweeping salute supplies the first, so I kept his last word as it is.*
 
-### 0640. The Deserted Maiden
+### 0648. The Deserted Maiden
 
 **Poet:** Eduard Mörike (1804–1875) · **Origin:** Germany · **Date:** 1829 · **Translation:** From German by Alfred Baskerville  
 *Source: Public Domain (The Poetry of Germany, 1854, trans. Alfred Baskerville, Internet Archive)*
@@ -18293,7 +18463,7 @@ Oh, if only it would go again!
 
 *Translator's note: Mörike's girl is a servant, and the repeated "have to" keeps the weight of her early-morning chores. Her last wish is not for the day to pass but for it to go away again: to be back in the night where she was still dreaming of him.*
 
-### 0641. Aurora Leigh, Book VII: 'Earth's crammed with heaven'
+### 0649. Aurora Leigh, Book VII: 'Earth's crammed with heaven'
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England / Italy · **Date:** 1856  
 *Source: Aurora Leigh (1856), Seventh Book (Wikisource)*
@@ -18315,7 +18485,7 @@ It must be. Art’s the witness of what Is
 
 **Editorial Note:** Excerpt from Book VII of Barrett Browning's nine-book blank-verse Künstlerroman Aurora Leigh.
 
-### 0642. Pain in Pleasure
+### 0650. Pain in Pleasure
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18335,7 +18505,7 @@ Oh, entertain (cried Reason as she woke)
 Your best and gladdest thoughts but long enough,  
 And they will all prove sad enough to sting !
 
-### 0643. Patience Taught by Nature
+### 0651. Patience Taught by Nature
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18355,7 +18525,7 @@ Grant me some smaller grace than comes to these !--
 But so much patience as a blade of grass  
 Grows by, contented through the heat and cold.
 
-### 0644. Sonnet 07 - The face of all the world is changed, I think
+### 0652. Sonnet 07 - The face of all the world is changed, I think
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18375,7 +18545,7 @@ And this . . . this lute and song . . . loved yesterday,
 (The singing angels know) are only dear  
 Because thy name moves right in what they say.
 
-### 0645. Sonnet 12 - Indeed this very love which is my boast
+### 0653. Sonnet 12 - Indeed this very love which is my boast
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18395,7 +18565,7 @@ And placed it by thee on a golden throne,—
 And that I love (O soul, we must be meek!)  
 Is by thee only, whom I love alone.
 
-### 0646. Sonnet 16 - And yet, because thou overcomest so
+### 0654. Sonnet 16 - And yet, because thou overcomest so
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18415,7 +18585,7 @@ Here ends my strife. If thou invite me forth,
 I rise above abasement at the word.  
 Make thy love larger to enlarge my worth.
 
-### 0647. Sonnet 21 — Say Over Again, and Yet Once Over Again
+### 0655. Sonnet 21 — Say Over Again, and Yet Once Over Again
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18435,7 +18605,7 @@ Say thou dost love me, love me, love me—toll
 The silver iterance!—only minding, Dear,  
 To love me also in silence with thy soul.
 
-### 0648. Sonnet 22 - When our two souls stand up erect and strong
+### 0656. Sonnet 22 - When our two souls stand up erect and strong
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18455,7 +18625,7 @@ And isolate pure spirits, and permit
 A place to stand and love in for a day,  
 With darkness and the death-hour rounding it.
 
-### 0649. Sonnet 33 - Yes, call me by my pet-name! let me hear
+### 0657. Sonnet 33 - Yes, call me by my pet-name! let me hear
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18475,7 +18645,7 @@ And catch the early love up in the late.
 Yes, call me by that name,—and I, in truth,  
 With the same heart, will answer and not wait.
 
-### 0650. Sonnet 38 - First time he kissed me, he but only kissed
+### 0658. Sonnet 38 - First time he kissed me, he but only kissed
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18495,7 +18665,7 @@ The third upon my lips was folded down
 In perfect, purple state; since when, indeed,  
 I have been proud and said, 'My love, my own.'
 
-### 0651. Sonnet 40 - Oh, yes! they love through all this world of ours!
+### 0659. Sonnet 40 - Oh, yes! they love through all this world of ours!
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18515,7 +18685,7 @@ A lover, my Beloved! thou canst wait
 Through sorrow and sickness, to bring souls to touch,  
 And think it soon when others cry 'Too late.'
 
-### 0652. Sonnet 44 - Beloved, thou hast brought me many flowers
+### 0660. Sonnet 44 - Beloved, thou hast brought me many flowers
 
 **Poet:** Elizabeth Barrett Browning (1806–1861) · **Origin:** England · **Date:** 1850  
 *Source: Public Domain (PoetryDB)*
@@ -18535,7 +18705,7 @@ Thy fowers, and keep them where they shall not pine.
 Instruct thine eyes to keep their colors true,  
 And tell thy soul their roots are left in mine.
 
-### 0653. 'Tis moonlight, summer moonlight
+### 0661. 'Tis moonlight, summer moonlight
 
 **Poet:** Emily Brontë (1818–1848) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -18555,7 +18725,7 @@ A lovely form is laid;
 Green grass and dew-steeped flowers  
 Wave gently round her head.
 
-### 0654. A Little Budding Rose
+### 0662. A Little Budding Rose
 
 **Poet:** Emily Brontë (1818–1848) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -18581,7 +18751,7 @@ Exile earth they died upon.
 Yes, that last breath of balmy scent  
 With alien breezes sadly blent!
 
-### 0655. Hope
+### 0663. Hope
 
 **Poet:** Emily Brontë (1818–1848) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -18611,7 +18781,7 @@ Balm to all my frenzied pain,
 Stretched her wings, and soared to heaven,  
 Went, and ne'er returned again!
 
-### 0656. Love and Friendship
+### 0664. Love and Friendship
 
 **Poet:** Emily Brontë (1818–1848) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -18629,7 +18799,7 @@ And deck thee with the holly's sheen,
 That when December blights thy brow  
 He may still leave thy garland green.
 
-### 0657. Sympathy
+### 0665. Sympathy
 
 **Poet:** Emily Brontë (1818–1848) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -18652,7 +18822,7 @@ Your fate cannot be parted,
 Then journey on, if not elate,  
 Still, never broken-hearted!
 
-### 0658. The Night is Darkening Around Me
+### 0666. The Night is Darkening Around Me
 
 **Poet:** Emily Brontë (1818–1848) · **Origin:** England · **Date:** 1846  
 *Source: Public Domain (PoetryDB)*
@@ -18672,7 +18842,7 @@ Wastes beyond wastes below ;
 But nothing drear can move me :  
 I will not, cannot go.
 
-### 0659. A bird came down the walk
+### 0667. A bird came down the walk
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18702,7 +18872,7 @@ Too silver for a seam,
 Or butterflies, off banks of noon,  
 Leap, splashless, as they swim.
 
-### 0660. A wounded deer leaps highest
+### 0668. A wounded deer leaps highest
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18722,7 +18892,7 @@ In which it cautions arm,
 Lest anybody spy the blood  
 And "You're hurt" exclaim!
 
-### 0661. After great pain a formal feeling comes
+### 0669. After great pain a formal feeling comes
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** 1929  
 *Source: Further Poems of Emily Dickinson (Little, Brown, 1929), Wikisource: https://en.wikisource.org/wiki/Further_Poems_of_Emily_Dickinson (page: After great pain a formal feeling comes)*
@@ -18745,7 +18915,7 @@ The snow—
 First chill, then stupor, then  
 The letting go.
 
-### 0662. Because I could not stop for Death
+### 0670. Because I could not stop for Death
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18775,7 +18945,7 @@ Feels shorter than the day
 I first surmised the horses' heads  
 Were toward eternity.
 
-### 0663. He ate and drank the precious words
+### 0671. He ate and drank the precious words
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18789,7 +18959,7 @@ And this bequest of wings
 Was but a book. What liberty  
 A loosened spirit brings!
 
-### 0664. Hope is the thing with feathers
+### 0672. Hope is the thing with feathers
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18809,7 +18979,7 @@ And on the strangest sea;
 Yet, never, in extremity,  
 It asked a crumb of me.
 
-### 0665. I had no time to hate, because
+### 0673. I had no time to hate, because
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18824,7 +18994,7 @@ Some industry must be,
 The little toil of love, I thought,  
 Was large enough for me.
 
-### 0666. I heard a fly buzz when I died
+### 0674. I heard a fly buzz when I died
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18849,7 +19019,7 @@ Between the light and me;
 And then the windows failed, and then  
 I could not see to see.
 
-### 0667. I taste a liquor never brewed
+### 0675. I taste a liquor never brewed
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18874,7 +19044,7 @@ And saints to windows run,
 To see the little tippler  
 Leaning against the sun!
 
-### 0668. I'm nobody!  Who are you?
+### 0676. I'm nobody!  Who are you?
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18889,7 +19059,7 @@ How public, like a frog
 To tell your name the livelong day  
 To an admiring bog!
 
-### 0669. If I can stop one heart from breaking
+### 0677. If I can stop one heart from breaking
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18902,7 +19072,7 @@ Or help one fainting robin
 Unto his nest again,  
 I shall not live in vain.
 
-### 0670. Much madness is divinest sense
+### 0678. Much madness is divinest sense
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18916,7 +19086,7 @@ Assent, and you are sane;
 Demur, -- you're straightway dangerous,  
 And handled with a chain.
 
-### 0671. Pain has an element of blank
+### 0679. Pain has an element of blank
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18931,7 +19101,7 @@ Its infinite realms contain
 Its past, enlightened to perceive  
 New periods of pain.
 
-### 0672. Success is counted sweetest
+### 0680. Success is counted sweetest
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18951,7 +19121,7 @@ On whose forbidden ear
 The distant strains of triumph  
 Break, agonized and clear!
 
-### 0673. The heart asks pleasure first
+### 0681. The heart asks pleasure first
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18966,7 +19136,7 @@ And then, if it should be
 The will of its Inquisitor,  
 The liberty to die.
 
-### 0674. The soul selects her own society
+### 0682. The soul selects her own society
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -18986,7 +19156,7 @@ Choose one;
 Then close the valves of her attention  
 Like stone.
 
-### 0675. There's a certain slant of light
+### 0683. There's a certain slant of light
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** 1890  
 *Source: Poems (Roberts Brothers, 1890), Wikisource: https://en.wikisource.org/wiki/Poems_(Dickinson)/There's_a_certain_slant_of_light*
@@ -19011,7 +19181,7 @@ Shadows hold their breath;
 When it goes, 't is like the distance  
 On the look of death.
 
-### 0676. To fight aloud is very brave
+### 0684. To fight aloud is very brave
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -19031,7 +19201,7 @@ For such the angels go,
 Rank after rank, with even feet  
 And uniforms of snow.
 
-### 0677. Whether my bark went down at sea
+### 0685. Whether my bark went down at sea
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** c. 1858–1865  
 *Source: Public Domain (PoetryDB)*
@@ -19046,7 +19216,7 @@ She is held to-day, --
 This is the errand of the eye  
 Out upon the bay.
 
-### 0678. Wild nights! Wild nights!
+### 0686. Wild nights! Wild nights!
 
 **Poet:** Emily Dickinson (1830–1886) · **Origin:** United States · **Date:** 1891  
 *Source: Poems: Second Series (Roberts Brothers, 1891), Wikisource: https://en.wikisource.org/wiki/Poems:_Second_Series_(Dickinson)/Wild_nights!_Wild_nights!*
@@ -19066,7 +19236,7 @@ Ah! the sea!
 Might I but moor  
 To-night in thee!
 
-### 0679. Life and Art
+### 0687. Life and Art
 
 **Poet:** Emma Lazarus (1849–1887) · **Origin:** United States · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19086,7 +19256,7 @@ Divine Consoler, featured like Regret,
 Enter and clasp his hand and kiss his brow.  
 Then his lips ope to sing--as mine do now.
 
-### 0680. Marriage Bells
+### 0688. Marriage Bells
 
 **Poet:** Emma Lazarus (1849–1887) · **Origin:** United States · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19106,7 +19276,7 @@ And dedicates anew with inward vow
 His soul unto her service, to repay  
 Richly the sacrifice she yields this day.
 
-### 0681. Success
+### 0689. Success
 
 **Poet:** Emma Lazarus (1849–1887) · **Origin:** United States · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19126,7 +19296,7 @@ Salute him with free heart and choral voice,
 'Midst flippant, feeble crowds of spectres wan,  
 The bold, significant, successful man.
 
-### 0682. Sympathy
+### 0690. Sympathy
 
 **Poet:** Emma Lazarus (1849–1887) · **Origin:** United States · **Date:** 1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19146,7 +19316,7 @@ Hourly deliverance--this my rose, my thorn.
 This woman my soul's need can understand,  
 Stretching o'er silent gulfs her sister hand."
 
-### 0683. The Moon Maiden's Song
+### 0691. The Moon Maiden's Song
 
 **Poet:** Ernest Dowson (1867–1900) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (PoetryDB)*
@@ -19171,7 +19341,7 @@ Love stays a summer night,
 Then takes her winged flight  
    Back to her starry home.
 
-### 0684. Advice to the girls
+### 0692. Advice to the girls
 
 **Poet:** Frances Ellen Watkins Harper (1825–1911) · **Origin:** United States · **Date:** 1857  
 *Source: Public Domain (Wikisource / Poems on Miscellaneous Subjects, 1857)*
@@ -19191,7 +19361,7 @@ And free from all pretence;
 Who, if without a gifted mind,  
 At least has common sense.
 
-### 0685. Eva's farewell
+### 0693. Eva's farewell
 
 **Poet:** Frances Ellen Watkins Harper (1825–1911) · **Origin:** United States · **Date:** 1857  
 *Source: Public Domain (Wikisource / Poems on Miscellaneous Subjects, 1857)*
@@ -19216,7 +19386,7 @@ Press her cold and clammy hand,
 Ere the glittering hosts receive her,  
 Welcome to their cherub band.
 
-### 0686. That blessed hope
+### 0694. That blessed hope
 
 **Poet:** Frances Ellen Watkins Harper (1825–1911) · **Origin:** United States · **Date:** 1857  
 *Source: Public Domain (Wikisource / Poems on Miscellaneous Subjects, 1857)*
@@ -19246,7 +19416,7 @@ To long for Christ to reign,
 That when He brings the crown of life,  
 I may that crown obtain!
 
-### 0687. The dying christian
+### 0695. The dying christian
 
 **Poet:** Frances Ellen Watkins Harper (1825–1911) · **Origin:** United States · **Date:** 1857  
 *Source: Public Domain (Wikisource / Poems on Miscellaneous Subjects, 1857)*
@@ -19276,7 +19446,7 @@ Like a thing of love and light;
 But we feel she lives for ever,  
 A spirit pure and bright.
 
-### 0688. The revel
+### 0696. The revel
 
 **Poet:** Frances Ellen Watkins Harper (1825–1911) · **Origin:** United States · **Date:** 1857  
 *Source: Public Domain (Wikisource / Poems on Miscellaneous Subjects, 1857)*
@@ -19306,7 +19476,145 @@ They'll weep in wild despair
 When the solemn truth breaks on them,  
 That the dead, the dead are there!
 
-### 0689. Silentium! (Opening Stanza Excerpt)
+### 0697. Alone
+
+**Poet:** Friedrich Nietzsche (1844–1900) · **Origin:** Germany · **Date:** 1894 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the German original (https://de.wikipedia.org/wiki/Der_Freigeist/Vereinsamt (German Wikipedia, text of the poem))*
+
+The crows cry shrill  
+and whirr in flight toward the town.  
+Soon snow will fall:  
+lucky whoever still has a home!
+
+Now you stand numb  
+and look back — ah! how long it's been!  
+Why did you run,  
+fool, to the world before winter set in?
+
+The world — a gate  
+to a thousand deserts, mute and cold!  
+Who's lost the same  
+as you have lost finds no place to halt.
+
+Now you stand pale,  
+cursed to a winter wanderer's life,  
+like a smoke trail  
+that's always seeking colder skies.
+
+Fly, bird, and croak  
+your song in a desert bird's key!  
+And you, fool, cloak  
+your bleeding heart in ice and mockery!
+
+The crows cry shrill  
+and whirr in flight toward the town.  
+Soon snow will fall:  
+woe to whoever has no home!
+
+**Editorial Note:** Written 1884 and first published in shortened form under the title Vereinsamt in Das Magazin für Literatur, 1894; given here whole.
+
+### 0698. Ecce Homo
+
+**Poet:** Friedrich Nietzsche (1844–1900) · **Origin:** Germany · **Date:** 1882 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the German original (https://www.textlog.de/nietzsche/schriften/froehliche-wissenschaft/ecce-homo (textlog.de, Die fröhliche Wissenschaft, Scherz, List und Rache no. 62))*
+
+Yes! I know where I come from!  
+Never sated, like the flame,  
+I glow and burn myself out.  
+Light, whatever I take hold of;  
+coal, whatever I let go of:  
+I am flame — there is no doubt.
+
+**Editorial Note:** From the verse prelude 'Scherz, List und Rache', no. 62, in Die fröhliche Wissenschaft, 1882.
+
+### 0699. Sils-Maria
+
+**Poet:** Friedrich Nietzsche (1844–1900) · **Origin:** Germany · **Date:** 1887 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the German original (https://de.wikisource.org/wiki/Sils-Maria (German Wikisource, Die fröhliche Wissenschaft, Fritzsch 1887, pp. 347-348))*
+
+Here I sat, waiting, waiting — for nothing, though,  
+beyond good and evil, savouring now the glow,  
+now of the shade — all of it just a game,  
+all lake, all noon, all time without an aim.  
+Then, suddenly, my friend! one became two —  
+— and Zarathustra walked by, passing through …
+
+**Editorial Note:** From the appendix Lieder des Prinzen Vogelfrei in the expanded edition of Die fröhliche Wissenschaft, 1887.
+
+### 0700. The Drunken Song
+
+**Poet:** Friedrich Nietzsche (1844–1900) · **Origin:** Germany · **Date:** 1885 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the German original (https://projekt-gutenberg.org/authors/friedrich-wilhelm-nietzsche/books/also-sprach-zarathustra-ein-buch-fuer-alle-und-keinen/chapter/81 (Projekt Gutenberg-DE, Also sprach Zarathustra))*
+
+O man! Take care!  
+What does the deep midnight declare?  
+"I slept, I slept —,  
+from a deep dream I have awoken: —  
+the world is deep,  
+and deeper than the day supposed.  
+Deep is its pain —,  
+delight — deeper still than heart's misery:  
+pain says: Pass away!  
+But all delight wants eternity —  
+wants deep, deep eternity!"
+
+**Editorial Note:** The midnight round-song from Also sprach Zarathustra, Part IV (privately printed 1885, published 1891), 'Das trunkne Lied' section 12; a variant also appeared in Part III (1884).
+
+### 0701. The Sun Sinks
+
+**Poet:** Friedrich Nietzsche (1844–1900) · **Origin:** Germany · **Date:** 1891 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the German original (https://de.wikisource.org/wiki/Die_Sonne_sinkt (German Wikisource, Nietzsche's Werke I/VIII, Naumann, Leipzig 1906, pp. 426-428))*
+
+Serenity, golden one, come!  
+You, death's  
+most secret, sweetest foretaste!
+
+— Did I run my road too fast?  
+Only now, when my feet have grown tired,  
+does your gaze still catch up with me,  
+does your happiness catch up with me.
+
+All around, only waves and play.  
+Whatever was ever heavy  
+has sunk into blue forgetting;  
+my boat lies idle now.
+
+Storm and voyage — how it has unlearned them!  
+Wish and hope have drowned,  
+soul and sea lie smooth.
+
+Seventh solitude!  
+Never have I felt  
+sweet safety closer to me,  
+the sun's gaze warmer.  
+— Is the ice of my peaks not glowing still?  
+Silver, light, a fish,  
+my skiff now swims out …
+
+**Editorial Note:** From the Dionysos-Dithyramben (collection published 1891); the whole of section 3, from 'Heiterkeit, güldene, komm!' to the end
+
+### 0702. Venice
+
+**Poet:** Friedrich Nietzsche (1844–1900) · **Origin:** Germany · **Date:** 1908 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
+*Source: New translation from the German original (http://www.zeno.org/Philosophie/M/Nietzsche,+Friedrich/Ecce+Homo/Warum+ich+so+klug+bin (Zeno.org, Werke in drei Bänden, Munich 1954))*
+
+I stood at the bridge  
+not long ago in the brown night.  
+From far off came singing;  
+in golden drops it welled  
+away over the trembling surface.  
+Gondolas, lights, music —  
+drunkenly it swam out into the twilight …
+
+My soul, a stringed instrument,  
+touched invisibly, sang to itself  
+a secret gondola song along with it,  
+trembling with many-coloured bliss.  
+— Was anyone listening?
+
+**Editorial Note:** From Ecce Homo, chapter 'Warum ich so klug bin', section 7; Ecce Homo was written 1888 and first published posthumously in 1908.
+
+### 0703. Silentium! (Opening Stanza Excerpt)
 
 **Poet:** Fyodor Tyutchev (1803–1873) · **Origin:** Russia · **Date:** c. 1830 · **Translation:** From Russian by Vladimir Nabokov (1944)  
 *Source: Fair-use excerpt from Vladimir Nabokov, Three Russian Poets (1944)*
@@ -19345,7 +19653,7 @@ Listen to their singing, and be silent!..
 
 *Translator's note: This is the whole poem, not just its first stanza. Each stanza ends on the same command, “and be silent”, and I kept that refrain word for word so it lands like a closing door.*
 
-### 0690. Roses
+### 0704. Roses
 
 **Poet:** George Eliot (1819–1880) · **Origin:** England · **Date:** 1860s–1874  
 *Source: Public Domain (PoetryDB)*
@@ -19358,7 +19666,7 @@ And soft to tread on. They would fall as light
 As feathers, smelling sweet; and it would be  
 Like sleeping and like waking, all at once!
 
-### 0691. Modern Love XXIII: 'Tis Christmas Weather
+### 0705. Modern Love XXIII: 'Tis Christmas Weather
 
 **Poet:** George Meredith (1828–1909) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (PoetryDB)*
@@ -19380,7 +19688,7 @@ I know not how, but shuddering as I slept,
 I dreamed a banished angel to me crept:  
 My feet were nourished on her breasts all night.
 
-### 0692. Modern Love XXXII: Full Faith I Have
+### 0706. Modern Love XXXII: Full Faith I Have
 
 **Poet:** George Meredith (1828–1909) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (PoetryDB)*
@@ -19402,7 +19710,7 @@ Her sex's antidote. Who seeks the asp
 For serpent's bites? 'Twould calm me could I clasp  
 Shrieking Bacchantes with their souls of wine!
 
-### 0693. Modern Love XXXV: It Is No Vulgar Nature
+### 0707. Modern Love XXXV: It Is No Vulgar Nature
 
 **Poet:** George Meredith (1828–1909) · **Origin:** England · **Date:** 1862  
 *Source: Public Domain (PoetryDB)*
@@ -19424,7 +19732,7 @@ Must kiss her. 'Well performed!' I said: then she:
 ''Tis hardly worth the money, you agree?'  
 Save her? What for? To act this wedded lie!
 
-### 0694. God's Grandeur
+### 0708. God's Grandeur
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1918  
 *Source: Gerard Manley Hopkins, Poems of Gerard Manley Hopkins, ed. Robert Bridges (1918); text from en.wikisource.org/wiki/Poems_of_Gerard_Manley_Hopkins/God's_Grandeur*
@@ -19445,7 +19753,7 @@ Oh, morning, at the brown brink eastward, springs—
 Because the Holy Ghost over the bent  
 World broods with warm breast and with ah! bright wings.
 
-### 0695. Heaven--Haven: A Nun Takes the Veil
+### 0709. Heaven--Haven: A Nun Takes the Veil
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19460,7 +19768,7 @@ To fields where flies no sharp and sided hail
 Where the green swell is in the havens dumb,  
     And out of the swing of the sea.
 
-### 0696. I Wake and Feel the Fell of Dark, Not Day
+### 0710. I Wake and Feel the Fell of Dark, Not Day
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19483,7 +19791,7 @@ Selfyeast of spirit a dull dough sours. I see
 The lost are like this, and their scourge to be  
 As I am mine, their sweating selves, but worse.
 
-### 0697. Moonrise
+### 0711. Moonrise
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19497,7 +19805,7 @@ A cusp still clasped him, a fluke yet fanged him, entangled him, not quite utter
 This was the prized, the desirable sight, unsought, presented so easily,  
 Parted me leaf and leaf, divided me, eyelid and eyelid of slumber.
 
-### 0698. Peace
+### 0712. Peace
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19515,7 +19823,7 @@ That plumes to Peace thereafter. And when Peace here does house
 He comes with work to do, he does not come to coo,  
         He comes to brood and sit.
 
-### 0699. Pied Beauty
+### 0713. Pied Beauty
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19533,7 +19841,7 @@ All things counter, original, spare, strange;
 He fathers-forth whose beauty is past change:  
                                  Praise him.
 
-### 0700. Spring
+### 0714. Spring
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19553,7 +19861,7 @@ In Eden garden.—Have, get, before it cloy,
 Innocent mind and Mayday in girl and boy,  
   Most, O maid's child, thy choice and worthy the winning.
 
-### 0701. Spring and Fall: To a Young Child
+### 0715. Spring and Fall: To a Young Child
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19574,7 +19882,7 @@ What héart héard of, ghóst guéssed:
 It is the blight man was born for,  
 It is Margaret you mourn for.
 
-### 0702. The Sea and the Skylark
+### 0716. The Sea and the Skylark
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19596,7 +19904,7 @@ Being pure! We, life's pride and cared-for crown,
 Our make and making break, are breaking, down  
   To man's last dust, drain fast towards man's first slime.
 
-### 0703. The Soldier
+### 0717. The Soldier
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19617,7 +19925,7 @@ For love he leans forth, needs his neck must fall on, kiss,
 And cry 'O Christ-done deed! So God-made-flesh does too:  
 Were I come o'er again' cries Christ 'it should be this'.
 
-### 0704. The Starlight Night
+### 0718. The Starlight Night
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19637,7 +19945,7 @@ These are indeed the barn; withindoors house
 The shocks. This piece-bright paling shuts the spouse  
   Christ home, Christ and his mother and all his hallows.
 
-### 0705. The Windhover
+### 0719. The Windhover
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1918  
 *Source: Gerard Manley Hopkins, Poems of Gerard Manley Hopkins, ed. Robert Bridges (1918); text from en.wikisource.org/wiki/Poems_of_Gerard_Manley_Hopkins/The_Windhover*
@@ -19659,7 +19967,7 @@ No wonder of it: shéer plód makes plough down sillion
 Shine, and blue-bleak embers, ah my dear,  
 Fall, gall themselves, and gash gold-vermillion.
 
-### 0706. To What Serves Mortal Beauty?
+### 0720. To What Serves Mortal Beauty?
 
 **Poet:** Gerard Manley Hopkins (1844–1889) · **Origin:** England · **Date:** 1877–1889  
 *Source: Public Domain (PoetryDB)*
@@ -19679,7 +19987,7 @@ What do then? how meet beauty? ' Merely meet it; own,
 Home at heart, heaven's sweet gift; ' then leave, let that alone.  
 Yea, wish that though, wish all, ' God's better beauty, grace.
 
-### 0707. L'Infinito (The Infinite — Closing Excerpt)
+### 0721. L'Infinito (The Infinite — Closing Excerpt)
 
 **Poet:** Giacomo Leopardi (1798–1837) · **Origin:** Italy · **Date:** 1819 · **Translation:** From Italian by Jonathan Galassi (2010)  
 *Source: Fair-use excerpt from Giacomo Leopardi, Canti, trans. Jonathan Galassi (Farrar, Straus and Giroux, 2010)*
@@ -19713,7 +20021,7 @@ and shipwreck in this sea is sweet to me.
 
 *Translator's note: Leopardi's fifteen unrhymed eleven-syllable lines become fifteen lines of loose blank verse, and each line breaks where his does, so the eye still runs on past the hedge into "unending spaces". I kept the literal "shipwreck" of the last line ("naufragar") because the whole poem moves towards that one image of going down in a sea of thought.*
 
-### 0708. Rima XXI ("What is poetry?")
+### 0722. Rima XXI ("What is poetry?")
 
 **Poet:** Gustavo Adolfo Bécquer (1836–1870) · **Origin:** Spain · **Date:** 1860s (pub. 1871) · **Translation:** From Spanish by Editorial literal English rendering (after 1871 Spanish PD text)  
 *Source: Public Domain (Spanish original, Rimas, 1871)*
@@ -19732,7 +20040,7 @@ Poetry... is you.
 
 *Translator's note: In Spanish the weight of the third line falls on "tú", meaning *you*, of all people, are asking me. "You're the one who asks" carries that stress, so the last line arrives as an answer rather than a compliment. The soft rhyme of *azul* and *tú* is given up so that nothing is padded.*
 
-### 0709. El Desdichado
+### 0723. El Desdichado
 
 **Poet:** Gérard de Nerval (1808–1855) · **Origin:** France · **Date:** 1854 · **Translation:** From French by Andrew Lang  
 *Source: Public Domain (Letters on Literature, 1889, trans. Andrew Lang, Project Gutenberg / Wikimedia)*
@@ -19774,7 +20082,7 @@ the sighs of the saint and the fairy's cries.
 
 *Translator's note: Nerval's sonnet is built from private and legendary allusions (the Spanish title means "the disinherited one", from Scott's *Ivanhoe*; the fairy is Mélusine, ancestor of the Lusignans), and I have left them unexplained, as he did. The sonnet keeps his shape of two quatrains, a third quatrain and a couplet, with Biron/Acheron rhyming in English as in French.*
 
-### 0710. A Pine-Tree Standeth Lonely
+### 0724. A Pine-Tree Standeth Lonely
 
 **Poet:** Heinrich Heine (1797–1856) · **Origin:** Germany · **Date:** 1827 · **Translation:** From German by James Thomson (B.V.)  
 *Source: Public Domain (Poems Selected from Heinrich Heine, 1887, trans. James Thomson)*
@@ -19803,7 +20111,7 @@ on a cliff of burning stone.
 
 *Translator's note: Heine's *Fichte* is a spruce, though English versions have long called it a pine. In German the tree is masculine and the palm feminine, which makes the poem a quiet love story. English has no grammatical gender, so that is left for the reader to feel.*
 
-### 0711. The Lotus-Flower
+### 0725. The Lotus-Flower
 
 **Poet:** Heinrich Heine (1797–1856) · **Origin:** Germany · **Date:** 1827 · **Translation:** From German by James Thomson (B.V.)  
 *Source: Public Domain (Poems Selected from Heinrich Heine, 1887, trans. James Thomson, Wikisource)*
@@ -19842,7 +20150,7 @@ with love and the ache of love.
 
 *Translator's note: Heine calls the moon her *Buhle*, an old word for a secret lover, and in the same breath calls her face "pious". I kept both words, because the gentle irony between them is the poem's point.*
 
-### 0712. Thou Seemest Like a Flower
+### 0726. Thou Seemest Like a Flower
 
 **Poet:** Heinrich Heine (1797–1856) · **Origin:** Germany · **Date:** 1827 · **Translation:** From German by Emma Lazarus  
 *Source: Public Domain (Poems and Ballads of Heinrich Heine, 1881, trans. Emma Lazarus)*
@@ -19871,7 +20179,7 @@ so pure and lovely and sweet.
 
 *Translator's note: Heine's last line repeats the three adjectives of the second line in reverse order, closing the poem like a mirror. I kept that reversal exactly and gave up rhyme to do it.*
 
-### 0713. A Calendar of Sonnets: July
+### 0727. A Calendar of Sonnets: July
 
 **Poet:** Helen Hunt Jackson (1830–1885) · **Origin:** United States · **Date:** 1870s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19890,7 +20198,7 @@ Their dews, the lily feels no thirst, no dread.
 Unharmed she lifts her queenly face and head;  
 She drinks of living waters and keeps fair.
 
-### 0714. A Calendar of Sonnets: June
+### 0728. A Calendar of Sonnets: June
 
 **Poet:** Helen Hunt Jackson (1830–1885) · **Origin:** United States · **Date:** 1870s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19910,7 +20218,7 @@ Watch well if seeds grow strong, to scatter free
 Germs for thy future summers on the earth.  
 A joy which is but joy soon comes to dearth.
 
-### 0715. A Calendar of Sonnets: March
+### 0729. A Calendar of Sonnets: March
 
 **Poet:** Helen Hunt Jackson (1830–1885) · **Origin:** United States · **Date:** 1870s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19930,7 +20238,7 @@ In secret joy makes ready for the spring;
 And hidden, sacred, in her breast doth bear  
 Annunciation lilies for the year.
 
-### 0716. A Calendar of Sonnets: May
+### 0730. A Calendar of Sonnets: May
 
 **Poet:** Helen Hunt Jackson (1830–1885) · **Origin:** United States · **Date:** 1870s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19950,7 +20258,7 @@ So subtly sweet as memories which unfold
 In aged hearts which in thy sunshine lie,  
 To sun themselves once more before they die.
 
-### 0717. Freedom
+### 0731. Freedom
 
 **Poet:** Helen Hunt Jackson (1830–1885) · **Origin:** United States · **Date:** 1870s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -19970,7 +20278,7 @@ And weilds confusedly his infant will;
 The wise man watching with a heart that feels  
 Says: "Cure for freedom's harms is freedom still."
 
-### 0718. Peer Gynt, Act V: The Onion Speech
+### 0732. Peer Gynt, Act V: The Onion Speech
 
 **Poet:** Henrik Ibsen (1828–1906) · **Origin:** Norway · **Date:** 1867 · **Translation:** From Norwegian by R. Farquharson Sharp  
 *Source: Peer Gynt, translated by R. Farquharson Sharp (1921), Act V (Wikisource)*
@@ -20015,7 +20323,7 @@ is the gentleman who lived in joy and merriment.
 
 *Translator's note: Ibsen wrote this speech in rhymed couplets with a loose four-beat rhythm, so I kept the couplets, mostly with slant rhymes, and left one pair unrhymed rather than pad it. The Norwegian pun between "løg" (onion) and "løgn" (lie) cannot survive in English, but the onion still makes the honest man's eyes water. The source text prints "væl" in line 6, almost certainly a misprint for "væk" (gone), which is how I have read it.*
 
-### 0719. My life has been the poem
+### 0733. My life has been the poem
 
 **Poet:** Henry David Thoreau (1817–1862) · **Origin:** United States · **Date:** 1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20023,7 +20331,7 @@ is the gentleman who lived in joy and merriment.
 My life has been the poem I would have writ,  
 But I could not both live and utter it.
 
-### 0720. Prayer
+### 0734. Prayer
 
 **Poet:** Henry David Thoreau (1817–1862) · **Origin:** United States · **Date:** 1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20044,7 +20352,7 @@ Nor my relenting lines
 That I thy purpose did not know  
 Or overrated thy designs.
 
-### 0721. The Moon
+### 0735. The Moon
 
 **Poet:** Henry David Thoreau (1817–1862) · **Origin:** United States · **Date:** 1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20068,7 +20376,7 @@ And paled is her light,
 Yet alway in her proper sphere  
 She's mistress of the night.
 
-### 0722. Autumn Within
+### 0736. Autumn Within
 
 **Poet:** Henry Wadsworth Longfellow (1807–1882) · **Origin:** United States · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -20088,7 +20396,7 @@ Fall and rustle and are still;
 Beats no flail upon the sheaves,  
 Comes no murmur from the mill.
 
-### 0723. Daylight and Moonlight
+### 0737. Daylight and Moonlight
 
 **Poet:** Henry Wadsworth Longfellow (1807–1882) · **Origin:** United States · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -20118,7 +20426,7 @@ Passed like music through my brain;
 Night interpreted to me  
 All its grace and mystery.
 
-### 0724. Loss and Gain
+### 0738. Loss and Gain
 
 **Poet:** Henry Wadsworth Longfellow (1807–1882) · **Origin:** United States · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -20138,7 +20446,7 @@ To measure loss and gain in this wise?
 Defeat may be victory in disguise;  
 The lowest ebb is the turn of the tide.
 
-### 0725. The Evening Star
+### 0739. The Evening Star
 
 **Poet:** Henry Wadsworth Longfellow (1807–1882) · **Origin:** United States · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -20158,7 +20466,7 @@ As that fair planet in the sky above,
 Dost thou retire unto thy rest at night,  
 And from thy darkened window fades the light.
 
-### 0726. The Sound of the Sea
+### 0740. The Sound of the Sea
 
 **Poet:** Henry Wadsworth Longfellow (1807–1882) · **Origin:** United States · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -20178,7 +20486,7 @@ And inspirations, that we deem our own,
 Are some divine of foreshadowing and foreseeing  
 Of things beyond our reason or control.
 
-### 0727. The Two of Them
+### 0741. The Two of Them
 
 **Poet:** Hugo von Hofmannsthal (1874–1929) · **Origin:** Austria · **Date:** 1896 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://de.wikisource.org/wiki/Die_beiden (German Wikisource, Gedichte, Insel Verlag 1922))*
@@ -20202,7 +20510,7 @@ and dark wine rolled across the ground.
 
 **Editorial Note:** First printed in the Wiener Allgemeine Zeitung, 25 December 1896; later in Gedichte (Insel Verlag, 1922); whole poem in 14 lines.
 
-### 0728. Happy the Lab'rer
+### 0742. Happy the Lab'rer
 
 **Poet:** Jane Austen (1775–1817) · **Origin:** England · **Date:** c. 1800–1817  
 *Source: Public Domain (PoetryDB)*
@@ -20220,7 +20528,7 @@ Likes best the prayers whose meaning least he knows,
 Lists to the sermon in a softening doze,  
 And rouses joyous at the welcome close.
 
-### 0729. Emmonsail's Heath in Winter
+### 0743. Emmonsail's Heath in Winter
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20240,7 +20548,7 @@ And coy bumbarrels twenty in a drove
 Flit down the hedgerows in the frozen plain  
 And hang on little twigs and start again.
 
-### 0730. Grasshoppers
+### 0744. Grasshoppers
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20252,7 +20560,7 @@ While arching oxeye doubles with his weight.
 Next on the cat-tail-grass with farther bound  
 He springs, that bends until they touch the ground.
 
-### 0731. I Am
+### 0745. I Am
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20278,7 +20586,7 @@ There to abide with my Creator, GOD,
 Untroubling and untroubled where I lie;  
 The grass below--above the vaulted sky.
 
-### 0732. Idle Fame
+### 0746. Idle Fame
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20292,7 +20600,7 @@ I would not be a flower to stand
 But in some nook of fairyland,  
   Seen in the praise of beauty's eye.
 
-### 0733. Impromptu
+### 0747. Impromptu
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20315,7 +20623,7 @@ Ah, happy child! thou mak'st me sigh,
 Would nature with the boon comply,  
   How gladly would I change for thine.
 
-### 0734. Little Trotty Wagtail
+### 0748. Little Trotty Wagtail
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20335,7 +20643,7 @@ And in the dimpling water-pudge you waddle in and out;
 Your home is nigh at hand, and in the warm pig-stye,  
 So, little Master Wagtail, I'll bid you a good-bye.
 
-### 0735. Ploughman Singing
+### 0749. Ploughman Singing
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20355,7 +20663,7 @@ Until the ploughman changed it to the song.
 --Tinged like the willow shoots, the east's young brow  
 Glows red and finds thee singing at the plough.
 
-### 0736. Song
+### 0750. Song
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20378,7 +20686,7 @@ Fools may tell ye lies in spite,
 Think what passed the other night--  
  I'll be bound ye'll meet again.
 
-### 0737. The Peasant Poet
+### 0751. The Peasant Poet
 
 **Poet:** John Clare (1793–1864) · **Origin:** England · **Date:** 1820s–1840s  
 *Source: Public Domain (PoetryDB)*
@@ -20400,7 +20708,7 @@ A silent man in life's affairs,
 A peasant in his daily cares,  
   A poet in his joy.
 
-### 0738. Bright Star, Would I Were Steadfast As Thou Art
+### 0752. Bright Star, Would I Were Steadfast As Thou Art
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20420,7 +20728,7 @@ To feel for ever its soft fall and swell,
 Still, still to hear her tender-taken breath,  
 And so live ever—or else swoon to death.
 
-### 0739. Happy Is England! I Could Be Content
+### 0753. Happy Is England! I Could Be Content
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20440,7 +20748,7 @@ Yet do I often warmly burn to see
 Beauties of deeper glance, and hear their singing,  
 And float with them about the summer waters.
 
-### 0740. Ode on a Grecian Urn (Stanzas I & V)
+### 0754. Ode on a Grecian Urn (Stanzas I & V)
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1819 (pub. 1820)  
 *Source: Public Domain (PoetryDB / 1820)*
@@ -20469,7 +20777,7 @@ Than ours, a friend to man, to whom thou say'st,
 
 **Editorial Note:** Opening and closing stanzas (20 of 50 lines) of Keats's 'Ode on a Grecian Urn' (1819).
 
-### 0741. Ode to a Nightingale — Stanza VII
+### 0755. Ode to a Nightingale — Stanza VII
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1819  
 *Source: Public Domain (PoetryDB / 1820)*
@@ -20487,7 +20795,7 @@ Of perilous seas, in faery lands forlorn.
 
 **Editorial Note:** Complete Stanza VII ('Thou wast not born for death, immortal Bird!', 10 of 80 lines) from Keats's ode.
 
-### 0742. On First Looking into Chapman's Homer
+### 0756. On First Looking into Chapman's Homer
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20507,7 +20815,7 @@ Or like stout Cortez when with eagle eyes
 Look'd at each other with a wild surmise--  
     Silent, upon a peak in Darien.
 
-### 0743. To a Friend Who Sent Me Some Roses
+### 0757. To a Friend Who Sent Me Some Roses
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20527,7 +20835,7 @@ My sense with their deliciousness was spelled:
 Soft voices had they, that with tender plea  
 Whispered of peace, and truth, and friendliness unquelled.
 
-### 0744. To Autumn — Stanza I
+### 0758. To Autumn — Stanza I
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1819 (pub. 1820)  
 *Source: Public Domain (PoetryDB / Lamia, Isabella, The Eve of St. Agnes, and Other Poems, 1820)*
@@ -20547,7 +20855,7 @@ Until they think warm days will never cease,
 
 **Editorial Note:** Complete opening eleven-line stanza (of 33 lines) of Keats's final great ode.
 
-### 0745. To Homer
+### 0759. To Homer
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20567,7 +20875,7 @@ There is a budding morrow in midnight,
 Such seeing hadst thou, as it once befel  
 To Dian, Queen of Earth, and Heaven, and Hell.
 
-### 0746. To My Brother George
+### 0760. To My Brother George
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20587,7 +20895,7 @@ And she her half-discovered revels keeping.
 But what, without the social thought of thee,  
 Would be the wonders of the sky and sea?
 
-### 0747. To My Brothers
+### 0761. To My Brothers
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20607,7 +20915,7 @@ May we together pass, and calmly try
 What are this world's true joys,—ere the great Voice  
 From its fair face shall bid our spirits fly.
 
-### 0748. Written on a Summer Evening
+### 0762. Written on a Summer Evening
 
 **Poet:** John Keats (1795–1821) · **Origin:** England · **Date:** 1816–1819  
 *Source: Public Domain (PoetryDB)*
@@ -20627,7 +20935,7 @@ That 'tis their sighing, wailing, ere they go
 Into oblivion—that fresh flowers will grow,  
 And many glories of immortal stamp.
 
-### 0749. I Cultivate a White Rose (Cultivo una rosa blanca)
+### 0763. I Cultivate a White Rose (Cultivo una rosa blanca)
 
 **Poet:** José Martí (1853–1895) · **Origin:** Cuba · **Date:** 1891 · **Translation:** From Spanish by Editorial English rendering (after Versos Sencillos, 1891 PD)  
 *Source: Public Domain (Spanish original, Versos Sencillos, 1891)*
@@ -20656,7 +20964,7 @@ I grow the white rose.
 
 *Translator's note: Martí's rhymes could only be kept in English by padding a poem whose whole point is plainness. I let them go and kept the short lines and the return of the opening line in the close, where, as in the Spanish, "a white rose" becomes "the white rose". "Open hand" covers both senses of *franca*, honest and freely given.*
 
-### 0750. Jabberwocky
+### 0764. Jabberwocky
 
 **Poet:** Lewis Carroll (1832–1898) · **Origin:** England · **Date:** 1871  
 *Source: Lewis Carroll, Through the Looking-Glass, and What Alice Found There (1871); text from en.wikisource.org/wiki/Through_the_Looking-Glass,_and_What_Alice_Found_There/Chapter_I*
@@ -20688,7 +20996,7 @@ He went galumphing back.
 
 **Editorial Note:** Excerpt: the first five of the poem's seven stanzas (the poem ends with a repeat of the opening stanza, preceded by the stanza 'And hast thou slain the Jabberwock?').
 
-### 0751. By the Rivers of Babylon We Sat Down and Wept
+### 0765. By the Rivers of Babylon We Sat Down and Wept
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20714,7 +21022,7 @@ And the hour when thy glories were ended
 And ne'er shall its soft tones be blended  
   With the voice of the Spoiler by me!
 
-### 0752. Don Juan, Canto I: Stanzas I–II ('I want a hero')
+### 0766. Don Juan, Canto I: Stanzas I–II ('I want a hero')
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Italy · **Date:** 1819  
 *Source: Don Juan, Canto I (1819), Stanzas I–II (Wikisource)*
@@ -20738,7 +21046,7 @@ Recorded in the Moniteur and Courier.
 
 **Editorial Note:** First two ottava rima stanzas opening Byron's comic epic Don Juan.
 
-### 0753. From the Portuguese. "Tu Mi Chamas". Another Version.
+### 0767. From the Portuguese. "Tu Mi Chamas". Another Version.
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20748,7 +21056,7 @@ You call me still your _Life_.--Oh! change the word--
 Say rather I'm your Soul; more just that name,  
   For, like the soul, my Love can never die.
 
-### 0754. Manfred, Act I, Scene 1: Incantation
+### 0768. Manfred, Act I, Scene 1: Incantation
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Switzerland · **Date:** 1817  
 *Source: Manfred, a Dramatic Poem (1817), Act I, Scene 1*
@@ -20772,7 +21080,7 @@ Thou canst never be alone;
 
 **Editorial Note:** Opening sixteen lines of the haunting spirit incantation spoken over the unconscious Manfred.
 
-### 0755. Manfred, Act III, Scene 4: Final Defiance
+### 0769. Manfred, Act III, Scene 4: Final Defiance
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Switzerland · **Date:** 1817  
 *Source: Manfred, a Dramatic Poem (1817), Act III, Scene 4 (Wikisource)*
@@ -20785,7 +21093,7 @@ The hand of death is on me—but not yours!
 
 **Editorial Note:** Manfred's final speech defying the summoned demons at the hour of his death.
 
-### 0756. Remember Thee! Remember Thee!
+### 0770. Remember Thee! Remember Thee!
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20800,7 +21108,7 @@ Remember thee! Aye, doubt it not.
 By neither shalt thou be forgot,  
   Thou _false_ to him, thou _fiend_ to me!
 
-### 0757. She Walks in Beauty
+### 0771. She Walks in Beauty
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20826,7 +21134,7 @@ The smiles that win, the tints that glow,
 A mind at peace with all below,  
   A heart whose love is innocent!
 
-### 0758. So We'll Go No More a-Roving
+### 0772. So We'll Go No More a-Roving
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20846,7 +21154,7 @@ Though the night was made for loving,
 Yet we'll go no more a-roving  
   By the light of the moon.
 
-### 0759. Sonnet to the Prince Regent. On the Repeal of Lord Edward Fitzgerald's Forfeiture
+### 0773. Sonnet to the Prince Regent. On the Repeal of Lord Edward Fitzgerald's Forfeiture
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20866,7 +21174,7 @@ Omnipotent by Mercy's means? for thus
 A despot thou, and yet thy people free,  
   And by the heart--not hand--enslaving us.
 
-### 0760. Sun of the Sleepless!
+### 0774. Sun of the Sleepless!
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20880,7 +21188,7 @@ Which shines, but warms not with its powerless rays:
 A night-beam Sorrow watcheth to behold,  
 Distinct, but distant--clear--but, oh how cold!
 
-### 0761. The Chain I Gave. From the Turkish.
+### 0775. The Chain I Gave. From the Turkish.
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20910,7 +21218,7 @@ When thou wert changed, they altered too;
 'Tis past--to them and thee adieu--  
   False heart, frail chain, and silent lute.
 
-### 0762. Translation from Vittorelli: On a Nun
+### 0776. Translation from Vittorelli: On a Nun
 
 **Poet:** Lord Byron (1788–1824) · **Origin:** England / Scotland · **Date:** 1810s–1824  
 *Source: Public Domain (PoetryDB)*
@@ -20937,7 +21245,7 @@ I to the marble, where _my_ daughter lies,
     Rush,--the swoln flood of bitterness I pour,  
     And knock, and knock, and knock--but none replies.
 
-### 0763. The Rose Family - Song II
+### 0777. The Rose Family - Song II
 
 **Poet:** Louisa May Alcott (1832–1888) · **Origin:** United States · **Date:** 1860s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -20960,7 +21268,7 @@ Smile on us as we come,
 Your grief has been our punishment,  
 Your love has led us home.
 
-### 0764. The Roses of Saadi
+### 0778. The Roses of Saadi
 
 **Poet:** Marceline Desbordes-Valmore (1786–1859) · **Origin:** France · **Date:** 1860 · **Translation:** From French by Toru Dutt  
 *Source: Public Domain (A Sheaf Gleaned in French Fields, 1876, trans. Toru Dutt, Wikisource)*
@@ -20989,7 +21297,7 @@ Breathe in their fragrant memory from me.
 
 *Translator's note: The gift fails, and the poem turns that failure into something more intimate: the roses are gone, but their scent is still on her. I kept the short, matter-of-fact sentences ("The knots burst.") and left the old rhyme behind so nothing had to be added to the lines.*
 
-### 0765. The Solitary Nest
+### 0779. The Solitary Nest
 
 **Poet:** Marceline Desbordes-Valmore (1786–1859) · **Origin:** France · **Date:** 1843 · **Translation:** From French by Toru Dutt  
 *Source: Public Domain (A Sheaf Gleaned in French Fields, 1876, trans. Toru Dutt, Internet Archive)*
@@ -21032,7 +21340,7 @@ the dream... my lovely dream, hidden from the earth!
 
 *Translator's note: The refrain comes back with one word changed, as it does in French: the "good" dream of the opening becomes a "lovely" dream at the close. "The age" translates *le siècle*, meaning the violent public life of her times that rushes past her door, not a literal hundred years.*
 
-### 0766. Come Home!
+### 0780. Come Home!
 
 **Poet:** Mary Elizabeth Coleridge (1861–1907) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (PoetryDB)*
@@ -21051,7 +21359,7 @@ The world hath not thy fellow!
 And I will make thee Queen among  
 The Queens of summer and of song.
 
-### 0767. To Memory
+### 0781. To Memory
 
 **Poet:** Mary Elizabeth Coleridge (1861–1907) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (PoetryDB)*
@@ -21070,7 +21378,7 @@ Once loved, alas! forgotten long;
 And on my brow I feel a kiss  
 That I would rather die than miss.
 
-### 0768. We Never Said Farewell
+### 0782. We Never Said Farewell
 
 **Poet:** Mary Elizabeth Coleridge (1861–1907) · **Origin:** England · **Date:** 1896  
 *Source: Public Domain (PoetryDB)*
@@ -21085,7 +21393,7 @@ Our places fixed for life upon the chart.
 Two islands that the roaring seas divide  
 Are not more far apart.
 
-### 0769. Three Haiku (The Pear; Lotus Leaves; Crows and Winter Fields)
+### 0783. Three Haiku (The Pear; Lotus Leaves; Crows and Winter Fields)
 
 **Poet:** Masaoka Shiki (1867–1902) · **Origin:** Japan · **Date:** 1890s · **Translation:** From Japanese by R. H. Blyth and Harold G. Henderson  
 *Source: Fair-use 3-haiku selection from R. H. Blyth (Haiku, Vol. 4) & Harold Henderson (An Introduction to Haiku, 1958)*
@@ -21101,7 +21409,7 @@ winter has come to the village.
 
 **Editorial Note:** Three brief haiku (6 lines across thousands of Shiki's verses) illustrating Shiki's 'sketch from life' (shasei) aesthetic in classic mid-century translations.
 
-### 0770. Dover Beach (Opening & Closing)
+### 0784. Dover Beach (Opening & Closing)
 
 **Poet:** Matthew Arnold (1822–1888) · **Origin:** England · **Date:** c. 1851 (pub. 1867)  
 *Source: Public Domain (Wikisource / New Poems, 1867)*
@@ -21130,7 +21438,7 @@ Where ignorant armies clash by night.
 
 **Editorial Note:** Opening 14 lines and closing 6 lines ('Ah, love, let us be true...') of Arnold's 37-line Victorian meditation.
 
-### 0771. Hayeswater
+### 0785. Hayeswater
 
 **Poet:** Matthew Arnold (1822–1888) · **Origin:** England · **Date:** 1850s–1867  
 *Source: Public Domain (PoetryDB)*
@@ -21153,7 +21461,7 @@ With many a wild weed overgrown:
 All else, black water: and afloat,  
 One rood from shore, that single boat.
 
-### 0772. The Sail
+### 0786. The Sail
 
 **Poet:** Mikhail Lermontov (1814–1841) · **Origin:** Russia · **Date:** 1832 · **Translation:** From Russian by Alice Stone Blackwell (1916)  
 *Source: Public Domain (Wikisource / The Russian Review, Feb. 1916)*
@@ -21192,7 +21500,7 @@ As if there could be peace in storms!
 
 *Translator's note: I kept Lermontov’s bare repetitions (happiness and happiness, storms and storms) instead of varying them, because the poem’s force lies in that stubborn echo. In Russian the sail is grammatically “he”; I call it “it”, so the poem stays an emblem and not a portrait.*
 
-### 0773. Three Ghazal Couplets (Shers on Desire, Faith, and Illusion)
+### 0787. Three Ghazal Couplets (Shers on Desire, Faith, and Illusion)
 
 **Poet:** Mirza Ghalib (1797–1869) · **Origin:** Delhi, India · **Date:** c. 1840s · **Translation:** From Urdu by Editorial English rendering (after 1841 Urdu Diwan PD)  
 *Source: Public Domain (Urdu original, Diwan-e-Ghalib, 1841)*
@@ -21206,7 +21514,7 @@ Or else show me a place where God is not.
 All your life, O Ghalib, you kept making the same mistake:  
 The dust was on your face, yet you kept cleaning the mirror.
 
-### 0774. Easter Day
+### 0788. Easter Day
 
 **Poet:** Oscar Wilde (1854–1900) · **Origin:** Ireland · **Date:** 1881  
 *Source: Public Domain (PoetryDB)*
@@ -21226,7 +21534,7 @@ And sought in vain for any place of rest:
 I, only I, must wander wearily,  
 And bruise my feet, and drink wine salt with tears.'
 
-### 0775. The Ballad of Reading Gaol: 'Yet each man kills the thing he loves'
+### 0789. The Ballad of Reading Gaol: 'Yet each man kills the thing he loves'
 
 **Poet:** Oscar Wilde (1854–1900) · **Origin:** Ireland / England · **Date:** 1898  
 *Source: The Ballad of Reading Gaol (1898), Part I, stanzas 7–9*
@@ -21254,7 +21562,7 @@ Yet each man does not die.
 
 **Editorial Note:** Famous three-stanza reflection from Part I of Wilde's prison ballad.
 
-### 0776. To My Wife - With a Copy of My Poems
+### 0790. To My Wife - With a Copy of My Poems
 
 **Poet:** Oscar Wilde (1854–1900) · **Origin:** Ireland · **Date:** 1881  
 *Source: Public Domain (PoetryDB)*
@@ -21274,7 +21582,7 @@ All the loveless land,
 It will whisper of the garden,  
 You will understand.
 
-### 0777. A Prayer
+### 0791. A Prayer
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21294,7 +21602,7 @@ Do thou my footsteps lead.
 My heart is aching so;  
 Thy gracious balm I need.
 
-### 0778. Accountability
+### 0792. Accountability
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21319,7 +21627,7 @@ Nuthin 's done er evah happens, 'dout hit 's somefin' dat's intended;
 Don't keer whut you does, you has to, an' hit sholy beats de dickens,—  
 Viney, go put on de kittle, I got one o' mastah's chickens.
 
-### 0779. Common Things
+### 0793. Common Things
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1893–1905  
 *Source: Public Domain (PoetryDB)*
@@ -21349,7 +21657,7 @@ With high and lofty inspiration;
 But he who sings of common things  
 Shall always share our admiration.
 
-### 0780. Encouraged
+### 0794. Encouraged
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1893–1905  
 *Source: Public Domain (PoetryDB)*
@@ -21359,7 +21667,7 @@ Had you despised me then I must have failed,
 But since I knew you trusted and believed,  
 I could not disappoint you and so prevailed.
 
-### 0781. Life
+### 0795. Life
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21376,7 +21684,7 @@ And joy seems sweeter when cares come after,
 And a moan is the finest of foils for laughter;  
 And that is life!
 
-### 0782. Life's Tragedy
+### 0796. Life's Tragedy
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1893–1905  
 *Source: Public Domain (PoetryDB)*
@@ -21401,7 +21709,7 @@ For if we mortals love, or if we sing,
 We count our joys not by what we have,  
 But by what kept us from that perfect thing.
 
-### 0783. Longing
+### 0797. Longing
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21421,7 +21729,7 @@ And tell me that my longing love had won your own,
 I think all my sad thoughts would then be put away,  
 And I could give back laughter for the Ocean's moan!
 
-### 0784. Not They who Soar
+### 0798. Not They who Soar
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21443,7 +21751,7 @@ For flight is ever free and rare;
 But heroes they the soil who 've trod,  
 Not they who soar!
 
-### 0785. Passion and Love
+### 0799. Passion and Love
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21464,7 +21772,7 @@ And as she wept he mingled tear with tear,
 That cheered her soul like dew a dusty flower,—  
 Until she smiled, approached, and touched his hand!
 
-### 0786. Retort
+### 0800. Retort
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21481,7 +21789,7 @@ And her lips were blooming a rosy red.
 Then my heart spoke out with a right bold air:  
 "Thou art worse than a fool, O head!"
 
-### 0787. Summer in the South
+### 0801. Summer in the South
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1893–1905  
 *Source: Public Domain (PoetryDB)*
@@ -21499,7 +21807,7 @@ Streams laugh that erst were quiet,
 The sky smiles down with a dazzling blue  
 And the woods run mad with riot.
 
-### 0788. We wear the Mask
+### 0802. We wear the Mask
 
 **Poet:** Paul Laurence Dunbar (1872–1906) · **Origin:** United States · **Date:** 1896  
 *Source: Public Domain (Wikisource / Lyrics of Lowly Life, 1896)*
@@ -21522,7 +21830,7 @@ Beneath our feet, and long the mile;
 But let the world dream otherwise,  
 We wear the mask!
 
-### 0789. Autumn Song
+### 0803. Autumn Song
 
 **Poet:** Paul Verlaine (1844–1896) · **Origin:** France · **Date:** 1866 · **Translation:** From French by Arthur Symons  
 *Source: Knave of Hearts (1913), trans. Arthur Symons*
@@ -21561,7 +21869,7 @@ dead leaf.
 
 *Translator's note: The song's music lives in its tiny lines, so I kept them tiny, including the famous break before the last two words. Rhyme gives way to softer echoes (autumn/languor, off/leaf) rather than forcing words in.*
 
-### 0790. Clair de Lune
+### 0804. Clair de Lune
 
 **Poet:** Paul Verlaine (1844–1896) · **Origin:** France · **Date:** 1869 · **Translation:** From French by Ashmore Wingate  
 *Source: Public Domain (Poems by Paul Verlaine, 1904, trans. Ashmore Wingate)*
@@ -21600,7 +21908,7 @@ the tall slim fountains among the marble.
 
 *Translator's note: A bergamask is a rustic dance, and keeping the word preserves Verlaine's chiming "masques et bergamasques". The key line is the seventh: these party-goers sing of happy love but do not quite believe in their own happiness.*
 
-### 0791. Il pleure dans mon cœur
+### 0805. Il pleure dans mon cœur
 
 **Poet:** Paul Verlaine (1844–1896) · **Origin:** France · **Date:** 1874 · **Translation:** From French by Ernest Dowson  
 *Source: Public Domain (Decorations: In Verse and Prose, 1899, trans. Ernest Dowson)*
@@ -21649,7 +21957,7 @@ my heart has so much pain!
 
 *Translator's note: Verlaine's "il pleure" copies "il pleut" (it's raining), so the weeping just happens, like weather, with no one doing it. "It's weeping... the way it rains" keeps that, and "disheartened heart" stands in for his pun on *cœur* and *s'écœure*.*
 
-### 0792. The Sky Above the Roof
+### 0806. The Sky Above the Roof
 
 **Poet:** Paul Verlaine (1844–1896) · **Origin:** France · **Date:** 1881 · **Translation:** From French by Ernest Dowson  
 *Source: Public Domain (Decorations: In Verse and Prose, 1899, trans. Ernest Dowson, Project Gutenberg)*
@@ -21698,7 +22006,7 @@ with your youth?
 
 *Translator's note: Verlaine wrote this in prison, looking out at a patch of sky. "There" means out in the town, beyond his window, and the poem's repetitions (above the roof, we can see, you there) are kept exactly, since they carry the song.*
 
-### 0793. Fragment: 'When Soft Winds and Sunny Skies'
+### 0807. Fragment: 'When Soft Winds and Sunny Skies'
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21711,7 +22019,7 @@ Up the windless heaven is gone,--
 Laugh--for ambushed in the day,--  
 Clouds and whirlwinds watch their prey.
 
-### 0794. Fragment: A Serpent-Face
+### 0808. Fragment: A Serpent-Face
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21719,7 +22027,7 @@ Clouds and whirlwinds watch their prey.
 His face was like a snake's--wrinkled and loose  
 And withered--
 
-### 0795. Fragment: Omens
+### 0809. Fragment: Omens
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21729,7 +22037,7 @@ In the pathless dell beneath;
 Hark! 'tis the night-raven sings  
 Tidings of approaching death.
 
-### 0796. Fragment: To the Moon
+### 0810. Fragment: To the Moon
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21741,7 +22049,7 @@ Envy not this dim world, for never
 But once within its shadow grew  
 One fair as--
 
-### 0797. In Horologium
+### 0811. In Horologium
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21751,7 +22059,7 @@ Fortunata nimis Machina dicit horas.
 Quas MANIBUS premit illa duas insensa papillas  
 Cur mihi sit DIGITO tangere, amata, nefas?
 
-### 0798. Kissing Helena
+### 0812. Kissing Helena
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21765,7 +22073,7 @@ For the poor thing had wandered thither,
 To follow where the kiss should guide it,  
 Oh, cruel I, to intercept it!
 
-### 0799. Love's Philosophy
+### 0813. Love's Philosophy
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21788,7 +22096,7 @@ And the moonbeams kiss the sea:
 What is all this sweet work worth  
 If thou kiss not me?
 
-### 0800. Ode to the West Wind — Part I
+### 0814. Ode to the West Wind — Part I
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1819 (pub. 1820)  
 *Source: Public Domain (PoetryDB / Prometheus Unbound, 1820)*
@@ -21814,7 +22122,7 @@ Destroyer and preserver; hear, oh, hear!
 
 **Editorial Note:** Complete Part I (14-line terza rima sonnet stanza) of Shelley's five-part 'Ode to the West Wind'.
 
-### 0801. Ode to the West Wind — Part V
+### 0815. Ode to the West Wind — Part V
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1819 (pub. 1820)  
 *Source: Public Domain (PoetryDB / Prometheus Unbound, 1820)*
@@ -21840,7 +22148,7 @@ If Winter comes, can Spring be far behind?
 
 **Editorial Note:** Complete closing Part V ('Make me thy lyre, even as the forest is...', 14 lines) of Shelley's ode.
 
-### 0802. Ozymandias
+### 0816. Ozymandias
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21860,7 +22168,7 @@ Nothing beside remains. Round the decay
 Of that colossal wreck, boundless and bare  
 The lone and level sands stretch far away.
 
-### 0803. Prometheus Unbound, Act IV: Demogorgon's Closing Speech
+### 0817. Prometheus Unbound, Act IV: Demogorgon's Closing Speech
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England / Italy · **Date:** 1820  
 *Source: Prometheus Unbound (1820), Act IV closing lines*
@@ -21877,7 +22185,7 @@ This is alone Life, Joy, Empire, and Victory.
 
 **Editorial Note:** Final stanza of Shelley's four-act closet drama Prometheus Unbound.
 
-### 0804. Song from the Wandering Jew
+### 0818. Song from the Wandering Jew
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21891,7 +22199,7 @@ Faster is her heart's decay;
 Deep with sorrow laden,  
 She sinks in death away.
 
-### 0805. Sonnet: England in 1819
+### 0819. Sonnet: England in 1819
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21911,7 +22219,7 @@ A Senate,--Time's worst statute, unrepealed,--
 Are graves from which a glorious Phantom may  
 Burst, to illumine our tempestuous day.
 
-### 0806. Time Long Past
+### 0820. Time Long Past
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21937,7 +22245,7 @@ A father watches, till at last
 Beauty is like remembrance, cast  
 From Time long past.
 
-### 0807. To Harriet
+### 0821. To Harriet
 
 **Poet:** Percy Bysshe Shelley (1792–1822) · **Origin:** England · **Date:** 1816–1822  
 *Source: Public Domain (PoetryDB)*
@@ -21947,7 +22255,7 @@ May thy unwithering soul not cease to burn,
 Still may thine heart with those pure thoughts o'erflow  
 Which force from mine such quick and warm return.
 
-### 0808. Home-Thoughts, from the Sea
+### 0822. Home-Thoughts, from the Sea
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -21961,7 +22269,7 @@ In the dimmest Northeast distance dawned Gibraltar grand and gray;
 Whoso turns as I, this evening, turn to God and pray,  
 While Jove's planet rises yonder, silent over Africa.
 
-### 0809. Memorabilia
+### 0823. Memorabilia
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -21986,7 +22294,7 @@ For there I picked upon the heather
 A moulted feather, an eagle-feather!  
   Well, I forget the rest.
 
-### 0810. Misconceptions
+### 0824. Misconceptions
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -22007,7 +22315,7 @@ Ere the true bosom she bent on,
 Was the poor heart's, ere the wanderer went on--  
 Love to be saved for it, proffered to, spent on!
 
-### 0811. My Last Duchess (Opening)
+### 0825. My Last Duchess (Opening)
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1842  
 *Source: Public Domain (PoetryDB / Dramatic Lyrics, 1842)*
@@ -22033,7 +22341,7 @@ Must never hope to reproduce the faint
 
 **Editorial Note:** Opening 18 lines of Browning's 56-line Renaissance dramatic monologue.
 
-### 0812. My Star
+### 0826. My Star
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -22053,7 +22361,7 @@ They must solace themselves with the Saturn above it.
 What matter to me if their star is a world?  
 Mine has opened its soul to me; therefore I love it.
 
-### 0813. Natural Magic
+### 0827. Natural Magic
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -22078,7 +22386,7 @@ Behold you enshrined in these blooms of your bringing,
 These fruits of your bearing--nay, birds of your winging!  
 A fairy-tale! Only--I feel it!
 
-### 0814. Pippa Passes: Pippa's Song ('The year's at the spring')
+### 0828. Pippa Passes: Pippa's Song ('The year's at the spring')
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1841  
 *Source: Bells and Pomegranates, No. I: Pippa Passes (1841)*
@@ -22094,7 +22402,7 @@ All's right with the world!
 
 **Editorial Note:** Song sung by the silk-winder Pippa as she walks through Asolo on her single holiday of the year.
 
-### 0815. Summum Bonum
+### 0829. Summum Bonum
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -22108,7 +22416,7 @@ Breath and bloom, shade and shine,--wonder, wealth, and--how far above them--
 Brightest truth, purest trust in the universe,--all were for me  
    In the kiss of one girl.
 
-### 0816. Why I am a Liberal
+### 0830. Why I am a Liberal
 
 **Poet:** Robert Browning (1812–1889) · **Origin:** England · **Date:** 1840s–1880s  
 *Source: Public Domain (PoetryDB)*
@@ -22128,7 +22436,7 @@ His fellow shall continue bound? not I,
   Who live, love, labour freely, nor discuss  
 A brother's right to freedom. That is "Why."
 
-### 0817. Flower God, God of the Spring
+### 0831. Flower God, God of the Spring
 
 **Poet:** Robert Louis Stevenson (1850–1894) · **Origin:** Scotland · **Date:** 1885–1895  
 *Source: Public Domain (PoetryDB)*
@@ -22154,7 +22462,7 @@ One more touch of the bow, smell of the virginal
 Green - one more, and my bosom  
 Feels new life with an ecstasy.
 
-### 0818. God Gave to Me a Child in Part
+### 0832. God Gave to Me a Child in Part
 
 **Poet:** Robert Louis Stevenson (1850–1894) · **Origin:** Scotland · **Date:** 1885–1895  
 *Source: Public Domain (PoetryDB)*
@@ -22179,7 +22487,7 @@ Immortal among mortal men,
 Sat hand in hand with love, and all day through  
 With your dear mother wondered over you.
 
-### 0819. Light As the Linnet on My Way I Start
+### 0833. Light As the Linnet on My Way I Start
 
 **Poet:** Robert Louis Stevenson (1850–1894) · **Origin:** Scotland · **Date:** 1885–1895  
 *Source: Public Domain (PoetryDB)*
@@ -22190,7 +22498,7 @@ Forth on the world without a guide or chart,
 Content to know, through all man's varying fates,  
 The eternal woman by the wayside waits.
 
-### 0820. The Summer Sun Shone Round Me
+### 0834. The Summer Sun Shone Round Me
 
 **Poet:** Robert Louis Stevenson (1850–1894) · **Origin:** Scotland · **Date:** 1885–1895  
 *Source: Public Domain (PoetryDB)*
@@ -22210,7 +22518,7 @@ And bowed and brushed my face.
 It whispered in the sunshine:  
 "The winter comes apace."
 
-### 0821. Winter-Time
+### 0835. Winter-Time
 
 **Poet:** Robert Louis Stevenson (1850–1894) · **Origin:** Scotland · **Date:** 1885–1895  
 *Source: Public Domain (PoetryDB)*
@@ -22240,7 +22548,7 @@ Thick blows my frosty breath abroad;
 And tree and house, and hill and lake,  
 Are frosted like a wedding cake.
 
-### 0822. The Carillon (Las Campanas)
+### 0836. The Carillon (Las Campanas)
 
 **Poet:** Rosalía de Castro (1837–1885) · **Origin:** Galicia, Spain · **Date:** 1880s · **Translation:** From Spanish by Carmen Bravo-Villasante  
 *Source: Fair-use short quotation (4 lines from Las Campanas)*
@@ -22276,7 +22584,7 @@ What strangeness among the dead!
 
 *Translator's note: Rosalía's title means simply "The Bells", meaning ordinary church bells rather than a carillon. Her quiet assonance is dropped in favour of short, even lines that keep her plain list of sounds. The last line keeps her own word, *strangeness*, and does not explain why the dead would feel it.*
 
-### 0823. Sonatina (excerpt)
+### 0837. Sonatina (excerpt)
 
 **Poet:** Rubén Darío (1867–1916) · **Origin:** Nicaragua · **Date:** 1896 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/Sonatina (Spanish Wikisource, Prosas profanas, 1896 edition))*
@@ -22304,7 +22612,7 @@ or of the proud owner of the pearls of Hormuz?
 
 **Editorial Note:** From Prosas profanas (Buenos Aires, 1896); the first three stanzas. Text from the Spanish Wikisource transcription of the 1896 edition, with one misprint ('Parlanchína') corrected.
 
-### 0824. Anchor Song (Opening)
+### 0838. Anchor Song (Opening)
 
 **Poet:** Rudyard Kipling (1865–1936) · **Origin:** India / England · **Date:** 1896  
 *Source: Public Domain (Wikisource / The Seven Seas, 1896)*
@@ -22331,7 +22639,7 @@ Well, ah fare you well, for we've got to take her out again—
 
 **Editorial Note:** Opening 16 lines from Kipling's The Seven Seas (1896).
 
-### 0825. Dedication (To the City of Bombay)
+### 0839. Dedication (To the City of Bombay)
 
 **Poet:** Rudyard Kipling (1865–1936) · **Origin:** India / England · **Date:** 1896  
 *Source: Public Domain (Wikisource / The Seven Seas, 1896)*
@@ -22360,7 +22668,7 @@ By roaring streets unknown;
 Blessing her where she stands  
 For strength above their own.
 
-### 0826. If—
+### 0840. If—
 
 **Poet:** Rudyard Kipling (1865–1936) · **Origin:** India / England · **Date:** 1910  
 *Source: Rudyard Kipling, Rewards and Fairies (1910); text from en.wikisource.org/wiki/If—*
@@ -22385,7 +22693,7 @@ And stoop and build 'em up with worn-out tools;
 
 **Editorial Note:** Excerpt: the first two of the poem's four eight-line stanzas.
 
-### 0827. L'Envoi ("When Earth's last picture is painted")
+### 0841. L'Envoi ("When Earth's last picture is painted")
 
 **Poet:** Rudyard Kipling (1865–1936) · **Origin:** India / England · **Date:** 1896  
 *Source: Public Domain (Wikisource / The Seven Seas, 1896)*
@@ -22405,7 +22713,7 @@ And no one shall work for money, and no one shall work for fame,
 But each for the joy of the working, and each, in his separate star,  
 Shall draw the Thing as he sees It for the God of Things as They Are!
 
-### 0828. Recessional
+### 0842. Recessional
 
 **Poet:** Rudyard Kipling (1865–1936) · **Origin:** India / England · **Date:** 1897  
 *Source: Rudyard Kipling, The Five Nations (1903; first published 1897); text from en.wikisource.org/wiki/The_Five_Nations/Recessional*
@@ -22433,7 +22741,7 @@ Lest we forget—lest we forget!
 
 **Editorial Note:** Excerpt: the first three of the poem's five stanzas.
 
-### 0829. The Flowers (Opening)
+### 0843. The Flowers (Opening)
 
 **Poet:** Rudyard Kipling (1865–1936) · **Origin:** India / England · **Date:** 1896  
 *Source: Public Domain (Wikisource / The Seven Seas, 1896)*
@@ -22460,7 +22768,7 @@ Faint and frail and first —
 
 **Editorial Note:** Opening 16 lines from Kipling's The Seven Seas (1896).
 
-### 0830. As some vast Tropic tree, itself a wood (fragment)
+### 0844. As some vast Tropic tree, itself a wood (fragment)
 
 **Poet:** Samuel Taylor Coleridge (1772–1834) · **Origin:** England · **Date:** 1790s–1820s  
 *Source: Public Domain (PoetryDB)*
@@ -22477,7 +22785,7 @@ And dark below the horrid Faquir sits;
 An Horror from its broad Head's branchy wreath  
 Broods o'er the rude Idolatry beneath--
 
-### 0831. Kubla Khan (Opening)
+### 0845. Kubla Khan (Opening)
 
 **Poet:** Samuel Taylor Coleridge (1772–1834) · **Origin:** England · **Date:** 1797 (pub. 1816)  
 *Source: Public Domain (Wikisource / Christabel; Kubla Khan; The Pains of Sleep, 1816)*
@@ -22506,7 +22814,7 @@ And from this chasm, with ceaseless turmoil seething,
 
 **Editorial Note:** Opening 18 lines ('In Xanadu did Kubla Khan / A stately pleasure-dome decree...') of Coleridge's 54-line visionary fragment.
 
-### 0832. The Faded Flower
+### 0846. The Faded Flower
 
 **Poet:** Samuel Taylor Coleridge (1772–1834) · **Origin:** England · **Date:** 1790s–1820s  
 *Source: Public Domain (PoetryDB)*
@@ -22526,7 +22834,7 @@ Deep-sighing, points the fair frail Abra's tomb -
 Oh! lost to Love and Truth, whose selfish joy  
 Tasted her vernal sweets, but tasted to destroy!'
 
-### 0833. The Suicide's Argument
+### 0847. The Suicide's Argument
 
 **Poet:** Samuel Taylor Coleridge (1772–1834) · **Origin:** England · **Date:** 1790s–1820s  
 *Source: Public Domain (PoetryDB)*
@@ -22546,7 +22854,7 @@ Return you me guilt, lethargy, despair ?
 Make out the invent'ry ; inspect, compare !  
 Then die--if die you dare !
 
-### 0834. To Nature
+### 0848. To Nature
 
 **Poet:** Samuel Taylor Coleridge (1772–1834) · **Origin:** England · **Date:** 1790s–1820s  
 *Source: Public Domain (PoetryDB)*
@@ -22566,7 +22874,7 @@ Shall be the incense I will yield to Thee,
 Thee only God! and thou shalt not despise  
 Even me, the priest of this poor sacrifice.
 
-### 0835. Work Without Hope
+### 0849. Work Without Hope
 
 **Poet:** Samuel Taylor Coleridge (1772–1834) · **Origin:** England · **Date:** 1790s–1820s  
 *Source: Public Domain (PoetryDB)*
@@ -22589,7 +22897,7 @@ And Hope without an object cannot live.
 
 (composed 21st February 1825)
 
-### 0836. Part in Peace: Is Day Before Us?
+### 0850. Part in Peace: Is Day Before Us?
 
 **Poet:** Sarah Flower Adams (1805–1848) · **Origin:** England · **Date:** 1841  
 *Source: Public Domain (PoetryDB)*
@@ -22609,7 +22917,7 @@ God our Maker loveth best;
 Such the worship that upraises  
 Human hearts to heavenly rest.
 
-### 0837. A Ballad of the Trees and the Master
+### 0851. A Ballad of the Trees and the Master
 
 **Poet:** Sidney Lanier (1842–1881) · **Origin:** United States · **Date:** 1870s  
 *Source: Public Domain (PoetryDB)*
@@ -22632,7 +22940,7 @@ From under the trees they drew Him last:
 'Twas on a tree they slew Him -- last  
 When out of the woods He came.
 
-### 0838. Spring Greeting
+### 0852. Spring Greeting
 
 **Poet:** Sidney Lanier (1842–1881) · **Origin:** United States · **Date:** 1870s  
 *Source: Public Domain (PoetryDB)*
@@ -22657,7 +22965,7 @@ And when thou to a rose shalt come
 That hath begun to show her bloom,  
 Say, I send her greeting!
 
-### 0839. Come to the Park They Say Is Dead
+### 0853. Come to the Park They Say Is Dead
 
 **Poet:** Stefan George (1868–1933) · **Origin:** Germany · **Date:** 1897 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://www.deutschelyrik.de/komm-in-den-totgesagten-park.html (Deutsche Lyrik; text compared with the 1897 edition described at https://de.wikipedia.org/wiki/Das_Jahr_der_Seele))*
@@ -22678,7 +22986,7 @@ them lightly into the autumn view.
 
 **Editorial Note:** Das Jahr der Seele, Berlin, 1897; the opening poem of the section Nach der Lese; whole poem in 12 lines.
 
-### 0840. "And the sins of the fathers shall be"
+### 0854. "And the sins of the fathers shall be"
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22695,7 +23003,7 @@ The heads of those little men
 Who come blindly.  
 It will be a brave thing.
 
-### 0841. A man went before a strange God
+### 0855. A man went before a strange God
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22717,7 +23025,7 @@ With soft eyes
 Lit with infinite comprehension,  
 And said, "My poor child!"
 
-### 0842. In a lonely place,
+### 0856. In a lonely place,
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22734,7 +23042,7 @@ I answered him at once,
 "Old, old man, it is the wisdom of the age."  
 The sage looked upon me with admiration.
 
-### 0843. Places among the stars
+### 0857. Places among the stars
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22752,7 +23060,7 @@ Since she is here
 In a place of blackness,  
 Here I stay and wait
 
-### 0844. Supposing that I should have the courage
+### 0858. Supposing that I should have the courage
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22769,7 +23077,7 @@ A flowery kingdom?
 What? A hope?  
 Then hence with your red sword of virtue.
 
-### 0845. The chatter of a death-demon from a tree-top
+### 0859. The chatter of a death-demon from a tree-top
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22791,7 +23099,7 @@ Can you not hear?
 
 The chatter of a death-demon from a tree-top.
 
-### 0846. There was a man who lived a life of fire
+### 0860. There was a man who lived a life of fire
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22805,7 +23113,7 @@ A dire red stain, indelible;
 Yet when he was dead,  
 He saw that he had not lived.
 
-### 0847. Two or three angels
+### 0861. Two or three angels
 
 **Poet:** Stephen Crane (1871–1900) · **Origin:** United States · **Date:** 1895–1899  
 *Source: Public Domain (PoetryDB)*
@@ -22819,7 +23127,7 @@ And the angels were puzzled
 To know why the people went thus,  
 And why they stayed so long within.
 
-### 0848. Sea Breeze
+### 0862. Sea Breeze
 
 **Poet:** Stéphane Mallarmé (1842–1898) · **Origin:** France · **Date:** 1866 · **Translation:** From French by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the French original (https://fr.wikisource.org/wiki/Page:Le_Parnasse_contemporain,_I.djvu/172 (French Wikisource, Le Parnasse contemporain, 1866))*
@@ -22843,7 +23151,7 @@ But O my heart, listen to the song of the crew!
 
 **Editorial Note:** Le Parnasse contemporain, 12 May 1866 (first publication; later revised); whole poem in 16 lines.
 
-### 0849. A Confession to a Friend in Trouble
+### 0863. A Confession to a Friend in Trouble
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -22867,7 +23175,7 @@ Than that, though banned, such instinct was in me!
 
 1866.
 
-### 0850. A Meeting with Despair
+### 0864. A Meeting with Despair
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -22897,7 +23205,7 @@ A form rose, strange of mould:
 That he was hideous, hopeless, I could feel  
 Rather than could behold.
 
-### 0851. A Sign-Seeker (Opening)
+### 0865. A Sign-Seeker (Opening)
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -22924,7 +23232,7 @@ To weigh the sun, and fix the hour cach planet dips.
 
 **Editorial Note:** Opening 16 lines from Hardy's Wessex Poems (1898).
 
-### 0852. Amabel (Opening)
+### 0866. Amabel (Opening)
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -22951,7 +23259,7 @@ His Amabel?"—
 
 **Editorial Note:** Opening 16 lines from Hardy's Wessex Poems (1898).
 
-### 0853. At a Bridal
+### 0867. At a Bridal
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -22975,7 +23283,7 @@ If the race all such sovereign types unknows.
 
 1866.
 
-### 0854. Hap
+### 0868. Hap
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -22999,7 +23307,7 @@ Blisses about my pilgrimage as pain.
 
 1866.
 
-### 0855. Her Immortality (Opening)
+### 0869. Her Immortality (Opening)
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -23026,7 +23334,7 @@ It bore in maidenhead.
 
 **Editorial Note:** Opening 16 lines from Hardy's Wessex Poems (1898).
 
-### 0856. I Look into My Glass
+### 0870. I Look into My Glass
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -23046,7 +23354,7 @@ Part steals, lets part abide;
 And shakes this fragile frame at eve  
 With throbbings of noontide.
 
-### 0857. In Vision I Roamed
+### 0871. In Vision I Roamed
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -23070,7 +23378,7 @@ Locked in that Universe taciturn and drear.
 
 1866.
 
-### 0858. Neutral Tones
+### 0872. Neutral Tones
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -23097,7 +23405,7 @@ And a pond edged with grayish leaves.
 
 1867.
 
-### 0859. She
+### 0873. She
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1898  
 *Source: Public Domain (Wikisource / Wessex Poems, 1898)*
@@ -23111,7 +23419,7 @@ Though sable-sad is their attire:
 But they stand round with griefless eye,  
 Whilst my regret consumes like fire!
 
-### 0860. The Darkling Thrush (Opening & Closing)
+### 0874. The Darkling Thrush (Opening & Closing)
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1900  
 *Source: Public Domain (Wikisource / Poems of the Past and the Present, 1901)*
@@ -23136,7 +23444,7 @@ And I was unaware.
 
 **Editorial Note:** Opening and closing eight-line stanzas (16 of 32 lines) of Hardy's century-turn lyric (Dec. 31, 1900).
 
-### 0861. As a Beam O'er the Face of the Waters May Glow
+### 0875. As a Beam O'er the Face of the Waters May Glow
 
 **Poet:** Thomas Moore (1779–1852) · **Origin:** Ireland · **Date:** 1808–1834  
 *Source: Public Domain (PoetryDB)*
@@ -23156,7 +23464,7 @@ Like a dead, leafless branch in the summer's bright ray;
 The beams of the warm sun play round it in vain;  
 It may smile in his light, but it blooms not again.
 
-### 0862. It Is Not the Tear at This Moment Shed
+### 0876. It Is Not the Tear at This Moment Shed
 
 **Poet:** Thomas Moore (1779–1852) · **Origin:** Ireland · **Date:** 1808–1834  
 *Source: Public Domain (PoetryDB)*
@@ -23179,7 +23487,7 @@ Where buried saints are lying,
 So our hearts shall borrow a sweetening bloom  
 From the image he left there in dying!
 
-### 0863. What the Bee Is to the Floweret
+### 0877. What the Bee Is to the Floweret
 
 **Poet:** Thomas Moore (1779–1852) · **Origin:** Ireland · **Date:** 1808–1834  
 *Source: Public Domain (PoetryDB)*
@@ -23210,7 +23518,7 @@ If sunny banks will wear away,
 'Tis but right that bees and brooks  
 Should sip and kiss them, while they may.
 
-### 0864. The Lotus
+### 0878. The Lotus
 
 **Poet:** Toru Dutt (1856–1877) · **Origin:** Bengal, India · **Date:** 1876–1882  
 *Source: Public Domain (Wikisource / The Bengali Book of English Verse)*
@@ -23230,7 +23538,7 @@ Then prayed,—"No, lily-white,—or, both provide;"
 And Flora gave the lotus, "rose-red" dyed,  
 And "lily-white,"—the queenliest flower that blows.
 
-### 0865. Ecstasy
+### 0879. Ecstasy
 
 **Poet:** Victor Hugo (1802–1885) · **Origin:** France · **Date:** 1829 · **Translation:** From French by Henry Carrington  
 *Source: Public Domain (Translations from the Poems of Victor Hugo, 1885, trans. Henry Carrington, Internet Archive)*
@@ -23267,7 +23575,7 @@ Were saying, as they curled the foam along their crests:
 
 *Translator's note: Hugo's answer to all that questioning is six plain words, so the last line is left short and bare instead of being stretched to fill the metre. Stars and waves both "were saying" the same thing, which makes it one chorus rather than a question and a reply.*
 
-### 0866. Tomorrow at Dawn
+### 0880. Tomorrow at Dawn
 
 **Poet:** Victor Hugo (1802–1885) · **Origin:** France · **Date:** 1847 · **Translation:** From French by Henry Carrington  
 *Source: Public Domain (Translations from the Poems of Victor Hugo, 1885, trans. Henry Carrington, Internet Archive)*
@@ -23306,7 +23614,7 @@ a bunch of green holly and heather in flower.
 
 *Translator's note: Until the word "grave" this reads like a lover setting out to meet someone, so the language is kept plain and present, with nothing to give the ending away. Hugo wrote it for his daughter Léopoldine, who drowned near Harfleur.*
 
-### 0867. Full of Life, Now
+### 0881. Full of Life, Now
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23321,7 +23629,7 @@ Now it is you, compact, visible, realizing my poems, seeking me;
 Fancying how happy you were, if I could be with you, and become your comrade;  
 Be it as if I were with you. (Be not too certain but I am now with you.)
 
-### 0868. I Dream’d in a Dream
+### 0882. I Dream’d in a Dream
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23335,7 +23643,7 @@ Nothing was greater there than the quality of robust love—it led the rest;
 It was seen every hour in the actions of the men of that city,  
 And in all their looks and words.         5
 
-### 0869. Look Down, Fair Moon
+### 0883. Look Down, Fair Moon
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23345,7 +23653,7 @@ Pour softly down night’s nimbus floods, on faces ghastly, swollen, purple;
 On the dead, on their backs, with their arms toss’d wide,  
 Pour down your unstinted nimbus, sacred moon.
 
-### 0870. O Captain! My Captain! (Stanzas I–II)
+### 0884. O Captain! My Captain! (Stanzas I–II)
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1865  
 *Source: Public Domain (Wikisource / Sequel to Drum-Taps, 1865)*
@@ -23370,7 +23678,7 @@ You've fallen cold and dead.
 
 **Editorial Note:** First two eight-line stanzas (16 of 24 lines) of Whitman's elegy for Abraham Lincoln.
 
-### 0871. O Sun of Real Peace
+### 0885. O Sun of Real Peace
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23391,7 +23699,7 @@ O purged and luminous! you threaten me more than I can stand!
 (I must not venture—the ground under my feet menaces me—it will not support me:  
 O future too immense,)—O present, I return, while yet I may, to you.
 
-### 0872. On the Beach at Night, Alone
+### 0886. On the Beach at Night, Alone
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23415,7 +23723,7 @@ All lives and deaths—all of the past, present, future;
 This vast similitude spans them, and always has spann’d, and shall forever span them, and  
   compactly hold them, and enclose them.
 
-### 0873. Out of the Rolling Ocean, the Crowd
+### 0887. Out of the Rolling Ocean, the Crowd
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23438,7 +23746,7 @@ Be not impatient—a little space—Know you, I salute the air, the ocean and th
   land,  
 Every day, at sundown, for your dear sake, my love.)
 
-### 0874. Primeval my Love for the Woman I Love
+### 0888. Primeval my Love for the Woman I Love
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23450,7 +23758,7 @@ The ethereal, the last athletic reality, my consolation,
 I ascend—I float in the regions of your love, O man,  
 O sharer of my roving life.
 
-### 0875. Song of Myself — Section 1
+### 0889. Song of Myself — Section 1
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855 (rev. 1881)  
 *Source: Public Domain (Wikisource / Leaves of Grass)*
@@ -23473,7 +23781,7 @@ Have you practised so long to learn to read?
 
 **Editorial Note:** Complete Section 1 (13 lines) launching Whitman's epic 'Song of Myself' in Leaves of Grass.
 
-### 0876. Spain 1873–’74
+### 0890. Spain 1873–’74
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23495,7 +23803,7 @@ Ah, but thou hast Thyself now appear’d to us—we know thee;
 Thou hast given us a sure proof, the glimpse of Thyself;  
 Thou waitest there, as everywhere, thy time.
 
-### 0877. That Music Always Round Me
+### 0891. That Music Always Round Me
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23514,7 +23822,7 @@ I listen to the different voices winding in and out, striving, contending with f
   to excel each other in emotion;  
 I do not think the performers know themselves—but now I think I begin to know them.
 
-### 0878. The Ship Starting
+### 0892. The Ship Starting
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23526,7 +23834,7 @@ The pennant is flying aloft, as she speeds, she speeds so stately—below,
   emulous waves press forward,  
 They surround the Ship, with shining curving motions, and foam.
 
-### 0879. This Moment, Yearning and Thoughtful
+### 0893. This Moment, Yearning and Thoughtful
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23544,7 +23852,7 @@ And it seems to me if I could know those men, I should become attached to them, 
 O I know we should be brethren and lovers,  
 I know I should be happy with them.
 
-### 0880. What General has a Good Army
+### 0894. What General has a Good Army
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23555,7 +23863,7 @@ But I tell you you cannot be happy by others, any more than you can beget or con
     child  
   by others.
 
-### 0881. Whispers of Heavenly Death
+### 0895. Whispers of Heavenly Death
 
 **Poet:** Walt Whitman (1819–1892) · **Origin:** United States · **Date:** 1855–1881  
 *Source: Public Domain (PoetryDB)*
@@ -23575,7 +23883,7 @@ Appearing and disappearing.
 On the frontiers, to eyes impenetrable,  
 Some Soul is passing over.)
 
-### 0882. Child of a Day
+### 0896. Child of a Day
 
 **Poet:** Walter Savage Landor (1775–1864) · **Origin:** England · **Date:** 1806–1850s  
 *Source: Public Domain (PoetryDB)*
@@ -23590,7 +23898,7 @@ Watch like thy mother o'er thy sleep.
 O peaceful night! O envied rest!  
 Thou wilt not ever see her weep.
 
-### 0883. One Lovely Name
+### 0897. One Lovely Name
 
 **Poet:** Walter Savage Landor (1775–1864) · **Origin:** England · **Date:** 1806–1850s  
 *Source: Public Domain (PoetryDB)*
@@ -23600,7 +23908,7 @@ And, dwelling in the heart,
 Forever falters at the tongue,  
 And trembles to depart.
 
-### 0884. The Three Roses
+### 0898. The Three Roses
 
 **Poet:** Walter Savage Landor (1775–1864) · **Origin:** England · **Date:** 1806–1850s  
 *Source: Public Domain (PoetryDB)*
@@ -23626,7 +23934,7 @@ Rhyme with nuptial wreath shall twine;
 Cold and torpid it must lie,  
 Mute the tongue, and closed the eye.
 
-### 0885. And did those feet in ancient time (Jerusalem)
+### 0899. And did those feet in ancient time (Jerusalem)
 
 **Poet:** William Blake (1757–1827) · **Origin:** England · **Date:** c. 1804–1808  
 *Source: Public Domain (Milton: A Poem, c. 1804–1810)*
@@ -23649,7 +23957,7 @@ Nor shall my sword sleep in my hand
 Till we have built Jerusalem  
 In England's green and pleasant land.
 
-### 0886. Between the Dusk of a Summer Night
+### 0900. Between the Dusk of a Summer Night
 
 **Poet:** William Ernest Henley (1849–1903) · **Origin:** England · **Date:** 1875–1888  
 *Source: Public Domain (PoetryDB)*
@@ -23671,7 +23979,7 @@ And the marvel of earth and sun
 Is all for the joy of woman and man  
 And the longing that makes them one.
 
-### 0887. Invictus
+### 0901. Invictus
 
 **Poet:** William Ernest Henley (1849–1903) · **Origin:** England · **Date:** 1888  
 *Source: W. E. Henley, Poems (1904), 'Out of the night that covers me' (first printed 1888); text from en.wikisource.org/wiki/Poems_(Henley)/Out_of_the_night_that_covers_me*
@@ -23696,7 +24004,7 @@ How charged with punishments the scroll,
 I am the master of my fate:  
 I am the captain of my soul.
 
-### 0888. The Rain and the Wind
+### 0902. The Rain and the Wind
 
 **Poet:** William Ernest Henley (1849–1903) · **Origin:** England · **Date:** 1875–1888  
 *Source: Public Domain (PoetryDB)*
@@ -23719,7 +24027,7 @@ Dream of the dreams that leered and grinned,
 Ere the blood of the Year got chilled and thinned,  
 And the death came on desire!
 
-### 0889. Song VI: Cherish Life that Abideth
+### 0903. Song VI: Cherish Life that Abideth
 
 **Poet:** William Morris (1834–1896) · **Origin:** England · **Date:** 1858–1891  
 *Source: Public Domain (PoetryDB)*
@@ -23746,7 +24054,7 @@ And the sun smite the banner called Scorn of the Scorning,
 And dead pain ye shall trample, dead fruitless desire,  
 As ye wend to pluck out the new world from the fire.
 
-### 0890. Summer
+### 0904. Summer
 
 **Poet:** William Morris (1834–1896) · **Origin:** England · **Date:** 1858–1891  
 *Source: Public Domain (PoetryDB)*
@@ -23756,7 +24064,7 @@ Much shall change or e'er I die.
 Prithee take it not amiss  
 Though I weary thee with bliss.
 
-### 0891. 'My heart leaps up when I behold'
+### 0905. 'My heart leaps up when I behold'
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23770,7 +24078,7 @@ The Child is Father of the Man;
 And I could wish my days to be  
 Bound each to each by natural piety.
 
-### 0892. A slumber did my spirit seal
+### 0906. A slumber did my spirit seal
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23784,7 +24092,7 @@ She neither hears nor sees
 Roll'd round in earth's diurnal course  
 With rocks and stones and trees!
 
-### 0893. Among all lovely things my Love had been
+### 0907. Among all lovely things my Love had been
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23813,7 +24121,7 @@ At night the Glow-worm shone beneath the Tree;
 I led my Lucy to the spot, "Look here!"  
 Oh! joy it was for her, and joy for me!
 
-### 0894. Another year! another deadly blow!
+### 0908. Another year! another deadly blow!
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23832,7 +24140,7 @@ Wise, upright, valiant; not a venal Band,
 Who are to judge of danger which they fear,  
 And honour which they do not understand.
 
-### 0895. Anticipation. October, 1803
+### 0909. Anticipation. October, 1803
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23852,7 +24160,7 @@ And even the prospect of our Brethren slain,
 Hath something in it which the heart enjoys:—  
 In glory will they sleep and endless sanctity.
 
-### 0896. Beloved Vale!" I said, "when I shall con
+### 0910. Beloved Vale!" I said, "when I shall con
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23871,7 +24179,7 @@ A Juggler's Balls old Time about him toss'd;
 I looked, I stared, I smiled, I laughed; and all  
 The weight of sadness was in wonder lost.
 
-### 0897. Calais, August 15th, 1802
+### 0911. Calais, August 15th, 1802
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23891,7 +24199,7 @@ Happy is he, who, caring not for Pope,
 Consul, or King, can sound himself to know  
 The destiny of Man, and live in hope.
 
-### 0898. Composed after a Journey across the Hamilton Hills, Yorkshire
+### 0912. Composed after a Journey across the Hamilton Hills, Yorkshire
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23911,7 +24219,7 @@ Delighted in them; but we felt, the while,
 We should forget them: they are of the sky,  
 And from our earthly memory fade away.
 
-### 0899. Composed by the Sea-side, near Calais, August, 1802
+### 0913. Composed by the Sea-side, near Calais, August, 1802
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23931,7 +24239,7 @@ One life, one glory! I, with many a fear
 For my dear Country, many heartfelt sighs,  
 Among Men who do not love her linger here.
 
-### 0900. Composed in the Valley near Dover, on the Day of Landing
+### 0914. Composed in the Valley near Dover, on the Day of Landing
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23951,7 +24259,7 @@ For one hour's perfect bliss, to tread the grass
 Of England once again, and hear and see,  
 With such a dear Companion at my side.
 
-### 0901. Composed upon Westminster Bridge, Sept. 3, 1803
+### 0915. Composed upon Westminster Bridge, Sept. 3, 1803
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -23971,7 +24279,7 @@ The river glideth at his own sweet will:
 Dear God! the very houses seem asleep;  
 And all that mighty heart is lying still!
 
-### 0902. I Wandered Lonely as a Cloud (Stanzas I, II & IV)
+### 0916. I Wandered Lonely as a Cloud (Stanzas I, II & IV)
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1807 (rev. 1815)  
 *Source: Public Domain (PoetryDB / Poems, in Two Volumes, 1807)*
@@ -23999,7 +24307,7 @@ And dances with the daffodils.
 
 **Editorial Note:** Three of four six-line stanzas (18 of 24 lines) from Wordsworth's classic Lake District lyric.
 
-### 0903. It is a beauteous Evening, calm and free
+### 0917. It is a beauteous Evening, calm and free
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -24018,7 +24326,7 @@ Thou liest in Abraham's bosom all the year;
 And worshipp'st at the Temple's inner shrine,  
 God being with thee when we know it not.
 
-### 0904. Prefatory Sonnet ('Nuns fret not at their Convent's narrow room')
+### 0918. Prefatory Sonnet ('Nuns fret not at their Convent's narrow room')
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -24038,7 +24346,7 @@ Pleas'd if some Souls (for such there needs must be)
 Who have felt the weight of too much liberty,  
 Should find short solace there, as I have found.
 
-### 0905. The Prelude, Book XI: French Revolution ('Bliss was it in that dawn')
+### 0919. The Prelude, Book XI: French Revolution ('Bliss was it in that dawn')
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1805 / 1850  
 *Source: The Prelude (1850), Book XI*
@@ -24058,7 +24366,7 @@ Which then was going forward in her name!
 
 **Editorial Note:** Famous passage from Book XI of Wordsworth's autobiographical epic recalling early enthusiasm for the French Revolution.
 
-### 0906. The Solitary Reaper
+### 0920. The Solitary Reaper
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1807  
 *Source: William Wordsworth, Poems, in Two Volumes (1807); text from en.wikisource.org/wiki/Poems,_in_Two_Volumes_(Wordsworth,_1807)/Volume_2/The_solitary_Reaper*
@@ -24083,7 +24391,7 @@ Among the farthest Hebrides.
 
 **Editorial Note:** Excerpt: the first two of the poem's four stanzas (1807 text).
 
-### 0907. The world is too much with us; late and soon
+### 0921. The world is too much with us; late and soon
 
 **Poet:** William Wordsworth (1770–1850) · **Origin:** England · **Date:** 1798–1807  
 *Source: Public Domain (Wikisource / Poems, in Two Volumes, 1807 & Lyrical Ballads, 1800)*
@@ -24106,7 +24414,7 @@ Or hear old Triton blow his wreathed horn.
 
 ## Part VI: Early Twentieth Century (1901 – 1930 CE)
 
-### 0908. Three Cinquains (November Night, Triad, The Warning)
+### 0922. Three Cinquains (November Night, Triad, The Warning)
 
 **Poet:** Adelaide Crapsey (1878–1914) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Project Gutenberg / Verse, 1915)*
@@ -24131,7 +24439,7 @@ So cold?
 
 **Editorial Note:** Includes the three cinquains 'November Night', 'Triad', and 'The Warning' from Verse (1915).
 
-### 0909. Night, Street, Lamp, Pharmacy
+### 0923. Night, Street, Lamp, Pharmacy
 
 **Poet:** Alexander Blok (1880–1921) · **Origin:** Russia · **Date:** 1914 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/Ночь,_улица,_фонарь,_аптека_(Блок)/1960_(СО) (Russian Wikisource; Sobranie sochinenii, vol. 3, 1960; first publication per https://ru.wikisource.org/wiki/Ночь,_улица,_фонарь,_аптека_(Блок)))*
@@ -24148,7 +24456,7 @@ a pharmacy, a street, a lamp.
 
 **Editorial Note:** Written 10 October 1912; first published in Russkaya mysl, 1914, no. 3 (March), p. 24, under the title Totentanz; complete poem, text as in the 1960 Collected Works (modern orthography).
 
-### 0910. The Twelve (Section XII, Closing Lines)
+### 0924. The Twelve (Section XII, Closing Lines)
 
 **Poet:** Alexander Blok (1880–1921) · **Origin:** Russia · **Date:** 1918 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/Двенадцать_(Блок) (Russian Wikisource; Aleksandr Blok, Stikhotvoreniya. Poemy, Moscow: Pravda, 1989))*
@@ -24178,7 +24486,7 @@ out in front — is Jesus Christ.
 
 **Editorial Note:** From the poem The Twelve, written January 1918 and first published in the newspaper Znamya truda, 3 March 1918; excerpt: the last five stanzas of the closing section XII.
 
-### 0911. Running Water
+### 0925. Running Water
 
 **Poet:** Alfonsina Storni (1892–1938) · **Origin:** Argentina · **Date:** 1920–1925 · **Translation:** From Spanish by Muna Lee (1925)  
 *Source: Public Domain (Poetry magazine, June 1925, trans. Muna Lee)*
@@ -24207,7 +24515,7 @@ You are the stone I pass by.
 
 *Translator's note: Storni's title, "And You?", sets up the scorn of the last two lines, which earlier versions softened. She claims her mistakes as part of being alive, and her stone is *misérrimo*, the most wretched thing there is, so I call it "pitiful" rather than merely pale. The rhymes are dropped instead of adding images she did not write.*
 
-### 0912. You Want Me White
+### 0926. You Want Me White
 
 **Poet:** Alfonsina Storni (1892–1938) · **Origin:** Argentina · **Date:** 1918 · **Translation:** From Spanish by Meghan Flaherty  
 *Source: Fair-use excerpt from translation by Meghan Flaherty (UC San Diego)*
@@ -24232,7 +24540,7 @@ Faintly scented.
 
 *Translator's note: Storni's *alba* means both "dawn" and "white", so "dawn-white" keeps both senses. *Quieres* can also mean "love", but "want" suits the list of demands she is about to throw back at her lover.*
 
-### 0913. A Decade
+### 0927. A Decade
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1919  
 *Source: Public Domain (Pictures of the Floating World, 1919)*
@@ -24244,7 +24552,7 @@ Smooth and pleasant.
 I hardly taste you at all for I know your savour,  
 But I am completely nourished.
 
-### 0914. A Lady
+### 0928. A Lady
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1914  
 *Source: Public Domain (Wikisource / Sword Blades and Poppy Seed, 1914)*
@@ -24268,7 +24576,7 @@ Which I cast at your feet.
 Gather it up from the dust,  
 That its sparkle may amuse you.
 
-### 0915. A Tulip Garden
+### 0929. A Tulip Garden
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1914  
 *Source: Public Domain (Wikisource / Sword Blades and Poppy Seed, 1914)*
@@ -24288,7 +24596,7 @@ We cannot catch the tune. In pantomime
 Parades that army. With our utmost powers  
 We hear the wind stream through a bed of flowers.
 
-### 0916. Absence
+### 0930. Absence
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1914  
 *Source: Public Domain (Wikisource / Sword Blades and Poppy Seed, 1914)*
@@ -24310,7 +24618,7 @@ Heart's blood for your drinking;
 To fill your mouth with love  
 And the bitter-sweet taste of a soul.
 
-### 0917. Aubade
+### 0931. Aubade
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1914  
 *Source: Public Domain (Wikisource / Sword Blades and Poppy Seed, 1914)*
@@ -24321,7 +24629,7 @@ Beloved.
 And fingering the smooth and polished kernel  
 I should see that in my hands glittered a gem beyond counting.
 
-### 0918. Madonna of the Evening Flowers (Excerpt)
+### 0932. Madonna of the Evening Flowers (Excerpt)
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1919  
 *Source: Public Domain (Pictures of the Floating World, 1919)*
@@ -24344,7 +24652,7 @@ While all about us peal the loud, sweet Te Deums of the Canterbury bells.
 
 **Editorial Note:** Closing 15 lines (lines 12–26) of the 26-line poem from Pictures of the Floating World (1919).
 
-### 0919. Miscast I
+### 0933. Miscast I
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1914  
 *Source: Public Domain (Wikisource / Sword Blades and Poppy Seed, 1914)*
@@ -24365,7 +24673,7 @@ But of what use is all this to me!
 I, who am set to crack stones  
 In a country lane!
 
-### 0920. The Blue Scarf
+### 0934. The Blue Scarf
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1914  
 *Source: Public Domain (Wikisource / Sword Blades and Poppy Seed, 1914)*
@@ -24389,7 +24697,7 @@ And open my eyes to the scarf, shining blue in the afternoon sunshine.
 
 How loud clocks can tick when a room is empty, and one is alone!
 
-### 0921. Venus Transiens (Excerpt)
+### 0935. Venus Transiens (Excerpt)
 
 **Poet:** Amy Lowell (1874–1925) · **Origin:** United States · **Date:** 1919  
 *Source: Public Domain (Wikisource / Pictures of the Floating World, 1919)*
@@ -24413,7 +24721,7 @@ Of misted silver?
 
 **Editorial Note:** Opening 16 lines of the 24-line poem from Pictures of the Floating World (1919).
 
-### 0922. I Clenched My Hands Under My Dark Veil
+### 0936. I Clenched My Hands Under My Dark Veil
 
 **Poet:** Anna Akhmatova (1889–1966) · **Origin:** Russia · **Date:** 1912 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/Сжала_руки_под_темной_вуалью_(Ахматова) (Russian Wikisource; Vecher, 1912))*
@@ -24435,7 +24743,7 @@ and said to me: 'Don't stand in the wind.'"
 
 **Editorial Note:** Written 8 January 1911 in Kyiv; included in Akhmatova's first book Vecher (Evening), St Petersburg, 1912; complete poem.
 
-### 0923. I've Learned to Live Simply, Wisely
+### 0937. I've Learned to Live Simply, Wisely
 
 **Poet:** Anna Akhmatova (1889–1966) · **Origin:** Russia · **Date:** 1912 · **Translation:** From Russian by Judith Hemschemeyer  
 *Source: Fair-use excerpt from The Complete Poems of Anna Akhmatova (trans. Judith Hemschemeyer)*
@@ -24468,7 +24776,7 @@ it seems to me I would not even hear.
 
 *Translator's note: Akhmatova's rhymed pentameter is kept as loose, unrhymed pentameter, because rhyme would have meant padding a poem whose force lies in its plain, exact details and its quiet, deniable last line.*
 
-### 0924. Lot's Wife
+### 0938. Lot's Wife
 
 **Poet:** Anna Akhmatova (1889–1966) · **Origin:** Russia · **Date:** 1922–1924 · **Translation:** From Russian by Stanley Kunitz and Max Hayward  
 *Source: Fair-use excerpt from Poems of Akhmatova (trans. Stanley Kunitz and Max Hayward)*
@@ -24480,7 +24788,7 @@ who suffered death because she chose to turn.
 
 **Editorial Note:** 4-line fair-use excerpt (concluding stanza) from 'Lot's Wife' (1922–1924) in the post-1930 English translation by Stanley Kunitz and Max Hayward.
 
-### 0925. I Have Walked Many Roads (excerpt)
+### 0939. I Have Walked Many Roads (excerpt)
 
 **Poet:** Antonio Machado (1875–1939) · **Origin:** Spain · **Date:** 1907 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/He_andado_muchos_caminos (Spanish Wikisource, Soledades, Galerías y otros poemas, 1919 edition))*
@@ -24502,7 +24810,7 @@ the wine of the taverns.
 
 **Editorial Note:** Poem II of Soledades, Galerías y otros poemas (Madrid: Pueyo, 1907); the first three stanzas. Text from the Spanish Wikisource transcription of the 1919 edition of the book.
 
-### 0926. Proverbs and Songs XXVIII and XXIX (There Is No Road)
+### 0940. Proverbs and Songs XXVIII and XXIX (There Is No Road)
 
 **Poet:** Antonio Machado (1875–1939) · **Origin:** Spain · **Date:** 1912 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/Proverbios_y_cantares_(Campos_de_Castilla) (Spanish Wikisource))*
@@ -24525,7 +24833,7 @@ nothing but wakes on the sea.
 
 **Editorial Note:** Two complete numbered poems from the 'Proverbios y cantares' section of Campos de Castilla (Madrid: Renacimiento, 1912), whose first edition held 29 such poems.
 
-### 0927. The Threepenny Opera: 'Mack the Knife' (Opening Verses)
+### 0941. The Threepenny Opera: 'Mack the Knife' (Opening Verses)
 
 **Poet:** Bertolt Brecht (1898–1956) · **Origin:** Germany (Weimar Republic) · **Date:** 1928 · **Translation:** From German by Marc Blitzstein  
 *Source: Fair-use excerpt from The Threepenny Opera (1928), translated by Marc Blitzstein (1954)*
@@ -24542,7 +24850,7 @@ so there's never, never a trace of red.
 
 **Editorial Note:** Fair-use excerpt (8 lines): opening two stanzas of Die Moritat von Mackie Messer in Marc Blitzstein's classic English stage adaptation.
 
-### 0928. February (First Version)
+### 0942. February (First Version)
 
 **Poet:** Boris Pasternak (1890–1960) · **Origin:** Russia · **Date:** 1913 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://sobolev.franklang.ru/index.php/nachalo-xx-veka/82-polivanov-k-m-stikhotvorenie-b-l-pasternaka-fevral (K. M. Polivanov, article reproducing the first text and the 1928 revision and dating first publication to Lirika, 1913))*
@@ -24569,7 +24877,7 @@ above the ink — sobbing.
 
 **Editorial Note:** Written in 1912; first published in the almanac Lirika, Moscow, spring 1913; complete poem, the original 1912-1913 text (the revised 1928 text differs in stanzas 2-4 and is not used).
 
-### 0929. Ithaka
+### 0943. Ithaka
 
 **Poet:** C. P. Cavafy (1863–1933) · **Origin:** Egypt (Alexandria) / Greece · **Date:** 1911 · **Translation:** From Greek by Edmund Keeley and Philip Sherrard  
 *Source: Fair-use excerpt from C. P. Cavafy: Collected Poems (trans. Edmund Keeley and Philip Sherrard)*
@@ -24596,7 +24904,7 @@ you'll know already what Ithakas mean.
 
 *Translator's note: Cavafy's Greek is plain and close to speech, so I kept the English unadorned and the journey simply "beautiful". The last line says the traveller already understands, not that he will understand one day; the point is that the voyage has taught him.*
 
-### 0930. The City
+### 0944. The City
 
 **Poet:** C. P. Cavafy (1863–1933) · **Origin:** Egypt (Alexandria) / Greece · **Date:** 1910 · **Translation:** From Greek by Edmund Keeley and Philip Sherrard  
 *Source: Fair-use excerpt from C. P. Cavafy: Collected Poems (trans. Edmund Keeley and Philip Sherrard)*
@@ -24632,7 +24940,7 @@ in this small corner, you have ruined it across the whole earth.
 
 *Translator's note: Cavafy's two stanzas rhyme, but his tone is dry and prosaic, so I let the rhyme go rather than force it. Instead I kept the poem's echoes: the "other sea" becomes "other seas", and the "wrecked" and "ruined" of the speaker's complaint come back as the verdict in the final lines.*
 
-### 0931. Waiting for the Barbarians
+### 0945. Waiting for the Barbarians
 
 **Poet:** C. P. Cavafy (1863–1933) · **Origin:** Egypt (Alexandria) / Greece · **Date:** 1904 · **Translation:** From Greek by Edmund Keeley and Philip Sherrard  
 *Source: Fair-use excerpt from C. P. Cavafy: Collected Poems (trans. Edmund Keeley and Philip Sherrard)*
@@ -24656,7 +24964,7 @@ Those people were a solution of sorts.
 
 *Translator's note: The source text ends "what will become of us" with a full stop, not a question mark, and I kept it: the city has stopped expecting an answer. "A solution of sorts" keeps the shrug in Cavafy's "μιά κάποια λύσις".*
 
-### 0932. A Coin
+### 0946. A Coin
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24678,7 +24986,7 @@ Runners
 On the prairie:  
 Good-by.
 
-### 0933. A Fence
+### 0947. A Fence
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24688,7 +24996,7 @@ The palings are made of iron bars with steel points that can stab the life out o
 As a fence, it is a masterpiece, and will shut off the rabble and all vagabonds and hungry men and all wandering children looking for a place to play.  
 Passing through the bars and over the steel points will go nothing except Death and the Rain and To-morrow.
 
-### 0934. A Sphinx
+### 0948. A Sphinx
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24698,7 +25006,7 @@ Processions came by, marchers, asking questions you answered with grey eyes neve
 Not one croak of anything you know has come from your cat crouch of ages.  
 I am one of those who know all you know and I keep my questions: I know the answers you hold.
 
-### 0935. All Day Long
+### 0949. All Day Long
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24715,7 +25023,7 @@ All day long in fog and wind,
 The waves have flung their beating crests  
 Against the palisades of adamant.
 
-### 0936. And They Obey
+### 0950. And They Obey
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24732,7 +25040,7 @@ Put together once more the factories and cathedrals, warehouses and homes
 Into buildings for life and labor:  
 You are workmen and citizens all: We command you.
 
-### 0937. Anna Imroth
+### 0951. Anna Imroth
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24744,7 +25052,7 @@ Her mother will cry some and so will her sisters and brothers.
 But all of the others got down and they are safe and this is the only one of the factory girls who wasn't lucky in making the jump when the fire broke.  
 It is the hand of God and the lack of fire escapes.
 
-### 0938. At a Window
+### 0952. At a Window
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24770,7 +25078,7 @@ Watch there the day-shapes of dusk
 And wait and know the coming  
 Of a little love.
 
-### 0939. Aztec
+### 0953. Aztec
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24796,7 +25104,7 @@ And I call you
 To come back  
 before the days are longer.
 
-### 0940. Aztec Mask
+### 0954. Aztec Mask
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24820,7 +25128,7 @@ something or nothing,
 proud-mouthed,  
 proud-eyed gambler.
 
-### 0941. Back Yard
+### 0955. Back Yard
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24839,7 +25147,7 @@ The clocks say I must go—I stay here sitting on the back porch drinking white 
 Shine on, O moon,  
 Shake out more and more silver changes.
 
-### 0942. Between Two Hills
+### 0956. Between Two Hills
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24858,7 +25166,7 @@ For sleep is there
 And the touch of dreams  
 Is over all.
 
-### 0943. Blacklisted
+### 0957. Blacklisted
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24869,7 +25177,7 @@ A name is a cheap thing all fathers and mothers leave each child:
 A job is a job and I want to live, so  
 Why does God Almighty or anybody else care whether I take a new name to go by?
 
-### 0944. Bronzes
+### 0958. Bronzes
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24881,7 +25189,7 @@ On the slabs of the promenade along the lake shore near by
 I have seen the general dare the combers come closer  
 And make to ride his bronze horse out into the hoofs and guns of the storm.
 
-### 0945. Chicago (Opening)
+### 0959. Chicago (Opening)
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1914 (book 1916)  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24906,7 +25214,7 @@ Flinging magnetic curses amid the toil of piling job on job, here is a tall bold
 
 **Editorial Note:** Opening 18 lines of Sandburg's iconic 1914 civic portrait of industrial Chicago.
 
-### 0946. Fog
+### 0960. Fog
 
 **Poet:** Carl Sandburg (1878–1967) · **Origin:** United States · **Date:** 1916  
 *Source: Public Domain (Wikisource / Chicago Poems, 1916)*
@@ -24919,7 +25227,7 @@ over harbor and city
 on silent haunches  
 and then moves on.
 
-### 0947. Such, Such Is Death
+### 0961. Such, Such Is Death
 
 **Poet:** Charles Sorley (1895–1915) · **Origin:** Scotland · **Date:** 1915  
 *Source: Public Domain (PoetryDB)*
@@ -24941,7 +25249,7 @@ And your bright Promise, withered long and sped,
 Is touched, stirs, rises, opens and grows sweet  
 And blossoms and is you, when you are dead.
 
-### 0948. I Have Been Through the Gates
+### 0962. I Have Been Through the Gates
 
 **Poet:** Charlotte Mew (1869–1928) · **Origin:** England · **Date:** 1916  
 *Source: Public Domain (Project Gutenberg / The Farmer's Bride, 1916)*
@@ -24956,7 +25264,7 @@ His heart is a place with the lights gone out, forsaken by great winds and the h
 Like the heart of the holy city, old, blind, beautiful Jerusalem,  
 Over which Christ wept.
 
-### 0949. Sea Love
+### 0963. Sea Love
 
 **Poet:** Charlotte Mew (1869–1928) · **Origin:** England · **Date:** 1916  
 *Source: Public Domain (Wikisource / The Farmer's Bride, 1916)*
@@ -24971,7 +25279,7 @@ Wi' the moon's old glim on the grey, wet sand;
 An' him no more to me nor me to him  
 Than the wind goin' over my hand.
 
-### 0950. A Memory of June
+### 0964. A Memory of June
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25001,7 +25309,7 @@ With scarlet roses staining her fair feet,
 My soul takes leave of me to sing all day  
 A love so fugitive and so complete.
 
-### 0951. A Prayer
+### 0965. A Prayer
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25021,7 +25329,7 @@ But this of me eternally must live, thy borrowed breath.
 'Mid the discordant noises of the day I hear thee calling;  
 I stumble as I fare along Earth's way; keep me from falling.
 
-### 0952. A Red Flower
+### 0966. A Red Flower
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25051,7 +25359,7 @@ Deep down within your scented heart, fair flower,
 Enfolded by your soft vermilion robe,  
 Amorous of sweets, for but one perfect hour!
 
-### 0953. After the Winter
+### 0967. After the Winter
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25074,7 +25382,7 @@ Beside an open glade,
 With black-ribbed blue-bells blowing near,  
 And ferns that never fade.
 
-### 0954. America
+### 0968. America
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25094,7 +25402,7 @@ And see her might and granite wonders there,
 Beneath the touch of Time's unerring hand,  
 Like priceless treasures sinking in the sand.
 
-### 0955. Dawn in New York
+### 0969. Dawn in New York
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25114,7 +25422,7 @@ Grotesques beneath the strong electric lights.
 The shadows wane. The Dawn comes to New York.  
 And I go darkly-rebel to my work.
 
-### 0956. December, 1919
+### 0970. December, 1919
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25134,7 +25442,7 @@ Just ten dark years of pain,
 And oh, I only wish that I  
 Could weep just once again.
 
-### 0957. Enslaved
+### 0971. Enslaved
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25154,7 +25462,7 @@ Let it be swallowed up in earth's vast womb,
 Or upward roll as sacrificial smoke  
 To liberate my people from its yoke!
 
-### 0958. Flower of Love
+### 0972. Flower of Love
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25176,7 +25484,7 @@ The air is sweet, my flower, and sweet the flute
 Whose music lulls our burning brain to sleep,  
 While we lie loving, passionate and mute.
 
-### 0959. French Leave
+### 0973. French Leave
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25206,7 +25514,7 @@ My strength ooze gently from my hollow bones,
 My worried brain drift aimlessly to sleep,  
 Like softening to a song of tuneful tones.
 
-### 0960. Futility
+### 0974. Futility
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25226,7 +25534,7 @@ Oh what new purpose shall I now embrace?
 What substance hold, what lovely form pursue,  
 When my thought burns through everything to you?
 
-### 0961. Heritage
+### 0975. Heritage
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25251,7 +25559,7 @@ I have no tinted thoughts to paint you true;
 But I can feel and I can write the word;  
 The best of me is but the least of you.
 
-### 0962. If We Must Die
+### 0976. If We Must Die
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25271,7 +25579,7 @@ What though before us lies the open grave?
 Like men we'll face the murderous, cowardly pack,  
 Pressed to the wall, dying, but fighting back!
 
-### 0963. In Bondage
+### 0977. In Bondage
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25291,7 +25599,7 @@ When all that shines to-day is drift and dust
 But I am bound with you in your mean graves,  
 O black men, simple slaves of ruthless slaves.
 
-### 0964. On Broadway
+### 0978. On Broadway
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25314,7 +25622,7 @@ As in a dream I stand and gaze
 At Broadway, shining Broadway—only  
 My heart, my heart is lonely.
 
-### 0965. Outcast
+### 0979. Outcast
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25334,7 +25642,7 @@ Among the sons of earth, a thing apart;
 For I was born, far from my native clime,  
 Under the white man's menace, out of time.
 
-### 0966. Subway Wind
+### 0980. Subway Wind
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25356,7 +25664,7 @@ That lend their perfume to the tropic sea,
 Where fields lie idle in the dew drenched night,  
 And the Trades float above them fresh and free.
 
-### 0967. The Barrier
+### 0981. The Barrier
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25376,7 +25684,7 @@ Love's softly glowing spark;
 For there's the barrier of race,  
 You're fair and I am dark.
 
-### 0968. The Tropics in New York
+### 0982. The Tropics in New York
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25396,7 +25704,7 @@ A wave of longing through my body swept,
 And, hungry for the old, familiar ways,  
 I turned aside and bowed my head and wept.
 
-### 0969. To One Coming North
+### 0983. To One Coming North
 
 **Poet:** Claude McKay (1889–1948) · **Origin:** Jamaica / United States · **Date:** 1922  
 *Source: Public Domain (Wikisource / Harlem Shadows, 1922)*
@@ -25421,7 +25729,7 @@ When Spring has shed upon the earth her charm,
 You'll love the Northland wreathed in golden smiles  
 By the miraculous sun turned glad and warm.
 
-### 0970. A Brown Girl Dead
+### 0984. A Brown Girl Dead
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25436,7 +25744,7 @@ To lay her out in white;
 She'd be so proud she'd dance and sing  
 To see herself tonight.
 
-### 0971. A Song of Praise
+### 0985. A Song of Praise
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25466,7 +25774,7 @@ Gaze on her and despair;
 Then seal your lips until the sun  
 Discovers one as fair.
 
-### 0972. Advice to Youth
+### 0986. Advice to Youth
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25480,7 +25788,7 @@ Lad, be not proud nor shy;
 There are no lips where men forget,  
 And undesiring lie.
 
-### 0973. For a Lady I Know
+### 0987. For a Lady I Know
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25490,7 +25798,7 @@ Her class lies late and snores,
 While poor black cherubs rise at seven  
 To do celestial chores.
 
-### 0974. Heritage (Opening)
+### 0988. Heritage (Opening)
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25518,7 +25826,7 @@ So I lie, who always hear,
 
 **Editorial Note:** Opening 19 lines of Cullen's 128-line meditation on African heritage from Color (1925).
 
-### 0975. Incident
+### 0989. Incident
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25538,7 +25846,7 @@ From May until December;
 Of all the things that happened there  
 That’s all that I remember.
 
-### 0976. Saturday's Child
+### 0990. Saturday's Child
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25568,7 +25876,7 @@ And handed me to Sorrow,
 The only kind of middle wife  
 My folks could beg or borrow.
 
-### 0977. Simon the Cyrenian Speaks
+### 0991. Simon the Cyrenian Speaks
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25593,7 +25901,7 @@ I did for Christ alone
 What all of Rome could not have wrought  
 With bruise of lash or stone.
 
-### 0978. Yet Do I Marvel
+### 0992. Yet Do I Marvel
 
 **Poet:** Countee Cullen (1903–1946) · **Origin:** United States · **Date:** 1925  
 *Source: Public Domain (Wikisource / Color, 1925)*
@@ -25613,7 +25921,7 @@ What awful brain compels His awful hand.
 Yet do I marvel at this curious thing:  
 To make a poet black, and bid him sing!
 
-### 0979. The Black Heralds
+### 0993. The Black Heralds
 
 **Poet:** César Vallejo (1892–1938) · **Origin:** Peru · **Date:** 1919 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/Los_heraldos_negros (Spanish Wikisource, Los heraldos negros, first edition))*
@@ -25642,7 +25950,7 @@ There are blows in life, so hard... I don't know!
 
 **Editorial Note:** Complete title poem of Los heraldos negros (Lima, 1919; title page dated 1918). Text from the Spanish Wikisource transcription of the first edition, with 'mas' and 'caidas' given accents.
 
-### 0980. Piano
+### 0994. Piano
 
 **Poet:** D. H. Lawrence (1885–1930) · **Origin:** England · **Date:** 1918  
 *Source: Public Domain (Project Gutenberg / New Poems, 1918)*
@@ -25662,7 +25970,7 @@ With the great black piano appassionato. The glamour
 Of childish days is upon me, my manhood is cast  
 Down in the flood of remembrance, I weep like a child for the past.
 
-### 0981. The Mosquito Knows—
+### 0995. The Mosquito Knows—
 
 **Poet:** D. H. Lawrence (1885–1930) · **Origin:** England · **Date:** 1929  
 *Source: Public Domain (Internet Archive / Pansies, 1929)*
@@ -25673,7 +25981,7 @@ But after all
 he only takes his bellyful,  
 he doesn't put my blood in the bank.
 
-### 0982. The Intruder
+### 0996. The Intruder
 
 **Poet:** Delmira Agustini (1886–1914) · **Origin:** Uruguay · **Date:** 1907 · **Translation:** From Spanish by Alejandro Cáceres  
 *Source: Fair-use excerpt from Selected Poetry of Delmira Agustini: Poetics of Eros (trans. Alejandro Cáceres, 2003)*
@@ -25707,7 +26015,7 @@ that in my life set your early mouth blossoming!
 
 *Translator's note: Agustini's alexandrine sonnet becomes a sonnet in loose pentameter. It turns at "Now" as hers turns at "Hoy", and its slant rhymes are modelled on her scheme. As in the Spanish, the lock of line 2 comes back in line 12, so the poem ends where it began, at the door.*
 
-### 0983. One Perfect Rose
+### 0997. One Perfect Rose
 
 **Poet:** Dorothy Parker (1893–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Enough_Rope/One_Perfect_Rose ; Enough Rope, Boni & Liveright, 1926)*
@@ -25727,7 +26035,7 @@ Why is it no one ever sent me yet
 Ah no, it’s always just my luck to get  
  One perfect rose.
 
-### 0984. Résumé
+### 0998. Résumé
 
 **Poet:** Dorothy Parker (1893–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Enough_Rope/Résumé ; Enough Rope, Boni & Liveright, 1926)*
@@ -25741,7 +26049,7 @@ Nooses give;
 Gas smells awful;  
 You might as well live.
 
-### 0985. [Buffalo Bill's]
+### 0999. [Buffalo Bill's]
 
 **Poet:** E. E. Cummings (1894–1962) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Tulips and Chimneys, 1923)*
@@ -25758,7 +26066,7 @@ and what i want to know is
 how do you like your blue-eyed boy  
 Mister Death
 
-### 0986. [next to of course god america i]
+### 1000. [next to of course god america i]
 
 **Poet:** E. E. Cummings (1894–1962) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (is 5, 1926)*
@@ -25779,7 +26087,7 @@ then shall the voice of liberty be mute?"
 
 He spoke. And drank rapidly a glass of water.
 
-### 0987. [since feeling is first]
+### 1001. [since feeling is first]
 
 **Poet:** E. E. Cummings (1894–1962) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (is 5, 1926)*
@@ -25803,7 +26111,7 @@ for life's not a paragraph
 
 And death i think is no parenthesis
 
-### 0988. [the Cambridge ladies who live in furnished souls]
+### 1002. [the Cambridge ladies who live in furnished souls]
 
 **Poet:** E. E. Cummings (1894–1962) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Tulips and Chimneys, 1923)*
@@ -25824,7 +26132,7 @@ Cambridge if sometimes in its box of sky
 lavender and cornerless,  
 the moon rattles like a fragment of angry candy
 
-### 0989. in Just-
+### 1003. in Just-
 
 **Poet:** E. E. Cummings (1894–1962) · **Origin:** United States · **Date:** 1920  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:Five_Poems,_E._E._Cummings,_1920.djvu/4 ; The Dial, vol. 68, May 1920; collected in Tulips & Chimneys, 1923)*
@@ -25850,7 +26158,7 @@ and bettyandisbel come dancing
 
 **Editorial Note:** Excerpt: the first five stanzas (through "and bettyandisbel come dancing"). The final stanzas, including the goat-footed balloonMan, are omitted.
 
-### 0990. Aaron Hatfield (Opening)
+### 1004. Aaron Hatfield (Opening)
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Wikisource / Spoon River Anthology, 1915)*
@@ -25876,7 +26184,7 @@ But in those moments of tragic silence,
 
 **Editorial Note:** Opening 18 lines of Masters's 24-line Spoon River dramatic monologue (1915).
 
-### 0991. Amanda Barker
+### 1005. Amanda Barker
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Wikisource / Spoon River Anthology, 1915)*
@@ -25890,7 +26198,7 @@ That Henry loved me with a husband's love,
 But I proclaim from the dust  
 That he slew me to gratify his hatred.
 
-### 0992. Benjamin Pantier
+### 1006. Benjamin Pantier
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Wikisource / Spoon River Anthology, 1915)*
@@ -25908,7 +26216,7 @@ Living with Nig in a room back of a dingy office.
 Under my jaw-bone is snuggled the bony nose of Nig—  
 Our story is lost in silence. Go by, mad world!
 
-### 0993. Cassius Hueffer
+### 1007. Cassius Hueffer
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Wikisource / Spoon River Anthology, 1915)*
@@ -25929,7 +26237,7 @@ While I lived I could not cope with slanderous tongues,
 Now that I am dead I must submit to an epitaph  
 Graven by a fool!
 
-### 0994. Chase Henry
+### 1008. Chase Henry
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Wikisource / Spoon River Anthology, 1915)*
@@ -25946,7 +26254,7 @@ Take note, ye prudent and pious souls,
 Of the cross-currents in life  
 Which bring honor to the dead, who lived in shame.
 
-### 0995. Emily Sparks
+### 1009. Emily Sparks
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Wikisource / Spoon River Anthology, 1915)*
@@ -25971,7 +26279,7 @@ May yield to the fire of you,
 Till the fire is nothing but light! . . .  
 Nothing but light!
 
-### 0996. Fletcher McGee (Opening)
+### 1010. Fletcher McGee (Opening)
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States · **Date:** 1915  
 *Source: Public Domain (Wikisource / Spoon River Anthology, 1915)*
@@ -25997,7 +26305,7 @@ She held it, but its struggles
 
 **Editorial Note:** Opening 18 lines of Masters's 24-line Spoon River dramatic monologue (1915).
 
-### 0997. Spoon River Anthology: 'Anne Rutledge'
+### 1011. Spoon River Anthology: 'Anne Rutledge'
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States (Illinois) · **Date:** 1915  
 *Source: Spoon River Anthology (1915)*
@@ -26015,7 +26323,7 @@ But through separation.
 Bloom forever, O Republic,  
 From the dust of my bosom!
 
-### 0998. Spoon River Anthology: 'George Gray'
+### 1012. Spoon River Anthology: 'George Gray'
 
 **Poet:** Edgar Lee Masters (1868–1950) · **Origin:** United States (Illinois) · **Date:** 1915  
 *Source: Spoon River Anthology (1915)*
@@ -26037,7 +26345,7 @@ But life without meaning is the torture
 Of restlessness and vague desire—  
 It is a boat longing for the sea and yet afraid.
 
-### 0999. Aria da Capo: Pastoral of Thyrsis and Corydon
+### 1013. Aria da Capo: Pastoral of Thyrsis and Corydon
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920  
 *Source: Aria da Capo: A Play in One Act (1920)*
@@ -26055,7 +26363,7 @@ Thus vaguely north of west and south of east?
 
 **Editorial Note:** Opening dialogue of the two shepherds Thyrsis and Corydon in Millay's anti-war verse play.
 
-### 1000. CITY TREES
+### 1014. CITY TREES
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26075,7 +26383,7 @@ Against the shrieking city air,
 I watch you when the wind has come,—  
 I know what sound is there.
 
-### 1001. Daphne
+### 1015. Daphne
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26092,7 +26400,7 @@ Yet if over hill and hollow
 Still it is your will to follow,  
 I am off;—to heel, Apollo!
 
-### 1002. First Fig
+### 1016. First Fig
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26102,7 +26410,7 @@ It will not last the night;
 But ah, my foes, and oh, my friends—  
 It gives a lovely light!
 
-### 1003. God's World
+### 1017. God's World
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Renascence and Other Poems, 1917)*
@@ -26122,7 +26430,7 @@ Thou'st made the world too beautiful this year;
 My soul is all but out of me,—let fall  
 No burning leaf; prithee, let no bird call
 
-### 1004. Grown-Up
+### 1018. Grown-Up
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26132,7 +26440,7 @@ And sobbed and cursed and kicked the stairs,
 That now, domestic as a plate,  
 I should retire at half-past eight?
 
-### 1005. MacDougal Street
+### 1019. MacDougal Street
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26163,7 +26471,7 @@ He laid his darling hand upon her little black head,
 And he said she was a baggage to have said what she had said;  
 (Truly I shall be ill unless I stop these tears!)
 
-### 1006. Midnight Oil
+### 1020. Midnight Oil
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26173,7 +26481,7 @@ Each day to half its length, my friend,—
 The years that Time takes off my life,  
 He'll take from off the other end!
 
-### 1007. Portrait by a Neighbor
+### 1021. Portrait by a Neighbor
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26203,7 +26511,7 @@ And if she mows the place
 She leaves the clover standing  
 And the Queen Anne's lace!
 
-### 1008. Recuerdo
+### 1022. Recuerdo
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26230,7 +26538,7 @@ And bought a morning paper, which neither of us read;
 And she wept, "God bless you!" for the apples and the pears,  
 And we gave her all our money but our subway fares.
 
-### 1009. Renascence (Opening)
+### 1023. Renascence (Opening)
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1912 (book 1917)  
 *Source: Public Domain (Wikisource / Renascence and Other Poems, 1917)*
@@ -26256,7 +26564,7 @@ Miles and miles above my head;
 
 **Editorial Note:** Opening 18 lines of Millay's breakthrough 214-line visionary poem written at age nineteen.
 
-### 1010. Sonnet 1
+### 1024. Sonnet 1
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26276,7 +26584,7 @@ As you are Powerless to Elicit Pain!
 (Now will the god, for blasphemy so brave,  
 Punish me, surely, with the shaft I crave!)
 
-### 1011. Sonnet 2
+### 1025. Sonnet 2
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26296,7 +26604,7 @@ And walk your memory's halls, austere, supreme,
 A ghost in marble of a girl you knew  
 Who would have loved you in a day or two.
 
-### 1012. Sonnet 3
+### 1026. Sonnet 3
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26316,7 +26624,7 @@ I have but to continue at your side.
 So wanton, light and false, my love, are you,  
 I am most faithless when I most am true.
 
-### 1013. Sonnet 4
+### 1027. Sonnet 4
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26336,7 +26644,7 @@ To struggle on without a break thus far,—
 Whether or not we find what we are seeking  
 Is idle, biologically speaking.
 
-### 1014. The Merry Maid
+### 1028. The Merry Maid
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26358,7 +26666,7 @@ For just the words he spoke
 To me, that's grown so free from care  
 Since my heart broke!
 
-### 1015. The Shroud
+### 1029. The Shroud
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Renascence and Other Poems, 1917)*
@@ -26376,7 +26684,7 @@ Made my answerings.
 I, to-night, that, till he came  
 Could not, could not wait,
 
-### 1016. Thursday
+### 1030. Thursday
 
 **Poet:** Edna St. Vincent Millay (1892–1950) · **Origin:** United States · **Date:** 1920–1922  
 *Source: Public Domain (Wikisource / A Few Figs from Thistles & Second April)*
@@ -26391,7 +26699,7 @@ Is more than I can see.
 I loved you Wednesday,—yes—but what  
 Is that to me?
 
-### 1017. Adlestrop
+### 1031. Adlestrop
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26416,7 +26724,7 @@ Close by, and round him, mistier,
 Farther and farther, all the birds  
 Of Oxfordshire and Gloucestershire.
 
-### 1018. Birds' Nests
+### 1032. Birds' Nests
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26441,7 +26749,7 @@ That leaves and berries fell into;
 Once a dormouse dined there on hazel-nuts,  
 And grass and goose-grass seeds found soil and grew.
 
-### 1019. Digging
+### 1033. Digging
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26466,7 +26774,7 @@ To smell, to crumble the dark earth.
 While the robin sings over again  
 Sad songs of Autumn mirth.
 
-### 1020. February Afternoon
+### 1034. February Afternoon
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26491,7 +26799,7 @@ And God still sits aloft in the array
   That we have wrought him, stone-deaf and  
     stone-blind.
 
-### 1021. In Memoriam (Easter, 1915)
+### 1035. In Memoriam (Easter, 1915)
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26501,7 +26809,7 @@ This Eastertide call into mind the men,
 Now far from home, who, with their sweethearts, should  
 Have gathered them and will do never again.
 
-### 1022. Melancholy
+### 1036. Melancholy
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26521,7 +26829,7 @@ And, softer, and remote as if in history,
 Rumours of what had touched my friends, my foes,  
    or me.
 
-### 1023. Tall Nettles
+### 1037. Tall Nettles
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26536,7 +26844,7 @@ As well as any bloom upon a flower
 I like the dust on the nettles, never lost  
 Except to prove the sweetness of a shower.
 
-### 1024. The Cherry Trees
+### 1038. The Cherry Trees
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26546,7 +26854,7 @@ On the old road where all that passed are dead,
 Their petals, strewing the grass as for a wedding  
 This early May morn when there is none to wed.
 
-### 1025. The Dark Forest
+### 1039. The Dark Forest
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26566,7 +26874,7 @@ Outside is gold and white,
 Nor can those that pluck either blossom greet  
 The others, day or night.
 
-### 1026. The Hollow Wood
+### 1040. The Hollow Wood
 
 **Poet:** Edward Thomas (1878–1917) · **Origin:** England / Wales · **Date:** 1914–1917  
 *Source: Public Domain (PoetryDB)*
@@ -26587,7 +26895,7 @@ In dog's-mercury and moss:
 And the bright twit of the goldfinch drops  
 Down there as he flits on thistle-tops.
 
-### 1027. Miniver Cheevy
+### 1041. Miniver Cheevy
 
 **Poet:** Edwin Arlington Robinson (1869–1935) · **Origin:** United States · **Date:** 1910  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/The_town_down_the_river;_a_book_of_poems/Miniver_Cheevy ; The Town Down the River, Scribner's, 1910)*
@@ -26619,7 +26927,7 @@ Could he have been one.
 
 **Editorial Note:** Excerpt: the first five of the poem's eight stanzas (20 lines). The poem was first published in 1907 in Scribner's Magazine and collected in The Town Down the River (1910).
 
-### 1028. Richard Cory
+### 1042. Richard Cory
 
 **Poet:** Edwin Arlington Robinson (1869–1935) · **Origin:** United States · **Date:** 1897  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:The_children_of_the_night.djvu/41 ; The Children of the Night, Scribner's, 1897 (1905 edition scan))*
@@ -26644,7 +26952,7 @@ And went without the meat, and cursed the bread;
 And Richard Cory, one calm summer night,  
 Went home and put a bullet through his head.
 
-### 1029. A Crowded Trolley Car
+### 1043. A Crowded Trolley Car
 
 **Poet:** Elinor Wylie (1885–1928) · **Origin:** United States · **Date:** 1921  
 *Source: Public Domain (Wikisource / Nets to Catch the Wind, 1921)*
@@ -26674,7 +26982,7 @@ As if his soul might be
 Brave, unbroken; see his hand  
 Nailed to an oaken tree.
 
-### 1030. Atavism
+### 1044. Atavism
 
 **Poet:** Elinor Wylie (1885–1928) · **Origin:** United States · **Date:** 1921  
 *Source: Public Domain (Wikisource / Nets to Catch the Wind, 1921)*
@@ -26695,7 +27003,7 @@ A silent paddle moves below the water,
 A sliding shape has stirred them like a breath;  
 Tall plumes surmount a painted mask of death.
 
-### 1031. August
+### 1045. August
 
 **Poet:** Elinor Wylie (1885–1928) · **Origin:** United States · **Date:** 1921  
 *Source: Public Domain (Wikisource / Nets to Catch the Wind, 1921)*
@@ -26716,7 +27024,7 @@ Plucked from some hemlock-darkened northern stream
 By fair-haired swimmers, diving where the sun  
 Scarce warms the surface of the deepest pool?
 
-### 1032. Beauty
+### 1046. Beauty
 
 **Poet:** Elinor Wylie (1885–1928) · **Origin:** United States · **Date:** 1921  
 *Source: Public Domain (Wikisource / Nets to Catch the Wind, 1921)*
@@ -26736,7 +27044,7 @@ But innocent and wild!
 Enshrine her and she dies, who had  
 The hard heart of a child.
 
-### 1033. Bells in the Rain
+### 1047. Bells in the Rain
 
 **Poet:** Elinor Wylie (1885–1928) · **Origin:** United States · **Date:** 1921  
 *Source: Public Domain (Wikisource / Nets to Catch the Wind, 1921)*
@@ -26756,7 +27064,7 @@ Asleep; they have had deep peace to drink;
 Upon a live man's bloody head  
 It falls most tenderly, I think.
 
-### 1034. Velvet Shoes
+### 1048. Velvet Shoes
 
 **Poet:** Elinor Wylie (1885–1928) · **Origin:** United States · **Date:** 1921  
 *Source: Public Domain (Wikisource / Nets to Catch the Wind, 1921)*
@@ -26785,7 +27093,7 @@ Silence will fall like dews
 On white silence below.  
 We shall walk in the snow.
 
-### 1035. World's End
+### 1049. World's End
 
 **Poet:** Else Lasker-Schüler (1869–1945) · **Origin:** Germany · **Date:** 1903 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://de.wikisource.org/wiki/Seite:Else_Lasker_Schueler_Die_gesammelten_Gedichte_1917.pdf/98 (German Wikisource, Gesammelte Gedichte 1917; first publication per https://de.wikipedia.org/wiki/Weltende_(Else_Lasker-Sch%C3%BCler)))*
@@ -26805,7 +27113,7 @@ that we must die of.
 
 **Editorial Note:** First published in 1903 in an anthology and collected in Der siebente Tag (1905); the text here is from Gesammelte Gedichte (1917), which prefixes a dedication omitted here.
 
-### 1036. To Spend the Noon, Pale and Absorbed
+### 1050. To Spend the Noon, Pale and Absorbed
 
 **Poet:** Eugenio Montale (1896–1981) · **Origin:** Italy · **Date:** 1925 · **Translation:** From Italian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Italian original (https://www.libriantichionline.com/divagazioni/eugenio_montale_meriggiare_ossi_di_seppia (text reproduced from the 1925 Gobetti edition; one evident typo 'dei suolo' corrected to 'del suolo'))*
@@ -26830,7 +27138,7 @@ topped with sharp shards of bottle.
 
 **Editorial Note:** Ossi di seppia, Piero Gobetti Editore, Turin, 1925; whole poem in 17 lines.
 
-### 1037. A Pact
+### 1051. A Pact
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915–1916  
 *Source: Public Domain (Wikisource / Lustra, 1916)*
@@ -26845,7 +27153,7 @@ Now is a time for carving.
 We have one sap and one root—  
 Let there be commerce between us.
 
-### 1038. Alba
+### 1052. Alba
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915–1916  
 *Source: Public Domain (Wikisource / Lustra, 1916)*
@@ -26854,7 +27162,7 @@ As cool as the pale wet leaves
 of lily-of-the-valley  
 She lay beside me in the dawn.
 
-### 1039. Gentildonna
+### 1053. Gentildonna
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915–1916  
 *Source: Public Domain (Wikisource / Lustra, 1916)*
@@ -26866,7 +27174,7 @@ Fanning the grass she walked on then, endures:
 
 Grey olive leaves beneath a rain-cold sky.
 
-### 1040. Hugh Selwyn Mauberley — Envoi (1919) (Excerpt)
+### 1054. Hugh Selwyn Mauberley — Envoi (1919) (Excerpt)
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1920  
 *Source: Public Domain (Wikisource / Hugh Selwyn Mauberley, 1920)*
@@ -26895,7 +27203,7 @@ With song upon her lips
 
 **Editorial Note:** Opening 18 lines of 'Envoi (1919)' concluding Part I of Hugh Selwyn Mauberley (1920).
 
-### 1041. Hugh Selwyn Mauberley — I. E. P. Ode pour l'élection de son sépulcre
+### 1055. Hugh Selwyn Mauberley — I. E. P. Ode pour l'élection de son sépulcre
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1920  
 *Source: Public Domain (Wikisource / Hugh Selwyn Mauberley, 1920)*
@@ -26927,7 +27235,7 @@ De son eage; the case presents
 
 **Editorial Note:** Complete Part I (20 lines) of Pound's landmark 1920 sequence diagnosing postwar literary culture.
 
-### 1042. In a Station of the Metro
+### 1056. In a Station of the Metro
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915–1916  
 *Source: Public Domain (Wikisource / Lustra, 1916)*
@@ -26935,7 +27243,7 @@ De son eage; the case presents
 The apparition of these faces in the crowd;  
 Petals on a wet, black bough.
 
-### 1043. Lament of the Frontier Guard (after Li Bai — Excerpt)
+### 1057. Lament of the Frontier Guard (after Li Bai — Excerpt)
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915  
 *Source: Public Domain (Wikisource / Cathay in Lustra, 1916)*
@@ -26959,7 +27267,7 @@ Three hundred and sixty thousand,
 
 **Editorial Note:** Opening 16 lines from Pound's 1915 Cathay translation of Li Bai.
 
-### 1044. The Cantos: Canto I (Opening)
+### 1058. The Cantos: Canto I (Opening)
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1917 / 1925  
 *Source: A Draft of XVI. Cantos (1925): Canto I, lines 1–16*
@@ -26983,7 +27291,7 @@ Swartest night stretched over wretched men there.
 
 **Editorial Note:** Opening sixteen lines of Canto I adapting Odysseus's descent to the dead in Anglo-Saxon alliterative cadences.
 
-### 1045. The Garden
+### 1059. The Garden
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915–1916  
 *Source: Public Domain (Wikisource / Lustra, 1916)*
@@ -27007,7 +27315,7 @@ She would like someone to speak to her,
 And is almost afraid that I  
 will commit that indiscretion.
 
-### 1046. The Garret
+### 1060. The Garret
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915–1916  
 *Source: Public Domain (Wikisource / Lustra, 1916)*
@@ -27025,7 +27333,7 @@ Nor has life in it aught better
 Than this hour of clear coolness,  
 the hour of waking together.
 
-### 1047. The River-Merchant's Wife: A Letter
+### 1061. The River-Merchant's Wife: A Letter
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / Europe · **Date:** 1915  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:Lustra.djvu/87 ; Lustra, 1916, reprinting Cathay, 1915)*
@@ -27049,7 +27357,7 @@ Why should I climb the look out?
 
 **Editorial Note:** Excerpt: the first three stanzas (14 lines) of Pound's version after Li Bai ("By Rihaku"), from Cathay (1915), text of the 1916 Lustra reprint. The poem continues ("At sixteen you departed...") for a further stanza and a half.
 
-### 1048. The Seafarer (After the Old English — Opening)
+### 1062. The Seafarer (After the Old English — Opening)
 
 **Poet:** Ezra Pound (1885–1972) · **Origin:** United States / England · **Date:** 1911 / 1912  
 *Source: Ripostes (1912): The Seafarer, lines 1–9*
@@ -27066,7 +27374,7 @@ My feet were by frost benumbed.
 
 **Editorial Note:** Opening nine lines of Pound's landmark homophonic adaptation of the Exeter Book poem The Seafarer.
 
-### 1049. Ballad of the Moon, Moon (excerpt)
+### 1063. Ballad of the Moon, Moon (excerpt)
 
 **Poet:** Federico García Lorca (1898–1936) · **Origin:** Spain (Andalusia) · **Date:** 1928 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/Romance_de_la_luna,_luna (Spanish Wikisource, transcription of the 1928 first edition of Romancero gitano))*
@@ -27094,7 +27402,7 @@ my starched whiteness.
 
 **Editorial Note:** From Romancero gitano (Madrid: Revista de Occidente, 1928); the first twenty lines of the ballad, ending with the moon's plea to the child.
 
-### 1050. Rider's Song
+### 1064. Rider's Song
 
 **Poet:** Federico García Lorca (1898–1936) · **Origin:** Spain (Andalusia) · **Date:** 1927 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/Canción_del_jinete (Spanish Wikisource; 1927 Canciones contents at https://es.wikisource.org/wiki/Página:García_Lorca_-_Canciones_(1927).pdf/152))*
@@ -27122,7 +27430,7 @@ Far away and alone.
 
 **Editorial Note:** Complete poem from the Andaluzas section of Canciones, 1921-1924 (Málaga: Litoral, 1927), where it is printed as 'Canción de ginete', p. 53.
 
-### 1051. Sleepwalking Ballad (excerpt)
+### 1065. Sleepwalking Ballad (excerpt)
 
 **Poet:** Federico García Lorca (1898–1936) · **Origin:** Spain (Andalusia) · **Date:** 1928 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/Romance_sonámbulo (Spanish Wikisource, transcription of the 1928 first edition of Romancero gitano))*
@@ -27142,7 +27450,7 @@ and she cannot look at them.
 
 **Editorial Note:** From Romancero gitano (Madrid: Revista de Occidente, 1928); the opening section of the ballad, up to the first asterisk break.
 
-### 1052. The Keeper of Sheep (Poem II)
+### 1066. The Keeper of Sheep (Poem II)
 
 **Poet:** Fernando Pessoa (1888–1935) · **Origin:** Portugal · **Date:** 1914 · **Translation:** From Portuguese by Richard Zenith  
 *Source: Fair-use excerpt from A Little Larger Than the Entire Universe: Selected Poems (trans. Richard Zenith)*
@@ -27167,7 +27475,7 @@ Is something I had never seen before,
 
 *Translator's note: Caeiro, the shepherd-poet Pessoa invented, prides himself on seeing things exactly as they are, so I kept his wording as bare as the Portuguese. "Nítido" means sharp-edged and distinct, so his gaze is "sharp" like a sunflower, an odd simile that I have left odd. The excerpt stops on a comma, as the original passage does.*
 
-### 1053. Tobacco Shop
+### 1067. Tobacco Shop
 
 **Poet:** Fernando Pessoa (1888–1935) · **Origin:** Portugal · **Date:** 1928 · **Translation:** From Portuguese by Richard Zenith  
 *Source: Fair-use excerpt from Fernando Pessoa & Co.: Selected Poems (trans. Richard Zenith)*
@@ -27179,7 +27487,7 @@ But I have in me all the dreams of the world.
 
 **Editorial Note:** 4-line fair-use excerpt (opening lines) from 'Tobacco Shop' ('Tabacaria', 1928, written under the heteronym Álvaro de Campos) in Richard Zenith's post-1930 English translation.
 
-### 1054. Fear
+### 1068. Fear
 
 **Poet:** Gabriela Mistral (1889–1957) · **Origin:** Chile · **Date:** 1924 · **Translation:** From Spanish by Doris Dana  
 *Source: Fair-use excerpt from Selected Poems of Gabriela Mistral (trans. Doris Dana)*
@@ -27204,7 +27512,7 @@ and my hands can't comb her hair.
 
 *Translator's note: Mistral writes in the present tense, as if the mother can already see her daughter gone, so I kept the present rather than softening it into "would".*
 
-### 1055. Give Me Your Hand
+### 1069. Give Me Your Hand
 
 **Poet:** Gabriela Mistral (1889–1957) · **Origin:** Chile · **Date:** 1924 · **Translation:** From Spanish by Ursula K. Le Guin  
 *Source: Fair-use excerpt from Selected Poems of Gabriela Mistral (trans. Ursula K. Le Guin, 2003)*
@@ -27235,7 +27543,7 @@ on the hill, and nothing else...
 
 *Translator's note: The girls' names, Rosa and Esperanza, mean Rose and Hope in Spanish, so I translated them: the poem's point is that even names like these will be lost in the dance.*
 
-### 1056. Rocking
+### 1070. Rocking
 
 **Poet:** Gabriela Mistral (1889–1957) · **Origin:** Chile · **Date:** 1924 · **Translation:** From Spanish by Langston Hughes  
 *Source: Fair-use excerpt from Selected Poems of Gabriela Mistral (trans. Langston Hughes, 1957)*
@@ -27266,7 +27574,7 @@ I rock my child.
 
 *Translator's note: I kept Mistral's pattern of long and short lines and the unchanging refrain, which do the work of rocking; her rhymes are given up so the plain words can stay exact.*
 
-### 1057. Decay
+### 1071. Decay
 
 **Poet:** Georg Trakl (1887–1914) · **Origin:** Austria · **Date:** 1913 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://de.wikisource.org/wiki/Verfall (German Wikisource, Gedichte 1913))*
@@ -27291,7 +27599,7 @@ blue asters, chilled in the wind, bend down.
 
 **Editorial Note:** Gedichte, Kurt Wolff Verlag, Leipzig, 1913, p. 51; a sonnet.
 
-### 1058. Grodek
+### 1072. Grodek
 
 **Poet:** Georg Trakl (1887–1914) · **Origin:** Austria · **Date:** 1915 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://de.wikisource.org/wiki/Grodek (German Wikisource, Der Brenner 1915))*
@@ -27316,7 +27624,7 @@ the unborn grandchildren.
 
 **Editorial Note:** Der Brenner, vol. 5, Innsbruck, 1915; the second version of the poem, written in September 1914.
 
-### 1059. I Want to Die While You Love Me
+### 1073. I Want to Die While You Love Me
 
 **Poet:** Georgia Douglas Johnson (1880–1966) · **Origin:** United States · **Date:** 1918–1922  
 *Source: Public Domain (Wikisource / The Book of American Negro Poetry, 1922)*
@@ -27340,7 +27648,7 @@ And never, never see
 The glory of this perfect day  
 Grow dim or cease to be.
 
-### 1060. Lost Illusions
+### 1074. Lost Illusions
 
 **Poet:** Georgia Douglas Johnson (1880–1966) · **Origin:** United States · **Date:** 1918–1922  
 *Source: Public Domain (Wikisource / The Book of American Negro Poetry, 1922)*
@@ -27355,7 +27663,7 @@ Threading the tumult of hazardous ways—
 Oh, for the veils, for the veils of my youth  
 Veils that hung low o'er the blaze of the truth!
 
-### 1061. The Heart of a Woman
+### 1075. The Heart of a Woman
 
 **Poet:** Georgia Douglas Johnson (1880–1966) · **Origin:** United States · **Date:** 1918–1922  
 *Source: Public Domain (Wikisource / The Book of American Negro Poetry, 1922)*
@@ -27370,7 +27678,7 @@ And enters some alien cage in its plight,
 And tries to forget it has dreamed of the stars  
 While it breaks, breaks, breaks on the sheltering bars.
 
-### 1062. Vigil and Morning
+### 1076. Vigil and Morning
 
 **Poet:** Giuseppe Ungaretti (1888–1970) · **Origin:** Italy · **Date:** 1916 · **Translation:** From Italian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Italian original (https://unlibrounastoria2.altervista.org/langolo-della-poesia-giuseppe-ungaretti/ (text of Veglia, L'Allegria version; dates per https://it.wikipedia.org/wiki/Veglia_(poesia) and https://it.wikipedia.org/wiki/Mattina_(Ungaretti)))*
@@ -27397,7 +27705,7 @@ with immensity
 
 **Editorial Note:** Two short war poems: 'Veglia' (Cima Quattro, 23 December 1915), first published in Il porto sepolto, Udine, 1916, and 'Mattina' (Santa Maria La Longa, 26 January 1917), first published in 1918 as 'Cielo e mare' in Antologia della Diana, Naples; the line breaks follow the later L'Allegria text.
 
-### 1063. The Mirabeau Bridge
+### 1077. The Mirabeau Bridge
 
 **Poet:** Guillaume Apollinaire (1880–1918) · **Origin:** France · **Date:** 1912 · **Translation:** From French by Richard Wilbur  
 *Source: Fair-use excerpt from translation by Richard Wilbur*
@@ -27422,7 +27730,7 @@ The days go by I remain
 
 *Translator's note: Like Apollinaire, I use no punctuation, so "And our loves" can drift either way: flowing off with the river, or being the thing he must remember. The refrain sets the passing days against the one word "remain".*
 
-### 1064. Zone
+### 1078. Zone
 
 **Poet:** Guillaume Apollinaire (1880–1918) · **Origin:** France · **Date:** 1913 · **Translation:** From French by Ron Padgett  
 *Source: Fair-use excerpt from Zone: Selected Poems (trans. Ron Padgett, Poets.org)*
@@ -27447,7 +27755,7 @@ Has stayed as simple as the hangars at Port-Aviation
 
 *Translator's note: Apollinaire calls the modern world "ancient" twice in these lines, once ironically for cars, and I kept the same word both times. Port-Aviation was an early airfield south of Paris; its name stays as it is rather than being turned into a generic airport.*
 
-### 1065. Heat
+### 1079. Heat
 
 **Poet:** H.D. (Hilda Doolittle) (1886–1961) · **Origin:** United States / United Kingdom · **Date:** 1916  
 *Source: Public Domain (Project Gutenberg EBook #28665, https://www.gutenberg.org/ebooks/28665, text read from the archive.org copy https://archive.org/download/seagarden28665gut/28665.txt ; Sea Garden, 1916)*
@@ -27470,7 +27778,7 @@ of your path.
 
 **Editorial Note:** In Sea Garden (1916) this poem is part II of "Garden"; it is widely anthologised under the title "Heat".
 
-### 1066. Oread
+### 1080. Oread
 
 **Poet:** H.D. (Hilda Doolittle) (1886–1961) · **Origin:** United States / United Kingdom · **Date:** 1915  
 *Source: Public Domain (Some Imagist Poets, 1915 / Collected Poems, 1925)*
@@ -27482,7 +27790,7 @@ on our rocks,
 hurl your green over us,  
 cover us with your pools of fir.
 
-### 1067. Pear Tree
+### 1081. Pear Tree
 
 **Poet:** H.D. (Hilda Doolittle) (1886–1961) · **Origin:** United States / United Kingdom · **Date:** 1916  
 *Source: Public Domain (Project Gutenberg / Sea Garden, 1916)*
@@ -27506,7 +27814,7 @@ thick on the branch
 bring summer and ripe fruits  
 in their purple hearts.
 
-### 1068. Sea Rose
+### 1082. Sea Rose
 
 **Poet:** H.D. (Hilda Doolittle) (1886–1961) · **Origin:** United States / United Kingdom · **Date:** 1916  
 *Source: Public Domain (Project Gutenberg / Sea Garden, 1916)*
@@ -27531,7 +27839,7 @@ Can the spice-rose
 drip such acrid fragrance  
 hardened in a leaf?
 
-### 1069. Storm
+### 1083. Storm
 
 **Poet:** H.D. (Hilda Doolittle) (1886–1961) · **Origin:** United States / United Kingdom · **Date:** 1916  
 *Source: Public Domain (Project Gutenberg / Sea Garden, 1916)*
@@ -27551,7 +27859,7 @@ it is hurled out,
 whirls up and sinks,  
 a green stone.
 
-### 1070. At Melville's Tomb
+### 1084. At Melville's Tomb
 
 **Poet:** Hart Crane (1899–1932) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (White Buildings, 1926)*
@@ -27576,7 +27884,7 @@ No farther tides . . . High in the azure steeps
 Monody shall not wake the mariner.  
 This fabulous shadow only the sea keeps.
 
-### 1071. The Bridge: 'To Brooklyn Bridge' (Stanzas I–III)
+### 1085. The Bridge: 'To Brooklyn Bridge' (Stanzas I–III)
 
 **Poet:** Hart Crane (1899–1932) · **Origin:** United States (New York / Ohio) · **Date:** 1930  
 *Source: The Bridge (1930): To Brooklyn Bridge, stanzas 1–3*
@@ -27598,7 +27906,7 @@ Foretold to other eyes on the same screen;
 
 **Editorial Note:** First three quatrains of the proem opening Hart Crane's modernist epic The Bridge.
 
-### 1072. To Brooklyn Bridge (Opening)
+### 1086. To Brooklyn Bridge (Opening)
 
 **Poet:** Hart Crane (1899–1932) · **Origin:** United States · **Date:** 1930  
 *Source: Public Domain (The Bridge, 1930)*
@@ -27615,7 +27923,7 @@ Some page of figures to be filed away;
 
 **Editorial Note:** Opening two quatrains (8 of 44 lines) of the Proem to Crane's 1930 epic The Bridge.
 
-### 1073. Break of Day in the Trenches
+### 1087. Break of Day in the Trenches
 
 **Poet:** Isaac Rosenberg (1890–1918) · **Origin:** England · **Date:** 1916  
 *Source: Isaac Rosenberg, Poems (1922; first published in Poetry, Dec. 1916); text from en.wikisource.org/wiki/Poems_by_Isaac_Rosenberg/Break_of_Day_in_the_Trenches*
@@ -27642,7 +27950,7 @@ The torn fields of France.
 
 **Editorial Note:** Excerpt: the first 19 lines of the 27-line poem; the final eight lines (from 'What do you see in our eyes') are omitted.
 
-### 1074. Selected Tanka (I)
+### 1088. Selected Tanka (I)
 
 **Poet:** Ishikawa Takuboku (1886–1912) · **Origin:** Japan · **Date:** 1910 · **Translation:** From Japanese by Glenn Hughes and Yozan T. Iwasaki (1928)  
 *Source: Public Domain (Wikisource / Fifteen Poets of Modern Japan, trans. Glenn Hughes and Yozan T. Iwasaki, 1928)*
@@ -27677,7 +27985,7 @@ and came back down again.
 
 *Translator's note: Takuboku printed his tanka in three lines rather than the traditional single line, and I follow his layout. The character 大, "great", is also a picture of a person standing with arms and legs spread wide.*
 
-### 1075. Selected Tanka (II)
+### 1089. Selected Tanka (II)
 
 **Poet:** Ishikawa Takuboku (1886–1912) · **Origin:** Japan · **Date:** 1910 · **Translation:** From Japanese by Glenn Hughes and Yozan T. Iwasaki (1928)  
 *Source: Public Domain (Wikisource / Fifteen Poets of Modern Japan, trans. Glenn Hughes and Yozan T. Iwasaki, 1928)*
@@ -27713,7 +28021,7 @@ there was nowhere to go.
 
 *Translator's note: I keep Takuboku's own three-line layout and his flat, deadpan tone. In the mirror poem the Japanese never says who is walking, so the reader, like the poet, takes a moment to recognise him.*
 
-### 1076. Beg-Innish (Stanzas I–II)
+### 1090. Beg-Innish (Stanzas I–II)
 
 **Poet:** J. M. Synge (1871–1909) · **Origin:** Ireland · **Date:** 1905 / 1909  
 *Source: Poems and Translations (1909): Beg-Innish, Stanzas 1–2*
@@ -27738,7 +28046,7 @@ Where nets are laid to dry.
 
 **Editorial Note:** Opening two stanzas celebrating fiddle music and dancing on the Kerry island of Beg-Innish.
 
-### 1077. Riders to the Sea: Maurya's Closing Keen
+### 1091. Riders to the Sea: Maurya's Closing Keen
 
 **Poet:** J. M. Synge (1871–1909) · **Origin:** Ireland (Aran Islands) · **Date:** 1904  
 *Source: Riders to the Sea (1904), Maurya's final monologue*
@@ -27753,7 +28061,7 @@ but it's a great rest I'll have now, and it's time surely.
 
 **Editorial Note:** Closing rhythmic lament spoken by Maurya over the body of her last drowned son, Bartley.
 
-### 1078. A Portrait of the Artist as a Young Man: Closing Diary Entries
+### 1092. A Portrait of the Artist as a Young Man: Closing Diary Entries
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1916  
 *Source: A Portrait of the Artist as a Young Man (1916), end of chapter V; text from Wikisource (https://en.wikisource.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man/Chapter_5)*
@@ -27770,7 +28078,7 @@ stand me now and ever in good stead.
 
 **Editorial Note:** The novel's last two diary entries; prose set as lines, with no words changed.
 
-### 1079. A Portrait of the Artist as a Young Man: Villanelle of the Temptress
+### 1093. A Portrait of the Artist as a Young Man: Villanelle of the Temptress
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1916  
 *Source: A Portrait of the Artist as a Young Man (1916), chapter V; text from Wikisource (https://en.wikisource.org/wiki/A_Portrait_of_the_Artist_as_a_Young_Man/Chapter_5)*
@@ -27797,7 +28105,7 @@ Tell no more of enchanted days.
 
 **Editorial Note:** Stephen Dedalus composes this villanelle at dawn; in the novel its stanzas are interleaved with prose, and they are gathered here as one complete poem.
 
-### 1080. Chamber Music I ('Strings in the earth and air')
+### 1094. Chamber Music I ('Strings in the earth and air')
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1907  
 *Source: Chamber Music (1907), Poem I*
@@ -27817,7 +28125,7 @@ With head to the music bent,
 And fingers straying  
 Upon an instrument.
 
-### 1081. Chamber Music XXXV ('All day I hear the noise of waters')
+### 1095. Chamber Music XXXV ('All day I hear the noise of waters')
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1907  
 *Source: Chamber Music (1907), Poem XXXV*
@@ -27836,7 +28144,7 @@ Far below.
 All day, all night, I hear them flowing  
 To and fro.
 
-### 1082. Chamber Music XXXVI ('I hear an army charging upon the land')
+### 1096. Chamber Music XXXVI ('I hear an army charging upon the land')
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1907  
 *Source: Chamber Music (1907), Poem XXXVI*
@@ -27856,7 +28164,7 @@ They come out of the sea and run shouting by the shore.
 My heart, have you no wisdom thus to despair?  
 My love, my love, my love, why have you left me alone?
 
-### 1083. The Dead: Closing Paragraph
+### 1097. The Dead: Closing Paragraph
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1914  
 *Source: Dubliners (1914), "The Dead"; text from Wikisource (https://en.wikisource.org/wiki/Dubliners/The_Dead)*
@@ -27878,7 +28186,7 @@ upon all the living and the dead.
 
 **Editorial Note:** The final paragraph of Dubliners, as Gabriel Conroy watches the snow fall; prose set as lines, with no words changed.
 
-### 1084. Tutto è Sciolto
+### 1098. Tutto è Sciolto
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland / Italy (Trieste) · **Date:** 1914 / 1927  
 *Source: Pomes Penyeach (Shakespeare and Company, 1927)*
@@ -27898,7 +28206,7 @@ Sweet lures, repine,
 When the dear love she yielded with a sigh  
 Was all but thine?
 
-### 1085. Ulysses: Molly Bloom's Closing Words
+### 1099. Ulysses: Molly Bloom's Closing Words
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1922  
 *Source: Ulysses (1922), episode 18 (Penelope); text from Wikisource (https://en.wikisource.org/wiki/Ulysses_(1922)/Chapter_18)*
@@ -27916,7 +28224,7 @@ and yes I said yes I will Yes.
 
 **Editorial Note:** The last passage of Molly Bloom's unpunctuated soliloquy, remembering Gibraltar and Leopold's proposal; prose set as lines, with no words changed.
 
-### 1086. Ulysses: Stately, Plump Buck Mulligan
+### 1100. Ulysses: Stately, Plump Buck Mulligan
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland · **Date:** 1922  
 *Source: Ulysses (1922), episode 1 (Telemachus); text from Wikisource (https://en.wikisource.org/wiki/Ulysses_(1922)/Chapter_1)*
@@ -27930,7 +28238,7 @@ He held the bowl aloft and intoned:
 
 **Editorial Note:** The novel's opening sentences on the Martello tower roof; prose set as lines, with no words changed.
 
-### 1087. Watching the Needleboats at San Sabba
+### 1101. Watching the Needleboats at San Sabba
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland / Italy (Trieste) · **Date:** 1912 / 1927  
 *Source: Pomes Penyeach (Shakespeare and Company, 1927)*
@@ -27945,7 +28253,7 @@ Vainly your loveblown bannerets mourn!
 No more will the wild wind that passes  
 Return, no more return.
 
-### 1088. Beehive
+### 1102. Beehive
 
 **Poet:** Jean Toomer (1894–1967) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Cane, 1923)*
@@ -27965,7 +28273,7 @@ Getting drunk with silver honey,
 Wish that I might fly out past the moon  
 And curl forever in some far-off farmyard flower.
 
-### 1089. Cotton Song
+### 1103. Cotton Song
 
 **Poet:** Jean Toomer (1894–1967) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Cane, 1923)*
@@ -27995,7 +28303,7 @@ Bodies like to roll the soul,
 Cant blame God if we dont roll,  
 Come, brother, roll, roll!
 
-### 1090. Face
+### 1104. Face
 
 **Poet:** Jean Toomer (1894–1967) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Cane, 1923)*
@@ -28014,7 +28322,7 @@ are cluster grapes of sorrow
 purple in the evening sun  
 nearly ripe for worms.
 
-### 1091. November Cotton Flower
+### 1105. November Cotton Flower
 
 **Poet:** Jean Toomer (1894–1967) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Cane, 1923)*
@@ -28034,7 +28342,7 @@ Something it had never seen before:
 Brown eyes that loved without a trace of fear,  
 Beauty so sudden for that time of year.
 
-### 1092. Reapers
+### 1106. Reapers
 
 **Poet:** Jean Toomer (1894–1967) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Cane, 1923)*
@@ -28048,7 +28356,7 @@ And there, a field rat, startled, squealing bleeds,
 His belly close to ground. I see the blade,  
 Blood-stained, continue cutting weeds and shade.
 
-### 1093. Song of the Son (Opening)
+### 1107. Song of the Son (Opening)
 
 **Poet:** Jean Toomer (1894–1967) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Cane, 1923)*
@@ -28077,7 +28385,7 @@ Passing, before they stripped the old tree bare
 
 **Editorial Note:** Opening 18 lines of Toomer's 23-line lyric from Cane (1923).
 
-### 1094. Cargoes
+### 1108. Cargoes
 
 **Poet:** John Masefield (1878–1967) · **Origin:** England · **Date:** 1903  
 *Source: John Masefield, Ballads (1903); text from en.wikisource.org/wiki/Ballads_(Masefield,_1903)/Cargoes*
@@ -28100,7 +28408,7 @@ With a cargo of Tyne coal,
 Road-rails, pig-lead,  
 Firewood, iron-ware, and cheap tin trays.
 
-### 1095. Sea-Fever
+### 1109. Sea-Fever
 
 **Poet:** John Masefield (1878–1967) · **Origin:** England · **Date:** 1902  
 *Source: John Masefield, Salt-Water Poems and Ballads (1916); text from en.wikisource.org/wiki/Sea-Fever*
@@ -28120,7 +28428,7 @@ To the gull's way and the whale's way where the wind's like a whetted knife;
 And all I ask is a merry yarn from a laughing fellow-rover,  
 And quiet sleep and a sweet dream when the long trick's over.
 
-### 1096. The Hope of My Heart
+### 1110. The Hope of My Heart
 
 **Poet:** John McCrae (1872–1918) · **Origin:** Canada · **Date:** 1915  
 *Source: Public Domain (PoetryDB)*
@@ -28142,7 +28450,7 @@ And shame.
 It shall be My good will to bring her home  
 At last."
 
-### 1097. Easter
+### 1111. Easter
 
 **Poet:** Joyce Kilmer (1886–1918) · **Origin:** United States · **Date:** 1913–1917  
 *Source: Public Domain (PoetryDB)*
@@ -28152,7 +28460,7 @@ With frail blue wings.
 The happy earth looks at the sky  
 And sings.
 
-### 1098. Mid-ocean in War-time
+### 1112. Mid-ocean in War-time
 
 **Poet:** Joyce Kilmer (1886–1918) · **Origin:** United States · **Date:** 1913–1917  
 *Source: Public Domain (PoetryDB)*
@@ -28174,7 +28482,7 @@ Rises from decks that crash with flying lead.
 And these stars smile their immemorial way  
 On waves that shroud a thousand newly dead!
 
-### 1099. Trees
+### 1113. Trees
 
 **Poet:** Joyce Kilmer (1886–1918) · **Origin:** United States · **Date:** 1913–1917  
 *Source: Public Domain (PoetryDB)*
@@ -28194,7 +28502,7 @@ Who intimately lives with rain.
 Poems are made by fools like me,  
 But only God can make a tree.
 
-### 1100. On Pain
+### 1114. On Pain
 
 **Poet:** Kahlil Gibran (1883–1931) · **Origin:** Lebanon / United States · **Date:** 1923  
 *Source: Public Domain (The Prophet, 1923)*
@@ -28214,7 +28522,7 @@ Therefore trust the physician, and drink his remedy in silence and tranquility:
 For his hand, though heavy and hard, is guided by the tender hand of the Unseen,  
 And the cup he brings, though it burn your lips, has been fashioned of the clay which the Potter has moistened with His own sacred tears.
 
-### 1101. On Talking
+### 1115. On Talking
 
 **Poet:** Kahlil Gibran (1883–1931) · **Origin:** Lebanon / United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / The Prophet, 1923)*
@@ -28239,7 +28547,7 @@ Let the voice within your voice speak to the ear of his ear;
 For his soul will keep the truth of your heart as the taste of the wine is remembered  
 When the colour is forgotten and the vessel is no more.
 
-### 1102. Sand and Foam (Opening Passage)
+### 1116. Sand and Foam (Opening Passage)
 
 **Poet:** Kahlil Gibran (1883–1931) · **Origin:** Lebanon / United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / Sand and Foam, 1926)*
@@ -28251,7 +28559,7 @@ And the wind will blow away the foam.
 But the sea and the shore will remain.  
 Forever.
 
-### 1103. A Black Pierrot
+### 1117. A Black Pierrot
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28274,7 +28582,7 @@ Shrunken like a balloon without air,
 I went forth in the morning  
 To seek a new brown love.
 
-### 1104. A Farewell
+### 1118. A Farewell
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28288,7 +28596,7 @@ But you will not miss me,—
 You who live between the hills  
 And have never seen the seas.
 
-### 1105. Afraid
+### 1119. Afraid
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28300,7 +28608,7 @@ Because we are alone,
 It is night,  
 And we're afraid.
 
-### 1106. After Many Springs
+### 1120. After Many Springs
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28314,7 +28622,7 @@ Fall upon the earth,
 Am I too old to see the fairies dance?  
 I cannot find them any more.
 
-### 1107. Ardella
+### 1121. Ardella
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28326,7 +28634,7 @@ I would liken you
 To a sleep without dreams  
 Were it not for your songs.
 
-### 1108. Beggar Boy
+### 1122. Beggar Boy
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28341,7 +28649,7 @@ A bit of clay, brown, ugly, given life?
 And yet he plays upon his flute a wild free tune  
 As if Fate had not bled him with her knife!
 
-### 1109. Cabaret
+### 1123. Cabaret
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28353,7 +28661,7 @@ And the wan night wore away,
 One said she heard the jazz-band sob  
 When the little dawn was grey.
 
-### 1110. Caribbean Sunset
+### 1124. Caribbean Sunset
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28363,7 +28671,7 @@ Blood coughed across the sky,
 Staining the dark sea red,  
 That is sunset in the Caribbean.
 
-### 1111. Cross
+### 1125. Cross
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28383,7 +28691,7 @@ My ma died in a shack.
 I wonder where I'm gonna die,  
 Being neither white nor black?
 
-### 1112. Danse Africaine
+### 1126. Danse Africaine
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28404,7 +28712,7 @@ And the tom-toms beat,
 And the low beating of the tom-toms  
 Stirs your blood.
 
-### 1113. Dream Variations
+### 1127. Dream Variations
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:The_weary_blues_-_1926.djvu/50 ; The Weary Blues, Knopf, 1926)*
@@ -28428,7 +28736,7 @@ A tall, slim tree . . . .
 Night coming tenderly  
  Black like me.
 
-### 1114. Harlem Night Song
+### 1128. Harlem Night Song
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28454,7 +28762,7 @@ Come,
 Let us roam the night together  
 Singing.
 
-### 1115. I, Too
+### 1129. I, Too
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:The_weary_blues_-_1926.djvu/116 ; The Weary Blues, Knopf, 1926)*
@@ -28484,7 +28792,7 @@ I, too, am America.
 
 **Editorial Note:** Printed in The Weary Blues (1926) under the title "Epilogue"; the poem is universally known as "I, Too" (first published 1925).
 
-### 1116. Mother to Son
+### 1130. Mother to Son
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28510,7 +28818,7 @@ For I'se still goin', honey,
 I'se still climbin',  
 And life for me ain't been no crystal stair.
 
-### 1117. Poem-For the Portrait of an African Boy
+### 1131. Poem-For the Portrait of an African Boy
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28522,7 +28830,7 @@ So hard,
 So strong,  
 So cold.
 
-### 1118. The Negro Speaks of Rivers
+### 1132. The Negro Speaks of Rivers
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource / The Weary Blues, 1926)*
@@ -28542,7 +28850,7 @@ Ancient, dusky rivers.
 
 My soul has grown deep like the rivers.
 
-### 1119. The Weary Blues
+### 1133. The Weary Blues
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1926  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:The_weary_blues_-_1926.djvu/30 ; The Weary Blues, Knopf, 1926)*
@@ -28568,7 +28876,7 @@ I heard that Negro sing, that old piano moan—
 
 **Editorial Note:** Excerpt: the first 18 lines of the poem (first published 1925, collected in The Weary Blues, 1926); the blues lyric the pianist sings and the closing stanza are omitted.
 
-### 1120. Poetry
+### 1134. Poetry
 
 **Poet:** Marianne Moore (1887–1972) · **Origin:** United States · **Date:** 1919  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Others_for_1919/Poetry ; Others, 1919)*
@@ -28595,7 +28903,7 @@ high sounding interpretation can be put upon them
 
 **Editorial Note:** Excerpt: the first two stanzas of the original 1919 (five-stanza) version, which Moore later cut drastically; indentation is approximated with em spaces.
 
-### 1121. Silence
+### 1135. Silence
 
 **Poet:** Marianne Moore (1887–1972) · **Origin:** United States · **Date:** 1924  
 *Source: Public Domain (Observations, 1924)*
@@ -28615,7 +28923,7 @@ not in silence, but restraint."
 Nor was he insincere in saying, "Make my house your inn."  
 Inns are not residences.
 
-### 1122. The Fish
+### 1136. The Fish
 
 **Poet:** Marianne Moore (1887–1972) · **Origin:** United States · **Date:** 1918  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:Poems_Marianne_Moore.djvu/32 and /33 ; Poems, Egoist Press, 1921; first published 1918)*
@@ -28643,7 +28951,7 @@ split like spun
 
 **Editorial Note:** Excerpt: the first three of the poem's stanzas (Moore breaks stanzas mid-sentence), ending at "illuminating"; the rest of the poem is omitted.
 
-### 1123. To a Steam Roller
+### 1137. To a Steam Roller
 
 **Poet:** Marianne Moore (1887–1972) · **Origin:** United States · **Date:** 1924  
 *Source: Public Domain (Observations, 1924)*
@@ -28663,7 +28971,7 @@ It. As for butterflies, I can hardly conceive
 of one's attending upon you, but to question  
 the congruence of the complement is vain, if it exists.
 
-### 1124. An Attempt at Jealousy
+### 1138. An Attempt at Jealousy
 
 **Poet:** Marina Tsvetaeva (1892–1941) · **Origin:** Russia · **Date:** 1924 · **Translation:** From Russian by Elaine Feinstein  
 *Source: Fair-use excerpt from Selected Poems of Marina Tsvetaeva (trans. Elaine Feinstein)*
@@ -28688,7 +28996,7 @@ Of me, a floating island
 
 *Translator's note: The speaker herself is the floating island, and the memory of her slips behind the man like a coastline seen from a rowing boat. The Russian addresses him with the formal “you”, a cold politeness English cannot show.*
 
-### 1125. From My Hands, a City Not Made by Hands
+### 1139. From My Hands, a City Not Made by Hands
 
 **Poet:** Marina Tsvetaeva (1892–1941) · **Origin:** Russia · **Date:** 1922 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/Стихи_о_Москве_(Цветаева)/2 (Russian Wikisource; publication per https://ru.wikisource.org/wiki/Вёрсты:_Выпуск_1_(Цветаева)))*
@@ -28722,7 +29030,7 @@ You will not regret that you loved me.
 
 **Editorial Note:** Written 31 March 1916; part 2 of the cycle Stikhi o Moskve (Poems about Moscow), included in Versty: Vypusk 1 (Milestones, issue 1), Moscow, 1922; complete poem.
 
-### 1126. [There is no Life or Death]
+### 1140. [There is no Life or Death]
 
 **Poet:** Mina Loy (1882–1966) · **Origin:** United Kingdom / United States / France · **Date:** 1914  
 *Source: Public Domain (Camera Work, No. 46, 1914)*
@@ -28747,7 +29055,7 @@ Only intensity,
 And tame things  
 Have no immensity.
 
-### 1127. Lunar Baedeker (Opening)
+### 1141. Lunar Baedeker (Opening)
 
 **Poet:** Mina Loy (1882–1966) · **Origin:** England / United States / France · **Date:** 1923  
 *Source: Public Domain (Lunar Baedecker, 1923)*
@@ -28760,7 +29068,7 @@ Lethe for posthumous parvenues
 
 **Editorial Note:** Opening five lines of Loy's title poem from Lunar Baedecker (Paris: Contact Publishing, 1923).
 
-### 1128. Poe
+### 1142. Poe
 
 **Poet:** Mina Loy (1882–1966) · **Origin:** United Kingdom / United States / France · **Date:** 1923  
 *Source: Public Domain (Lunar Baedecker, 1923)*
@@ -28777,7 +29085,7 @@ with roses and northern lights
 Where frozen nightingales in ilex aisles  
 sing burial rites
 
-### 1129. From The Secrets of the Self (Prologue)
+### 1143. From The Secrets of the Self (Prologue)
 
 **Poet:** Muhammad Iqbal (1877–1938) · **Origin:** South Asia (British India / Pakistan) · **Date:** 1915 · **Translation:** From Persian by Reynold A. Nicholson (1920)  
 *Source: Public Domain (Sacred-Texts / The Secrets of the Self, trans. Reynold A. Nicholson, 1920)*
@@ -28802,7 +29110,7 @@ so I can come to know a new desire.
 
 *Translator's note: Iqbal writes in rhymed couplets; I keep the six lines as three loose pentameter couplets but let rhyme go except where it came naturally, so as not to bend the sense. The last line says only that the poet wants to "become acquainted with a new desire", and I have kept it that plain rather than turning him into its "champion", as the older version does.*
 
-### 1130. Insomnia. Homer. Taut Sails.
+### 1144. Insomnia. Homer. Taut Sails.
 
 **Poet:** Osip Mandelstam (1891–1938) · **Origin:** Russia · **Date:** 1916 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/Бессонница._Гомер._Тугие_паруса_(Мандельштам)/К_1916_(ВТ) (Russian Wikisource; Kamen, 2nd ed., 1916, modern orthography; poem page https://ru.wikisource.org/wiki/Бессонница._Гомер._Тугие_паруса_(Мандельштам)))*
@@ -28824,7 +29132,7 @@ and comes with heavy thunder right up to my headboard.
 
 **Editorial Note:** Written in the summer of 1915 in Koktebel; included in the second edition of Kamen (Stone), Petrograd: Giperborei, 1916 (issued December 1915); complete poem.
 
-### 1131. Silentium
+### 1145. Silentium
 
 **Poet:** Osip Mandelstam (1891–1938) · **Origin:** Russia · **Date:** 1910 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/Silentium_(Мандельштам)/К_1916_(ВТ) (Russian Wikisource; Kamen, 2nd ed., 1916; first publication per https://ru.wikisource.org/wiki/Silentium_(Мандельштам)))*
@@ -28851,7 +29159,7 @@ fused with the primal ground of life.
 
 **Editorial Note:** First printed untitled in the journal Apollon, 1910, no. 9, p. 7, then in Kamen (Stone), 1913 and 1916; complete poem, text of the 1916 edition (line 8 reads 'мутно-лазоревом', as in the first printing).
 
-### 1132. Poem 15: I Like You When You're Quiet
+### 1146. Poem 15: I Like You When You're Quiet
 
 **Poet:** Pablo Neruda (1904–1973) · **Origin:** Chile · **Date:** 1924 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://www.literatura.us/neruda/veinte.html (literatura.us, text of Veinte poemas de amor y una canción desesperada))*
@@ -28883,7 +29191,7 @@ And I'm glad, glad that it isn't true.
 
 **Editorial Note:** Complete poem XV from Veinte poemas de amor y una canción desesperada (1924).
 
-### 1133. Poem 1: Body of a Woman
+### 1147. Poem 1: Body of a Woman
 
 **Poet:** Pablo Neruda (1904–1973) · **Origin:** Chile · **Date:** 1924 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://www.literatura.us/neruda/veinte.html (literatura.us, text of Veinte poemas de amor y una canción desesperada))*
@@ -28910,7 +29218,7 @@ and the weariness flows on, and the infinite pain.
 
 **Editorial Note:** Complete poem I, the opening poem of Veinte poemas de amor y una canción desesperada (1924).
 
-### 1134. Poem 20: The Saddest Lines (excerpt)
+### 1148. Poem 20: The Saddest Lines (excerpt)
 
 **Poet:** Pablo Neruda (1904–1973) · **Origin:** Chile · **Date:** 1924 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://www.literatura.us/neruda/veinte.html (literatura.us, text of Veinte poemas de amor y una canción desesperada))*
@@ -28947,7 +29255,7 @@ my soul will not accept that it has lost her.
 
 **Editorial Note:** From Veinte poemas de amor y una canción desesperada (1924); stanzas 7 to 16 of the poem, from the refrain 'Puedo escribir los versos más tristes esta noche' through 'Es tan corto el amor, y es tan largo el olvido'.
 
-### 1135. The Seaside Cemetery: Closing Stanzas
+### 1149. The Seaside Cemetery: Closing Stanzas
 
 **Poet:** Paul Valéry (1871–1945) · **Origin:** France · **Date:** 1920 · **Translation:** From French by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the French original (https://fr.wikisource.org/wiki/Le_Cimeti%C3%A8re_marin (French Wikisource, Oeuvres de Paul Valéry vol. 3, 1933, p. 165; first publication per https://fr.wikipedia.org/wiki/Le_Cimeti%C3%A8re_marin))*
@@ -28975,7 +29283,7 @@ this quiet roof the jibs went pecking across!
 
 **Editorial Note:** First published in a review and as a booklet by Émile-Paul Frères in 1920, then in Charmes (1922); excerpt, the last three stanzas (22 to 24), including 'Le vent se lève!'.
 
-### 1136. Gitanjali — No. 1
+### 1150. Gitanjali — No. 1
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -28985,7 +29293,7 @@ This little flute of a reed thou hast carried over hills and dales, and hast bre
 At the immortal touch of thy hands my little heart loses its limits in joy and gives birth to utterance ineffable.  
 Thy infinite gifts come to me only on these very small hands of mine. Ages pass, and still thou pourest, and still there is room to fill.
 
-### 1137. Gitanjali — No. 103
+### 1151. Gitanjali — No. 103
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -28995,7 +29303,7 @@ Like a rain-cloud of July hung low with its burden of unshed showers let all my 
 Let all my songs gather together their diverse strains into a single current and flow to a sea of silence in one salutation to thee.  
 Like a flock of homesick cranes flying night and day back to their mountain nests let all my life take its voyage to its eternal home in one salutation to thee.
 
-### 1138. Gitanjali — No. 11
+### 1152. Gitanjali — No. 11
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -29006,7 +29314,7 @@ He is there where the tiller is tilling the hard ground and where the path-maker
 Deliverance? Where is this deliverance to be found? Our master himself has joyfully taken upon him the bonds of creation; he is bound with us all for ever.  
 Come out of thy meditations and leave aside thy flowers and incense! What harm is there if thy clothes become tattered and stained? Meet him and stand by him in toil and in sweat of thy brow.
 
-### 1139. Gitanjali — No. 12
+### 1153. Gitanjali — No. 12
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -29018,7 +29326,7 @@ The traveller has to knock at every alien door to come to his own, and one has t
 My eyes strayed far and wide before I shut them and said "Here art thou!"  
 The question and the cry "Oh, where?" melt into tears of a thousand streams and deluge the world with the flood of the assurance "I am!"
 
-### 1140. Gitanjali — No. 35
+### 1154. Gitanjali — No. 35
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -29032,7 +29340,7 @@ Where the clear stream of reason has not lost its way into the dreary desert san
 Where the mind is led forward by thee into ever-widening thought and action—  
 Into that heaven of freedom, my Father, let my country awake.
 
-### 1141. Gitanjali — No. 36
+### 1155. Gitanjali — No. 36
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -29044,7 +29352,7 @@ Give me the strength never to disown the poor or bend my knees before insolent m
 Give me the strength to raise my mind high above daily trifles.  
 And give me the strength to surrender my strength to thy will with love.
 
-### 1142. Gitanjali — No. 50
+### 1156. Gitanjali — No. 50
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -29055,7 +29363,7 @@ The chariot stopped where I stood. Thy glance fell on me and thou camest down wi
 Ah, what a kingly jest was it to open thy palm to a beggar to beg! I was confused and stood undecided, and then from my wallet I slowly took out the least little grain of corn and gave it to thee.  
 But how great my surprise when at the day's end I emptied my bag on the floor to find a least little grain of gold among the poor heap. I bitterly wept and wished that I had had the heart to give thee my all.
 
-### 1143. Gitanjali — No. 60
+### 1157. Gitanjali — No. 60
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1912 · **Translation:** From Bengali by Rabindranath Tagore (1912)  
 *Source: Public Domain (Wikisource / Gitanjali, 1912)*
@@ -29067,7 +29375,7 @@ They know not how to swim, they know not how to cast nets. Pearl fishers dive fo
 The sea surges up with laughter and pale gleams the smile of the sea beach. Death-dealing waves sing meaningless ballads to the children, even like a mother while rocking her baby's cradle. The sea plays with children, and pale gleams the smile of the sea beach.  
 On the seashore of endless worlds children meet. Tempest roams in the pathless sky, ships get wrecked in the trackless water, death is abroad and children play. On the seashore of endless worlds is the great meeting of children.
 
-### 1144. The Gardener — No. 15
+### 1158. The Gardener — No. 15
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1913 · **Translation:** From Bengali by Rabindranath Tagore (1913)  
 *Source: Public Domain (Wikisource / The Gardener, 1913)*
@@ -29081,7 +29389,7 @@ The gleaming vision flits on.
 I try to clasp it firmly, it eludes me and leads me astray.  
 I seek what I cannot get, I get what I do not seek.
 
-### 1145. The Gardener — No. 2
+### 1159. The Gardener — No. 2
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1913 · **Translation:** From Bengali by Rabindranath Tagore (1913)  
 *Source: Public Domain (Wikisource / The Gardener, 1913)*
@@ -29105,7 +29413,7 @@ I seek what I cannot get, I get what I do not seek.
 "They all have need for me, and I have no time to brood over the afterlife.  
 "I am of an age with each, what matter if my hair turns grey?"
 
-### 1146. The Gardener — No. 20
+### 1160. The Gardener — No. 20
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1913 · **Translation:** From Bengali by Rabindranath Tagore (1913)  
 *Source: Public Domain (Wikisource / The Gardener, 1913)*
@@ -29119,7 +29427,7 @@ Spread there a seat with flowers and leaves, my friend.
 His eyes are sad, and they bring sadness to my heart.  
 He does not speak what he has in mind; he only comes and goes away.
 
-### 1147. The Gardener — No. 40
+### 1161. The Gardener — No. 40
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1913 · **Translation:** From Bengali by Rabindranath Tagore (1913)  
 *Source: Public Domain (Wikisource / The Gardener, 1913)*
@@ -29132,7 +29440,7 @@ But keep the illusion awhile; do not send it away with ungentle haste.
 When I say I leave you for all time, accept it as true, and let a mist of tears for one moment deepen the dark rim of your eyes.  
 Then smile as archly as you like when I come again.
 
-### 1148. The Gardener — No. 43
+### 1162. The Gardener — No. 43
 
 **Poet:** Rabindranath Tagore (1861–1941) · **Origin:** Bengal, India · **Date:** 1913 · **Translation:** From Bengali by Rabindranath Tagore (1913)  
 *Source: Public Domain (Wikisource / The Gardener, 1913)*
@@ -29144,7 +29452,7 @@ It is my firm resolve that if I cannot find a shady shelter and a companion for 
 No, my friends, I shall never leave my hearth and home, and retire into the forest solitude, if rings no merry laughter in its echoing shade and if the end of no saffron mantle flutters in the wind; if its silence is not deepened by soft whispers.  
 I shall never be an ascetic.
 
-### 1149. Archaic Torso of Apollo
+### 1163. Archaic Torso of Apollo
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29186,7 +29494,7 @@ that does not see you. You must change your life.
 
 *Translator's note: Rilke's word for eyeballs is "Augenäpfel", literally "eye-apples", which ripen in the head like fruit; English happens to have "the apple of the eye", so the image survives. Above all I kept the famous last sentence plain and abrupt, as in the German, where it is a short, separate sentence that follows a long one running from "Otherwise this stone" across the last two stanzas.*
 
-### 1150. Autumn
+### 1164. Autumn
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29220,7 +29528,7 @@ with infinite gentleness in his hands.
 
 *Translator's note: Rilke says the leaves fall "with a denying gesture", as if each one were shaking its head; I made this "a gesture that says no" so that the image stays visible. The capitalised "Einer" of the last stanza is God, so it is rendered "One".*
 
-### 1151. Autumnal Day
+### 1165. Autumnal Day
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29259,7 +29567,7 @@ will wander restlessly while the leaves drift.
 
 *Translator's note: Rilke's rhymes are quiet, so I let them go and kept his line shapes and his plain, final-sounding statements, especially "Whoever has no house now will not build one." The odd phrase "two more southern days" is literal in the German (days with a more southern warmth), so I kept it as "days from further south" and did not turn it into sunshine.*
 
-### 1152. Death
+### 1166. Death
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29282,7 +29590,7 @@ in the midst of us.
 
 *Translator's note: The German title means "Closing Piece": this was the last poem in Rilke's Book of Images, and the 1918 version's wine cup and red wine are not in it. I kept "in the midst" twice, as Rilke repeats "mitten", which echoes the old prayer "in the midst of life we are in death", and I let the rhymes go so as to keep the six short lines bare.*
 
-### 1153. Evening
+### 1167. Evening
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29297,7 +29605,7 @@ Now wanders through the land;
 The moon, a lily white,  
 Blossoms within her hand.
 
-### 1154. Initiation
+### 1168. Initiation
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29332,7 +29640,7 @@ your eyes tenderly let it go …
 
 *Translator's note: The German title "Eingang" means "Entrance": this is the opening poem of Rilke's Book of Images, inviting the reader in. I kept the poem's bold claim literal: by lifting a single tree against the sky with your eyes, you "have made the world".*
 
-### 1155. Opening of the First Duino Elegy
+### 1169. Opening of the First Duino Elegy
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1923 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://de.wikisource.org/wiki/Die_erste_Elegie (German Wikisource, Insel-Verlag 1923 edition))*
@@ -29357,7 +29665,7 @@ that was happy with us, and so it stayed and didn't go.
 
 **Editorial Note:** Duineser Elegien, Insel-Verlag, Leipzig, 1923; excerpt, the opening 17 lines of the First Elegy.
 
-### 1156. Presaging
+### 1170. Presaging
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29386,7 +29694,7 @@ in the great storm.
 
 *Translator's note: The German title "Vorgefühl" means "Premonition". I kept Rilke's strange claim that the flag must "live" the coming winds, not merely bend with them, and kept his long free lines and the sudden short last line.*
 
-### 1157. Sonnets to Orpheus I.1: There Rose a Tree
+### 1171. Sonnets to Orpheus I.1: There Rose a Tree
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1923 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://de.wikisource.org/wiki/Seite:Rilke_Die_Sonette_an_Orpheus_1923.djvu/07 (German Wikisource, Insel-Verlag 1923 edition))*
@@ -29411,7 +29719,7 @@ there you made temples for them in the ear.
 
 **Editorial Note:** Die Sonette an Orpheus, Insel-Verlag, Leipzig, 1923; Part One, Sonnet 1.
 
-### 1158. Sonnets to Orpheus II.29: Silent Friend of Many Distances
+### 1172. Sonnets to Orpheus II.29: Silent Friend of Many Distances
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1923 · **Translation:** From German by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the German original (https://de.wikisource.org/wiki/Seite:Rilke_Die_Sonette_an_Orpheus_1923.djvu/62 (German Wikisource, Insel-Verlag 1923 edition))*
@@ -29436,7 +29744,7 @@ To the rushing water speak: I am.
 
 **Editorial Note:** Die Sonette an Orpheus, Insel-Verlag, Leipzig, 1923; Part Two, Sonnet 29, the last of the cycle.
 
-### 1159. The Panther
+### 1173. The Panther
 
 **Poet:** Rainer Maria Rilke (1875–1926) · **Origin:** Prague / Austria · **Date:** 1902–1908 · **Translation:** From German by Jessie Lemont (1918)  
 *Source: Public Domain (Wikisource / Poems of Rainer Maria Rilke, 1918)*
@@ -29475,7 +29783,7 @@ and in the heart stops being.
 
 *Translator's note: In the German it is the bars that seem to move past the pacing animal, so I kept "the bars going past" rather than the panther passing them. The last line is shorter than the rest, as in Rilke, and the image does not "die" in the heart: it simply stops being.*
 
-### 1160. A Dream Pang
+### 1174. A Dream Pang
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29496,7 +29804,7 @@ And tell you that I saw does still abide.
 But 'tis not true that thus I dwelt aloof,  
 For the wood wakes, and you are here for proof.
 
-### 1161. A Late Walk
+### 1175. A Late Walk
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29521,7 +29829,7 @@ By picking the faded blue
 Of the last remaining aster flower  
 To carry again to you.
 
-### 1162. A Line-Storm Song
+### 1176. A Line-Storm Song
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29547,7 +29855,7 @@ Where the boughs rain when it blows.
 There is the gale to urge behind  
 And bruit our singing down,
 
-### 1163. A Patch of Old Snow
+### 1177. A Patch of Old Snow
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29562,7 +29870,7 @@ Small print overspread it,
 The news of a day I’ve forgotten—  
 If I ever read it.
 
-### 1164. A Prayer in Spring
+### 1178. A Prayer in Spring
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29587,7 +29895,7 @@ The which it is reserved for God above
 To sanctify to what far ends He will,  
 But which it only needs that we fulfil.
 
-### 1165. A Time to Talk
+### 1179. A Time to Talk
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29603,7 +29911,7 @@ Blade-end up and five feet tall,
 And plod: I go up to the stone wall  
 For a friendly visit.
 
-### 1166. Asking for Roses
+### 1180. Asking for Roses
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29628,7 +29936,7 @@ And turn and go up to the open door boldly,
 And knock to the echoes as beggars for  
 roses.
 
-### 1167. Fire and Ice
+### 1181. Fire and Ice
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1920 (book 1923)  
 *Source: Public Domain (Wikisource / New Hampshire, 1923)*
@@ -29643,7 +29951,7 @@ To say that for destruction ice
 Is also great  
 And would suffice.
 
-### 1168. For Once, Then, Something
+### 1182. For Once, Then, Something
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1920 (book 1923)  
 *Source: Public Domain (Wikisource / New Hampshire, 1923)*
@@ -29664,7 +29972,7 @@ Shook whatever it was lay there at bottom,
 Blurred it, blotted it out. What was that whiteness?  
 Truth? A pebble of quartz? For once, then, something.
 
-### 1169. Good Hours
+### 1183. Good Hours
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29689,7 +29997,7 @@ Disturbed the slumbering village street
 Like profanation, by your leave.  
 At ten o'clock of a winter eve.
 
-### 1170. Hyla Brook
+### 1184. Hyla Brook
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29710,7 +30018,7 @@ This as it will be seen is other far
 Than with brooks taken otherwhere in song.  
 We love the things we love for what they are.
 
-### 1171. Mowing
+### 1185. Mowing
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29730,7 +30038,7 @@ Not without feeble-pointed spikes of flowers
 The fact is the sweetest dream that labor knows.  
 My long scythe whispered and left the hay to make.
 
-### 1172. My November Guest
+### 1186. My November Guest
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29759,7 +30067,7 @@ Before the coming of the snow,
 But it were vain to tell her so,  
 And they are better for her praise.
 
-### 1173. Nothing Gold Can Stay
+### 1187. Nothing Gold Can Stay
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / New Hampshire, 1923)*
@@ -29773,7 +30081,7 @@ So Eden sank to grief,
 So dawn goes down to day.  
 Nothing gold can stay.
 
-### 1174. Putting in the Seed
+### 1188. Putting in the Seed
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29794,7 +30102,7 @@ When, just as the soil tarnishes with weed,
 The sturdy seedling with arched body comes  
 Shouldering its way and shedding the earth crumbs.
 
-### 1175. Reluctance
+### 1189. Reluctance
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29820,7 +30128,7 @@ The flowers of the wich-hazel wither;
 The heart is still aching to seek,  
 But the feet question 'Whither?'
 
-### 1176. Stopping by Woods on a Snowy Evening
+### 1190. Stopping by Woods on a Snowy Evening
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / New Hampshire, 1923)*
@@ -29845,7 +30153,7 @@ But I have promises to keep,
 And miles to go before I sleep,  
 And miles to go before I sleep.
 
-### 1177. The Oven Bird
+### 1191. The Oven Bird
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29865,7 +30173,7 @@ But that he knows in singing not to sing.
 The question that he frames in all but words  
 Is what to make of a diminished thing.
 
-### 1178. The Pasture
+### 1192. The Pasture
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29880,7 +30188,7 @@ That's standing by the mother. It's so young.
 It totters when she licks it with her tongue,  
 I sha'n't be gone long.—You come too.
 
-### 1179. The Road Not Taken
+### 1193. The Road Not Taken
 
 **Poet:** Robert Frost (1874–1963) · **Origin:** United States · **Date:** 1913–1916  
 *Source: Public Domain (Wikisource / A Boy's Will, North of Boston, Mountain Interval)*
@@ -29909,7 +30217,7 @@ Two roads diverged in a wood, and I—
 I took the one less travelled by,  
 And that has made all the difference.
 
-### 1180. What Is Fated
+### 1194. What Is Fated
 
 **Poet:** Rubén Darío (1867–1916) · **Origin:** Nicaragua · **Date:** 1905 · **Translation:** From Spanish by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Spanish original (https://es.wikisource.org/wiki/Lo_fatal (Spanish Wikisource))*
@@ -29933,7 +30241,7 @@ or where we came from!...
 
 **Editorial Note:** Complete poem from Cantos de vida y esperanza, Los cisnes y otros poemas (Madrid, 1905), one long sentence of thirteen lines in sonnet-like stanzas.
 
-### 1181. I. Peace
+### 1195. I. Peace
 
 **Poet:** Rupert Brooke (1887–1915) · **Origin:** England · **Date:** 1911–1914  
 *Source: Public Domain (PoetryDB)*
@@ -29954,7 +30262,7 @@ Nothing to shake the laughing heart's long peace there
 But only agony, and that has ending;  
 And the worst friend and enemy is but Death.
 
-### 1182. Sonnet: I said I splendidly loved you; it's not true
+### 1196. Sonnet: I said I splendidly loved you; it's not true
 
 **Poet:** Rupert Brooke (1887–1915) · **Origin:** England · **Date:** 1911–1914  
 *Source: Public Domain (PoetryDB)*
@@ -29974,7 +30282,7 @@ For love of Love, or from heart's loneliness.
 Pleasure's not theirs, nor pain. They doubt, and sigh,  
 And do not love at all. Of these am I.
 
-### 1183. Sonnet: Oh! Death will find me, long before I tire
+### 1197. Sonnet: Oh! Death will find me, long before I tire
 
 **Poet:** Rupert Brooke (1887–1915) · **Origin:** England · **Date:** 1911–1914  
 *Source: Public Domain (PoetryDB)*
@@ -29997,7 +30305,7 @@ Most individual and bewildering ghost! --
 And turn, and toss your brown delightful head  
 Amusedly, among the ancient Dead.
 
-### 1184. The Soldier
+### 1198. The Soldier
 
 **Poet:** Rupert Brooke (1887–1915) · **Origin:** England · **Date:** 1911–1914  
 *Source: Public Domain (PoetryDB)*
@@ -30017,7 +30325,7 @@ Her sights and sounds; dreams happy as her day;
 And laughter, learnt of friends; and gentleness,  
 In hearts at peace, under an English heaven.
 
-### 1185. There's Wisdom in Women
+### 1199. There's Wisdom in Women
 
 **Poet:** Rupert Brooke (1887–1915) · **Origin:** England · **Date:** 1911–1914  
 *Source: Public Domain (PoetryDB)*
@@ -30032,7 +30340,7 @@ And thoughts go blowing through them, are wiser than their own,
 Or how should my dear one, being ignorant and young,  
 Have cried on love so bitterly, with so true a tongue?
 
-### 1186. A Cry
+### 1200. A Cry
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30047,7 +30355,7 @@ And lips whereon his lips can lie,
 But I must be till I am dead  
 Only a cry.
 
-### 1187. A Prayer
+### 1201. A Prayer
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30062,7 +30370,7 @@ And I have left the land of men,
 Oh, let me love with all my strength  
 Careless if I am loved again.
 
-### 1188. Barter
+### 1202. Barter
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30088,7 +30396,7 @@ Count many a year of strife well lost,
 And for a breath of ecstasy  
 Give all you have been, or could be.
 
-### 1189. I Am Not Yours
+### 1203. I Am Not Yours
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30108,7 +30416,7 @@ My senses, leave me deaf and blind,
 Swept by the tempest of your love,  
 A taper in a rushing wind.
 
-### 1190. Let It Be Forgotten
+### 1204. Let It Be Forgotten
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30123,7 +30431,7 @@ Long and long ago,
 As a flower, as a fire, as a hushed footfall  
 In a long forgotten snow.
 
-### 1191. May Day
+### 1205. May Day
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30148,7 +30456,7 @@ I shall see again
 The world on the first of May  
 Shining after the rain?
 
-### 1192. Night Song at Amalfi
+### 1206. Night Song at Amalfi
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30168,7 +30476,7 @@ Or I could give him song—
 But how can I give silence,  
 My whole life long?
 
-### 1193. The Coin
+### 1207. The Coin
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30182,7 +30490,7 @@ Of a gold-crowned king
 Is the safe-kept memory  
 Of a lovely thing.
 
-### 1194. The Look
+### 1208. The Look
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30197,7 +30505,7 @@ Robin's lost in play,
 But the kiss in Colin's eyes  
 Haunts me night and day.
 
-### 1195. There Will Come Soft Rains
+### 1209. There Will Come Soft Rains
 
 **Poet:** Sara Teasdale (1884–1933) · **Origin:** United States · **Date:** 1917–1920  
 *Source: Public Domain (Wikisource / Love Songs, 1917 & Flame and Shadow, 1920)*
@@ -30222,7 +30530,7 @@ If mankind perished utterly;
 And Spring herself, when she woke at dawn,  
 Would scarcely know that we were gone.
 
-### 1196. Autumn Song
+### 1210. Autumn Song
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30239,7 +30547,7 @@ My heart is weary and sad and alone.
 For its dreams like the fluttering leaves have gone.  
 And why should I stay behind?
 
-### 1197. Coromandel Fishers
+### 1211. Coromandel Fishers
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30259,7 +30567,7 @@ And sweet are the sands at the full o' the moon with the sound of the voices we 
 But sweeter, O brothers, the kiss of the spray and the dance of the wild foam's glee:  
 Row, brothers, row to the blue of the verge, where the low sky mates with the sea.
 
-### 1198. Cradle-Song
+### 1212. Cradle-Song
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30285,7 +30593,7 @@ On you I press
 With soft caress  
 A little lovely dream.
 
-### 1199. Ecstasy
+### 1213. Ecstasy
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30302,7 +30610,7 @@ And the burden of love, like the grace
 Of a flower that is smitten with rain:  
 O shelter my soul from thy face!
 
-### 1200. In Praise of Henna
+### 1214. In Praise of Henna
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30325,7 +30633,7 @@ And betel-nut's red for lips that are sweet;
 But, for lily-like fingers and feet.  
 The red, the red of the henna-tree.
 
-### 1201. Indian Love-Song
+### 1215. Indian Love-Song
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30348,7 +30656,7 @@ That hangs its nest in the asoka-tree.
 Lie still, O love, until the morning sows  
 Her tents of gold on fields of ivory.
 
-### 1202. Indian Weavers
+### 1216. Indian Weavers
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30368,7 +30676,7 @@ What do you weave in the moonlight chill? . . .
 White as a feather and white as a cloud,  
 We weave a dead man's funeral shroud.
 
-### 1203. Palanquin-Bearers
+### 1217. Palanquin-Bearers
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30387,7 +30695,7 @@ She falls like a tear from the eyes of a bride.
 Lightly, O lightly we glide and we sing,  
 We bear her along like a pearl on a string.
 
-### 1204. Suttee
+### 1218. Suttee
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30407,7 +30715,7 @@ Hath severed us like a broken word,
 Rent us in twain who are but one . . .  
 Shall the flesh survive when the soul is gone?
 
-### 1205. Wandering Singers
+### 1219. Wandering Singers
 
 **Poet:** Sarojini Naidu (1879–1949) · **Origin:** Hyderabad, India · **Date:** 1905–1912  
 *Source: Public Domain (Wikisource / The Golden Threshold, 1905 & The Bird of Time, 1912)*
@@ -30427,7 +30735,7 @@ Where the wind calls our wandering footsteps we go.
 No love bids us tarry, no joy bids us wait:  
 The voice of the wind is the voice of our fate.
 
-### 1206. I Don't Grieve, Don't Call, Don't Cry
+### 1220. I Don't Grieve, Don't Call, Don't Cry
 
 **Poet:** Sergei Yesenin (1895–1925) · **Origin:** Russia · **Date:** 1922 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/Не_жалею,_не_зову,_не_плачу_(Есенин) (Russian Wikisource; text checked against the Leninizdat 1965 edition))*
@@ -30459,7 +30767,7 @@ that has come to blossom and to die.
 
 **Editorial Note:** Written in 1921; first published in Krasnaya nov, 1922, no. 2 (March-April), p. 100; complete poem.
 
-### 1207. Attack
+### 1221. Attack
 
 **Poet:** Siegfried Sassoon (1886–1967) · **Origin:** England · **Date:** 1918  
 *Source: Public Domain (Wikisource / Counter-Attack and Other Poems, 1918)*
@@ -30478,7 +30786,7 @@ While time ticks blank and busy on their wrists,
 And hope, with furtive eyes and grappling fists,  
 Flounders in mud. O Jesu, make it stop!
 
-### 1208. Base Details
+### 1222. Base Details
 
 **Poet:** Siegfried Sassoon (1886–1967) · **Origin:** England · **Date:** 1918  
 *Source: Public Domain (Wikisource / Counter-Attack and Other Poems, 1918)*
@@ -30494,7 +30802,7 @@ Yes, we've lost heavily in this last scrap."
 And when the war is done and youth stone dead,  
 I'd toddle safely home and die—in bed.
 
-### 1209. Does it Matter?
+### 1223. Does it Matter?
 
 **Poet:** Siegfried Sassoon (1886–1967) · **Origin:** England · **Date:** 1918  
 *Source: Public Domain (Wikisource / Counter-Attack and Other Poems, 1918)*
@@ -30517,7 +30825,7 @@ And people won't say that you're mad;
 For they'll know that you've fought for your country,  
 And no one will worry a bit.
 
-### 1210. Dreamers
+### 1224. Dreamers
 
 **Poet:** Siegfried Sassoon (1886–1967) · **Origin:** England · **Date:** 1918  
 *Source: Public Domain (Wikisource / Counter-Attack and Other Poems, 1918)*
@@ -30538,7 +30846,7 @@ And mocked by hopeless longing to regain
 Bank-holidays, and picture shows, and spats,  
 And going to the office in the train.
 
-### 1211. Suicide in the Trenches
+### 1225. Suicide in the Trenches
 
 **Poet:** Siegfried Sassoon (1886–1967) · **Origin:** England · **Date:** 1918  
 *Source: Public Domain (Counter-Attack and Other Poems, 1918)*
@@ -30558,7 +30866,7 @@ Who cheer when soldier lads march by,
 Sneak home and pray you'll never know  
 The hell where youth and laughter go.
 
-### 1212. The Rear-Guard (Opening)
+### 1226. The Rear-Guard (Opening)
 
 **Poet:** Siegfried Sassoon (1886–1967) · **Origin:** England · **Date:** 1918  
 *Source: Public Domain (Wikisource / Counter-Attack and Other Poems, 1918)*
@@ -30587,7 +30895,7 @@ And fists of fingers clutched a blackening wound.
 
 **Editorial Note:** Opening 18 lines of Sassoon's tunnel-combat poem from Counter-Attack (1918).
 
-### 1213. John Brown's Body: Invocation (Opening)
+### 1227. John Brown's Body: Invocation (Opening)
 
 **Poet:** Stephen Vincent Benét (1898–1943) · **Origin:** United States · **Date:** 1928  
 *Source: John Brown's Body (1928): Invocation (Wikisource)*
@@ -30611,7 +30919,7 @@ With dollar-silver in your saddle-horn,
 
 **Editorial Note:** Opening sixteen lines of Benét's Pulitzer Prize-winning American Civil War epic.
 
-### 1214. Ash-Wednesday — Part I (Opening)
+### 1228. Ash-Wednesday — Part I (Opening)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1930  
 *Source: Public Domain (Ash-Wednesday, 1930)*
@@ -30634,7 +30942,7 @@ There, where trees flower, and springs flow, for there is nothing again
 
 **Editorial Note:** Opening 15 lines of Part I of Eliot's six-part spiritual sequence Ash-Wednesday (1930).
 
-### 1215. Aunt Helen
+### 1229. Aunt Helen
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1917  
 *Source: Public Domain (Wikisource / Prufrock and Other Observations, 1917)*
@@ -30653,7 +30961,7 @@ And the footman sat upon the dining-table
 Holding the second housemaid on his knees—  
 Who had always been so careful while her mistress lived.
 
-### 1216. Cousin Nancy
+### 1230. Cousin Nancy
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1917  
 *Source: Public Domain (Wikisource / Prufrock and Other Observations, 1917)*
@@ -30674,7 +30982,7 @@ Upon the glazen shelves kept watch
 Matthew and Waldo, guardians of the faith,  
 The army of unalterable law.
 
-### 1217. Gerontion (Opening)
+### 1231. Gerontion (Opening)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1920  
 *Source: Public Domain (Wikisource / Poems, 1920)*
@@ -30698,7 +31006,7 @@ Rocks, moss, stonecrop, iron, merds.
 
 **Editorial Note:** Opening 15 lines of Eliot's 75-line dramatic monologue from Poems (1920).
 
-### 1218. Morning at the Window
+### 1232. Morning at the Window
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1917  
 *Source: Public Domain (Wikisource / Prufrock and Other Observations, 1917)*
@@ -30714,7 +31022,7 @@ And tear from a passer-by with muddy skirts
 An aimless smile that hovers in the air  
 And vanishes along the level of the roofs.
 
-### 1219. Sweeney Agonistes: 'Birth, and copulation, and death'
+### 1233. Sweeney Agonistes: 'Birth, and copulation, and death'
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / England · **Date:** 1926–1932  
 *Source: Fair-use excerpt from Sweeney Agonistes: Fragment of an Agon (Faber and Faber, 1932)*
@@ -30726,7 +31034,7 @@ I've been born, and once is enough.
 
 **Editorial Note:** Fair-use excerpt (4 lines): Sweeney's bleakly comic rhythmic summary from Eliot's unfinished 'Aristophanic melodrama.'
 
-### 1220. The Boston Evening Transcript
+### 1234. The Boston Evening Transcript
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1917  
 *Source: Public Domain (Wikisource / Prufrock and Other Observations, 1917)*
@@ -30742,7 +31050,7 @@ Wearily, as one would turn to nod good-bye to Rochefoucauld,
 If the street were time and he at the end of the street,  
 And I say, "Cousin Harriet, here is the Boston Evening Transcript."
 
-### 1221. The Hollow Men (I)
+### 1235. The Hollow Men (I)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1925  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:Poems_Eliot,_1926.djvu/103 ; Poems 1909–1925, 1925/1926)*
@@ -30770,7 +31078,7 @@ The stuffed men.
 
 **Editorial Note:** Excerpt: section I (the opening) of the five-section poem "The Hollow Men" (1925), preceded in the original by the epigraphs "Mistah Kurtz—he dead" and "A penny for the Old Guy".
 
-### 1222. The Love Song of J. Alfred Prufrock (Closing)
+### 1236. The Love Song of J. Alfred Prufrock (Closing)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1915 (book 1917)  
 *Source: Public Domain (Wikisource / Prufrock and Other Observations, 1917)*
@@ -30794,7 +31102,7 @@ Till human voices wake us, and we drown.
 
 **Editorial Note:** Final 13 lines ('I grow old . . . I grow old . . .') concluding Eliot's 1915 dramatic monologue.
 
-### 1223. The Love Song of J. Alfred Prufrock (Opening)
+### 1237. The Love Song of J. Alfred Prufrock (Opening)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1915 (book 1917)  
 *Source: Public Domain (Wikisource / Prufrock and Other Observations, 1917)*
@@ -30814,7 +31122,7 @@ Let us go and make our visit.
 
 **Editorial Note:** Opening 13 lines of Eliot's 131-line dramatic monologue following the Dante epigraph.
 
-### 1224. The Waste Land — I. "April is the cruellest month"
+### 1238. The Waste Land — I. "April is the cruellest month"
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1922  
 *Source: Public Domain (Wikisource / The Waste Land, 1922)*
@@ -30840,7 +31148,7 @@ I read, much of the night, and go south in the winter.
 
 **Editorial Note:** Opening 18 lines of Part I ('The Burial of the Dead') of Eliot's 433-line modernist landmark (1922).
 
-### 1225. The Waste Land — I. "Unreal City"
+### 1239. The Waste Land — I. "Unreal City"
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1922  
 *Source: Public Domain (Wikisource / The Waste Land, 1922)*
@@ -30865,7 +31173,7 @@ There I saw one I knew, and stopped him, crying "Stetson!
 
 **Editorial Note:** Closing 17 lines of Part I ('The Burial of the Dead') from Eliot's The Waste Land (1922).
 
-### 1226. The Waste Land — II. A Game of Chess (Opening)
+### 1240. The Waste Land — II. A Game of Chess (Opening)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1922  
 *Source: Public Domain (Wikisource / The Waste Land, 1922)*
@@ -30890,7 +31198,7 @@ Stirring the pattern on the coffered ceiling.
 
 **Editorial Note:** Opening 17 lines of Part II ('A Game of Chess') from Eliot's The Waste Land (1922).
 
-### 1227. The Waste Land — III. "By the waters of Leman"
+### 1241. The Waste Land — III. "By the waters of Leman"
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1922  
 *Source: Public Domain (Wikisource / The Waste Land, 1922)*
@@ -30912,7 +31220,7 @@ The rattle of the bones, and chuckle spread from ear to ear.
 
 **Editorial Note:** Opening 14 lines of Part III ('The Fire Sermon') from Eliot's The Waste Land (1922).
 
-### 1228. The Waste Land — IV. Death by Water
+### 1242. The Waste Land — IV. Death by Water
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1922  
 *Source: Public Domain (Wikisource / The Waste Land, 1922)*
@@ -30930,7 +31238,7 @@ Consider Phlebas, who was once handsome and tall as you.
 
 **Editorial Note:** Complete Part IV (10 lines) of Eliot's The Waste Land (1922).
 
-### 1229. The Waste Land — V. "I sat upon the shore"
+### 1243. The Waste Land — V. "I sat upon the shore"
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1922  
 *Source: Public Domain (Wikisource / The Waste Land, 1922)*
@@ -30954,7 +31262,7 @@ Shantih shantih shantih
 
 **Editorial Note:** Closing passage of Part V ('What the Thunder Said') concluding Eliot's The Waste Land (1922).
 
-### 1230. The Dynasts: Fore Scene — Spirit of the Years & Chorus of the Pities
+### 1244. The Dynasts: Fore Scene — Spirit of the Years & Chorus of the Pities
 
 **Poet:** Thomas Hardy (1840–1928) · **Origin:** England · **Date:** 1904  
 *Source: The Dynasts: An Epic-Drama of the War with Napoleon (1904), Part First, Fore Scene*
@@ -30975,7 +31283,7 @@ Although that so it be...
 
 **Editorial Note:** Opening Overworld debate on the Immanent Will in Hardy's three-part Napoleonic epic-drama.
 
-### 1231. A Net to Snare the Moonlight
+### 1245. A Net to Snare the Moonlight
 
 **Poet:** Vachel Lindsay (1879–1931) · **Origin:** United States · **Date:** 1913  
 *Source: Public Domain (Wikisource / General William Booth Enters into Heaven, 1913)*
@@ -31000,7 +31308,7 @@ A sod spread to the sun,
 A place of toil by daytime,  
 Of dreams when toil is done.
 
-### 1232. At Mass
+### 1246. At Mass
 
 **Poet:** Vachel Lindsay (1879–1931) · **Origin:** United States · **Date:** 1913  
 *Source: Public Domain (Wikisource / General William Booth Enters into Heaven, 1913)*
@@ -31018,7 +31326,7 @@ I am your son I know.
 Once in a thousand days your voice  
 Has laid temptation low.
 
-### 1233. Beyond the Moon
+### 1247. Beyond the Moon
 
 **Poet:** Vachel Lindsay (1879–1931) · **Origin:** United States · **Date:** 1913  
 *Source: Public Domain (Wikisource / General William Booth Enters into Heaven, 1913)*
@@ -31043,7 +31351,7 @@ Tho' I draw toward you weeping, soul to soul,
 I have a lonely goal beyond the moon;  
 Ay, beyond Heaven and Hell, I have a goal!
 
-### 1234. Caught in a Net
+### 1248. Caught in a Net
 
 **Poet:** Vachel Lindsay (1879–1931) · **Origin:** United States · **Date:** 1913  
 *Source: Public Domain (Wikisource / General William Booth Enters into Heaven, 1913)*
@@ -31062,7 +31370,7 @@ So far from her to-night—
 For grace, to dream I kiss her soul  
 Amid the black and white.
 
-### 1235. General William Booth Enters into Heaven (Opening)
+### 1249. General William Booth Enters into Heaven (Opening)
 
 **Poet:** Vachel Lindsay (1879–1931) · **Origin:** United States · **Date:** 1913  
 *Source: Public Domain (Wikisource / General William Booth Enters into Heaven, 1913)*
@@ -31090,7 +31398,7 @@ Every banner that the wide world flies
 
 **Editorial Note:** Opening 18 lines of Lindsay's percussive 1913 chant-poem.
 
-### 1236. And Could You?
+### 1250. And Could You?
 
 **Poet:** Vladimir Mayakovsky (1893–1930) · **Origin:** Russia · **Date:** 1913 · **Translation:** From Russian by Claude (Anthropic), AI translation, 2026  
 *Source: New translation from the Russian original (https://ru.wikisource.org/wiki/А_вы_могли_бы%3F_(Маяковский) (Russian Wikisource; Polnoe sobranie sochinenii, vol. 1, 1955))*
@@ -31108,7 +31416,7 @@ on a flute of drainpipes?
 
 **Editorial Note:** Written in 1913; first printed without a title (with the two quatrains in reversed order) in the almanac Trebnik troikh, Moscow, March 1913; complete poem, text of the Complete Works, 1955-1961.
 
-### 1237. A Coat
+### 1251. A Coat
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31124,7 +31432,7 @@ Song, let them take it
 For there's more enterprise  
 In walking naked.
 
-### 1238. A Cradle Song
+### 1252. A Cradle Song
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31143,7 +31451,7 @@ The doors of Hell and blow there many a whimpering ghost;
 O heart the winds have shaken; the unappeasable host  
 Is comelier than candles before Maurya's feet.
 
-### 1239. A Deep-Sworn Vow
+### 1253. A Deep-Sworn Vow
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31155,7 +31463,7 @@ When I clamber to the heights of sleep,
 Or when I grow excited with wine,  
 Suddenly I meet your face.
 
-### 1240. A Poet to his Beloved
+### 1254. A Poet to his Beloved
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31169,7 +31477,7 @@ That is brimmed from the pale ﬁre of time:
 White woman with numberless dreams  
 I bring you my passionate rhyme.
 
-### 1241. A Prayer on Going Into My House
+### 1255. A Prayer on Going Into My House
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31192,7 +31500,7 @@ That shades the road, or setting up a cottage
 Planned in a government office, shorten his life,  
 Manacle his soul upon the Red Sea bottom.
 
-### 1242. Aedh gives his Beloved certain Rhymes
+### 1256. Aedh gives his Beloved certain Rhymes
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31211,7 +31519,7 @@ And candle-like foam on the dim sand,
 And stars climbing the dew-dropping sky,  
 Live but to light your passing feet.
 
-### 1243. Aedh hears the Cry of the Sedge
+### 1257. Aedh hears the Cry of the Sedge
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31227,7 +31535,7 @@ And the girdle of light is unbound,
 Your head will not lie on the breast  
 Of your beloved in sleep.
 
-### 1244. Aedh tells of the perfect Beauty
+### 1258. Aedh tells of the perfect Beauty
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31241,7 +31549,7 @@ And therefore my heart will bow, when dew
 Is dropping sleep, until God burn time,  
 Before the unlabouring stars and you.
 
-### 1245. Aedh tells of the Rose in his Heart
+### 1259. Aedh tells of the Rose in his Heart
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31257,7 +31565,7 @@ I hunger to build them anew and sit on a green knoll apart,
 With the earth and the sky and the water, remade, like a casket of gold  
 For my dreams of your image that blossoms a rose in the deeps of my heart.
 
-### 1246. An Irish Airman Foresees his Death
+### 1260. An Irish Airman Foresees his Death
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31279,7 +31587,7 @@ The years to come seemed waste of breath,
 A waste of breath the years behind  
 In balance with this life, this death.
 
-### 1247. Easter, 1916: Closing Lines
+### 1261. Easter, 1916: Closing Lines
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1916  
 *Source: Michael Robartes and the Dancer (Cuala Press, 1921), Wikisource: https://en.wikisource.org/wiki/Michael_Robartes_and_the_Dancer/Easter,_1916*
@@ -31303,7 +31611,7 @@ A terrible beauty is born.
 
 **Editorial Note:** Excerpt: the end of the poem's final stanza, from 'What is it but nightfall?' through the closing refrain.
 
-### 1248. Leda and the Swan
+### 1262. Leda and the Swan
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1924  
 *Source: The Tower (Macmillan, 1928), Wikisource: https://en.wikisource.org/wiki/The_Tower_(Yeats)/Leda_and_the_Swan*
@@ -31326,7 +31634,7 @@ So mastered by the brute blood of the air,
 Did she put on his knowledge with his power  
 Before the indifferent beak could let her drop?
 
-### 1249. No Second Troy
+### 1263. No Second Troy
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31344,7 +31652,7 @@ Being high and solitary and most stern?
 Why, what could she have done being what she is?  
 Was there another Troy for her to burn?
 
-### 1250. On Being Asked for a War Poem
+### 1264. On Being Asked for a War Poem
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31356,7 +31664,7 @@ He has had enough of meddling who can please
 A young girl in the indolence of her youth,  
 Or an old man upon a winter's night.
 
-### 1251. Sailing to Byzantium — Stanzas I & II
+### 1265. Sailing to Byzantium — Stanzas I & II
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1927 (book 1928)  
 *Source: Public Domain (The Tower, 1928)*
@@ -31381,7 +31689,7 @@ To the holy city of Byzantium.
 
 **Editorial Note:** First two stanzas (16 of 32 lines) of Yeats's four-stanza meditation on aging and artistic permanence.
 
-### 1252. Sailing to Byzantium — Stanzas III & IV
+### 1266. Sailing to Byzantium — Stanzas III & IV
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1927 (book 1928)  
 *Source: Public Domain (The Tower, 1928)*
@@ -31406,7 +31714,7 @@ Of what is past, or passing, or to come.
 
 **Editorial Note:** Closing two stanzas (16 of 32 lines) of 'Sailing to Byzantium' from The Tower (1928).
 
-### 1253. The Lake Isle of Innisfree
+### 1267. The Lake Isle of Innisfree
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1890  
 *Source: The National Observer (1890), text as on Wikisource: https://en.wikisource.org/wiki/The_Lake_Isle_of_Innisfree*
@@ -31426,7 +31734,7 @@ I hear lake water lapping with low sounds by the shore;
 While I stand on the roadway, or on the pavements grey,  
 I hear it in the deep heart's core.
 
-### 1254. The Scholars
+### 1268. The Scholars
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31445,7 +31753,7 @@ If they have sinned nobody knows.
 Lord, what would they say  
 Should their Catullus walk that way?
 
-### 1255. The Second Coming
+### 1269. The Second Coming
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1920  
 *Source: Michael Robartes and the Dancer (Cuala Press, 1920), Wikisource: https://en.wikisource.org/wiki/Michael_Robartes_and_the_Dancer/The_Second_Coming*
@@ -31474,7 +31782,7 @@ Were vexed to nightmare by a rocking cradle,
 And what rough beast, its hour come round at last,  
 Slouches towards Bethlehem to be born?
 
-### 1256. To a Friend whose Work has come to Nothing
+### 1270. To a Friend whose Work has come to Nothing
 
 **Poet:** W. B. Yeats (1865–1939) · **Origin:** Ireland · **Date:** 1899–1919  
 *Source: Public Domain (Wikisource / pre-1920 collections)*
@@ -31496,7 +31804,7 @@ Be secret and exult,
 Because of all things known  
 That is most difficult.
 
-### 1257. Anecdote of Canna
+### 1271. Anecdote of Canna
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31513,7 +31821,7 @@ X promenades the dewy stones,
 Observes the canna with a clinging eye,  
 Observes and then continues to observe.
 
-### 1258. Anecdote of the Jar
+### 1272. Anecdote of the Jar
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31533,7 +31841,7 @@ The jar was gray and bare.
 It did not give of bird or bush,  
 Like nothing else in Tennessee.
 
-### 1259. Another Weeping Woman
+### 1273. Another Weeping Woman
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31554,7 +31862,7 @@ Leaves you
 With him for whom no phantasy moves,  
 And you are pierced by a death.
 
-### 1260. Disillusionment of Ten O'clock
+### 1274. Disillusionment of Ten O'clock
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31575,7 +31883,7 @@ Drunk and asleep in his boots,
 Catches tigers  
 In red weather.
 
-### 1261. Gubbinal
+### 1275. Gubbinal
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31598,7 +31906,7 @@ Have it your way.
 The world is ugly,  
 And the people are sad.
 
-### 1262. Le Monocle de Mon Oncle — Stanza I
+### 1276. Le Monocle de Mon Oncle — Stanza I
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1918 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31617,7 +31925,7 @@ Within me, bursts its watery syllable.
 
 **Editorial Note:** Complete Stanza I (11 lines) from Stevens's twelve-stanza meditation on aging and desire (1918/1923).
 
-### 1263. Le Monocle de Mon Oncle — Stanza XII
+### 1277. Le Monocle de Mon Oncle — Stanza XII
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1918 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31637,7 +31945,7 @@ Boomed from his very belly odious chords.
 
 **Editorial Note:** Complete Stanza XII (11 lines) from Stevens's twelve-stanza meditation on aging and desire (1918/1923).
 
-### 1264. Peter Quince at the Clavier — I
+### 1278. Peter Quince at the Clavier — I
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1915 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31664,7 +31972,7 @@ Pulse pizzicati of Hosanna.
 
 **Editorial Note:** Complete Part I (15 lines) of Stevens's musical four-part poem (1915/1923).
 
-### 1265. Peter Quince at the Clavier — IV (Closing)
+### 1279. Peter Quince at the Clavier — IV (Closing)
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1915 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31695,7 +32003,7 @@ And makes a constant sacrament of praise.
 
 **Editorial Note:** Final five tercets (15 lines) of Part IV concluding 'Peter Quince at the Clavier' (1915/1923).
 
-### 1266. Sunday Morning — Stanza I
+### 1280. Sunday Morning — Stanza I
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1915 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31718,7 +32026,7 @@ Dominion of the blood and sepulchre.
 
 **Editorial Note:** Complete Stanza I (15 lines) from Stevens's eight-stanza blank-verse masterpiece 'Sunday Morning' (1915/1923).
 
-### 1267. Sunday Morning — Stanza IV
+### 1281. Sunday Morning — Stanza IV
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1915 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31741,7 +32049,7 @@ By the consummation of the swallow's wings.
 
 **Editorial Note:** Complete Stanza IV (15 lines) from Stevens's eight-stanza blank-verse masterpiece 'Sunday Morning' (1915/1923).
 
-### 1268. Sunday Morning — Stanza VII
+### 1282. Sunday Morning — Stanza VII
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1915 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31764,7 +32072,7 @@ The dew upon their feet shall manifest.
 
 **Editorial Note:** Complete Stanza VII (15 lines) from Stevens's eight-stanza blank-verse masterpiece 'Sunday Morning' (1915/1923).
 
-### 1269. Sunday Morning — Stanza VIII
+### 1283. Sunday Morning — Stanza VIII
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1915 (book 1923)  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31787,7 +32095,7 @@ Downward to darkness, on extended wings.
 
 **Editorial Note:** Complete Stanza VIII (15 lines) from Stevens's eight-stanza blank-verse masterpiece 'Sunday Morning' (1915/1923).
 
-### 1270. Tea at the Palaz of Hoon
+### 1284. Tea at the Palaz of Hoon
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31808,7 +32116,7 @@ I was the world in which I walked, and what I saw
 Or heard or felt came not but from myself;  
 And there I found myself more truly and more strange.
 
-### 1271. The Emperor of Ice-Cream
+### 1285. The Emperor of Ice-Cream
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31831,7 +32139,7 @@ To show how cold she is, and dumb.
 Let the lamp affix its beam.  
 The only emperor is the emperor of ice-cream.
 
-### 1272. The Snow Man
+### 1286. The Snow Man
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource / Harmonium, 1923)*
@@ -31856,7 +32164,7 @@ For the listener, who listens in the snow,
 And, nothing himself, beholds  
 Nothing that is not there and the nothing that is.
 
-### 1273. Thirteen Ways of Looking at a Blackbird (I–IV)
+### 1287. Thirteen Ways of Looking at a Blackbird (I–IV)
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Harmonium_(Stevens)/Thirteen_Ways_of_Looking_at_a_Blackbird ; Harmonium, Knopf, 1923; first published 1917)*
@@ -31883,7 +32191,7 @@ Are one.
 
 **Editorial Note:** Excerpt: sections I–IV of the thirteen-section poem (first published 1917, collected in Harmonium, 1923). The Roman numerals are counted as lines.
 
-### 1274. The Listeners
+### 1288. The Listeners
 
 **Poet:** Walter de la Mare (1873–1956) · **Origin:** England · **Date:** 1912  
 *Source: Walter de la Mare, The Listeners and Other Poems (1912); text from en.wikisource.org/wiki/The_Listeners_(de_la_Mare) (after Untermeyer, Modern British Poetry, 1920)*
@@ -31911,7 +32219,7 @@ By the lonely Traveller's call.
 
 **Editorial Note:** Excerpt: the first 20 lines of the 36-line poem.
 
-### 1275. Anthem for Doomed Youth
+### 1289. Anthem for Doomed Youth
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918 (pub. 1920)  
 *Source: Public Domain (Wikisource / Poems by Wilfred Owen, 1920)*
@@ -31932,7 +32240,7 @@ The pallor of girls' brows shall be their pall;
 Their flowers the tenderness of patient minds,  
 And each slow dusk a drawing-down of blinds.
 
-### 1276. Arms and the Boy
+### 1290. Arms and the Boy
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918 (pub. 1920)  
 *Source: Public Domain (Wikisource / Poems by Wilfred Owen, 1920)*
@@ -31952,7 +32260,7 @@ There lurk no claws behind his fingers supple;
 And God will grow no talons at his heels,  
 Nor antlers through the thickness of his curls.
 
-### 1277. Disabled
+### 1291. Disabled
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1920  
 *Source: Wilfred Owen, Poems (1920); text from en.wikisource.org/wiki/Poems_by_Wilfred_Owen/Disabled*
@@ -31974,7 +32282,7 @@ All of them touch him like some queer disease.
 
 **Editorial Note:** Excerpt: the first two of the poem's stanzas (13 of 48 lines).
 
-### 1278. Dulce et Decorum est (Opening)
+### 1292. Dulce et Decorum est (Opening)
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918 (pub. 1920)  
 *Source: Public Domain (Wikisource / Poems by Wilfred Owen, 1920)*
@@ -32000,7 +32308,7 @@ He plunges at me, guttering, choking, drowning.
 
 **Editorial Note:** Opening 16 lines of Owen's 28-line World War I anti-war poem (published posthumously in 1920).
 
-### 1279. Exposure (Opening Stanzas)
+### 1293. Exposure (Opening Stanzas)
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918 (pub. 1920)  
 *Source: Public Domain (Wikisource / Poems by Wilfred Owen, 1920)*
@@ -32026,7 +32334,7 @@ Attacks once more in ranks on shivering ranks of gray,
 
 **Editorial Note:** Opening three stanzas (15 of 40 lines) of Owen's harrowing winter-trench lyric (1920).
 
-### 1280. Futility
+### 1294. Futility
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918 (pub. 1920)  
 *Source: Public Domain (Wikisource / Poems by Wilfred Owen, 1920)*
@@ -32047,7 +32355,7 @@ Was it for this the clay grew tall?
 —O what made fatuous sunbeams toil  
 To break earth's sleep at all?
 
-### 1281. Strange Meeting (Opening)
+### 1295. Strange Meeting (Opening)
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918 (pub. 1920)  
 *Source: Public Domain (Wikisource / Poems by Wilfred Owen, 1920)*
@@ -32073,7 +32381,7 @@ Which lies not calm in eyes, or braided hair,
 
 **Editorial Note:** Opening 18 lines of Owen's 44-line vision of two fallen soldiers meeting in the underworld (1920).
 
-### 1282. The Young Soldier
+### 1296. The Young Soldier
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918  
 *Source: Public Domain (PoetryDB)*
@@ -32093,7 +32401,7 @@ Faint as a (waning) myth,
 Faint, and exceeding small  
 On a boy's murdered mouth.
 
-### 1283. Winter Song
+### 1297. Winter Song
 
 **Poet:** Wilfred Owen (1893–1918) · **Origin:** England · **Date:** 1917–1918  
 *Source: Public Domain (PoetryDB)*
@@ -32110,7 +32418,7 @@ But they shall gleam with spiritual glinter,
 When paler beauty on your brows falls snowing,  
 And through those snows my looks shall be soft-going.
 
-### 1284. A Portrait in Greys
+### 1298. A Portrait in Greys
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32131,7 +32439,7 @@ be altogether taken up?
 I see myself  
 standing upon your shoulders touching
 
-### 1285. A Prelude
+### 1299. A Prelude
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32142,7 +32450,7 @@ green quartz veins bent through the wet shale;
 in these lie my pools left by the tide—  
 quiet, forgetting waves;
 
-### 1286. Apology
+### 1300. Apology
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32159,7 +32467,7 @@ day workers—
 old and experienced—  
 returning home at dusk
 
-### 1287. Appeal
+### 1301. Appeal
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32168,7 +32476,7 @@ You who are so mighty,
 crimson salamander,  
 hear me once more.
 
-### 1288. Ballet
+### 1302. Ballet
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32178,7 +32486,7 @@ great gold cross
 shining in the wind—  
 are you not weary
 
-### 1289. Canthara
+### 1303. Canthara
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32198,7 +32506,7 @@ tiled wall of the dingy bath-room,
 swished with ecstasy to  
 the familiar music of his old emotion.
 
-### 1290. Danse Russe
+### 1304. Danse Russe
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32216,7 +32524,7 @@ waving my shirt round my head
 and singing softly to myself:  
 “I am lonely, lonely.
 
-### 1291. El Hombre
+### 1305. El Hombre
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32227,7 +32535,7 @@ you give me ancient star:
 Shine alone in the sunrise  
 toward which you lend no part!
 
-### 1292. Gulls
+### 1306. Gulls
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Al Que Quiere!, 1917)*
@@ -32250,7 +32558,7 @@ the strange birds, have you not, that
 sometimes  
 rest upon our river in winter?
 
-### 1293. History
+### 1307. History
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Al Que Quiere!, 1917)*
@@ -32278,7 +32586,7 @@ stomach; delicately veined basins
 of agate, cracked and discolored and  
 the stink of stale urine!
 
-### 1294. In Harbor
+### 1308. In Harbor
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Al Que Quiere!, 1917)*
@@ -32296,7 +32604,7 @@ morning—
 There is always the morning in which to  
 remember it all!
 
-### 1295. Invitation
+### 1309. Invitation
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Al Que Quiere!, 1917)*
@@ -32321,7 +32629,7 @@ to laugh.
 Come on,  
 take a walk with me.
 
-### 1296. Libertad! Igualdad! Fraternidad!
+### 1310. Libertad! Igualdad! Fraternidad!
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Al Que Quiere!, 1917)*
@@ -32342,7 +32650,7 @@ in horses or in rein holding.
 We sit hunched together brooding  
 our fate.
 
-### 1297. Love Song (1st)
+### 1311. Love Song (1st)
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917  
 *Source: Public Domain (Wikisource / Al Que Quiere!, 1917)*
@@ -32364,7 +32672,7 @@ show the white!
 Your moods are slow  
 the shedding of leaves
 
-### 1298. Pastoral (1st)
+### 1312. Pastoral (1st)
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32376,7 +32684,7 @@ Older now
 I walk back streets  
 admiring the houses
 
-### 1299. Spring and All
+### 1313. Spring and All
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Spring_and_All/Chapter_XIX ; Spring and All, Contact Publishing Co., 1923)*
@@ -32408,7 +32716,7 @@ the cold, familiar wind—
 
 **Editorial Note:** Excerpt: the opening 19 lines of the poem (section I of Chapter XIX in Spring and All, 1923; later titled "Spring and All"). The concluding stanzas ("Now the grass, tomorrow...") are omitted. Stanza breaks follow the 1923 text as transcribed.
 
-### 1300. The Great Figure
+### 1314. The Great Figure
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1917–1923  
 *Source: Public Domain (Wikisource / Al Que Quiere!, Sour Grapes, Spring and All)*
@@ -32428,7 +32736,7 @@ siren howls
 and wheels rumbling  
 through the dark city.
 
-### 1301. The Red Wheelbarrow
+### 1315. The Red Wheelbarrow
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1923  
 *Source: Public Domain (Wikisource, https://en.wikisource.org/wiki/Page:Spring_and_all_-_William_Carlos_Williams.djvu/80 ; Spring and All, Contact Publishing Co., 1923)*
@@ -32447,7 +32755,7 @@ chickens
 
 **Editorial Note:** Untitled poem XXII in Spring and All (1923); later titled "The Red Wheelbarrow".
 
-### 1302. Saying Good-bye to Cambridge Again
+### 1316. Saying Good-bye to Cambridge Again
 
 **Poet:** Xu Zhimo (1897–1931) · **Origin:** China · **Date:** 1928 · **Translation:** From Chinese by Cyril Birch  
 *Source: Fair-use excerpt from translation by Cyril Birch*
@@ -32468,7 +32776,7 @@ saying goodbye to the bright clouds in the western sky.
 
 *Translator's note: The stanza's music rests on the word "lightly" (qingqing), repeated three times, so I kept it at the head of three lines and let the rest of the language stay soft and simple.*
 
-### 1303. A Garment
+### 1317. A Garment
 
 **Poet:** Yosano Akiko (1878–1942) · **Origin:** Japan · **Date:** 1901 · **Translation:** From Japanese by Shio Sakanishi (1935)  
 *Source: Public Domain (Wikisource / Tangled Hair, trans. 1935)*
@@ -32492,7 +32800,7 @@ So, in the end, what am I supposed to do?
 
 *Translator's note: I use "kimono" rather than "garment" to keep the poem concrete; the point is the arithmetic of one thing among ten people, and the polite, exasperated tone of the speaker.*
 
-### 1304. A Man at the Back Door
+### 1318. A Man at the Back Door
 
 **Poet:** Yosano Akiko (1878–1942) · **Origin:** Japan · **Date:** 1901 · **Translation:** From Japanese by Shio Sakanishi (1935)  
 *Source: Public Domain (Wikisource / Tangled Hair, trans. 1935)*
@@ -32516,7 +32824,7 @@ he looks like Baudelaire, doesn't he?
 
 *Translator's note: The Japanese says calling him a beggar would be a waste of him, and I keep that sense of the speaker's amused generosity. The closing tag question renders her chatty, intimate sentence ending.*
 
-### 1305. A Mouse
+### 1319. A Mouse
 
 **Poet:** Yosano Akiko (1878–1942) · **Origin:** Japan · **Date:** 1901 · **Translation:** From Japanese by Shio Sakanishi (1935)  
 *Source: Public Domain (Wikisource / Tangled Hair, trans. 1935)*
@@ -32561,7 +32869,7 @@ to peek down at me now and then.
 
 *Translator's note: The poem moves from one mouse to a couple to "they", as the Japanese does. I keep its ending as a blessing on the mice rather than a complaint about them.*
 
-### 1306. Cool Evening
+### 1320. Cool Evening
 
 **Poet:** Yosano Akiko (1878–1942) · **Origin:** Japan · **Date:** 1901 · **Translation:** From Japanese by Shio Sakanishi (1935)  
 *Source: Public Domain (Wikisource / Tangled Hair, trans. 1935)*
@@ -32584,7 +32892,7 @@ and singing of autumn, clear and bright.
 
 *Translator's note: The sky is pictured as a theatre, with stars in the boxes and the moon on stage. Xi Shi was a legendary beauty of ancient China, a famous role for actors who played women.*
 
-### 1307. Man and Weeds
+### 1321. Man and Weeds
 
 **Poet:** Yosano Akiko (1878–1942) · **Origin:** Japan · **Date:** 1901 · **Translation:** From Japanese by Shio Sakanishi (1935)  
 *Source: Public Domain (Wikisource / Tangled Hair, trans. 1935)*
@@ -32608,7 +32916,7 @@ I don't know. People just go their own ways.
 
 *Translator's note: I use the same verb, "lean", for the grass and for people, as the Japanese does, so the contrast is between one direction and many. The speaker admits she does not know what is good or bad; she does not lecture.*
 
-### 1308. Mother's Soul
+### 1322. Mother's Soul
 
 **Poet:** Yosano Akiko (1878–1942) · **Origin:** Japan · **Date:** 1901 · **Translation:** From Japanese by Shio Sakanishi (1935)  
 *Source: Public Domain (Wikisource / Tangled Hair, trans. 1935)*
@@ -32663,7 +32971,7 @@ rather than keep canary chicks.
 
 ## Part VII: Mid-Twentieth Century to Contemporary (1931 – Present)
 
-### 1309. Dead Stars
+### 1323. Dead Stars
 
 **Poet:** Ada Limón (b. 1976) · **Origin:** United States · **Date:** 2018  
 *Source: Fair-use excerpt from The Carrying (Milkweed Editions, 2018)*
@@ -32676,7 +32984,7 @@ I am a hearth of spiders these days: a nest of trying.
 
 **Editorial Note:** Fair-use excerpt (opening 5 lines of 34) from The Carrying (2018), opening a quiet suburban night walk that widens into an urgent ecological and cosmic plea.
 
-### 1310. An Atlas of the Difficult World — XIII (Excerpt)
+### 1324. An Atlas of the Difficult World — XIII (Excerpt)
 
 **Poet:** Adrienne Rich (1929–2012) · **Origin:** United States · **Date:** 1991  
 *Source: Fair-use excerpt from An Atlas of the Difficult World (W. W. Norton, 1991)*
@@ -32694,7 +33002,7 @@ speaks of flight but you cannot leave yet
 
 **Editorial Note:** Opening 10 lines of Section XIII ('Dedications') from Rich's 13-part long sequence An Atlas of the Difficult World (1991).
 
-### 1311. Diving into the Wreck
+### 1325. Diving into the Wreck
 
 **Poet:** Adrienne Rich (1929–2012) · **Origin:** United States · **Date:** 1973  
 *Source: Fair-use excerpt from Diving into the Wreck: Poems 1971–1972 (W. W. Norton, 1973)*
@@ -32707,7 +33015,7 @@ and the treasures that prevail.
 
 **Editorial Note:** Fair-use excerpt (5 lines from the 94-line poem) from Diving into the Wreck: Poems 1971–1972 (1973).
 
-### 1312. Planetarium (Opening)
+### 1326. Planetarium (Opening)
 
 **Poet:** Adrienne Rich (1929–2012) · **Origin:** United States · **Date:** 1968 (book 1971)  
 *Source: Fair-use excerpt from The Will to Change (W. W. Norton, 1971)*
@@ -32725,7 +33033,7 @@ like us
 
 **Editorial Note:** Opening 10 lines of Rich's tribute to astronomer Caroline Herschel from The Will to Change (1971).
 
-### 1313. Transcendental Etude
+### 1327. Transcendental Etude
 
 **Poet:** Adrienne Rich (1929–2012) · **Origin:** United States · **Date:** 1978  
 *Source: Fair-use excerpt from The Dream of a Common Language (W. W. Norton, 1978)*
@@ -32737,7 +33045,7 @@ a whole new poetry beginning here.
 
 **Editorial Note:** Fair-use excerpt (closing 4 lines from the ~130-line poem) from The Dream of a Common Language (1978).
 
-### 1314. Notebook of a Return to the Native Land
+### 1328. Notebook of a Return to the Native Land
 
 **Poet:** Aimé Césaire (1913–2008) · **Origin:** Martinique · **Date:** 1939 · **Translation:** From French by Clayton Eshleman and Annette Smith  
 *Source: Fair-use excerpt from Notebook of a Return to the Native Land (Wesleyan University Press, 2001); trans. Clayton Eshleman and Annette Smith*
@@ -32751,7 +33059,7 @@ it breaks through opaque prostration with its upright patience
 
 **Editorial Note:** Fair-use excerpt (6 lines from the book-length poem Cahier d'un retour au pays natal, first published in 1939 and revised in 1947/1956), defining Négritude in Clayton Eshleman and Annette Smith's translation.
 
-### 1315. Memorial: Axylus and Calesius
+### 1329. Memorial: Axylus and Calesius
 
 **Poet:** Alice Oswald (b. 1966) · **Origin:** England · **Date:** 2011  
 *Source: Fair-use excerpt from Memorial: An Excavation of the Iliad (Faber and Faber, 2011)*
@@ -32775,7 +33083,7 @@ In praise of her softness.
 
 **Editorial Note:** Fair-use excerpt (15 lines): soldier obituary and natural Homeric simile from Oswald's oral reimagining of the Iliad.
 
-### 1316. Howl — Part I (Opening)
+### 1330. Howl — Part I (Opening)
 
 **Poet:** Allen Ginsberg (1926–1997) · **Origin:** United States · **Date:** 1956  
 *Source: Fair-use excerpt from Howl and Other Poems (City Lights Books, 1956)*
@@ -32791,7 +33099,7 @@ floating across the tops of cities contemplating jazz,
 
 **Editorial Note:** Opening lines of Part I from Ginsberg's 110+ breath-line Beat landmark Howl (1956), wrapped to preserve readability.
 
-### 1317. Howl — Part II ("Moloch!")
+### 1331. Howl — Part II ("Moloch!")
 
 **Poet:** Allen Ginsberg (1926–1997) · **Origin:** United States · **Date:** 1956  
 *Source: Fair-use excerpt from Howl and Other Poems (City Lights Books, 1956)*
@@ -32806,7 +33114,7 @@ Moloch whose fingers are ten armies!
 
 **Editorial Note:** Brief fair-use excerpt from Part II of Howl (1956), indicting mechanized conformity under the figure of Moloch.
 
-### 1318. Kaddish — Part I (Opening)
+### 1332. Kaddish — Part I (Opening)
 
 **Poet:** Allen Ginsberg (1926–1997) · **Origin:** United States · **Date:** 1961  
 *Source: Fair-use excerpt from Kaddish and Other Poems (City Lights Books, 1961)*
@@ -32819,7 +33127,7 @@ blues-shout on the phonograph
 
 **Editorial Note:** Opening passage of Ginsberg's long elegy for his mother, Naomi Ginsberg, from Kaddish and Other Poems (1961).
 
-### 1319. The Hill We Climb
+### 1333. The Hill We Climb
 
 **Poet:** Amanda Gorman (b. 1998) · **Origin:** United States · **Date:** 2021  
 *Source: Fair-use excerpt from The Hill We Climb: An Inaugural Poem for the Country (Viking Books, 2021)*
@@ -32831,7 +33139,7 @@ If only we're brave enough to be it.
 
 **Editorial Note:** Fair-use excerpt (closing 4 lines) from Gorman's 2021 U.S. Presidential Inaugural poem, summoning civic courage, repair, and collective hope.
 
-### 1320. The Glass Essay (Opening)
+### 1334. The Glass Essay (Opening)
 
 **Poet:** Anne Carson (b. 1950) · **Origin:** Canada · **Date:** 1995  
 *Source: Fair-use excerpt from Glass, Irony and God (New Directions, 1995)*
@@ -32846,7 +33154,7 @@ His name was Law.
 
 **Editorial Note:** Opening 7 lines of Carson's long poem-essay 'The Glass Essay' (1995), weaving Emily Brontë into personal grief.
 
-### 1321. Her Kind
+### 1335. Her Kind
 
 **Poet:** Anne Sexton (1928–1974) · **Origin:** United States · **Date:** 1960  
 *Source: Fair-use excerpt from To Bedlam and Part Way Back (Houghton Mifflin, 1960)*
@@ -32860,7 +33168,7 @@ A woman like that is not a woman, quite.
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 21) from the opening septet of Sexton's signature poem in To Bedlam and Part Way Back (1960).
 
-### 1322. A Litany for Survival
+### 1336. A Litany for Survival
 
 **Poet:** Audre Lorde (1934–1992) · **Origin:** United States · **Date:** 1978  
 *Source: Fair-use excerpt from The Black Unicorn (W. W. Norton, 1978)*
@@ -32873,7 +33181,7 @@ the passing dreams of choice
 
 **Editorial Note:** Fair-use excerpt (lines 1–5 of 44) from the opening stanza of Lorde's poem in The Black Unicorn (1978).
 
-### 1323. Power
+### 1337. Power
 
 **Poet:** Audre Lorde (1934–1992) · **Origin:** United States · **Date:** 1978  
 *Source: Fair-use excerpt from The Black Unicorn (W. W. Norton, 1978)*
@@ -32885,7 +33193,7 @@ instead of your children.
 
 **Editorial Note:** Fair-use excerpt (stanza 1, lines 1–4 of ~45) from Lorde's poem in The Black Unicorn (1978).
 
-### 1324. Forgetfulness
+### 1338. Forgetfulness
 
 **Poet:** Billy Collins (b. 1941) · **Origin:** United States · **Date:** 1990  
 *Source: Fair-use excerpt from Questions About Angels (William Morrow, 1991)*
@@ -32898,7 +33206,7 @@ never even heard of,
 
 **Editorial Note:** Fair-use excerpt (opening 5 lines of 23) from Collins's droll meditation on aging and memory, first published in Poetry (1990) and collected in Questions About Angels (1991).
 
-### 1325. I, Maximus of Gloucester, to You (Opening)
+### 1339. I, Maximus of Gloucester, to You (Opening)
 
 **Poet:** Charles Olson (1910–1970) · **Origin:** United States · **Date:** 1953  
 *Source: Fair-use excerpt from The Maximus Poems (Jargon/Corinth, 1960)*
@@ -32911,7 +33219,7 @@ the present dance.
 
 **Editorial Note:** Opening five lines launching Olson's multi-volume epic The Maximus Poems.
 
-### 1326. The Lady's Not for Burning, Act II: On Laughter
+### 1340. The Lady's Not for Burning, Act II: On Laughter
 
 **Poet:** Christopher Fry (1907–2005) · **Origin:** England · **Date:** 1948  
 *Source: Fair-use excerpt from The Lady's Not for Burning (Oxford University Press, 1949), Act II*
@@ -32929,7 +33237,7 @@ The surest touch of genius in creation.
 
 **Editorial Note:** Fair-use excerpt (9 lines): Thomas Mendip and Jennet Jourdemayne's exchange on caddis-flies and laughter.
 
-### 1327. Citizen: An American Lyric (Opening)
+### 1341. Citizen: An American Lyric (Opening)
 
 **Poet:** Claudia Rankine (b. 1963) · **Origin:** Jamaica / United States · **Date:** 2014  
 *Source: Fair-use excerpt from Citizen: An American Lyric (Graywolf Press, 2014)*
@@ -32943,7 +33251,7 @@ the low, gray ceiling seems approachable.
 
 **Editorial Note:** Opening passage of Rankine's book-length prose-lyric Citizen (2014), examining racial microaggressions and memory.
 
-### 1328. Ars Poetica? (Opening)
+### 1342. Ars Poetica? (Opening)
 
 **Poet:** Czesław Miłosz (1911–2004) · **Origin:** Poland / Lithuania · **Date:** 1968 · **Translation:** From Polish by Czesław Miłosz and Lillian Vallee  
 *Source: Fair-use excerpt from Bells in Winter (Ecco Press, 1978)*
@@ -32960,7 +33268,7 @@ and stood in the light, lashing his tail.
 
 **Editorial Note:** Opening 9 lines of Miłosz's 45-line reflection on the limits and necessity of poetic form.
 
-### 1329. Campo dei Fiori
+### 1343. Campo dei Fiori
 
 **Poet:** Czesław Miłosz (1911–2004) · **Origin:** Poland / Lithuania · **Date:** 1945 · **Translation:** From Polish by Louis Iribarne and David Brooks  
 *Source: Fair-use excerpt from The Collected Poems 1931–1987 (Ecco Press, 1988); trans. Louis Iribarne and David Brooks*
@@ -32972,7 +33280,7 @@ and the wreckage of flowers.
 
 **Editorial Note:** Fair-use excerpt (lines 1–4 of 64) from Miłosz's 1943 Warsaw Ghetto Uprising poem juxtaposing Giordano Bruno's execution with wartime indifference, published in Ocalenie (1945) and translated by Louis Iribarne and David Brooks.
 
-### 1330. Pedro Rojas
+### 1344. Pedro Rojas
 
 **Poet:** César Vallejo (1892–1938) · **Origin:** Peru · **Date:** 1939 · **Translation:** From Spanish by Clayton Eshleman  
 *Source: Fair-use excerpt from The Complete Poetry of César Vallejo: A Bilingual Edition (University of California Press, 2007); trans. Clayton Eshleman*
@@ -32986,7 +33294,7 @@ father and more man, Pedro and his two deaths.
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 45) from Poem III of Vallejo's posthumous Spanish Civil War cycle España, aparta de mí este cáliz (1939), translated by Clayton Eshleman.
 
-### 1331. Omeros
+### 1345. Omeros
 
 **Poet:** Derek Walcott (1930–2017) · **Origin:** Saint Lucia · **Date:** 1990  
 *Source: Fair-use excerpt from Omeros (Farrar, Straus and Giroux, 1990)*
@@ -33000,7 +33308,7 @@ because they could see the axes in our own eyes."
 
 **Editorial Note:** Fair-use excerpt (Book One, Chapter I, lines 1–6) from Walcott's book-length epic Omeros (1990).
 
-### 1332. The Schooner Flight (Opening)
+### 1346. The Schooner Flight (Opening)
 
 **Poet:** Derek Walcott (1930–2017) · **Origin:** Saint Lucia · **Date:** 1979  
 *Source: Fair-use excerpt from The Star-Apple Kingdom (Farrar, Straus and Giroux, 1979)*
@@ -33020,7 +33328,7 @@ I pass me dry neighbor sweeping she yard
 
 **Editorial Note:** Opening 12 lines of Walcott's 430+ line Caribbean odyssey 'The Schooner Flight' (1979).
 
-### 1333. The Sea Is History
+### 1347. The Sea Is History
 
 **Poet:** Derek Walcott (1930–2017) · **Origin:** Saint Lucia · **Date:** 1979  
 *Source: Fair-use excerpt from The Star-Apple Kingdom (Farrar, Straus and Giroux, 1979)*
@@ -33034,7 +33342,7 @@ The sea is History.
 
 **Editorial Note:** Fair-use excerpt (opening 6 lines of ~92) from The Star-Apple Kingdom (1979).
 
-### 1334. And death shall have no dominion
+### 1348. And death shall have no dominion
 
 **Poet:** Dylan Thomas (1914–1953) · **Origin:** Wales · **Date:** 1933  
 *Source: Fair-use excerpt from Twenty-Five Poems (J. M. Dent, 1936)*
@@ -33047,7 +33355,7 @@ They shall have stars at elbow and foot;
 
 **Editorial Note:** Fair-use excerpt (lines 1–5 of 27) from Thomas's visionary three-stanza lyric on resurrection and the persistence of life, first published in New English Weekly (1933) and collected in Twenty-Five Poems (1936).
 
-### 1335. Do not go gentle into that good night (Opening)
+### 1349. Do not go gentle into that good night (Opening)
 
 **Poet:** Dylan Thomas (1914–1953) · **Origin:** Wales · **Date:** 1951  
 *Source: Fair-use excerpt from In Country Sleep (New Directions, 1952)*
@@ -33066,7 +33374,7 @@ Rage, rage against the dying of the light.
 
 **Editorial Note:** Opening three tercets (9 of 19 lines) of Thomas's celebrated villanelle addressed to his dying father.
 
-### 1336. Fern Hill
+### 1350. Fern Hill
 
 **Poet:** Dylan Thomas (1914–1953) · **Origin:** Wales · **Date:** 1945  
 *Source: Fair-use excerpt from Deaths and Entrances (J. M. Dent, 1946)*
@@ -33089,7 +33397,7 @@ Golden in the mercy of his means,
 
 **Editorial Note:** Opening 15 lines (out of 54) from Thomas's pastoral elegy on childhood in rural Wales.
 
-### 1337. Under Milk Wood: 'To begin at the beginning'
+### 1351. Under Milk Wood: 'To begin at the beginning'
 
 **Poet:** Dylan Thomas (1914–1953) · **Origin:** Wales · **Date:** 1954  
 *Source: Fair-use excerpt from Under Milk Wood: A Play for Voices (Dent / New Directions, 1954)*
@@ -33101,7 +33409,7 @@ limping invisible down to the sloeblack, slow, black, crowblack, fishingboat-bob
 
 **Editorial Note:** Fair-use excerpt (4 lines): the iconic opening of First Voice from Thomas's 'play for voices,' formatted across breath-units.
 
-### 1338. Outside History (Opening)
+### 1352. Outside History (Opening)
 
 **Poet:** Eavan Boland (1944–2020) · **Origin:** Ireland · **Date:** 1990  
 *Source: Fair-use excerpt from Outside History (Carcanet / W. W. Norton, 1990)*
@@ -33117,7 +33425,7 @@ outside history.
 
 **Editorial Note:** Opening 8 lines of the title sequence from Boland's Outside History (1990).
 
-### 1339. The Pomegranate
+### 1353. The Pomegranate
 
 **Poet:** Eavan Boland (1944–2020) · **Origin:** Ireland · **Date:** 1994  
 *Source: Fair-use excerpt from In a Time of Violence (Carcanet / W. W. Norton, 1994)*
@@ -33130,7 +33438,7 @@ Ceres and Persephone the names.
 
 **Editorial Note:** Fair-use excerpt (lines 1–5 of 53) from In a Time of Violence (1994).
 
-### 1340. At the Fishhouses
+### 1354. At the Fishhouses
 
 **Poet:** Elizabeth Bishop (1911–1979) · **Origin:** United States · **Date:** 1947  
 *Source: Fair-use excerpt from A Cold Spring (Houghton Mifflin, 1955)*
@@ -33144,7 +33452,7 @@ our knowledge is historical, flowing, and flown.
 
 **Editorial Note:** Fair-use excerpt (closing 6 lines of 83) from Bishop's meditation on the Nova Scotia coast and human knowledge, first published in The New Yorker (1947) and collected in A Cold Spring (1955).
 
-### 1341. One Art (Opening)
+### 1355. One Art (Opening)
 
 **Poet:** Elizabeth Bishop (1911–1979) · **Origin:** United States · **Date:** 1976  
 *Source: Fair-use excerpt from Geography III (Farrar, Straus and Giroux, 1976)*
@@ -33163,7 +33471,7 @@ to travel. None of these will bring disaster.
 
 **Editorial Note:** Opening three tercets (9 of 19 lines) of Bishop's villanelle on loss and mastery.
 
-### 1342. The Fish
+### 1356. The Fish
 
 **Poet:** Elizabeth Bishop (1911–1979) · **Origin:** United States · **Date:** 1946  
 *Source: Fair-use excerpt from North & South (Houghton Mifflin, 1946)*
@@ -33177,7 +33485,7 @@ He hadn’t fought at all.
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 76) from Bishop's closely observed narrative lyric describing a battered, ancient catch, published in North & South (1946).
 
-### 1343. The Moose (Closing)
+### 1357. The Moose (Closing)
 
 **Poet:** Elizabeth Bishop (1911–1979) · **Origin:** United States · **Date:** 1972  
 *Source: Fair-use excerpt from Geography III (Farrar, Straus and Giroux, 1976)*
@@ -33202,7 +33510,7 @@ smell of gasoline.
 
 **Editorial Note:** Closing 15 lines of Bishop's 168-line narrative lyric 'The Moose' (1972).
 
-### 1344. Blood Wedding, Act III: The Moon's Song ('White swan in the river')
+### 1358. Blood Wedding, Act III: The Moon's Song ('White swan in the river')
 
 **Poet:** Federico García Lorca (1898–1936) · **Origin:** Spain (Andalusia) · **Date:** 1933 · **Translation:** From Spanish by A. S. Kline  
 *Source: Fair-use excerpt from Blood Wedding (Bodas de sangre), Act III, Scene 1, translated by A. S. Kline*
@@ -33222,7 +33530,7 @@ that seeks blood's cry.
 
 **Editorial Note:** Fair-use excerpt (12 lines): opening of the Moon's surrealist monologue in the forest of Act III.
 
-### 1345. The Workman's Friend (From At Swim-Two-Birds)
+### 1359. The Workman's Friend (From At Swim-Two-Birds)
 
 **Poet:** Flann O'Brien (1911–1966) · **Origin:** Ireland · **Date:** 1939  
 *Source: Fair-use excerpt from At Swim-Two-Birds (Longmans, Green, 1939), 'The Workman's Friend'*
@@ -33244,7 +33552,7 @@ A pint of plain is your only man.
 
 **Editorial Note:** Fair-use excerpt (12 lines): opening three stanzas of Jem Casey's celebrated comic ballad inside O'Brien's metafictional novel.
 
-### 1346. Another Birth
+### 1360. Another Birth
 
 **Poet:** Forugh Farrokhzad (1934–1967) · **Origin:** Iran · **Date:** 1964 · **Translation:** From Persian by Sholeh Wolpé  
 *Source: Fair-use excerpt from Sin: Selected Poems of Forugh Farrokhzad (University of Arkansas Press, 2007); trans. Sholeh Wolpé*
@@ -33257,7 +33565,7 @@ and grafted you to water, fire, and trees.
 
 **Editorial Note:** Fair-use excerpt (lines 1–5 of ~70–80) from Tavallodi Digar, the landmark title poem of Farrokhzad's 1964 collection, translated by Sholeh Wolpé.
 
-### 1347. Sin
+### 1361. Sin
 
 **Poet:** Forugh Farrokhzad (1934–1967) · **Origin:** Iran · **Date:** 1956 · **Translation:** From Persian by Sholeh Wolpé  
 *Source: Fair-use excerpt from Sin: Selected Poems of Forugh Farrokhzad (University of Arkansas Press, 2007); trans. Sholeh Wolpé*
@@ -33269,7 +33577,7 @@ arms violent and ablaze.
 
 **Editorial Note:** Fair-use excerpt (lines 1–4 of 24) from Gonah, Farrokhzad's provocative six-quatrain lyric from Divar (The Wall, 1956), translated by Sholeh Wolpé.
 
-### 1348. Four Saints in Three Acts: 'Pigeons on the grass alas'
+### 1362. Four Saints in Three Acts: 'Pigeons on the grass alas'
 
 **Poet:** Gertrude Stein (1874–1946) · **Origin:** United States / France · **Date:** 1934  
 *Source: Fair-use excerpt from Four Saints in Three Acts: An Opera to Be Sung (Random House, 1934), Act III*
@@ -33283,7 +33591,7 @@ He had heard of a third and he asked about it it was a magpie in the sky.
 
 **Editorial Note:** Fair-use excerpt (6 lines): Saint Ignatius Loyola's vision aria from Act III of Stein and Virgil Thomson's opera.
 
-### 1349. The Anniad (Opening Stanza)
+### 1363. The Anniad (Opening Stanza)
 
 **Poet:** Gwendolyn Brooks (1917–2000) · **Origin:** United States · **Date:** 1949  
 *Source: Fair-use excerpt from Annie Allen (Harper & Brothers, 1949)*
@@ -33299,7 +33607,7 @@ What is ever and is not.
 
 **Editorial Note:** Opening 8-line stanza of Brooks's 43-stanza mock-epic 'The Anniad' from Pulitzer-winning Annie Allen (1949).
 
-### 1350. the mother
+### 1364. the mother
 
 **Poet:** Gwendolyn Brooks (1917–2000) · **Origin:** United States · **Date:** 1945  
 *Source: Fair-use excerpt from A Street in Bronzeville (Harper & Brothers, 1945)*
@@ -33311,7 +33619,7 @@ The singers and workers that never handled the air.
 
 **Editorial Note:** Fair-use excerpt (lines 1–4 of 32) from Brooks's dramatic monologue on grief and maternal memory, published in A Street in Bronzeville (1945).
 
-### 1351. The Sundays of Satin-Legs Smith
+### 1365. The Sundays of Satin-Legs Smith
 
 **Poet:** Gwendolyn Brooks (1917–2000) · **Origin:** United States · **Date:** 1945  
 *Source: Fair-use excerpt from A Street in Bronzeville (Harper & Brothers, 1945)*
@@ -33325,7 +33633,7 @@ He steps out regal, and discovers none.
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 150) from Brooks's portrait of a young Black Chicago dandy's Sunday rituals and constrained urban world, published in A Street in Bronzeville (1945).
 
-### 1352. Trilogy: The Walls Do Not Fall — I (Opening)
+### 1366. Trilogy: The Walls Do Not Fall — I (Opening)
 
 **Poet:** H.D. (Hilda Doolittle) (1886–1961) · **Origin:** United States / United Kingdom · **Date:** 1944  
 *Source: Fair-use excerpt from The Walls Do Not Fall (Oxford University Press, 1944)*
@@ -33345,7 +33653,7 @@ there as here, there are no doors:
 
 **Editorial Note:** Opening 12 lines of H.D.'s book-length wartime poem connecting the London Blitz to ancient Egyptian ruins.
 
-### 1353. Finnegans Wake: Opening Loop ('riverrun, past Eve and Adam's')
+### 1367. Finnegans Wake: Opening Loop ('riverrun, past Eve and Adam's')
 
 **Poet:** James Joyce (1882–1941) · **Origin:** Ireland / France · **Date:** 1939  
 *Source: Fair-use excerpt from Finnegans Wake (Faber and Faber, 1939), first & last lines*
@@ -33357,7 +33665,7 @@ back to Howth Castle and Environs.
 
 **Editorial Note:** Fair-use excerpt (4 lines): the famous circular ending-into-opening cadence linking Anna Livia Plurabelle to the Liffey.
 
-### 1354. Bullet Points
+### 1368. Bullet Points
 
 **Poet:** Jericho Brown (b. 1976) · **Origin:** United States · **Date:** 2019  
 *Source: Fair-use excerpt from The Tradition (Copper Canyon Press, 2019)*
@@ -33370,7 +33678,7 @@ I promise you, I will not do it
 
 **Editorial Note:** Fair-use excerpt (opening 5 lines of 33) from Brown's Pulitzer Prize-winning collection The Tradition (2019), a stark lyric litany bearing witness against anti-Black violence.
 
-### 1355. Self-Portrait in a Convex Mirror (Opening)
+### 1369. Self-Portrait in a Convex Mirror (Opening)
 
 **Poet:** John Ashbery (1927–2017) · **Origin:** United States · **Date:** 1975  
 *Source: Fair-use excerpt from Self-Portrait in a Convex Mirror (Viking, 1975)*
@@ -33389,7 +33697,7 @@ In a convex mirror, such as is used by barbers...
 
 **Editorial Note:** Opening 11 lines of Ashbery's 552-line meditation on Parmigianino's painting, awarded the Pulitzer Prize, National Book Award, and NBCC Award.
 
-### 1356. Dream Song 14 (Opening)
+### 1370. Dream Song 14 (Opening)
 
 **Poet:** John Berryman (1914–1972) · **Origin:** United States · **Date:** 1964  
 *Source: Fair-use excerpt from 77 Dream Songs (Farrar, Straus and Giroux, 1964)*
@@ -33409,7 +33717,7 @@ Henry bores me, with his plights & gripes
 
 **Editorial Note:** First two six-line stanzas (12 of 18 lines) of 'Dream Song 14' from Berryman's 385-poem Dream Songs cycle.
 
-### 1357. An American Sunrise
+### 1371. An American Sunrise
 
 **Poet:** Joy Harjo (b. 1951) · **Origin:** United States (Muscogee Creek Nation) · **Date:** 2019  
 *Source: Fair-use excerpt from An American Sunrise (W. W. Norton, 2019)*
@@ -33421,7 +33729,7 @@ Strike.
 
 **Editorial Note:** Fair-use excerpt (opening 4 lines of a 24-line golden shovel poem) from An American Sunrise (2019), built on the final words of Gwendolyn Brooks's 'We Real Cool.'
 
-### 1358. She Had Some Horses
+### 1372. She Had Some Horses
 
 **Poet:** Joy Harjo (b. 1951) · **Origin:** United States (Muscogee Creek Nation) · **Date:** 1983  
 *Source: Fair-use excerpt from She Had Some Horses (Thunder's Mouth Press, 1983)*
@@ -33434,7 +33742,7 @@ She had horses who were fur and teeth.
 
 **Editorial Note:** Fair-use excerpt (opening 5 lines of 42) from the title poem of Harjo's 1983 collection, using incantatory anaphora to evoke elemental survival and selfhood.
 
-### 1359. The Arrivants: Negus (Excerpt)
+### 1373. The Arrivants: Negus (Excerpt)
 
 **Poet:** Kamau Brathwaite (1930–2020) · **Origin:** Barbados · **Date:** 1969  
 *Source: Fair-use excerpt from Islands / The Arrivants (Oxford University Press, 1969)*
@@ -33454,7 +33762,7 @@ where is your kingdom of the Word?
 
 **Editorial Note:** Twelve-line excerpt from 'Negus' in Brathwaite's book-length Caribbean trilogy The Arrivants.
 
-### 1360. The Arrivants: Prelude (Opening)
+### 1374. The Arrivants: Prelude (Opening)
 
 **Poet:** Kamau Brathwaite (1930–2020) · **Origin:** Barbados · **Date:** 1967  
 *Source: Fair-use excerpt from Rights of Passage / The Arrivants (Oxford University Press, 1967)*
@@ -33476,7 +33784,7 @@ no screams
 
 **Editorial Note:** Opening 14 lines from 'Prelude' in Rights of Passage, launching Brathwaite's trilogy The Arrivants.
 
-### 1361. Let America Be America Again (Excerpt)
+### 1375. Let America Be America Again (Excerpt)
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1936  
 *Source: Fair-use excerpt from Esquire (July 1936) / A New Song (1938)*
@@ -33499,7 +33807,7 @@ I am the immigrant clutching the hope I seek—
 
 **Editorial Note:** Twelve-line excerpt from Hughes's 86-line Depression-era civic poem on democracy and the American Dream.
 
-### 1362. Theme for English B
+### 1376. Theme for English B
 
 **Poet:** Langston Hughes (1901–1967) · **Origin:** United States · **Date:** 1951  
 *Source: Fair-use excerpt from Montage of a Dream Deferred (Henry Holt, 1951)*
@@ -33512,7 +33820,7 @@ Then, it will be true.
 
 **Editorial Note:** Fair-use excerpt (lines 1–5 of 41) from Hughes's late dramatic monologue on race, education, and shared American identity, published in Montage of a Dream Deferred (1951).
 
-### 1363. Whereas (Excerpt)
+### 1377. Whereas (Excerpt)
 
 **Poet:** Layli Long Soldier (b. 1974) · **Origin:** United States (Oglala Lakota) · **Date:** 2017  
 *Source: Fair-use excerpt from Whereas (Graywolf Press, 2017)*
@@ -33526,7 +33834,7 @@ Would I teach her to be pieces?
 
 **Editorial Note:** Brief passage from the title sequence of Long Soldier's 2017 book-length response to the 2009 U.S. Congressional Apology Resolution.
 
-### 1364. Autumn Journal, Canto XVI ('Nightmare leaves fatigue')
+### 1378. Autumn Journal, Canto XVI ('Nightmare leaves fatigue')
 
 **Poet:** Louis MacNeice (1907–1963) · **Origin:** Northern Ireland / England · **Date:** 1939  
 *Source: Fair-use excerpt from Autumn Journal (Faber and Faber, 1939), Canto XVI*
@@ -33542,7 +33850,7 @@ Or find his motive sabotage their motives.
 
 **Editorial Note:** Fair-use excerpt (8 lines): opening stanza of Canto XVI reflecting on Ireland on the eve of the Second World War.
 
-### 1365. Mock Orange
+### 1379. Mock Orange
 
 **Poet:** Louise Glück (1943–2023) · **Origin:** United States · **Date:** 1985  
 *Source: Fair-use excerpt from The Triumph of Achilles (Ecco Press, 1985)*
@@ -33554,7 +33862,7 @@ I hate them.
 
 **Editorial Note:** Fair-use excerpt (opening 4 lines of 24) from The Triumph of Achilles (1985), exemplifying Glück's austere, declarative confrontations with desire and alienation.
 
-### 1366. The Wild Iris
+### 1380. The Wild Iris
 
 **Poet:** Louise Glück (1943–2023) · **Origin:** United States · **Date:** 1992  
 *Source: Fair-use excerpt from The Wild Iris (Ecco Press, 1992)*
@@ -33566,7 +33874,7 @@ I remember.
 
 **Editorial Note:** Fair-use excerpt (opening 4 lines of 24) from the Pulitzer Prize-winning collection The Wild Iris (1992), voiced by an iris emerging from winter dormancy.
 
-### 1367. at the cemetery, walnut grove plantation, south carolina, 1989
+### 1381. at the cemetery, walnut grove plantation, south carolina, 1989
 
 **Poet:** Lucille Clifton (1936–2010) · **Origin:** United States · **Date:** 1991  
 *Source: Fair-use excerpt from Quilting: Poems 1987–1990 (BOA Editions, 1991)*
@@ -33579,7 +33887,7 @@ tell me your names.
 
 **Editorial Note:** Fair-use excerpt (stanza 1, lines 1–5 of 34) from Quilting: Poems 1987–1990 (1991).
 
-### 1368. the lost baby poem
+### 1382. the lost baby poem
 
 **Poet:** Lucille Clifton (1936–2010) · **Origin:** United States · **Date:** 1972  
 *Source: Fair-use excerpt from Good News About the Earth (Random House, 1972)*
@@ -33593,7 +33901,7 @@ or being drowned
 
 **Editorial Note:** Fair-use excerpt (stanza 1, lines 1–6 of 20) from Good News About the Earth (1972).
 
-### 1369. Black Woman
+### 1383. Black Woman
 
 **Poet:** Léopold Sédar Senghor (1906–2001) · **Origin:** Senegal · **Date:** 1945 · **Translation:** From French by Melvin Dixon  
 *Source: Fair-use excerpt from Léopold Sédar Senghor: The Collected Poetry (University Press of Virginia, 1991); trans. Melvin Dixon*
@@ -33604,7 +33912,7 @@ In your shadow I have grown up; the gentleness of your hands was laid over my ey
 
 **Editorial Note:** Fair-use excerpt (lines 1–3 of 21–25) from Femme noire in Chants d'ombre (1945), a foundational Négritude praise poem translated by Melvin Dixon.
 
-### 1370. A State of Siege
+### 1384. A State of Siege
 
 **Poet:** Mahmoud Darwish (1941–2008) · **Origin:** Palestine · **Date:** 2002 · **Translation:** From Arabic by Fady Joudah  
 *Source: Fair-use excerpt from The Butterfly's Burden, trans. Fady Joudah (Copper Canyon Press, 2007)*
@@ -33617,7 +33925,7 @@ We cultivate hope.
 
 **Editorial Note:** Fair-use excerpt (opening 5 lines) from Darwish's book-length poetic sequence Halat Hisar (2002), written during the siege of Ramallah and translated by Fady Joudah.
 
-### 1371. Mural
+### 1385. Mural
 
 **Poet:** Mahmoud Darwish (1941–2008) · **Origin:** Palestine · **Date:** 2000 · **Translation:** From Arabic by Rema Hammami and John Berger  
 *Source: Fair-use excerpt from Mural, trans. Rema Hammami and John Berger (Verso, 2009)*
@@ -33629,7 +33937,7 @@ who will slowly drink me.
 
 **Editorial Note:** Fair-use excerpt (opening 4 lines) from Darwish's book-length poem Jidariyya (2000), composed after near-fatal heart surgery and translated by Rema Hammami and John Berger.
 
-### 1372. The Summer Day
+### 1386. The Summer Day
 
 **Poet:** Mary Oliver (1935–2019) · **Origin:** United States · **Date:** 1990  
 *Source: Fair-use excerpt from House of Light (Beacon Press, 1990)*
@@ -33641,7 +33949,7 @@ with your one wild and precious life?
 
 **Editorial Note:** Fair-use excerpt (closing lines 16–19 of 19) from House of Light (1990).
 
-### 1373. Wild Geese
+### 1387. Wild Geese
 
 **Poet:** Mary Oliver (1935–2019) · **Origin:** United States · **Date:** 1986  
 *Source: Fair-use excerpt from Dream Work (Atlantic Monthly Press, 1986)*
@@ -33654,7 +33962,7 @@ in the family of things.
 
 **Editorial Note:** Fair-use excerpt (closing lines 14–18 of 18) from Dream Work (1986).
 
-### 1374. Caged Bird
+### 1388. Caged Bird
 
 **Poet:** Maya Angelou (1928–2014) · **Origin:** United States · **Date:** 1983  
 *Source: Fair-use excerpt from Shaker, Why Don't You Sing? (Random House, 1983)*
@@ -33668,7 +33976,7 @@ in the orange sun rays
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 38) from Shaker, Why Don't You Sing? (1983).
 
-### 1375. On the Pulse of Morning (Opening)
+### 1389. On the Pulse of Morning (Opening)
 
 **Poet:** Maya Angelou (1928–2014) · **Origin:** United States · **Date:** 1993  
 *Source: Fair-use excerpt from On the Pulse of Morning (Random House, 1993)*
@@ -33688,7 +33996,7 @@ But seek no haven in my shadow.
 
 **Editorial Note:** Opening 12 lines of Angelou's 99-line 1993 U.S. presidential inaugural poem.
 
-### 1376. Still I Rise
+### 1390. Still I Rise
 
 **Poet:** Maya Angelou (1928–2014) · **Origin:** United States · **Date:** 1978  
 *Source: Fair-use excerpt from And Still I Rise (Random House, 1978)*
@@ -33700,7 +34008,7 @@ But still, like dust, I'll rise.
 
 **Editorial Note:** Fair-use excerpt (stanza 1, lines 1–4 of 43) from And Still I Rise (1978).
 
-### 1377. The Book of the Dead
+### 1391. The Book of the Dead
 
 **Poet:** Muriel Rukeyser (1913–1980) · **Origin:** United States · **Date:** 1938  
 *Source: Fair-use excerpt from U.S. 1 (Covici, Friede, 1938)*
@@ -33712,7 +34020,7 @@ reading the papers with morning inquiry.
 
 **Editorial Note:** Fair-use excerpt (opening 4 lines of Part I, "The Road") from Rukeyser's 20-part documentary poem investigating the Hawks Nest Tunnel silicosis disaster, published in U.S. 1 (1938).
 
-### 1378. Postcolonial Love Poem
+### 1392. Postcolonial Love Poem
 
 **Poet:** Natalie Diaz (b. 1978) · **Origin:** United States (Mojave / Gila River Indian Community) · **Date:** 2020  
 *Source: Fair-use excerpt from Postcolonial Love Poem (Graywolf Press, 2020)*
@@ -33724,7 +34032,7 @@ these ever-blooming wounds.
 
 **Editorial Note:** Fair-use excerpt (opening 4 lines of 24) from the title poem of Diaz's Pulitzer Prize-winning collection Postcolonial Love Poem (2020), braiding erotic intimacy with colonial history.
 
-### 1379. Incident
+### 1393. Incident
 
 **Poet:** Natasha Trethewey (b. 1966) · **Origin:** United States · **Date:** 2006  
 *Source: Fair-use excerpt from Native Guard (Houghton Mifflin, 2006)*
@@ -33736,7 +34044,7 @@ the charred grass now green again.
 
 **Editorial Note:** Fair-use excerpt (opening 4 lines of 23) from Trethewey's Pulitzer Prize-winning collection Native Guard (2006), using the repeating pantoum form to reckon with a childhood Klan cross-burning.
 
-### 1380. Someday I'll Love Ocean Vuong
+### 1394. Someday I'll Love Ocean Vuong
 
 **Poet:** Ocean Vuong (b. 1988) · **Origin:** Vietnam / United States · **Date:** 2016  
 *Source: Fair-use excerpt from Night Sky with Exit Wounds (Copper Canyon Press, 2016)*
@@ -33749,7 +34057,7 @@ your mother's shadow falls.
 
 **Editorial Note:** Fair-use excerpt (5 lines from a 55-line self-address) from Night Sky with Exit Wounds (2016), written after Frank O'Hara and Roger Reeves in tender reckoning with family and survival.
 
-### 1381. Sunstone
+### 1395. Sunstone
 
 **Poet:** Octavio Paz (1914–1998) · **Origin:** Mexico · **Date:** 1957 · **Translation:** From Spanish by Eliot Weinberger (1987)  
 *Source: Fair-use excerpt from The Collected Poems of Octavio Paz 1957–1987 (New Directions, 1987)*
@@ -33769,7 +34077,7 @@ like the flash of wings unfolding in the sky
 
 **Editorial Note:** Opening 12 lines of Paz's 584-line circular poem Piedra de sol (1957), modeled on the Aztec calendar stone.
 
-### 1382. Song of Lawino — "The Pumpkin in the Old Homestead"
+### 1396. Song of Lawino — "The Pumpkin in the Old Homestead"
 
 **Poet:** Okot p'Bitek (1931–1982) · **Origin:** Uganda · **Date:** 1966 · **Translation:** From Acoli by Okot p'Bitek (1966)  
 *Source: Fair-use excerpt from Song of Lawino (East African Publishing House, 1966)*
@@ -33785,7 +34093,7 @@ Must not be uprooted!
 
 **Editorial Note:** Eight-line refrain passage on cultural continuity from p'Bitek's book-length Song of Lawino (1966).
 
-### 1383. Song of Lawino — Chapter 1 (Excerpt)
+### 1397. Song of Lawino — Chapter 1 (Excerpt)
 
 **Poet:** Okot p'Bitek (1931–1982) · **Origin:** Uganda · **Date:** 1966 · **Translation:** From Acoli by Okot p'Bitek (1966)  
 *Source: Fair-use excerpt from Song of Lawino (East African Publishing House, 1966)*
@@ -33802,7 +34110,7 @@ In the deserted homestead.
 
 **Editorial Note:** Opening 9 lines of Lawino's dramatic monologue from p'Bitek's book-length Acoli/English epic Song of Lawino (1966).
 
-### 1384. Song of Lawino: Section 1 ('Husband, now you despise me')
+### 1398. Song of Lawino: Section 1 ('Husband, now you despise me')
 
 **Poet:** Okot p'Bitek (1931–1982) · **Origin:** Uganda · **Date:** 1966 · **Translation:** From Acholi by Okot p'Bitek  
 *Source: Fair-use excerpt from Song of Lawino (East African Publishing House, 1966), Section 1*
@@ -33819,7 +34127,7 @@ In the deserted homestead.
 
 **Editorial Note:** Fair-use excerpt (9 lines): opening dramatic lament of Lawino addressing her Westernized husband Ocol.
 
-### 1385. I Explain a Few Things (Opening)
+### 1399. I Explain a Few Things (Opening)
 
 **Poet:** Pablo Neruda (1904–1973) · **Origin:** Chile · **Date:** 1937 · **Translation:** From Spanish by Nathaniel Tarn  
 *Source: Fair-use excerpt from Selected Poems of Pablo Neruda (1972)*
@@ -33840,7 +34148,7 @@ a leather ocean.
 
 **Editorial Note:** Opening 12 lines of Neruda's 80-line Spanish Civil War testimony 'Explico algunas cosas' (1937).
 
-### 1386. The Heights of Macchu Picchu
+### 1400. The Heights of Macchu Picchu
 
 **Poet:** Pablo Neruda (1904–1973) · **Origin:** Chile · **Date:** 1945 · **Translation:** From Spanish by Nathaniel Tarn  
 *Source: Fair-use excerpt from The Heights of Macchu Picchu (Jonathan Cape / Farrar, Straus and Giroux, 1966); trans. Nathaniel Tarn*
@@ -33854,7 +34162,7 @@ grants us like a long-fingered moon.
 
 **Editorial Note:** Fair-use excerpt (opening 6 lines of Canto I from the 12-canto epic sequence Alturas de Macchu Picchu) written in 1945 and collected in Canto General (1950), translated by Nathaniel Tarn.
 
-### 1387. Walking Around
+### 1401. Walking Around
 
 **Poet:** Pablo Neruda (1904–1973) · **Origin:** Chile · **Date:** 1935 · **Translation:** From Spanish by Robert Bly  
 *Source: Fair-use excerpt from Neruda and Vallejo: Selected Poems (Beacon Press, 1971); trans. Robert Bly*
@@ -33867,7 +34175,7 @@ The smell of barbershops makes me break into hoarse sobs.
 
 **Editorial Note:** Fair-use excerpt (lines 1–5 of ~43–45) from Neruda's surrealist lament over modern urban alienation in Residencia en la tierra II (1935), in Robert Bly's English translation.
 
-### 1388. The Great Hunger: Section I Opening ('Clay is the word')
+### 1402. The Great Hunger: Section I Opening ('Clay is the word')
 
 **Poet:** Patrick Kavanagh (1904–1967) · **Origin:** Ireland (Monaghan) · **Date:** 1942  
 *Source: Fair-use excerpt from The Great Hunger (Cuala Press, 1942), Section I opening*
@@ -33879,7 +34187,7 @@ Maguire and his men.
 
 **Editorial Note:** Fair-use excerpt (4 lines): famous opening stanza of Kavanagh's fourteen-part anti-pastoral epic of rural Ireland.
 
-### 1389. Death Fugue
+### 1403. Death Fugue
 
 **Poet:** Paul Celan (1920–1970) · **Origin:** Bukovina (Romania) / France · **Date:** 1945 (pub. 1948) · **Translation:** From German by Michael Hamburger  
 *Source: Fair-use excerpt from Selected Poems and Prose of Paul Celan (W. W. Norton)*
@@ -33897,7 +34205,7 @@ in earth has them dig for a grave
 
 **Editorial Note:** Opening 10 lines of Celan's contrapuntal Holocaust elegy Todesfuge (1945/1948).
 
-### 1390. Tenebrae
+### 1404. Tenebrae
 
 **Poet:** Paul Celan (1920–1970) · **Origin:** Romania / France (German-language) · **Date:** 1959 · **Translation:** From German by Michael Hamburger  
 *Source: Fair-use excerpt from Poems of Paul Celan (Persea Books, 1988/2002); trans. Michael Hamburger*
@@ -33911,7 +34219,7 @@ your body, Lord.
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 22) from Celan's bleak liturgical inversion in Sprachgitter (1959), translated by Michael Hamburger.
 
-### 1391. High Windows (Opening)
+### 1405. High Windows (Opening)
 
 **Poet:** Philip Larkin (1922–1985) · **Origin:** England · **Date:** 1967 (book 1974)  
 *Source: Fair-use excerpt from High Windows (Faber and Faber, 1974)*
@@ -33931,7 +34239,7 @@ No God any more, or sweating in the dark
 
 **Editorial Note:** Opening three quatrains (12 of 20 lines) of Larkin's generational meditation 'High Windows' (1974).
 
-### 1392. The Whitsun Weddings (Opening)
+### 1406. The Whitsun Weddings (Opening)
 
 **Poet:** Philip Larkin (1922–1985) · **Origin:** England · **Date:** 1958 (book 1964)  
 *Source: Fair-use excerpt from The Whitsun Weddings (Faber and Faber, 1964)*
@@ -33949,7 +34257,7 @@ Where sky and Lincolnshire and water meet.
 
 **Editorial Note:** Opening 10-line stanza of Larkin's 80-line train-journey chronicle from The Whitsun Weddings (1964).
 
-### 1393. Parsley
+### 1407. Parsley
 
 **Poet:** Rita Dove (b. 1952) · **Origin:** United States · **Date:** 1983  
 *Source: Fair-use excerpt from Museum (Carnegie Mellon University Press, 1983)*
@@ -33963,7 +34271,7 @@ there is.
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 77) from the opening section of Museum (1983).
 
-### 1394. Middle Passage
+### 1408. Middle Passage
 
 **Poet:** Robert Hayden (1913–1980) · **Origin:** United States · **Date:** 1962  
 *Source: Fair-use excerpt from A Ballad of Remembrance (Paul Breman, 1962)*
@@ -33976,7 +34284,7 @@ Middle Passage: voyage through death to life upon these shores.
 
 **Editorial Note:** Fair-use excerpt (opening 5 lines of the 177-line historical sequence) from Hayden's polyphonic poem on the transatlantic slave trade and the Amistad rebellion, first published in 1945 and revised in A Ballad of Remembrance (1962).
 
-### 1395. Runagate Runagate
+### 1409. Runagate Runagate
 
 **Poet:** Robert Hayden (1913–1980) · **Origin:** United States · **Date:** 1962  
 *Source: Fair-use excerpt from Selected Poems (October House, 1966)*
@@ -33990,7 +34298,7 @@ and blackness ahead and when shall I reach that somewhere
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of ~60–65) from Hayden's urgent, multi-voiced tribute to Harriet Tubman and the Underground Railroad, published in 1962.
 
-### 1396. For the Union Dead (Opening)
+### 1410. For the Union Dead (Opening)
 
 **Poet:** Robert Lowell (1917–1977) · **Origin:** United States · **Date:** 1960  
 *Source: Fair-use excerpt from For the Union Dead (Farrar, Straus and Giroux, 1964)*
@@ -34009,7 +34317,7 @@ My hand draws back.
 
 **Editorial Note:** Opening 11 lines of Lowell's 68-line civic elegy contrasting Boston's urban renewal with Robert Gould Shaw's 54th Regiment monument.
 
-### 1397. Skunk Hour (Excerpt)
+### 1411. Skunk Hour (Excerpt)
 
 **Poet:** Robert Lowell (1917–1977) · **Origin:** United States · **Date:** 1959  
 *Source: Fair-use excerpt from Life Studies (Farrar, Straus and Cudahy, 1959)*
@@ -34029,7 +34337,7 @@ for a bite to eat.
 
 **Editorial Note:** Two pivotal six-line stanzas (12 of 48 lines) from 'Skunk Hour' in Lowell's landmark Life Studies (1959).
 
-### 1398. Waiting for Godot, Act II: 'All the dead voices'
+### 1412. Waiting for Godot, Act II: 'All the dead voices'
 
 **Poet:** Samuel Beckett (1906–1989) · **Origin:** Ireland / France · **Date:** 1953 / 1954 · **Translation:** From French by Samuel Beckett  
 *Source: Fair-use excerpt from Waiting for Godot, translated by the author (Grove Press, 1954), Act II*
@@ -34044,7 +34352,7 @@ ESTRAGON: Like leaves.
 
 **Editorial Note:** Fair-use excerpt (7 lines): stichomythic duet between Estragon and Vladimir in Act II.
 
-### 1399. Waiting for Godot, Act II: 'They give birth astride of a grave'
+### 1413. Waiting for Godot, Act II: 'They give birth astride of a grave'
 
 **Poet:** Samuel Beckett (1906–1989) · **Origin:** Ireland / France · **Date:** 1953 / 1954 · **Translation:** From French by Samuel Beckett  
 *Source: Fair-use excerpt from Waiting for Godot, translated by the author (Grove Press, 1954), Act II*
@@ -34056,7 +34364,7 @@ They give birth astride of a grave, the light gleams an instant, then it's night
 
 **Editorial Note:** Fair-use excerpt (4 lines): Pozzo's sudden metaphysical outburst on time and mortality.
 
-### 1400. What Is the Word ('folly seeing all this')
+### 1414. What Is the Word ('folly seeing all this')
 
 **Poet:** Samuel Beckett (1906–1989) · **Origin:** Ireland / France · **Date:** 1988 / 1989 · **Translation:** From French by Samuel Beckett  
 *Source: Fair-use excerpt from 'What is the Word' (Comment dire), translated by the author (1989)*
@@ -34072,7 +34380,7 @@ folly seeing all this this here —
 
 **Editorial Note:** Fair-use excerpt (8 lines) opening Samuel Beckett's final poem, dedicated to Joe Chaikin.
 
-### 1401. Clearances
+### 1415. Clearances
 
 **Poet:** Seamus Heaney (1939–2013) · **Origin:** Northern Ireland · **Date:** 1987  
 *Source: Fair-use excerpt from The Haw Lantern (Faber and Faber, 1987)*
@@ -34084,7 +34392,7 @@ Like solder weeping off the soldering iron:
 
 **Editorial Note:** Fair-use excerpt (Sonnet III, lines 1–4 of the 8-sonnet, 112-line sequence) from The Haw Lantern (1987).
 
-### 1402. Station Island — Section XII (Excerpt)
+### 1416. Station Island — Section XII (Excerpt)
 
 **Poet:** Seamus Heaney (1939–2013) · **Origin:** Northern Ireland · **Date:** 1984  
 *Source: Fair-use excerpt from Station Island (Faber and Faber, 1984)*
@@ -34104,7 +34412,7 @@ You've listened long enough. Now strike your note.'
 
 **Editorial Note:** Twelve lines from Section XII of Heaney's 12-part long poem 'Station Island', voicing the shade of James Joyce.
 
-### 1403. The Cure at Troy: 'Hope and History Rhyme'
+### 1417. The Cure at Troy: 'Hope and History Rhyme'
 
 **Poet:** Seamus Heaney (1939–2013) · **Origin:** Ireland (Northern Ireland) · **Date:** 1990  
 *Source: Fair-use excerpt from The Cure at Troy: A Version of Sophocles' Philoctetes (Faber and Faber, 1990)*
@@ -34124,7 +34432,7 @@ And hope and history rhyme.
 
 **Editorial Note:** Fair-use excerpt (14 lines): culminating choral passage from Heaney's adaptation of Sophocles' Philoctetes.
 
-### 1404. The Tollund Man
+### 1418. The Tollund Man
 
 **Poet:** Seamus Heaney (1939–2013) · **Origin:** Northern Ireland · **Date:** 1972  
 *Source: Fair-use excerpt from Wintering Out (Faber and Faber, 1972)*
@@ -34136,7 +34444,7 @@ His pointed skin cap.
 
 **Editorial Note:** Fair-use excerpt (stanza 1, lines 1–4 of 35) from Wintering Out (1972).
 
-### 1405. Ariel
+### 1419. Ariel
 
 **Poet:** Sylvia Plath (1932–1963) · **Origin:** United States · **Date:** 1965  
 *Source: Fair-use excerpt from Ariel (Faber & Faber / Harper & Row, 1965)*
@@ -34150,7 +34458,7 @@ Pivot of heels and knees!
 
 **Editorial Note:** Fair-use excerpt (lines 1–6 of 31) from the title poem of Plath's posthumous collection Ariel (1965), depicting an ecstatic dawn horseback ride.
 
-### 1406. Daddy
+### 1420. Daddy
 
 **Poet:** Sylvia Plath (1932–1963) · **Origin:** United States / United Kingdom · **Date:** 1962 (pub. 1965)  
 *Source: Fair-use excerpt from Ariel (Faber and Faber, 1965)*
@@ -34173,7 +34481,7 @@ Ach, du.
 
 **Editorial Note:** Opening three five-line stanzas (15 of 80 lines) of Plath's fierce confessional elegy from Ariel (1965).
 
-### 1407. Lady Lazarus (Excerpt)
+### 1421. Lady Lazarus (Excerpt)
 
 **Poet:** Sylvia Plath (1932–1963) · **Origin:** United States / United Kingdom · **Date:** 1962 (pub. 1965)  
 *Source: Fair-use excerpt from Ariel (Faber and Faber, 1965)*
@@ -34197,7 +34505,7 @@ That knocks me out.
 
 **Editorial Note:** Fourteen lines from the middle of Plath's 84-line dramatic monologue 'Lady Lazarus' (1965).
 
-### 1408. Four Quartets: Burnt Norton — I (Opening)
+### 1422. Four Quartets: Burnt Norton — I (Opening)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1936  
 *Source: Fair-use excerpt from Four Quartets (Harcourt, Brace, 1943)*
@@ -34210,7 +34518,7 @@ All time is unredeemable.
 
 **Editorial Note:** Opening five lines of 'Burnt Norton' (1936), the first poem of Eliot's ~900-line Four Quartets.
 
-### 1409. Four Quartets: East Coker — I (Opening)
+### 1423. Four Quartets: East Coker — I (Opening)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1940  
 *Source: Fair-use excerpt from Four Quartets (Harcourt, Brace, 1943)*
@@ -34231,7 +34539,7 @@ And to shake the tattered arras woven with a silent motto.
 
 **Editorial Note:** Opening 13 lines of 'East Coker' (1940), meditating on ancestral lineage, time, and decay in Four Quartets.
 
-### 1410. Four Quartets: Little Gidding — V (Excerpt)
+### 1424. Four Quartets: Little Gidding — V (Excerpt)
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / United Kingdom · **Date:** 1942  
 *Source: Fair-use excerpt from Four Quartets (Harcourt, Brace, 1943)*
@@ -34243,7 +34551,7 @@ And know the place for the first time.
 
 **Editorial Note:** Famous four-line passage from Part V of 'Little Gidding' (1942), concluding Eliot's Four Quartets.
 
-### 1411. Murder in the Cathedral, Part I: Opening Chorus
+### 1425. Murder in the Cathedral, Part I: Opening Chorus
 
 **Poet:** T. S. Eliot (1888–1965) · **Origin:** United States / England · **Date:** 1935  
 *Source: Fair-use excerpt from Murder in the Cathedral (Faber and Faber, 1935), Part I opening*
@@ -34261,7 +34569,7 @@ Towards the cathedral. We are forced to bear witness.
 
 **Editorial Note:** Fair-use excerpt (10 lines): opening lines spoken by the Chorus of the Women of Canterbury.
 
-### 1412. The Thought-Fox (Opening)
+### 1426. The Thought-Fox (Opening)
 
 **Poet:** Ted Hughes (1930–1998) · **Origin:** England · **Date:** 1957  
 *Source: Fair-use excerpt from The Hawk in the Rain (Faber and Faber, 1957)*
@@ -34281,7 +34589,7 @@ And again now, and now, and now.
 
 **Editorial Note:** Opening three stanzas (12 of 24 lines) of Hughes's signature poem on poetic inspiration.
 
-### 1413. In a Dark Time
+### 1427. In a Dark Time
 
 **Poet:** Theodore Roethke (1908–1963) · **Origin:** United States · **Date:** 1960  
 *Source: Fair-use excerpt from The Far Field (Doubleday, 1964)*
@@ -34293,7 +34601,7 @@ A lord of nature weeping to a tree.
 
 **Editorial Note:** Fair-use excerpt (lines 1–4 of 24) from Roethke's four-stanza meditation on psychological crisis and spiritual illumination, published in The Sewanee Review (1960) and The Far Field (1964).
 
-### 1414. The Lost Son — I. The Flight (Opening)
+### 1428. The Lost Son — I. The Flight (Opening)
 
 **Poet:** Theodore Roethke (1908–1963) · **Origin:** United States · **Date:** 1948  
 *Source: Fair-use excerpt from The Lost Son and Other Poems (Doubleday, 1948)*
@@ -34311,7 +34619,7 @@ Worm, be with me.
 
 **Editorial Note:** Opening 10 lines of Roethke's five-part long sequence 'The Lost Son' (1948).
 
-### 1415. v.: Opening Stanzas ('Next millennium you'll have to search quite hard')
+### 1429. v.: Opening Stanzas ('Next millennium you'll have to search quite hard')
 
 **Poet:** Tony Harrison (b. 1937) · **Origin:** England (Leeds) · **Date:** 1985  
 *Source: Fair-use excerpt from v. (Bloodaxe Books, 1985), Stanzas 1–2*
@@ -34332,7 +34640,7 @@ shored slack, crushed shale, smashed prop.
 
 **Editorial Note:** Fair-use excerpt (12 lines): opening two quatrains-and-octave set in Beeston Cemetery, Leeds.
 
-### 1416. My God, It's Full of Stars
+### 1430. My God, It's Full of Stars
 
 **Poet:** Tracy K. Smith (b. 1972) · **Origin:** United States · **Date:** 2011  
 *Source: Fair-use excerpt from Life on Mars (Graywolf Press, 2011)*
@@ -34345,7 +34653,7 @@ So brutal and alive it seemed to comprehend us back.
 
 **Editorial Note:** Fair-use excerpt (closing 5 lines of a 5-section elegy) from Smith's Pulitzer Prize-winning collection Life on Mars (2011), linking her father's Hubble Telescope work to cosmic grief.
 
-### 1417. For the Time Being: 'Darkness and snow descend'
+### 1431. For the Time Being: 'Darkness and snow descend'
 
 **Poet:** W. H. Auden (1907–1973) · **Origin:** England / United States · **Date:** 1944  
 *Source: Fair-use excerpt from For the Time Being: A Christmas Oratorio (Random House, 1944), 'Advent'*
@@ -34360,7 +34668,7 @@ On all personality...
 
 **Editorial Note:** Fair-use excerpt (7 lines): opening chorus of Auden's dramatic Christmas oratorio.
 
-### 1418. In Memory of W. B. Yeats
+### 1432. In Memory of W. B. Yeats
 
 **Poet:** W. H. Auden (1907–1973) · **Origin:** England / United States · **Date:** 1939  
 *Source: Fair-use excerpt from Another Time (Random House, 1940)*
@@ -34382,7 +34690,7 @@ Locked and frozen in each eye.
 
 **Editorial Note:** Opening three quatrains (12 of 65 lines) of Part III of Auden's 1939 elegy for W. B. Yeats on the eve of World War II.
 
-### 1419. Musée des Beaux Arts
+### 1433. Musée des Beaux Arts
 
 **Poet:** W. H. Auden (1907–1973) · **Origin:** England / United States · **Date:** 1939  
 *Source: Fair-use excerpt from Another Time (Random House / Faber & Faber, 1940)*
@@ -34394,7 +34702,7 @@ While someone else is eating or opening a window or just walking dully along;
 
 **Editorial Note:** Fair-use excerpt (lines 1–4 of 21) from Auden's 1938–1939 meditation on Bruegel's Landscape with the Fall of Icarus and human indifference to suffering, collected in Another Time (1940).
 
-### 1420. September 1, 1939 (Opening Stanza)
+### 1434. September 1, 1939 (Opening Stanza)
 
 **Poet:** W. H. Auden (1907–1973) · **Origin:** England / United States · **Date:** 1939  
 *Source: Fair-use excerpt from Another Time (Random House, 1940)*
@@ -34413,7 +34721,7 @@ Offends the September night.
 
 **Editorial Note:** Opening 11-line stanza of Auden's nine-stanza, 99-line response to the outbreak of World War II.
 
-### 1421. The Shield of Achilles (Opening)
+### 1435. The Shield of Achilles (Opening)
 
 **Poet:** W. H. Auden (1907–1973) · **Origin:** England / United States · **Date:** 1952 (book 1955)  
 *Source: Fair-use excerpt from The Shield of Achilles (Random House, 1955)*
@@ -34434,7 +34742,7 @@ Yet, congregated on its blankness, stood
 
 **Editorial Note:** Opening 12 lines of Auden's 67-line modern inversion of Homer's Iliad Book XVIII.
 
-### 1422. The Auroras of Autumn
+### 1436. The Auroras of Autumn
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1948  
 *Source: Fair-use excerpt from The Auroras of Autumn (Alfred A. Knopf, 1950)*
@@ -34448,7 +34756,7 @@ Of everything he is. And he feels afraid.
 
 **Editorial Note:** Fair-use excerpt (closing 6 lines of Canto VI from the 240-line, ten-canto late sequence) meditating on mortality beneath the northern lights, first published in The Kenyon Review (1948) and The Auroras of Autumn (1950).
 
-### 1423. The Idea of Order at Key West (Closing)
+### 1437. The Idea of Order at Key West (Closing)
 
 **Poet:** Wallace Stevens (1879–1955) · **Origin:** United States · **Date:** 1934  
 *Source: Fair-use excerpt from Ideas of Order (Alcestis Press, 1935)*
@@ -34469,7 +34777,7 @@ In ghostlier demarcations, keener sounds.
 
 **Editorial Note:** Closing 13 lines of Stevens's 56-line ars poetica 'The Idea of Order at Key West' (1934).
 
-### 1424. The Descent (from Paterson, Book III)
+### 1438. The Descent (from Paterson, Book III)
 
 **Poet:** William Carlos Williams (1883–1963) · **Origin:** United States · **Date:** 1949  
 *Source: Fair-use excerpt from Paterson, Book Three (New Directions, 1949)*
@@ -34492,7 +34800,7 @@ of new kinds—
 
 **Editorial Note:** Opening 12 lines in Williams's triadic variable-foot measure from Book III of his book-length epic Paterson.
 
-### 1425. Nothing Twice
+### 1439. Nothing Twice
 
 **Poet:** Wisława Szymborska (1923–2012) · **Origin:** Poland · **Date:** 1957 · **Translation:** From Polish by Stanisław Barańczak and Clare Cavanagh  
 *Source: Fair-use excerpt from Poems, New and Collected: 1957–1997 (Harcourt, 1998); trans. Stanisław Barańczak and Clare Cavanagh*
@@ -34504,7 +34812,7 @@ and leave without the chance to practice.
 
 **Editorial Note:** Fair-use excerpt (lines 1–4 of 28) from Szymborska's seven-quatrain reflection on transience and uniqueness in Wołanie do Yeti (1957), translated by Stanisław Barańczak and Clare Cavanagh.
 
-### 1426. The Joy of Writing
+### 1440. The Joy of Writing
 
 **Poet:** Wisława Szymborska (1923–2012) · **Origin:** Poland · **Date:** 1967 · **Translation:** From Polish by Stanisław Barańczak and Clare Cavanagh  
 *Source: Fair-use excerpt from Poems, New and Collected: 1957–1997 (Harcourt, 1998); trans. Stanisław Barańczak and Clare Cavanagh*
@@ -34518,7 +34826,7 @@ Revenge of a mortal hand.
 
 **Editorial Note:** Fair-use excerpt (closing 6 lines of 30) from Radość pisania in Sto pociech (1967), reflecting on literary invention and mortality, translated by Stanisław Barańczak and Clare Cavanagh.
 
-### 1427. View with a Grain of Sand (Opening)
+### 1441. View with a Grain of Sand (Opening)
 
 **Poet:** Wisława Szymborska (1923–2012) · **Origin:** Poland · **Date:** 1976 · **Translation:** From Polish by Stanisław Barańczak and Clare Cavanagh  
 *Source: Fair-use excerpt from View with a Grain of Sand (Harcourt Brace, 1995)*
@@ -34535,7 +34843,7 @@ is only our experience, not its.
 
 **Editorial Note:** Opening 9 lines of Szymborska's 40-line philosophical lyric on human perception and nonhuman reality.
 
-### 1428. Death and the King's Horseman, Act I: The Not-I Bird
+### 1442. Death and the King's Horseman, Act I: The Not-I Bird
 
 **Poet:** Wole Soyinka (b. 1934) · **Origin:** Nigeria · **Date:** 1975  
 *Source: Fair-use excerpt from Death and the King's Horseman (Methuen, 1975), Act I*
@@ -34555,7 +34863,7 @@ Should fear to die.
 
 **Editorial Note:** Fair-use excerpt (12 lines): concluding lines of Elesin Oba's chant-story of the Not-I bird.
 
-### 1429. Gods Change, Prayers Are Here to Stay
+### 1443. Gods Change, Prayers Are Here to Stay
 
 **Poet:** Yehuda Amichai (1924–2000) · **Origin:** Israel · **Date:** 1998 · **Translation:** From Hebrew by Chana Bloch and Chana Kronfeld  
 *Source: Fair-use excerpt from Open Closed Open, trans. Chana Bloch and Chana Kronfeld (Harcourt, 2000)*
@@ -34569,7 +34877,7 @@ prayers are here to stay.
 
 **Editorial Note:** Fair-use excerpt (6 lines from a long multi-section sequence) from Open Closed Open (Hebrew 1998; English 2000), Amichai's final collection meditating on memory, language, and faith.
 
-### 1430. I Wasn't One of the Six Million: And What Is My Life Span?
+### 1444. I Wasn't One of the Six Million: And What Is My Life Span?
 
 **Poet:** Yehuda Amichai (1924–2000) · **Origin:** Israel · **Date:** 1998 · **Translation:** From Hebrew by Chana Bloch and Chana Kronfeld  
 *Source: Fair-use excerpt from Open Closed Open, trans. Chana Bloch and Chana Kronfeld (Harcourt, 2000)*
@@ -34582,7 +34890,7 @@ of becoming extinct.
 
 **Editorial Note:** Fair-use excerpt (opening 5 lines of a long multi-section sequence) from Open Closed Open (Hebrew 1998; English 2000), exploring survival, embodiment, and historical memory.
 
-### 1431. The Place Where We Are Right (Excerpt)
+### 1445. The Place Where We Are Right (Excerpt)
 
 **Poet:** Yehuda Amichai (1924–2000) · **Origin:** Israel · **Date:** 1968 · **Translation:** From Hebrew by Chana Bloch and Stephen Mitchell  
 *Source: Fair-use excerpt from The Selected Poetry of Yehuda Amichai (University of California Press, 1996)*
@@ -34601,386 +34909,390 @@ like a yard.
 
 ## Biographical Index of Poets
 
-- **A. E. Housman** (1859–1936; England) — English classical scholar and poet whose slim, crystalline volume A Shropshire Lad (1896) captures youth, mortality, and English pastoral stoicism. *Poems: #0563, #0564, #0565, #0566, #0567, #0568, #0569, #0570*
-- **Abū Nuwās** (c. 756–814; Iraq) — Major Abbasid poet of Persian and Arab descent in Baghdad, celebrated for transforming classical Arabic verse through his witty, rebellious wine songs (khamriyyāt) and urban lyricism. *Poems: #0122*
-- **Ada Limón** (b. 1976; United States) — Mexican-American poet and two-term U.S. Poet Laureate (2022–2025) celebrated for accessible, attentive lyrics grounded in the natural world, embodiment, and resilience. *Poems: #1309*
-- **Adelaide Crapsey** (1878–1914; United States) — American poet and prosodist who invented the English-language five-line cinquain (2-4-6-8-2 syllables), collected posthumously in Verse (1915). *Poems: #0908*
-- **Adrienne Rich** (1929–2012; United States) — American poet, essayist, and feminist theorist whose landmark collections transformed contemporary lyric verse through political clarity and self-examination. *Poems: #1310, #1311, #1312, #1313*
+- **A. E. Housman** (1859–1936; England) — English classical scholar and poet whose slim, crystalline volume A Shropshire Lad (1896) captures youth, mortality, and English pastoral stoicism. *Poems: #0571, #0572, #0573, #0574, #0575, #0576, #0577, #0578*
+- **Abū Nuwās** (c. 756–814; Iraq) — Major Abbasid poet of Persian and Arab descent in Baghdad, celebrated for transforming classical Arabic verse through his witty, rebellious wine songs (khamriyyāt) and urban lyricism. *Poems: #0128*
+- **Ada Limón** (b. 1976; United States) — Mexican-American poet and two-term U.S. Poet Laureate (2022–2025) celebrated for accessible, attentive lyrics grounded in the natural world, embodiment, and resilience. *Poems: #1323*
+- **Adelaide Crapsey** (1878–1914; United States) — American poet and prosodist who invented the English-language five-line cinquain (2-4-6-8-2 syllables), collected posthumously in Verse (1915). *Poems: #0922*
+- **Adrienne Rich** (1929–2012; United States) — American poet, essayist, and feminist theorist whose landmark collections transformed contemporary lyric verse through political clarity and self-examination. *Poems: #1324, #1325, #1326, #1327*
 - **Aeschylus** (c. 525–456 BCE; Ancient Greece (Athens)) — Early fifth-century BCE Athenian dramatist often called the father of tragedy, author of the Oresteia trilogy and Prometheus Bound. *Poems: #0001, #0002*
-- **Aimé Césaire** (1913–2008; Martinique) — Martinican poet, playwright, and statesman who co-founded the Négritude movement and forged a volcanic, Surrealist-inflected anticolonial poetics. *Poems: #1314*
-- **Akazome Emon, Sagami & Suō no Naishi** (11th c. CE; Japan) — Eleventh-century Heian women court poets whose verses appear across imperial anthologies and the Hyakunin Isshu. *Poems: #0123*
-- **Akka Mahadevi** (c. 1130–c. 1160; Karnataka, India) — Twelfth-century Kannada poet and Virashaiva mystic who renounced marriage and royal privilege to wander as a sky-clad devotee of Shiva, addressed as the 'Lord white as jasmine.' *Poems: #0124, #0125*
-- **Al-Khansāʾ** (c. 575–645; Arabia) — Pre-eminent pre-Islamic and early Islamic Arabian poetess of the Banū Sulaym, revered across Arabic literary history for her poignant elegies (rithāʾ) mourning her slain brothers Muʿāwiya and Ṣakhr. *Poems: #0126, #0127*
-- **Al-Mutanabbī** (915–965; Iraq / Syria) — Abbasid-era Arab poet born in Kufa, widely acclaimed as one of the greatest masters of classical Arabic verse for his soaring rhetoric, martial panegyrics to Sayf al-Dawla, and fierce pride in his art. *Poems: #0128*
+- **Aimé Césaire** (1913–2008; Martinique) — Martinican poet, playwright, and statesman who co-founded the Négritude movement and forged a volcanic, Surrealist-inflected anticolonial poetics. *Poems: #1328*
+- **Akazome Emon, Sagami & Suō no Naishi** (11th c. CE; Japan) — Eleventh-century Heian women court poets whose verses appear across imperial anthologies and the Hyakunin Isshu. *Poems: #0129*
+- **Akka Mahadevi** (c. 1130–c. 1160; Karnataka, India) — Twelfth-century Kannada poet and Virashaiva mystic who renounced marriage and royal privilege to wander as a sky-clad devotee of Shiva, addressed as the 'Lord white as jasmine.' *Poems: #0130, #0131*
+- **Al-Khansāʾ** (c. 575–645; Arabia) — Pre-eminent pre-Islamic and early Islamic Arabian poetess of the Banū Sulaym, revered across Arabic literary history for her poignant elegies (rithāʾ) mourning her slain brothers Muʿāwiya and Ṣakhr. *Poems: #0132, #0133*
+- **Al-Mutanabbī** (915–965; Iraq / Syria) — Abbasid-era Arab poet born in Kufa, widely acclaimed as one of the greatest masters of classical Arabic verse for his soaring rhetoric, martial panegyrics to Sayf al-Dawla, and fierce pride in his art. *Poems: #0134*
 - **Alcaeus** (c. 625–580 BCE; Ancient Greece (Lesbos)) — Archaic Greek lyric poet of Mytilene on the island of Lesbos, celebrated for his political allegories, drinking songs, and invention of the Alcaic stanza. *Poems: #0003, #0004*
-- **Alexander Blok** (1880–1921; Russia) — Leading poet of Russian Symbolism, whose lyric cycles and the revolutionary poem The Twelve made him the defining voice of the Silver Age. *Poems: #0909, #0910*
-- **Alexander Pope** (1688–1744; England) — Preeminent English poet and satirist of the Enlightenment, master of the heroic couplet, epigram, and Horatian verse. *Poems: #0444, #0445, #0446, #0447, #0448, #0449, #0450, #0451*
-- **Alexander Pushkin** (1799–1837; Russia) — Foundational Russian poet, playwright, and novelist of the Romantic era, widely regarded as the father of modern Russian literature. *Poems: #0571, #0572, #0573, #0574, #0575, #0576, #0577*
-- **Alfonsina Storni** (1892–1938; Argentina) — Swiss-born Argentine modernist and feminist poet celebrated for sharp psychological lyrics challenging patriarchal conventions in early twentieth-century Latin America. *Poems: #0911, #0912*
-- **Alfred, Lord Tennyson** (1809–1892; England) — Victorian Poet Laureate of the United Kingdom, acclaimed for musical prosody, elegiac depth, and Arthurian mythmaking. *Poems: #0578, #0579, #0580, #0581, #0582, #0583, #0584, #0585, #0586, #0587, #0588, #0589, #0590, #0591*
-- **Algernon Charles Swinburne** (1837–1909; England) — English poet and critic associated with the Pre-Raphaelites, celebrated for virtuosic rhythm and decadent lyricism. *Poems: #0592, #0593, #0594*
-- **Alice Oswald** (b. 1966; England) — British poet and T. S. Eliot Prize winner known for her elemental long poems Dart and Memorial: An Excavation of the Iliad. *Poems: #1315*
-- **Allen Ginsberg** (1926–1997; United States) — Leading American Beat poet whose ecstatic, Whitman-inspired breath-lines in Howl (1956) and Kaddish (1961) transformed post-war countercultural verse. *Poems: #1316, #1317, #1318*
-- **Amanda Gorman** (b. 1998; United States) — American poet and activist who served as the first National Youth Poet Laureate and became the youngest inaugural poet in U.S. history in 2021. *Poems: #1319*
-- **Amy Levy** (1861–1889; England) — Anglo-Jewish poet, novelist, and essayist, one of the first Jewish women at Cambridge, noted for urban London lyrics and feminist insight. *Poems: #0595, #0596, #0597, #0598, #0599, #0600*
-- **Amy Lowell** (1874–1925; United States) — Boston-born Imagist poet, critic, and posthumous 1926 Pulitzer Prize winner who championed free verse, polyphonic prose, and modern American poetry. *Poems: #0913, #0914, #0915, #0916, #0917, #0918, #0919, #0920, #0921*
+- **Alexander Blok** (1880–1921; Russia) — Leading poet of Russian Symbolism, whose lyric cycles and the revolutionary poem The Twelve made him the defining voice of the Silver Age. *Poems: #0923, #0924*
+- **Alexander Pope** (1688–1744; England) — Preeminent English poet and satirist of the Enlightenment, master of the heroic couplet, epigram, and Horatian verse. *Poems: #0452, #0453, #0454, #0455, #0456, #0457, #0458, #0459*
+- **Alexander Pushkin** (1799–1837; Russia) — Foundational Russian poet, playwright, and novelist of the Romantic era, widely regarded as the father of modern Russian literature. *Poems: #0579, #0580, #0581, #0582, #0583, #0584, #0585*
+- **Alfonsina Storni** (1892–1938; Argentina) — Swiss-born Argentine modernist and feminist poet celebrated for sharp psychological lyrics challenging patriarchal conventions in early twentieth-century Latin America. *Poems: #0925, #0926*
+- **Alfred, Lord Tennyson** (1809–1892; England) — Victorian Poet Laureate of the United Kingdom, acclaimed for musical prosody, elegiac depth, and Arthurian mythmaking. *Poems: #0586, #0587, #0588, #0589, #0590, #0591, #0592, #0593, #0594, #0595, #0596, #0597, #0598, #0599*
+- **Algernon Charles Swinburne** (1837–1909; England) — English poet and critic associated with the Pre-Raphaelites, celebrated for virtuosic rhythm and decadent lyricism. *Poems: #0600, #0601, #0602*
+- **Alice Oswald** (b. 1966; England) — British poet and T. S. Eliot Prize winner known for her elemental long poems Dart and Memorial: An Excavation of the Iliad. *Poems: #1329*
+- **Allen Ginsberg** (1926–1997; United States) — Leading American Beat poet whose ecstatic, Whitman-inspired breath-lines in Howl (1956) and Kaddish (1961) transformed post-war countercultural verse. *Poems: #1330, #1331, #1332*
+- **Amanda Gorman** (b. 1998; United States) — American poet and activist who served as the first National Youth Poet Laureate and became the youngest inaugural poet in U.S. history in 2021. *Poems: #1333*
+- **Amy Levy** (1861–1889; England) — Anglo-Jewish poet, novelist, and essayist, one of the first Jewish women at Cambridge, noted for urban London lyrics and feminist insight. *Poems: #0603, #0604, #0605, #0606, #0607, #0608*
+- **Amy Lowell** (1874–1925; United States) — Boston-born Imagist poet, critic, and posthumous 1926 Pulitzer Prize winner who championed free verse, polyphonic prose, and modern American poetry. *Poems: #0927, #0928, #0929, #0930, #0931, #0932, #0933, #0934, #0935*
 - **Anacreon** (c. 570–485 BCE; Ancient Greece (Teos)) — Archaic Greek lyric poet of Teos, famed throughout antiquity for witty, graceful songs of love, wine, revelry, and advancing age. *Poems: #0005*
 - **Anacreontea (Pseudo-Anacreon)** (c. 1st c. BCE – 6th c. CE; Ancient Greece) — Anonymous Hellenistic and Greco-Roman poets who composed lighthearted drinking and love lyrics in the meter and persona of Anacreon of Teos. *Poems: #0006, #0007*
-- **Andrew Marvell** (1621–1678; England) — English Metaphysical poet, satirist, and Member of Parliament whose posthumous Miscellaneous Poems (1681) fuses pastoral grace, philosophical wit, and political complexity. *Poems: #0274, #0275, #0276*
-- **Anna Akhmatova** (1889–1966; Russia) — Leading Russian Acmeist poet renowned for crystalline lyric restraint in her early love poems and stark moral witness during the Stalinist era. *Poems: #0922, #0923, #0924*
-- **Anna Laetitia Barbauld** (1743–1825; England) — English Dissenting poet, essayist, and educator celebrated for Poems (1773) and politically incisive, philosophically radiant verse. *Poems: #0452, #0453, #0454*
-- **Anne Bradstreet** (1612–1672; Colonial America) — English-born colonial poet who became the first published poet of North America, writing intimate domestic and spiritual lyrics. *Poems: #0277, #0278*
-- **Anne Brontë** (1820–1849; England) — English novelist and poet, youngest of the Brontë sisters, whose lyrics combine quiet religious faith with unvarnished emotional honesty. *Poems: #0601, #0602, #0603*
-- **Anne Carson** (b. 1950; Canada) — Canadian poet, essayist, and classicist celebrated for genre-defying verse-essays and translations from Ancient Greek. *Poems: #1320*
-- **Anne Finch, Countess of Winchilsea** (1661–1720; England) — English poet and courtier whose Miscellany Poems on Several Occasions (1713) offered pioneering nature lyrics and reflections on women's authorship. *Poems: #0455, #0456, #0457, #0458, #0459, #0460*
-- **Anne Killigrew** (1660–1685; England) — English Restoration poet and painter praised by John Dryden for her lyric grace before her death from smallpox at twenty-five. *Poems: #0279, #0280*
-- **Anne Sexton** (1928–1974; United States) — American Pulitzer Prize-winning confessional poet noted for candidly dramatizing mental illness, womanhood, and domestic alienation in tightly structured verse. *Poems: #1321*
+- **Andrew Marvell** (1621–1678; England) — English Metaphysical poet, satirist, and Member of Parliament whose posthumous Miscellaneous Poems (1681) fuses pastoral grace, philosophical wit, and political complexity. *Poems: #0282, #0283, #0284*
+- **Anna Akhmatova** (1889–1966; Russia) — Leading Russian Acmeist poet renowned for crystalline lyric restraint in her early love poems and stark moral witness during the Stalinist era. *Poems: #0936, #0937, #0938*
+- **Anna Laetitia Barbauld** (1743–1825; England) — English Dissenting poet, essayist, and educator celebrated for Poems (1773) and politically incisive, philosophically radiant verse. *Poems: #0460, #0461, #0462*
+- **Anne Bradstreet** (1612–1672; Colonial America) — English-born colonial poet who became the first published poet of North America, writing intimate domestic and spiritual lyrics. *Poems: #0285, #0286*
+- **Anne Brontë** (1820–1849; England) — English novelist and poet, youngest of the Brontë sisters, whose lyrics combine quiet religious faith with unvarnished emotional honesty. *Poems: #0609, #0610, #0611*
+- **Anne Carson** (b. 1950; Canada) — Canadian poet, essayist, and classicist celebrated for genre-defying verse-essays and translations from Ancient Greek. *Poems: #1334*
+- **Anne Finch, Countess of Winchilsea** (1661–1720; England) — English poet and courtier whose Miscellany Poems on Several Occasions (1713) offered pioneering nature lyrics and reflections on women's authorship. *Poems: #0463, #0464, #0465, #0466, #0467, #0468*
+- **Anne Killigrew** (1660–1685; England) — English Restoration poet and painter praised by John Dryden for her lyric grace before her death from smallpox at twenty-five. *Poems: #0287, #0288*
+- **Anne Sexton** (1928–1974; United States) — American Pulitzer Prize-winning confessional poet noted for candidly dramatizing mental illness, womanhood, and domestic alienation in tightly structured verse. *Poems: #1335*
 - **Anonymous (Ancient Egypt)** (c. 1300–1100 BCE; New Kingdom Egypt) — Anonymous New Kingdom Egyptian love poet whose secular lyrics, preserved on Ramesside papyri such as Papyrus Harris 500 and Chester Beatty I, celebrate longing, courtship, and gardens along the Nile. *Poems: #0008, #0009, #0010, #0011*
 - **Anonymous (Ancient Israel)** (c. 10th–5th c. BCE; Ancient Israel / Judah) — Anonymous Biblical Hebrew psalmist and lyric poet of ancient Israel and Judah, whose devotional and liturgical songs were preserved in the Hebrew Book of Psalms. *Poems: #0012, #0013, #0014, #0015, #0016, #0017, #0018, #0019, #0020*
 - **Anonymous (Han Dynasty)** (c. 2nd c. BCE – 2nd c. CE; Han Dynasty China) — Anonymous folk and literati poets of Han dynasty China whose 'Nineteen Old Poems' and Music Bureau (Yuefu) ballads shaped classical Chinese lyricism. *Poems: #0021, #0022, #0023, #0024, #0025, #0026, #0027, #0028*
-- **Anonymous (Middle English)** (c. 15th–early 16th century; England) — Anonymous English lyric poet whose brief four-line song survives with musical notation in the early Tudor manuscript Royal Appendix MS 58. *Poems: #0129, #0130, #0131, #0132*
-- **Anonymous (Old English)** (c. 8th–10th century; Anglo-Saxon England) — Anonymous Anglo-Saxon scop who composed Beowulf, the great Old English alliterative epic preserved in the tenth-century Nowell Codex. *Poems: #0133, #0134, #0135*
-- **Antonio Machado** (1875–1939; Spain) — Antonio Machado (1875–1939) was a Spanish poet of the Generation of '98 whose plain, meditative verse made him one of the most loved poets in Spanish. *Poems: #0925, #0926*
+- **Anonymous (Middle English)** (c. 15th–early 16th century; England) — Anonymous English lyric poet whose brief four-line song survives with musical notation in the early Tudor manuscript Royal Appendix MS 58. *Poems: #0135, #0136, #0137, #0138*
+- **Anonymous (Old English)** (c. 8th–10th century; Anglo-Saxon England) — Anonymous Anglo-Saxon scop who composed Beowulf, the great Old English alliterative epic preserved in the tenth-century Nowell Codex. *Poems: #0139, #0140, #0141*
+- **Antonio Machado** (1875–1939; Spain) — Antonio Machado (1875–1939) was a Spanish poet of the Generation of '98 whose plain, meditative verse made him one of the most loved poets in Spanish. *Poems: #0939, #0940*
 - **Anyte of Tegea** (fl. c. 300 BCE; Ancient Greece (Tegea, Arcadia)) — Anyte of Tegea in Arcadia was one of antiquity's most celebrated women poets, praised as "the female Homer" and credited with pioneering pastoral landscape and animal epitaphs in Greek epigram. *Poems: #0029*
-- **Aphra Behn** (1640–1689; England) — English Restoration playwright, poet, and novelist, one of the first Englishwomen to earn her living by writing, celebrated for her bold explorations of desire, agency, and wit. *Poems: #0281, #0282, #0283*
+- **Aphra Behn** (1640–1689; England) — English Restoration playwright, poet, and novelist, one of the first Englishwomen to earn her living by writing, celebrated for her bold explorations of desire, agency, and wit. *Poems: #0289, #0290, #0291*
 - **Archilochus** (c. 680–645 BCE; Ancient Greece (Paros)) — Early Greek soldier-poet of Paros, one of the founders of personal lyric and iambic verse, noted for unsentimental realism and stoic resilience. *Poems: #0030*
 - **Aristophanes** (c. 446–386 BCE; Ancient Greece (Athens)) — Master comic playwright of classical Athens whose eleven surviving comedies pair political satire with dazzling lyric choral verse. *Poems: #0031*
-- **Ariwara no Narihira & Heian Circle** (9th–10th c. CE; Japan) — Heian courtiers and waka masters whose romantic and nocturnal verses shaped The Tales of Ise and courtly sensibility. *Poems: #0136*
-- **Arthur Hugh Clough** (1819–1861; England) — English Victorian poet and educator, friend of Matthew Arnold, remembered for skeptical, resilient lyrics including 'Say Not the Struggle Nought Availeth.' *Poems: #0604*
-- **Arthur Rimbaud** (1854–1891; France) — Precocious French Symbolist poet whose visionary adolescence produced Illuminations and A Season in Hell before he abandoned literature at twenty-one. *Poems: #0605, #0606, #0607*
+- **Ariwara no Narihira & Heian Circle** (9th–10th c. CE; Japan) — Heian courtiers and waka masters whose romantic and nocturnal verses shaped The Tales of Ise and courtly sensibility. *Poems: #0142*
+- **Arthur Hugh Clough** (1819–1861; England) — English Victorian poet and educator, friend of Matthew Arnold, remembered for skeptical, resilient lyrics including 'Say Not the Struggle Nought Availeth.' *Poems: #0612*
+- **Arthur Rimbaud** (1854–1891; France) — Precocious French Symbolist poet whose visionary adolescence produced Illuminations and A Season in Hell before he abandoned literature at twenty-one. *Poems: #0613, #0614, #0615*
 - **Asclepiades and Palladas** (c. 3rd c. BCE / c. 4th c. CE; Ancient Greece / Roman Egypt) — Greek epigrammatists preserved in the Palatine Anthology: Asclepiades of Samos pioneered Hellenistic erotic epigram, while Palladas of Alexandria wrote bleak, mordant verse in late antiquity. *Poems: #0032*
-- **Audre Lorde** (1934–1992; United States) — Caribbean-American poet, essayist, and activist whose verse confronts racism, patriarchy, sexuality, and survival with incandescent moral urgency. *Poems: #1322, #1323*
+- **Audre Lorde** (1934–1992; United States) — Caribbean-American poet, essayist, and activist whose verse confronts racism, patriarchy, sexuality, and survival with incandescent moral urgency. *Poems: #1336, #1337*
 - **Babrius** (fl. c. 2nd century CE; Roman Greece) — Hellenized Roman-era poet who versified Aesop's fables in Greek choliambic verse. *Poems: #0033, #0034*
-- **Bai Juyi** (772–846 CE; Tang Dynasty China) — Prolific Tang poet and official renowned for lucid, accessible language addressing social injustice, friendship, and quiet retirement. *Poems: #0137, #0138, #0139, #0140, #0141, #0142, #0143, #0144, #0145, #0146*
-- **Ben Jonson** (1572–1637; England) — English playwright and poet, contemporary of Shakespeare and intellectual leader of the Cavalier 'Tribe of Ben,' noted for classical restraint and epigrammatic grace. *Poems: #0284, #0285, #0286, #0287, #0288*
-- **Bertolt Brecht** (1898–1956; Germany (Weimar Republic)) — German playwright, poet, and pioneer of Epic Theatre whose Mother Courage and The Threepenny Opera reshaped modern world drama. *Poems: #0927*
+- **Bai Juyi** (772–846 CE; Tang Dynasty China) — Prolific Tang poet and official renowned for lucid, accessible language addressing social injustice, friendship, and quiet retirement. *Poems: #0143, #0144, #0145, #0146, #0147, #0148, #0149, #0150, #0151, #0152*
+- **Ben Jonson** (1572–1637; England) — English playwright and poet, contemporary of Shakespeare and intellectual leader of the Cavalier 'Tribe of Ben,' noted for classical restraint and epigrammatic grace. *Poems: #0292, #0293, #0294, #0295, #0296*
+- **Bertolt Brecht** (1898–1956; Germany (Weimar Republic)) — German playwright, poet, and pioneer of Epic Theatre whose Mother Courage and The Threepenny Opera reshaped modern world drama. *Poems: #0941*
 - **Bhartrihari** (c. 5th c. CE; Ancient India) — Classical Sanskrit poet and philosopher celebrated for the Satakatraya (Three Hundred Verses), whose epigrams distill worldly wisdom, passion, and renunciation. *Poems: #0035, #0036*
-- **Billy Collins** (b. 1941; United States) — American poet who served two terms as U.S. Poet Laureate (2001–2003), known for conversational wit, everyday domestic subjects, and sudden surreal turns. *Poems: #1324*
-- **Boris Pasternak** (1890–1960; Russia) — Russian poet, translator and novelist, author of My Sister, Life and Doctor Zhivago, awarded the Nobel Prize in 1958. *Poems: #0928*
-- **Bunya no Asayasu, Harumichi & Sosei** (9th–10th c. CE; Japan) — Early Heian waka poets celebrated for delicate observations of autumn dew, mountain maples, and spring mist. *Poems: #0147*
-- **C. P. Cavafy** (1863–1933; Egypt (Alexandria) / Greece) — Greek poet of Alexandria, Egypt, whose understated, ironic historical and meditative lyrics made him one of the most influential modern European poets. *Poems: #0929, #0930, #0931*
+- **Billy Collins** (b. 1941; United States) — American poet who served two terms as U.S. Poet Laureate (2001–2003), known for conversational wit, everyday domestic subjects, and sudden surreal turns. *Poems: #1338*
+- **Boethius** (c. 477–524 CE; Ostrogothic Italy (Rome)) — Anicius Manlius Severinus Boethius was a Roman senator and philosopher who wrote The Consolation of Philosophy in prison before his execution under Theodoric. *Poems: #0153, #0154*
+- **Boris Pasternak** (1890–1960; Russia) — Russian poet, translator and novelist, author of My Sister, Life and Doctor Zhivago, awarded the Nobel Prize in 1958. *Poems: #0942*
+- **Bunya no Asayasu, Harumichi & Sosei** (9th–10th c. CE; Japan) — Early Heian waka poets celebrated for delicate observations of autumn dew, mountain maples, and spring mist. *Poems: #0155*
+- **C. P. Cavafy** (1863–1933; Egypt (Alexandria) / Greece) — Greek poet of Alexandria, Egypt, whose understated, ironic historical and meditative lyrics made him one of the most influential modern European poets. *Poems: #0943, #0944, #0945*
 - **Callimachus** (c. 310–240 BCE; Ancient Greece (Alexandria)) — Hellenistic scholar-poet of Cyrene and Alexandria who shaped the Library of Alexandria's catalog and championed concise, learned epigram and elegy. *Poems: #0037*
-- **Carl Sandburg** (1878–1967; United States) — Three-time Pulitzer Prize–winning American poet, biographer, and folklorist from Illinois, celebrated for Whitmanesque free verse capturing industrial Midwest life. *Poems: #0932, #0933, #0934, #0935, #0936, #0937, #0938, #0939, #0940, #0941, #0942, #0943, #0944, #0945, #0946*
+- **Carl Sandburg** (1878–1967; United States) — Three-time Pulitzer Prize–winning American poet, biographer, and folklorist from Illinois, celebrated for Whitmanesque free verse capturing industrial Midwest life. *Poems: #0946, #0947, #0948, #0949, #0950, #0951, #0952, #0953, #0954, #0955, #0956, #0957, #0958, #0959, #0960*
 - **Catullus** (c. 84–c. 54 BCE; Ancient Rome) — Gaius Valerius Catullus, Roman neoteric lyric poet born in Verona, famed for passionate love lyrics to Lesbia, barbed invectives, and deeply felt elegies. *Poems: #0038, #0039, #0040, #0041, #0042, #0043, #0044, #0045*
 - **Cempulappeyanirar** (c. 100 BCE – 300 CE; Ancient Tamilakam (South India)) — Classical Tamil Sangam poet known solely by the honorific name derived from Kuruntokai 40, meaning 'the poet of red earth and pouring rain.' *Poems: #0046*
-- **Cen Shen** (715–770 CE; Tang Dynasty China) — Tang poet and frontier administrator whose dramatic desert and snow imagery defined Tang borderland verse. *Poems: #0148, #0149*
-- **Chang Jian** (c. 708–765 CE; Tang Dynasty China) — High Tang poet remembered especially for serene mountain-temple verses praised across East Asia. *Poems: #0150*
-- **Charles Baudelaire** (1821–1867; France) — French poet, essayist, and art critic whose 1857 collection Les Fleurs du mal transformed modern lyric poetry and laid the foundations for Symbolism. *Poems: #0608, #0609, #0610, #0611, #0612, #0613*
-- **Charles Olson** (1910–1970; United States) — American modernist poet and theorist of 'Projective Verse,' rector of Black Mountain College and author of the epic Maximus Poems. *Poems: #1325*
-- **Charles Sorley** (1895–1915; Scotland) — Scottish poet killed at twenty at the Battle of Loos, admired for his unsentimental sonnet 'When you see millions of the mouthless dead.' *Poems: #0947*
-- **Charlotte Brontë** (1816–1855; England) — English novelist and poet, author of Jane Eyre, who initiated the publication of Poems by Currer, Ellis, and Acton Bell (1846). *Poems: #0614*
-- **Charlotte Mew** (1869–1928; England) — English poet admired by Thomas Hardy and Virginia Woolf for the stark psychological intensity and dramatic monologues of The Farmer's Bride (1916). *Poems: #0948, #0949*
-- **Charlotte Smith** (1749–1806; England) — English poet and novelist whose Elegiac Sonnets (1784) helped revive the English sonnet and shaped the Romantic movement. *Poems: #0461, #0462, #0463*
-- **Chikamatsu Monzaemon** (1653–1725; Japan (Osaka)) — Foremost dramatist of Edo-period Japan, famed for both historical plays and domestic tragedies written for the bunraku puppet theatre. *Poems: #0464*
-- **Christina Rossetti** (1830–1894; England) — English devotional, romantic, and children's poet associated with the Pre-Raphaelite circle, acclaimed for lyric purity and formal mastery. *Poems: #0615, #0616, #0617, #0618, #0619, #0620, #0621, #0622, #0623, #0624, #0625*
-- **Christine de Pizan** (1364–c. 1430; France) — Venetian-born French poet, court writer, and early feminist thinker, celebrated as Europe's first professional woman of letters. *Poems: #0151, #0152*
-- **Christopher Fry** (1907–2005; England) — English playwright who sparked a mid-century revival of poetic theatre with witty, verbally exuberant comedies such as The Lady's Not for Burning. *Poems: #1326*
-- **Christopher Marlowe** (1564–1593; England) — Elizabethan playwright and poet whose 'mighty line' transformed English drama and whose pastoral lyric 'The Passionate Shepherd' sparked generations of replies. *Poems: #0289, #0290, #0291*
-- **Classical Japanese Poets (Hyakunin Isshu)** (7th–9th c. CE; Japan) — Anthologized in Fujiwara no Teika's thirteenth-century Hyakunin Isshu, spanning early imperial voices including Emperor Tenji and Empress Jitō. *Poems: #0153*
-- **Classical Japanese Poets (Man'yōshū Circle)** (7th–8th c. CE; Japan) — Master poets of the Man'yōshū and early Heian court, including Kakinomoto no Hitomaro, Ōtomo no Yakamochi, and Abe no Nakamaro. *Poems: #0154*
-- **Claude McKay** (1889–1948; Jamaica / United States) — Jamaican-born writer and foundational figure of the Harlem Renaissance who forged militant protest sonnets and nostalgic island lyrics. *Poems: #0950, #0951, #0952, #0953, #0954, #0955, #0956, #0957, #0958, #0959, #0960, #0961, #0962, #0963, #0964, #0965, #0966, #0967, #0968, #0969*
-- **Claudia Rankine** (b. 1963; Jamaica / United States) — Jamaican-born American poet, playwright, and essayist whose book-length lyric Citizen (2014) won the National Book Critics Circle Award. *Poems: #1327*
-- **Cleanthes** (c. 331 – c. 232 BCE; Assos, Troad (worked in Athens)) — Stoic philosopher, successor to Zeno of Citium as head of the Stoa, whose Hymn to Zeus is the chief surviving Stoic poem. *Poems: #0047*
-- **Comtessa de Dia** (fl. late 12th century; Occitania (France)) — Provençal noblewoman and the most celebrated of the trobairitz (female troubadours), renowned for her candid cansos on love, longing, and betrayal. *Poems: #0155, #0156*
-- **Countee Cullen** (1903–1946; United States) — Leading Harlem Renaissance poet known for classical sonnet and quatrain forms examining Black identity, faith, and heritage. *Poems: #0970, #0971, #0972, #0973, #0974, #0975, #0976, #0977, #0978*
-- **Cui Hao** (c. 704–754 CE; Tang Dynasty China) — High Tang poet celebrated for 'Yellow Crane Tower,' considered one of the finest regulated verses of the Tang era. *Poems: #0157*
-- **Czesław Miłosz** (1911–2004; Poland / Lithuania) — Polish-Lithuanian Nobel laureate and essayist whose poetry bore witness to twentieth-century totalitarianism, exile, and historical memory. *Poems: #1328, #1329*
-- **César Vallejo** (1892–1938; Peru) — Peruvian avant-garde poet whose radical syntax and compassionate urgency forged a deeply human witness to poverty, exile, and the Spanish Civil War. *Poems: #0979, #1330*
-- **D. H. Lawrence** (1885–1930; England) — English novelist, poet, and essayist whose visceral lyrics and free verse explore childhood memory, nature's vitality, and modern industrial alienation. *Poems: #0980, #0981*
-- **Dante Alighieri** (1265–1321; Italy) — Florentine poet, philosopher, and political thinker whose La Vita Nuova and Divine Comedy shaped Italian literature and the European poetic tradition. *Poems: #0158, #0159, #0160, #0161, #0162, #0163, #0164, #0165*
-- **Dante Gabriel Rossetti** (1828–1882; England) — English poet, painter, and co-founder of the Pre-Raphaelite Brotherhood, celebrated for the sensuous, painterly sonnet sequence The House of Life. *Poems: #0626, #0627*
-- **Delmira Agustini** (1886–1914; Uruguay) — Pioneering Uruguayan Modernista poet whose daring, visionary explorations of female desire and eros transformed early twentieth-century Latin American lyric poetry. *Poems: #0982*
-- **Derek Walcott** (1930–2017; Saint Lucia) — Saint Lucian Nobel laureate poet and playwright whose lush, formally inventive verse bridges Caribbean experience and Western epic traditions. *Poems: #1331, #1332, #1333*
-- **Dorothy Parker** (1893–1967; United States) — Dorothy Parker (1893–1967) was an American poet, short-story writer and critic, a member of the Algonquin Round Table, whose first poetry collection, Enough Rope (1926), was a bestseller. *Poems: #0983, #0984*
-- **Du Fu** (712–770 CE; Tang Dynasty China) — Tang dynasty poet revered alongside Li Bai as China's 'poet-historian' for compassionate, technically exacting verse during the An Lushan Rebellion. *Poems: #0166, #0167, #0168, #0169, #0170, #0171, #0172*
-- **Du Mu** (803–852 CE; Tang Dynasty China) — Late Tang poet admired for concise, evocative quatrains on autumn landscapes, river towns, and historical memory. *Poems: #0173, #0174, #0175, #0176*
-- **Dylan Thomas** (1914–1953; Wales) — Welsh poet and broadcaster renowned for incandescent, musical, and mythically charged lyrics exploring birth, nature, and mortality. *Poems: #1334, #1335, #1336, #1337*
-- **E. E. Cummings** (1894–1962; United States) — American modernist poet, painter, and essayist famous for radical experiments in lowercase typography, fractured syntax, and playful yet tender lyricism. *Poems: #0985, #0986, #0987, #0988, #0989*
-- **Eavan Boland** (1944–2020; Ireland) — Irish poet and essayist whose lyric work reclaims domestic life, maternal memory, and women's voices within Irish history and myth. *Poems: #1338, #1339*
-- **Edgar Allan Poe** (1809–1849; United States) — American writer, poet, and critic whose musical, melancholic lyrics and Gothic aesthetics deeply shaped French Symbolism. *Poems: #0628, #0629, #0630, #0631, #0632, #0633, #0634, #0635, #0636, #0637, #0638*
-- **Edgar Lee Masters** (1868–1950; United States) — American poet and lawyer whose Spoon River Anthology (1915) revolutionized modern verse through stark, candid free-verse epitaphs spoken by small-town Midwestern ghosts. *Poems: #0990, #0991, #0992, #0993, #0994, #0995, #0996, #0997, #0998*
-- **Edmond Rostand** (1868–1918; France) — French poet and Neo-Romantic playwright whose heroic comedy in Alexandrine couplets, Cyrano de Bergerac (1897), won enduring world acclaim. *Poems: #0639*
-- **Edmund Spenser** (1552–1599; England) — English Renaissance poet best known for The Faerie Queene and his Amoretti sonnet sequence celebrating courtship and spiritual beauty. *Poems: #0292, #0293, #0294, #0295, #0296, #0297*
-- **Edna St. Vincent Millay** (1892–1950; United States) — Pulitzer Prize–winning American lyric poet and playwright celebrated for witty, rebellious Jazz Age verse and masterful sonnets. *Poems: #0999, #1000, #1001, #1002, #1003, #1004, #1005, #1006, #1007, #1008, #1009, #1010, #1011, #1012, #1013, #1014, #1015, #1016*
-- **Eduard Mörike** (1804–1875; Germany) — German Lutheran pastor, novelist, and lyric poet of the Swabian school whose finely wrought lyrics were famously set to music by Hugo Wolf. *Poems: #0640*
-- **Edward Thomas** (1878–1917; England / Wales) — Anglo-Welsh poet and prose writer encouraged into verse by Robert Frost; killed at the Battle of Arras in 1917. *Poems: #1017, #1018, #1019, #1020, #1021, #1022, #1023, #1024, #1025, #1026*
-- **Edwin Arlington Robinson** (1869–1935; United States) — Edwin Arlington Robinson (1869–1935) was an American poet from Gardiner, Maine, famed for his character sketches of small-town New England life, and winner of three Pulitzer Prizes for poetry. *Poems: #1027, #1028*
-- **Egill Skallagrímsson** (c. 904–995; Iceland) — Tenth-century Icelandic Viking warrior and master skaldic poet, central figure of Egils Saga and author of the profound elegy Sonatorrek. *Poems: #0177*
-- **Elias Lönnrot (Finnish Oral Tradition)** (1802–1884; Finland / Karelia) — Finnish and Karelian oral runo-singers whose mythological epics were collected and woven into The Kalevala by Elias Lönnrot in the nineteenth century. *Poems: #0178, #0179*
-- **Elinor Wylie** (1885–1928; United States) — American poet and novelist admired in the 1920s for chiseled, silvered lyric craftsmanship and ironic poise. *Poems: #1029, #1030, #1031, #1032, #1033, #1034*
-- **Elizabeth Barrett Browning** (1806–1861; England) — Victorian English poet celebrated across Britain and America for Sonnets from the Portuguese and politically engaged verse. *Poems: #0641, #0642, #0643, #0644, #0645, #0646, #0647, #0648, #0649, #0650, #0651, #0652*
-- **Elizabeth Bishop** (1911–1979; United States) — American poet and short-story writer admired for her precise visual observation, understated emotional depth, and mastery of formal and free verse. *Poems: #1340, #1341, #1342, #1343*
-- **Else Lasker-Schüler** (1869–1945; Germany) — Else Lasker-Schüler was a German-Jewish poet and playwright of the Expressionist generation who died in exile in Jerusalem. *Poems: #1035*
-- **Emily Brontë** (1818–1848; England) — English novelist and poet, author of Wuthering Heights, whose austere, passionate Gondal and philosophical lyrics endure as masterpieces of nineteenth-century verse. *Poems: #0653, #0654, #0655, #0656, #0657, #0658*
-- **Emily Dickinson** (1830–1886; United States) — Reclusive Amherst poet whose slant-rhymed, compressed lyrics transformed American poetry after their posthumous publication. *Poems: #0659, #0660, #0661, #0662, #0663, #0664, #0665, #0666, #0667, #0668, #0669, #0670, #0671, #0672, #0673, #0674, #0675, #0676, #0677, #0678*
-- **Emma Lazarus** (1849–1887; United States) — American Jewish poet, translator, and activist whose sonnet 'The New Colossus' (1883) is inscribed on the Statue of Liberty. *Poems: #0679, #0680, #0681, #0682*
-- **Emperor Wu of Han** (156–87 BCE; Han Dynasty China) — Liu Che, seventh emperor of the Han dynasty, whose 'Autumn Wind' lyric reflects on mortality amidst imperial splendor. *Poems: #0048*
-- **Enomoto Kikaku** (1661–1707; Japan) — Japanese Edo-period haikai poet (also known as Takarai Kikaku) and foremost disciple of Matsuo Bashō, celebrated for his urban wit, bold imagery, and founding of the Edo-za school. *Poems: #0298*
-- **Erinna** (fl. c. 4th century BCE; Ancient Greece (Telos)) — Erinna of Telos was an early Greek poet celebrated for her poignant hexameter lament The Distaff and three surviving epigrams in the Greek Anthology mourning her childhood friend Baucis and praising lifelike portraiture. *Poems: #0049*
-- **Ernest Dowson** (1867–1900; England) — English Decadent poet of the 1890s whose wistful lyrics bequeathed 'days of wine and roses' and 'gone with the wind' to English idiom. *Poems: #0683*
-- **Eugenio Montale** (1896–1981; Italy) — Eugenio Montale was a Genoese poet and critic, author of Ossi di seppia, and winner of the 1975 Nobel Prize in Literature. *Poems: #1036*
-- **Euripides** (c. 480–406 BCE; Ancient Greece (Athens)) — Classical Athenian playwright celebrated for psychological realism, fierce tragic heroines, and haunting choral odes in plays such as Medea and The Bacchae. *Poems: #0050, #0051*
-- **Ezra Pound** (1885–1972; United States / Europe) — Expatriate American poet and critic who spearheaded Imagism and Vorticism, transforming modern free verse and poetic translation. *Poems: #1037, #1038, #1039, #1040, #1041, #1042, #1043, #1044, #1045, #1046, #1047, #1048*
-- **Federico García Lorca** (1898–1936; Spain (Andalusia)) — Andalusian poet and playwright of Spain's Generation of '27 whose verse tragedies Blood Wedding and Yerma fused folk balladry with modernist surrealism. *Poems: #1049, #1050, #1051, #1344*
-- **Ferdowsi** (940–c. 1020; Persia (Tus, Khorasan)) — Persian poet who spent thirty years composing the Shahnameh ('Book of Kings'), preserving pre-Islamic Iranian myth and epic history in over 50,000 couplets. *Poems: #0180, #0181*
-- **Fernando Pessoa** (1888–1935; Portugal) — Portuguese modernist poet, writer, and critic of Lisbon who created dozens of autonomous literary heteronyms—most famously Alberto Caeiro, Ricardo Reis, and Álvaro de Campos. *Poems: #1052, #1053*
-- **Flann O'Brien** (1911–1966; Ireland) — Pseudonym of Irish novelist, playwright, and satirist Brian O'Nolan, author of At Swim-Two-Birds and The Third Policeman. *Poems: #1345*
-- **Forugh Farrokhzad** (1934–1967; Iran) — Pioneering Iranian modernist poet and filmmaker whose bold, intimate lyrics transformed contemporary Persian poetry by giving voice to female desire and autonomy. *Poems: #1346, #1347*
-- **Frances Ellen Watkins Harper** (1825–1911; United States) — Abolitionist, suffragist, lecturer, and pioneering African American poet and novelist whose accessible verse championed freedom and racial justice. *Poems: #0684, #0685, #0686, #0687, #0688*
-- **Francesco Petrarca (Petrarch)** (1304–1374; Italy) — Italian Renaissance humanist, scholar, and poet whose Canzoniere established the Petrarchan sonnet as a cornerstone of European lyric verse. *Poems: #0182, #0183, #0184*
-- **François Villon** (c. 1431–after 1463; France) — French late-medieval lyric poet famed for Le Testament and his poignant ballades on mortality, poverty, and lost beauty. *Poems: #0185*
-- **Friedrich Hölderlin** (1770–1843; Germany) — German lyric poet whose classical odes and late elegiac fragments fuse ancient Greek form with Romantic yearning and visionary intensity. *Poems: #0465, #0466*
-- **Friedrich Schiller** (1759–1805; Germany) — German poet, playwright, philosopher, and historian closely allied with Goethe in Weimar Classicism, celebrated for his philosophical lyrics, ballads, and epigrams on freedom and idealism. *Poems: #0467, #0468, #0469, #0470*
-- **Fu Xuan** (217–278 CE; Western Jin China) — Chinese scholar-official and poet of the Wei and Western Jin dynasties, noted for yuefu ballads and meditative verse. *Poems: #0052*
-- **Fujiwara no Teika, Shunzei & Princess Shikishi** (12th–13th c. CE; Japan) — Leading architects of the Shinkokinshū style, led by compiler Fujiwara no Teika and imperial princess-poet Princess Shikishi. *Poems: #0186*
-- **Fukuda Chiyo-ni** (1703–1775; Japan) — Celebrated eighteenth-century Japanese haiku master and Buddhist nun of Kaga Province, widely honored as the foremost woman poet of the Edo haikai tradition. *Poems: #0471, #0472, #0473, #0474*
-- **Fyodor Tyutchev** (1803–1873; Russia) — Russian diplomat and philosophical lyric poet admired by Symbolists for compressed meditations on cosmos, night, and human silence. *Poems: #0689*
-- **Gabriela Mistral** (1889–1957; Chile) — Chilean poet, educator, and diplomat (born Lucila Godoy Alcayaga) who in 1945 became the first Latin American author to win the Nobel Prize in Literature. *Poems: #1054, #1055, #1056*
-- **Gaspara Stampa** (1523–1554; Italy) — Italian Renaissance lyric poet and musician of Padua and Venice whose posthumous Rime (1554) broke Petrarchan convention with passionate, candid self-examination. *Poems: #0299, #0300*
-- **Geoffrey Chaucer** (c. 1340–1400; England) — English poet, civil servant, and diplomat, widely regarded as the father of English literature and author of The Canterbury Tales. *Poems: #0187, #0188, #0189*
-- **Georg Trakl** (1887–1914; Austria) — Georg Trakl was an Austrian Expressionist poet from Salzburg who died of a cocaine overdose in 1914 while serving as a medical officer in the First World War. *Poems: #1057, #1058*
-- **George Eliot** (1819–1880; England) — Pen name of Mary Ann Evans, major Victorian novelist, translator, and poet of moral sympathy. *Poems: #0690*
-- **George Herbert** (1593–1633; Wales / England) — Welsh-born English poet, orator, and Anglican priest whose posthumous collection The Temple (1633) exemplifies devotional Metaphysical lyric. *Poems: #0301, #0302, #0303, #0304, #0305, #0306, #0307, #0308*
-- **George Meredith** (1828–1909; England) — English Victorian novelist and poet best known in verse for Modern Love (1862), a sequence of sixteen-line sonnets anatomizing a failing marriage. *Poems: #0691, #0692, #0693*
-- **Georgia Douglas Johnson** (1880–1966; United States) — Poet, playwright, and host of Washington, D.C.'s Saturday Nighters literary salon, a vital woman voice of the Harlem Renaissance. *Poems: #1059, #1060, #1061*
-- **Gerard Manley Hopkins** (1844–1889; England) — English Jesuit priest and poet whose posthumously published 'sprung rhythm' and 'inscape' imagery anticipated twentieth-century modernism. *Poems: #0694, #0695, #0696, #0697, #0698, #0699, #0700, #0701, #0702, #0703, #0704, #0705, #0706*
-- **Gertrude Stein** (1874–1946; United States / France) — American modernist writer, librettist, and salon host in Paris whose Tender Buttons and Four Saints in Three Acts radicalized syntax, repetition, and sound. *Poems: #1348*
-- **Giacomo Leopardi** (1798–1837; Italy) — Italian poet, philologist, and philosopher whose Canti rank among the supreme lyrical and existential works of nineteenth-century Europe. *Poems: #0707*
-- **Giuseppe Ungaretti** (1888–1970; Italy) — Giuseppe Ungaretti was an Italian poet born in Alexandria, Egypt, whose spare trench poems of the First World War opened modern Italian poetry. *Poems: #1062*
-- **Guillaume Apollinaire** (1880–1918; France) — French poet, critic, and champion of Cubism and Surrealism (born Wilhelm Apollinaris de Kostrowitzky) whose Alcools (1913) and Calligrammes (1918) reshaped European avant-garde verse. *Poems: #1063, #1064*
-- **Gustavo Adolfo Bécquer** (1836–1870; Spain) — Spanish post-Romantic poet and writer whose intimate, musical Rimas profoundly influenced modern Hispanic poetry. *Poems: #0708*
-- **Gwendolyn Brooks** (1917–2000; United States) — American poet from Chicago who became the first Black author to win the Pulitzer Prize, uniting formal rigor with unflinching portraits of urban Black life. *Poems: #1349, #1350, #1351*
-- **Gérard de Nerval** (1808–1855; France) — French Romantic poet, prose stylist, and precursor to Symbolism and Surrealism whose esoteric sonnet sequence Les Chimères opens with 'El Desdichado'. *Poems: #0709*
-- **H.D. (Hilda Doolittle)** (1886–1961; United States / United Kingdom) — American-born modernist poet and novelist who moved to London and helped define the Imagist movement with crystalline, stark natural imagery and classical austerity. *Poems: #1065, #1066, #1067, #1068, #1069, #1352*
-- **Hafez** (c. 1315–1390; Persia (Shiraz)) — Fourteenth-century Persian lyric master of Shiraz whose Divan of ghazals fuses musical mastery, earthly beauty, and Sufi spiritual longing. *Poems: #0190, #0191, #0192, #0193, #0194, #0195, #0196, #0197*
-- **Hart Crane** (1899–1932; United States) — American modernist poet celebrated for visionary, densely metaphorical lyrics and his 1930 epic sequence The Bridge. *Poems: #1070, #1071, #1072*
-- **Heinrich Heine** (1797–1856; Germany) — German lyric poet, essayist, and satirist whose Buch der Lieder blended folk-song simplicity with Romantic longing and biting irony. *Poems: #0710, #0711, #0712*
-- **Helen Hunt Jackson** (1830–1885; United States) — American poet, novelist, and activist for Indigenous rights, championed as a lyricist by her Amherst contemporary Emily Dickinson. *Poems: #0713, #0714, #0715, #0716, #0717*
-- **Henrik Ibsen** (1828–1906; Norway) — Norwegian playwright who revolutionized European theatre, moving from sweeping dramatic poems like Brand and Peer Gynt to landmark realist prose plays. *Poems: #0718*
-- **Henry David Thoreau** (1817–1862; United States) — American Transcendentalist philosopher, naturalist, and poet whose spare nature verses complement Walden. *Poems: #0719, #0720, #0721*
-- **Henry Vaughan** (1621–1695; Wales) — Welsh-born Metaphysical poet and physician whose Silex Scintillans explores mystical light, childhood memory, and nature. *Poems: #0309*
-- **Henry Wadsworth Longfellow** (1807–1882; United States) — Beloved nineteenth-century American poet and Harvard scholar known for lyrical ballads, sonnets, and translations. *Poems: #0722, #0723, #0724, #0725, #0726*
-- **Hildegard of Bingen** (1098–1179; Germany) — German Benedictine abbess, mystic, visionary, polymath, and composer of the liturgical song cycle Symphonia armonie celestium revelationum. *Poems: #0198*
-- **Homer** (fl. c. 8th century BCE; Ancient Greece (Ionia)) — Ancient Greek epic poet traditionally credited with the Iliad and the Odyssey, the foundational oral epics of Western literature composed around the eighth century BCE. *Poems: #0053, #0054, #0055, #0056*
-- **Horace** (65–8 BCE; Ancient Rome) — Quintus Horatius Flaccus, leading Roman lyric poet of the Augustan age, famed for Odes blending Epicurean calm, friendship, and civic grace. *Poems: #0057, #0058, #0059, #0060, #0061, #0062, #0063, #0064, #0065, #0066*
-- **Hugo von Hofmannsthal** (1874–1929; Austria) — Hugo von Hofmannsthal was a Viennese poet, dramatist and librettist, a prodigy who wrote his best-known lyric poems as a teenager and young man. *Poems: #0727*
-- **Hwang Jini** (c. 1506–1567; Korea) — Sixteenth-century Joseon Korean poet and gisaeng of Songdo (Kaesong), celebrated as the foremost woman master of classical Korean sijo for her subtle wit, musicality, and meditations on love and time. *Poems: #0310, #0311*
-- **Ibn ʿArabī** (1165–1240; Al-Andalus / Syria) — Andalusian-born Sufi philosopher, mystic, and poet (al-Shaykh al-Akbar) whose Tarjumān al-Ashwāq ('The Interpreter of Desires') transforms classical Arabic love imagery into mystical allegory. *Poems: #0199, #0200*
-- **Ibycus** (c. 6th century BCE; Ancient Greece (Rhegium / Samos)) — Archaic Greek choral lyric poet from Rhegium in southern Italy who spent his career at the court of Polycrates on Samos, celebrated for passionate erotic imagery. *Poems: #0067*
-- **Isaac Rosenberg** (1890–1918; England) — English poet and painter of Jewish immigrant parentage, killed on the Western Front in 1918, whose compressed, original war poems were collected posthumously. *Poems: #1073*
-- **Isaac Watts** (1674–1748; England) — English Nonconformist minister and prolific hymnwriter who modernized English sacred lyric. *Poems: #0475, #0476, #0477, #0478*
-- **Ishikawa Takuboku** (1886–1912; Japan) — Pioneering Japanese Meiji-era poet who revolutionized traditional 31-syllable tanka by breaking lines into colloquial, diary-like reflections on poverty, alienation, and daily life. *Poems: #1074, #1075*
-- **Izumi Shikibu, Sei Shōnagon & Murasaki Shikibu** (c. 966–c. 1030 CE; Japan) — The three towering women writers of mid-Heian Japan, famed respectively for passionate tanka, The Pillow Book, and The Tale of Genji. *Poems: #0201*
-- **J. M. Synge** (1871–1909; Ireland) — Irish dramatist and poet of the Irish Literary Revival whose Riders to the Sea and The Playboy of the Western World distilled the speech and grief of the Aran Islands. *Poems: #1076, #1077*
-- **Jalal al-Din Rumi** (1207–1273; Persia / Anatolia) — Thirteenth-century Persian Sufi mystic, jurist, and poet born in Balkh and settled in Konya, celebrated for the Masnavi and the ecstatic lyric odes of the Divan-i Shams-i Tabrizi. *Poems: #0202, #0203, #0204, #0205, #0206, #0207, #0208, #0209, #0210*
-- **James Joyce** (1882–1941; Ireland) — Irish modernist writer whose lyric collections Chamber Music and Pomes Penyeach, alongside Ulysses and Finnegans Wake, reshaped twentieth-century musicality and narrative prose. *Poems: #1078, #1079, #1080, #1081, #1082, #1083, #1084, #1085, #1086, #1087, #1353*
-- **Jane Austen** (1775–1817; England) — English novelist famed for Pride and Prejudice and Emma, who also composed witty occasional and lyric poems. *Poems: #0728*
-- **Jean Racine** (1639–1699; France) — Master of French neoclassical tragedy whose Phèdre and Andromaque pair crystalline psychological torment with strict classical restraint. *Poems: #0312*
-- **Jean Toomer** (1894–1967; United States) — American poet and novelist whose genre-blending Harlem Renaissance masterwork Cane (1923) fuses Southern Black folk song with modernist lyric. *Poems: #1088, #1089, #1090, #1091, #1092, #1093*
-- **Jeong Cheol** (1536–1593; Korea) — Sixteenth-century Joseon Korean statesman and lyric poet (pen name Songgang), renowned alongside Yun Seondo as a preeminent master of both vernacular sijo and long-form gasa verse. *Poems: #0313*
-- **Jericho Brown** (b. 1976; United States) — American poet and Pulitzer Prize winner born in Shreveport, Louisiana, known for formal invention—including the 'duplex'—and unflinching meditations on race, queerness, and survival. *Poems: #1354*
-- **Joachim du Bellay** (c. 1522–1560; France) — French Renaissance poet and co-founder of La Pléiade, famed for his linguistic manifesto and for Les Regrets (1558), a bittersweet sonnet sequence of homesickness and satire composed in Rome. *Poems: #0314, #0315*
-- **Joanna Baillie** (1762–1851; Scotland) — Scottish poet and dramatist admired by Wordsworth and Scott for natural diction and vivid domestic and Scots-vernacular songs. *Poems: #0479, #0480*
-- **Johann Wolfgang von Goethe** (1749–1832; Germany) — German poet, playwright, novelist, and polymath whose lyrics—from Sturm und Drang folk-songs to Weimar Classicism—reshaped European literature. *Poems: #0481, #0482, #0483, #0484, #0485, #0486*
-- **John Ashbery** (1927–2017; United States) — Pulitzer Prize–winning American poet and central figure of the New York School, celebrated for fluid, associative meditations on art and consciousness. *Poems: #1355*
-- **John Berryman** (1914–1972; United States) — American poet and scholar celebrated for The Dream Songs, a 385-poem sequence blending vernacular blues, fractured syntax, and tragicomic persona. *Poems: #1356*
-- **John Clare** (1793–1864; England) — Northamptonshire agricultural laborer turned poet, revered for unflinching, intimate observation of English rural ecology and personal alienation. *Poems: #0729, #0730, #0731, #0732, #0733, #0734, #0735, #0736, #0737*
-- **John Donne** (1572–1631; England) — English poet, satirist, and Dean of St Paul's Cathedral, celebrated as the foremost figure of Metaphysical poetry for his intricate wit and spiritual intensity. *Poems: #0316, #0317, #0318, #0319, #0320, #0321, #0322, #0323, #0324, #0325, #0326, #0327*
-- **John Dryden** (1631–1700; England) — England's first official Poet Laureate, whose satires, odes, and translations shaped Neoclassical English prosody. *Poems: #0328*
-- **John Keats** (1795–1821; England) — Second-generation English Romantic poet whose odes, sonnets, and letters achieved extraordinary sensory richness before his death at twenty-five. *Poems: #0738, #0739, #0740, #0741, #0742, #0743, #0744, #0745, #0746, #0747, #0748*
-- **John Masefield** (1878–1967; England) — English poet and novelist, Poet Laureate from 1930 to 1967, best known for his sea poems and narrative verse. *Poems: #1094, #1095*
-- **John McCrae** (1872–1918; Canada) — Canadian physician, soldier, and poet who wrote 'In Flanders Fields' during the Second Battle of Ypres in 1915. *Poems: #1096*
-- **John Milton** (1608–1674; England) — English poet and polemicist, author of Paradise Lost, whose sonnets transformed the Italian form into an instrument of political and personal meditation. *Poems: #0329, #0330, #0331, #0332, #0333, #0334, #0335, #0336*
-- **John Webster** (c. 1580–c. 1634; England) — Jacobean dramatist renowned for the dark poetic intensity of The White Devil and The Duchess of Malfi. *Poems: #0337*
-- **John Wilmot, Earl of Rochester** (1647–1680; England) — English Restoration courtier, satirist, and lyricist known for sharp philosophical wit and skeptical verse. *Poems: #0338*
-- **Jonathan Swift** (1667–1745; Ireland) — Anglo-Irish satirist, essayist, and poet, Dean of St Patrick's Cathedral, famous for Gulliver's Travels and sharp, colloquial octosyllabic verse. *Poems: #0487, #0488*
-- **Joseph Addison** (1672–1719; England) — English essayist, poet, and statesman who co-founded The Spectator and achieved European fame with his blank-verse tragedy Cato. *Poems: #0489*
-- **José Martí** (1853–1895; Cuba) — Cuban poet, essayist, journalist, and independence hero whose Versos Sencillos (1891) helped inaugurate Spanish-American Modernismo. *Poems: #0749*
-- **Joy Harjo** (b. 1951; United States (Muscogee Creek Nation)) — Muscogee (Creek) Nation poet, musician, and author who served three terms as U.S. Poet Laureate (2019–2022), weaving Indigenous cosmology, jazz rhythms, and historical witness. *Poems: #1357, #1358*
-- **Joyce Kilmer** (1886–1918; United States) — American journalist and poet killed in World War I, widely remembered for his lyric 'Trees' (1913). *Poems: #1097, #1098, #1099*
-- **Jupiter Hammon** (1711–c. 1806; United States) — Enslaved African American poet of Long Island, New York, whose 1761 broadside 'An Evening Thought' made him the first published Black poet in North America. *Poems: #0490*
-- **Kabir** (c. 1440–1518; Varanasi, India) — Fifteenth-century Indian mystic poet and saint of Varanasi whose vernacular songs bridged Hindu Bhakti and Islamic Sufi devotion, rejecting caste hierarchy and empty ritualism. *Poems: #0211, #0212, #0213, #0214, #0215, #0216*
-- **Kahlil Gibran** (1883–1931; Lebanon / United States) — Lebanese-American writer, poet, and visual artist whose English prose-poetry classic The Prophet (1923) became one of the most widely translated spiritual works of the twentieth century. *Poems: #1100, #1101, #1102*
-- **Kalidasa** (c. 4th–5th c. CE; Ancient India) — Foremost Classical Sanskrit poet and dramatist of Gupta-era India, renowned for Shakuntala, The Cloud-Messenger (Meghaduta), and The Seasons (Ritusamhara). *Poems: #0068*
-- **Kamau Brathwaite** (1930–2020; Barbados) — Barbadian poet and historian who pioneered 'nation language' in Caribbean verse across his epic trilogy The Arrivants (1967–1969). *Poems: #1359, #1360*
-- **Kaniyan Pungundranar** (c. 100 BCE – 300 CE; Ancient Tamilakam (South India)) — Classical Tamil Sangam philosopher-poet whose Purananuru 192 ('To us all towns are one, all men our kin') stands as a landmark of universal humanism. *Poems: #0069*
-- **Katherine Philips** (1632–1664; Wales / England) — Anglo-Welsh poet known as 'the Matchless Orinda,' admired by contemporaries for her poems on female friendship and Cavalier royalism. *Poems: #0339*
-- **Kavarppendu** (c. 100 BCE – 300 CE; Ancient Tamilakam (South India)) — Classical Tamil Sangam woman poet celebrated for Purananuru 86, a terse heroic lyric comparing a mother's womb to a tiger's lair. *Poems: #0070*
-- **Ki no Tsurayuki & Kokinshū Circle** (c. 905 CE; Japan) — Chief compilers of the Kokin Wakashū (c. 905), who established the seasonal and aesthetic canons of classical Japanese waka. *Poems: #0217*
-- **Kobayashi Issa** (1763–1828; Japan) — Japanese haiku master of the late Edo period renowned for his deeply humane, tender, and wryly humorous verses celebrating small creatures, rural poverty, and personal grief. *Poems: #0491, #0492, #0493, #0494, #0495*
-- **Koshikibu no Naishi, Ise no Taifu & Horikawa** (11th–12th c. CE; Japan) — Acclaimed women poets of the Heian imperial court celebrated for wit, spontaneous repartee, and emotional clarity. *Poems: #0218*
-- **Kālidāsa** (fl. 4th–5th century CE; Classical India) — Classical Sanskrit poet and dramatist of the Gupta era, celebrated as India's foremost playwright and master of Meghaduta and Abhijnanashakuntalam. *Poems: #0071*
-- **Lady Mary Wortley Montagu** (1689–1762; England) — English aristocrat, essayist, traveler, and poet celebrated for sharp Augustan wit, her Turkish Embassy Letters, and satirical verse. *Poems: #0496, #0497, #0498, #0499*
-- **Lady Mary Wroth** (1587–c. 1651; England) — English Renaissance poet and prose writer, niece of Sir Philip Sidney, who authored Pamphilia to Amphilanthus (1621), the first known sonnet sequence written by an Englishwoman. *Poems: #0340, #0341*
-- **Lal Ded** (c. 1320–1392; Kashmir, India) — Fourteenth-century Kashmiri Shaivite yogini and mystic poet—revered across Hindu and Sufi traditions alike—whose terse vernacular vakhs remain foundational to Kashmiri literature. *Poems: #0219, #0220*
-- **Langston Hughes** (1901–1967; United States) — Central figure of the Harlem Renaissance and pioneer of jazz poetry, whose lyrics celebrate Black working-class life, resilience, and vernacular rhythm. *Poems: #1103, #1104, #1105, #1106, #1107, #1108, #1109, #1110, #1111, #1112, #1113, #1114, #1115, #1116, #1117, #1118, #1119, #1361, #1362*
-- **Laozi** (traditionally 6th century BCE; China (Zhou dynasty)) — Laozi is the semi-legendary Chinese sage traditionally credited as author of the Tao Te Ching and as an elder contemporary of Confucius, though modern scholars regard the text as a composite compiled in the Warring States period. *Poems: #0072, #0073, #0074, #0075*
-- **Layli Long Soldier** (b. 1974; United States (Oglala Lakota)) — Oglala Lakota poet, writer, and visual artist whose National Book Award–finalist Whereas (2017) interrogates legal language and Indigenous survival. *Poems: #1363*
-- **Lewis Carroll** (1832–1898; England) — Pen name of Charles Lutwidge Dodgson, English mathematician and author of Alice's Adventures in Wonderland and its sequel, famed for nonsense verse. *Poems: #0750*
-- **Li Bai** (701–762 CE; Tang Dynasty China) — Tang dynasty master poet celebrated for exuberant imagination, moonlit solitude, friendship, and Daoist transcendence. *Poems: #0221, #0222, #0223, #0224, #0225, #0226, #0227, #0228*
-- **Li Shangyin** (c. 813–858 CE; Tang Dynasty China) — Late Tang poet celebrated for enigmatic, jewel-like 'Untitled' poems of longing, memory, and political disillusion. *Poems: #0229, #0230*
-- **Liu Xijun** (fl. 105 BCE; Han Dynasty China) — Han princess sent in diplomatic marriage to the Wusun confederation in Central Asia, remembered for her homesick lament. *Poems: #0076*
-- **Lord Byron** (1788–1824; England / Scotland) — Flamboyant British Romantic poet and satirist whose brooding lyric persona and Mediterranean travels electrified nineteenth-century Europe. *Poems: #0751, #0752, #0753, #0754, #0755, #0756, #0757, #0758, #0759, #0760, #0761, #0762*
-- **Louis MacNeice** (1907–1963; Northern Ireland / England) — Belfast-born poet, classicist, and BBC radio dramatist whose Autumn Journal, 'Snow,' and verse plays bridge lucid formal craft and modern disillusion. *Poems: #1364*
-- **Louisa May Alcott** (1832–1888; United States) — American novelist and poet, author of Little Women, who also published earnest personal and abolitionist verse. *Poems: #0763*
-- **Louise Glück** (1943–2023; United States) — American Nobel laureate and former U.S. Poet Laureate (2003–2004) celebrated for stripped-down, mythically resonant lyrics examining grief, family, and mortality. *Poems: #1365, #1366*
-- **Louise Labé** (c. 1524–1566; France) — French Renaissance poet of Lyon, known as La Belle Cordière, whose 1555 Oeuvres—especially her sequence of twenty-four Petrarchan love sonnets—transformed female desire into bold vernacular lyric. *Poems: #0342, #0343, #0344, #0345*
-- **Lucille Clifton** (1936–2010; United States) — American poet and former Poet Laureate of Maryland praised for spare, uncapitalized lyrics of Black womanhood, family, grief, and endurance. *Poems: #1367, #1368*
-- **Lucretius** (c. 99–55 BCE; Ancient Rome) — Roman poet and Epicurean philosopher whose six-book didactic epic De Rerum Natura explains atomism and mortality in luminous Latin hexameters. *Poems: #0077*
-- **Ludovico Ariosto** (1474–1533; Italy (Ferrara)) — Italian Renaissance poet of the Este court at Ferrara, celebrated for his sparkling chivalric epic Orlando Furioso. *Poems: #0346*
-- **Luís de Camões** (c. 1524–1580; Portugal) — Soldier, traveler, and national poet of Portugal, author of the Renaissance maritime epic Os Lusíadas (1572). *Poems: #0347*
-- **Léopold Sédar Senghor** (1906–2001; Senegal) — Senegalese poet, cultural theorist, and first President of Senegal, who co-founded the Négritude movement celebrating African heritage and rhythmic lyricism. *Poems: #1369*
-- **Mahmoud Darwish** (1941–2008; Palestine) — Palestinian poet and prose writer widely regarded as Palestine's national poet, whose lyric sequences explore exile, memory, homeland, and endurance. *Poems: #1370, #1371*
-- **Marceline Desbordes-Valmore** (1786–1859; France) — French Romantic lyric poet admired by Baudelaire and Verlaine for the musical intimacy, tenderness, and emotional candor of her elegiac verse. *Poems: #0764, #0765*
-- **Marianne Moore** (1887–1972; United States) — Pulitzer Prize–winning American modernist poet celebrated for intricate syllabic stanzas, crisp observation, and witty ethical precision in Observations (1924). *Poems: #1120, #1121, #1122, #1123*
-- **Marina Tsvetaeva** (1892–1941; Russia) — Major Russian modernist poet of fierce rhythmic invention and emotional intensity whose life spanned revolution, Parisian exile, and tragic return to the Soviet Union. *Poems: #1124, #1125*
-- **Martial** (c. 38–104 CE; Ancient Rome) — Marcus Valerius Martialis, Hispania-born Roman poet of the Flavian era, celebrated as the supreme master of the concise, witty, and satirical Latin epigram. *Poems: #0078, #0079*
-- **Mary Elizabeth Coleridge** (1861–1907; England) — English poet and novelist, great-niece of Samuel Taylor Coleridge, admired for uncanny, compressed lyric miniatures. *Poems: #0766, #0767, #0768*
-- **Mary Oliver** (1935–2019; United States) — American Pulitzer Prize-winning poet revered for luminous, attentive lyrics on the natural world, solitude, and spiritual wonder. *Poems: #1372, #1373*
-- **Mary Robinson** (1757–1800; England) — English poet, novelist, and actress dubbed 'the English Sappho,' celebrated for her innovative sonnet sequence Sappho and Phaon (1796). *Poems: #0500, #0501, #0502, #0503, #0504, #0505*
-- **Masaoka Shiki** (1867–1902; Japan) — Meiji-era Japanese poet, critic, and reformer who revitalized traditional hokku into modern haiku through direct visual observation. *Poems: #0769*
-- **Matsuo Bashō** (1644–1694; Japan) — Japanese Edo-period master poet of haikai and renku whose spare, meditative seventeen-syllable hokku elevated haiku into an enduring art of nature, travel, and impermanence. *Poems: #0348, #0349, #0350, #0351, #0352, #0353, #0354, #0355*
-- **Matthew Arnold** (1822–1888; England) — English poet and cultural critic whose elegiac verse confronts modern religious doubt and historical transition. *Poems: #0770, #0771*
-- **Maya Angelou** (1928–2014; United States) — American poet, memoirist, and civil rights activist celebrated for rhythmic, resilient verse rooted in African American oral and musical traditions. *Poems: #1374, #1375, #1376*
-- **Meleager** (c. 130–60 BCE; Hellenistic Syria (Gadara)) — Hellenistic Syrian-Greek poet of Gadara who compiled the Garland, the foundational collection that formed the core of the Greek Anthology, famed for sensuous and poignant epigrams. *Poems: #0080*
-- **Meng Haoran** (c. 689–740 CE; Tang Dynasty China) — Tang recluse poet of Xiangyang whose understated nature lyrics pioneered High Tang landscape verse. *Poems: #0231, #0232, #0233*
-- **Michael Drayton** (1563–1631; England) — English Elizabethan and Jacobean poet whose Idea sonnet sequence and historical verses spanned five decades. *Poems: #0356, #0357, #0358, #0359*
-- **Michelangelo Buonarroti** (1475–1564; Italy) — Italian High Renaissance sculptor, painter, architect, and poet whose rugged, philosophically intense Rime probe Neoplatonic beauty, artistic creation, and spiritual yearning. *Poems: #0360, #0361*
-- **Mikhail Lermontov** (1814–1841; Russia) — Russian Romantic poet, novelist, and painter, author of A Hero of Our Time, famed for restless lyrics of exile, storm, and Caucasus landscapes. *Poems: #0772*
-- **Mina Loy** (1882–1966; United Kingdom / United States / France) — British-born avant-garde poet, artist, and feminist modernist associated with Futurism, Dada, and the Paris expatriate circles of Lunar Baedecker (1923). *Poems: #1126, #1127, #1128*
-- **Mir Taqi Mir** (1723–1810; India (Delhi / Lucknow)) — Preeminent eighteenth-century Urdu poet of Mughal Delhi and Lucknow, revered as Khuda-e Sukhan ('God of Poetry') for the stark emotional immediacy of his ghazals. *Poems: #0506*
-- **Mirabai** (c. 1498–c. 1547; Rajasthan, India) — Sixteenth-century Rajput princess, mystic, and Bhakti poet-saint of Rajasthan whose passionate vernacular bhajans celebrate fearless, ecstatic devotion to Krishna. *Poems: #0234, #0235, #0236, #0237*
-- **Mirza Ghalib** (1797–1869; Delhi, India) — Preeminent Urdu and Persian poet of Mughal Delhi, revered for philosophical depth, ironic wit, and the perfection of the classical ghazal. *Poems: #0773*
-- **Moero of Byzantium** (fl. c. 300 BCE; Ancient Greece (Byzantium)) — Moero (or Myro) of Byzantium was a Hellenistic Greek poet praised in Antipater of Thessalonica's canon of the nine earthly Muses, known for her epic Mnemosyne and two surviving epigrams in the Greek Anthology. *Poems: #0081*
-- **Molière (Jean-Baptiste Poquelin)** (1622–1673; France) — French comic dramatist and actor whose verse satires Tartuffe and The Misanthrope lampooned religious hypocrisy and social vanity. *Poems: #0362*
-- **Muhammad Iqbal** (1877–1938; South Asia (British India / Pakistan)) — South Asian philosopher, poet, and political thinker writing in Urdu and Persian whose verse explores the awakening of the individual selfhood (khudi) and spiritual renewal. *Poems: #1129*
-- **Muriel Rukeyser** (1913–1980; United States) — American poet, biographer, and political activist whose documentary and lyric verse fused social witness with feminist and modernist experimentation. *Poems: #1377*
-- **Natalie Diaz** (b. 1978; United States (Mojave / Gila River Indian Community)) — Mojave and Akimel O'odham poet, MacArthur Fellow, and Pulitzer Prize winner whose sensuous, politically charged verse explores Indigenous language, desire, water, and survival. *Poems: #1378*
-- **Natasha Trethewey** (b. 1966; United States) — American poet and two-term U.S. Poet Laureate (2012–2014) whose formal and historical verse investigates racial memory, the American South, and personal grief. *Poems: #1379*
-- **Nossis** (fl. c. 300 BCE; Ancient Greece (Locri, Magna Graecia)) — Nossis of Epizephyrian Locri in southern Italy was a Hellenistic poet famed for epigrams celebrating women's lives, love, art, and her own kinship with Sappho. *Poems: #0082*
-- **Nōin, Tsunenobu & Yoshitaka** (10th–11th c. CE; Japan) — Mid-Heian poets whose evocative coastal and seasonal tanka bridged the Kokinshū and Shinkokinshū eras. *Poems: #0238*
-- **Ocean Vuong** (b. 1988; Vietnam / United States) — Vietnamese-born American poet and novelist whose debut collection Night Sky with Exit Wounds won the T. S. Eliot Prize and Whiting Award for its luminous, tender lyrics of war, queer desire, and exile. *Poems: #1380*
-- **Octavio Paz** (1914–1998; Mexico) — Mexican poet, essayist, and Nobel laureate whose work unites Mesoamerican myth, Surrealist imagery, and philosophical reflections on time and solitude. *Poems: #1381*
-- **Okot p'Bitek** (1931–1982; Uganda) — Ugandan poet and social anthropologist whose Acoli-rooted Song of Lawino (1966) became a landmark of post-colonial East African literature. *Poems: #1382, #1383, #1384*
-- **Old Norse Eddic Tradition** (c. 10th–13th century; Iceland / Norway) — Anonymous Old Norse oral poets and skaldic preservers of the Poetic Edda, compiled in medieval Iceland in the thirteenth-century Codex Regius. *Poems: #0239, #0240, #0241, #0242*
-- **Oliver Goldsmith** (1728–1774; Ireland / England) — Anglo-Irish novelist, playwright, and poet remembered for The Deserted Village, She Stoops to Conquer, and lyric brevity. *Poems: #0507*
-- **Omar Khayyam** (1048–1131; Persia (Nishapur)) — Persian mathematician, astronomer, philosopher, and poet of Nishapur whose attributed quatrains (ruba'iyat) meditate on mortality, fate, and the fleeting present. *Poems: #0243, #0244, #0245, #0246, #0247, #0248*
-- **Ono no Komachi, Lady Ise & Ukon** (9th–10th c. CE; Japan) — Foremost women tanka poets of the Heian court, whose subtle meditations on rain, fading blossoms, and broken vows define classical Japanese lyric. *Poems: #0249*
-- **Oscar Wilde** (1854–1900; Ireland) — Irish poet, playwright, and wit whose early Poems (1881) and late Ballad of Reading Gaol span Aestheticism and tragic confession. *Poems: #0774, #0775, #0776*
-- **Osip Mandelstam** (1891–1938; Russia) — Russian Acmeist poet of Petersburg, author of Kamen (Stone) and Tristia, who died in a Soviet transit camp. *Poems: #1130, #1131*
-- **Ovid** (43 BCE – 17/18 CE; Ancient Rome) — Roman poet whose Metamorphoses, Amores, and Heroides became an inexhaustible sourcebook of classical myth for European art and literature. *Poems: #0083, #0084, #0085, #0086, #0087*
-- **Pablo Neruda** (1904–1973; Chile) — Chilean Nobel laureate and diplomat whose poetry ranged from surrealist alienation and erotic odes to monumental historical epics of the Americas. *Poems: #1132, #1133, #1134, #1385, #1386, #1387*
-- **Parmenides** (c. 515 – c. 450 BCE; Elea, Magna Graecia) — Philosopher of Elea who set out his doctrine of being in a hexameter poem presented as a goddess's revelation. *Poems: #0088*
-- **Patrick Kavanagh** (1904–1967; Ireland (Monaghan)) — Irish poet from County Monaghan whose landmark long poem The Great Hunger and lyrics like 'On Raglan Road' transformed post-Yeatsian Irish poetry. *Poems: #1388*
-- **Paul Celan** (1920–1970; Romania / France (German-language)) — German-language Romanian-born Jewish poet and Holocaust survivor whose fractured, contrapuntal verse confronts trauma, silence, and memory. *Poems: #1389, #1390*
-- **Paul Laurence Dunbar** (1872–1906; United States) — Trailblazing African American poet and novelist of the late nineteenth century, renowned for both standard English lyrics and dialect verse. *Poems: #0777, #0778, #0779, #0780, #0781, #0782, #0783, #0784, #0785, #0786, #0787, #0788*
-- **Paul Valéry** (1871–1945; France) — Paul Valéry was a French poet, essayist and philosopher, a disciple of Mallarmé whose poems La Jeune Parque and Charmes define late French Symbolism. *Poems: #1135*
-- **Paul Verlaine** (1844–1896; France) — French Symbolist and Decadent poet celebrated for the musicality, delicate melancholy, and rhythmic subtlety of collections such as Poèmes saturniens and Fêtes galantes. *Poems: #0789, #0790, #0791, #0792*
-- **Pedro Calderón de la Barca** (1600–1681; Spain) — Supreme dramatist of Spain's Golden Age after Lope de Vega, author of the philosophical verse drama La vida es sueño (Life Is a Dream). *Poems: #0363*
-- **Percy Bysshe Shelley** (1792–1822; England) — Major English Romantic poet known for radical political vision, lyrical intensity, and philosophical idealism. *Poems: #0793, #0794, #0795, #0796, #0797, #0798, #0799, #0800, #0801, #0802, #0803, #0804, #0805, #0806, #0807*
-- **Phaedrus** (c. 15 BCE – c. 50 CE; Ancient Rome) — Thracian-born freedman of the emperor Augustus who retold Aesopic fables in Latin iambic senarii. *Poems: #0089, #0090*
-- **Philip Freneau** (1752–1832; United States) — American poet, editor, and 'Poet of the American Revolution,' noted for both political satire and early American nature lyrics. *Poems: #0508, #0509*
-- **Philip Larkin** (1922–1985; England) — English poet, novelist, and university librarian at Hull, central figure of 'The Movement' famed for wry, formal clarity on ordinary British life. *Poems: #1391, #1392*
-- **Phillis Wheatley** (c. 1753–1784; Colonial America (Massachusetts)) — African-born American poet whose Poems on Various Subjects, Religious and Moral (1773) made her the first African American author of a published book of poetry. *Poems: #0510, #0511, #0512, #0513, #0514, #0515, #0516, #0517*
-- **Pierre de Ronsard** (1524–1585; France) — French Renaissance poet and leader of La Pléiade, celebrated as the 'Prince of Poets' for his Horatian odes, Petrarchan love sonnets, and carpe diem lyrics. *Poems: #0364, #0365, #0366, #0367*
-- **Qiwu Qian** (692–c. 749 CE; Tang Dynasty China) — High Tang poet and friend of Wang Wei whose meditative river verses exemplify Tang nature aesthetics. *Poems: #0250*
-- **Rabindranath Tagore** (1861–1941; Bengal, India) — Bengali polymath, poet, composer, and 1913 Nobel laureate—the first non-European to win the Nobel Prize in Literature—for Gitanjali. *Poems: #1136, #1137, #1138, #1139, #1140, #1141, #1142, #1143, #1144, #1145, #1146, #1147, #1148*
-- **Rainer Maria Rilke** (1875–1926; Prague / Austria) — Bohemian-Austrian poet celebrated as one of the most intense German-language lyricists, exploring solitude, art, and existential transformation. *Poems: #1149, #1150, #1151, #1152, #1153, #1154, #1155, #1156, #1157, #1158, #1159*
-- **Richard Crashaw** (c. 1613–1649; England) — English Metaphysical poet and Roman Catholic convert celebrated for ecstatic, Baroque religious imagery. *Poems: #0368, #0369*
-- **Richard Lovelace** (1618–1657; England) — English Cavalier poet and Royalist soldier whose collection Lucasta (1649) celebrates chivalric honor, loyalty, and steadfast love during the English Civil War. *Poems: #0370, #0371, #0372*
-- **Rita Dove** (b. 1952; United States) — American Pulitzer Prize-winning poet and former U.S. Poet Laureate whose formal and historical poems weave intimate memory with global history. *Poems: #1393*
-- **Robert Browning** (1812–1889; England) — Victorian English poet famous for dramatic monologues, psychological portraiture, and condensed lyric intensity. *Poems: #0808, #0809, #0810, #0811, #0812, #0813, #0814, #0815, #0816*
-- **Robert Burns** (1759–1796; Scotland) — Scotland's national poet, whose Scots and English songs drew on folk melody to celebrate love, egalitarianism, and rural life. *Poems: #0518, #0519, #0520, #0521, #0522, #0523, #0524, #0525, #0526, #0527, #0528, #0529, #0530*
-- **Robert Frost** (1874–1963; United States) — Four-time Pulitzer Prize–winning American poet whose conversational New England verse pairs deceptive rural simplicity with philosophical tension. *Poems: #1160, #1161, #1162, #1163, #1164, #1165, #1166, #1167, #1168, #1169, #1170, #1171, #1172, #1173, #1174, #1175, #1176, #1177, #1178, #1179*
-- **Robert Hayden** (1913–1980; United States) — American poet, essayist, and U.S. Consultant in Poetry whose richly layered historical lyrics confront African American history and spiritual endurance. *Poems: #1394, #1395*
-- **Robert Herrick** (1591–1674; England) — English Cavalier lyric poet and Anglican cleric whose Hesperides (1648) is renowned for musicality, pastoral wit, and carpe diem verse. *Poems: #0373, #0374, #0375, #0376, #0377, #0378, #0379, #0380*
-- **Robert Louis Stevenson** (1850–1894; Scotland) — Scottish novelist, travel writer, and poet whose A Child's Garden of Verses (1885) and Songs of Travel are prized for clarity and cadence. *Poems: #0817, #0818, #0819, #0820, #0821*
-- **Robert Lowell** (1917–1977; United States) — American Confessional poet and Pulitzer Prize winner whose Life Studies (1959) and For the Union Dead (1964) turned personal and civic history into lyric. *Poems: #1396, #1397*
-- **Rosalía de Castro** (1837–1885; Galicia, Spain) — Galician-Spanish poet and novelist, central figure of the Galician Rexurdimento whose haunting verses express existential solitude and homeland. *Poems: #0822*
-- **Rubén Darío** (1867–1916; Nicaragua) — Rubén Darío (1867–1916) was a Nicaraguan poet, the leading figure of Spanish-language Modernismo. *Poems: #0823, #1180*
-- **Rudyard Kipling** (1865–1936; India / England) — British writer, poet, and 1907 Nobel laureate born in Bombay, famed for rhythmic ballads, Barrack-Room verse, and imperial-era storytelling. *Poems: #0824, #0825, #0826, #0827, #0828, #0829*
-- **Rupert Brooke** (1887–1915; England) — English poet famed for his 1914 war sonnets before his death of sepsis in the Aegean en route to Gallipoli. *Poems: #1181, #1182, #1183, #1184, #1185*
-- **Rābiʿa al-ʿAdawiyya** (c. 717–801; Iraq) — Early Islamic ascetic and Sufi mystic of Basra, celebrated as the pioneering poet of disinterested divine love (mahabbah), worshipping God neither from fear of hell nor hope of paradise. *Poems: #0251, #0252*
-- **Saadi of Shiraz** (c. 1210–c. 1291; Persia (Shiraz)) — Thirteenth-century Persian poet and moralist of Shiraz, revered for the ethical wisdom, humane wit, and lucid style of the Bustan (1257) and the Gulistan (1258). *Poems: #0253, #0254*
-- **Saigyō & Shinkokinshū Monk Poets** (12th c. CE; Japan) — Late Heian and early Kamakura Buddhist monk-poets whose wandering mountain and moonlit tanka embody sabi and yūgen. *Poems: #0255*
-- **Samuel Beckett** (1906–1989; Ireland / France) — Irish Nobel laureate playwright, novelist, and poet writing in English and French, pioneer of absurdist theatre and minimalist late verse through Waiting for Godot, Endgame, and Comment dire. *Poems: #1398, #1399, #1400*
-- **Samuel Johnson** (1709–1784; England) — Poet, critic, moralist, and lexicographer of eighteenth-century London whose Vanity of Human Wishes remains a monument of English moral verse. *Poems: #0531*
-- **Samuel Taylor Coleridge** (1772–1834; England) — English poet, critic, and philosopher who co-founded the Romantic Movement with William Wordsworth in Lyrical Ballads (1798). *Poems: #0830, #0831, #0832, #0833, #0834, #0835*
-- **Sappho** (c. 630–570 BCE; Ancient Greece (Lesbos)) — Sappho of Lesbos was the foremost archaic Greek lyric poet, celebrated throughout antiquity as the "Tenth Muse" for her monodic songs of longing, Aphrodite, and intimate female companionship. *Poems: #0091, #0092, #0093, #0094, #0095, #0096, #0097, #0098*
-- **Sara Teasdale** (1884–1933; United States) — American lyric poet awarded the inaugural 1918 Columbia Poetry Prize (precursor to the Pulitzer) for Love Songs, noted for crystalline emotional brevity. *Poems: #1186, #1187, #1188, #1189, #1190, #1191, #1192, #1193, #1194, #1195*
-- **Sarah Flower Adams** (1805–1848; England) — English poet and Unitarian hymnwriter remembered especially for 'Nearer, My God, to Thee' (1841). *Poems: #0836*
-- **Sarojini Naidu** (1879–1949; Hyderabad, India) — Indian independence activist and poet dubbed 'the Nightingale of India,' acclaimed for lyrical depictions of Indian landscapes, folk songs, and festivals. *Poems: #1196, #1197, #1198, #1199, #1200, #1201, #1202, #1203, #1204, #1205*
-- **Seamus Heaney** (1939–2013; Northern Ireland) — Northern Irish Nobel laureate poet celebrated for tactile, archaeological lyrics probing rural labor, language, memory, and the Troubles. *Poems: #1401, #1402, #1403, #1404*
-- **Sergei Yesenin** (1895–1925; Russia) — Russian lyric poet of peasant origin, a leading figure of the Imagists, beloved for his songs of village Russia and tavern life. *Poems: #1206*
-- **Sidney Lanier** (1842–1881; United States) — American musician and poet from Georgia who theorized verse through musical prosody. *Poems: #0837, #0838*
-- **Siegfried Sassoon** (1886–1967; England) — English soldier-poet and novelist decorated for bravery on the Western Front, whose bitterly ironic trench lyrics in Counter-Attack (1918) exposed war's brutality. *Poems: #1207, #1208, #1209, #1210, #1211, #1212*
-- **Simonides of Ceos** (c. 556–468 BCE; Ancient Greece (Ceos)) — Celebrated Greek lyric and elegiac poet of the island of Ceos, renowned for choral odes and poignant epitaphs honoring the fallen of the Greco-Persian Wars. *Poems: #0099, #0100*
-- **Sir John Suckling** (1609–1642; England) — English Cavalier poet, courtier, and dramatist famed for his witty, cynical, and conversational love lyrics collected posthumously in Fragmenta Aurea (1646). *Poems: #0381, #0382*
-- **Sir Philip Sidney** (1554–1586; England) — Elizabethan courtier, soldier, scholar, and poet whose sonnet sequence Astrophil and Stella helped ignite the English Renaissance sonnet tradition. *Poems: #0383, #0384, #0385, #0386, #0387*
-- **Sir Thomas Wyatt** (1503–1542; England) — Tudor diplomat and poet credited with introducing the Petrarchan sonnet and Italian lyric forms into English verse. *Poems: #0388, #0389, #0390*
-- **Sir Walter Raleigh** (c. 1552–1618; England) — Elizabethan explorer, courtier, and poet whose sparse, disillusioned lyrics probe mortality, vanity, and the passing of youth. *Poems: #0391, #0392*
-- **Sophocles** (c. 497–406 BCE; Ancient Greece (Athens)) — Athenian tragedian of the fifth century BCE who introduced a third actor to Greek drama and authored enduring tragedies including Antigone, Oedipus Rex, and Oedipus at Colonus. *Poems: #0101, #0102, #0103, #0104*
-- **Sor Juana Inés de la Cruz** (1648–1695; New Spain (Mexico)) — Mexican Hieronymite nun, scholar, dramatist, and Baroque poet of New Spain, celebrated as the Tenth Muse for her philosophical sonnets, satires, and defense of women's intellectual life. *Poems: #0393, #0394, #0395, #0396, #0397*
-- **St. John of the Cross** (1542–1591; Spain) — Spanish Carmelite friar, Catholic mystic, and Counter-Reformation poet whose allegorical lyrics of nocturnal ascent and divine union rank among the summits of Spanish Renaissance verse. *Poems: #0398, #0399, #0400*
-- **Stefan George** (1868–1933; Germany) — Stefan George was a German poet and the leader of the George-Kreis, known for his austere lowercase style and his journal Blätter für die Kunst. *Poems: #0839*
-- **Stephen Crane** (1871–1900; United States) — American novelist and poet whose terse, ironic free-verse parables in The Black Riders (1895) foreshadowed twentieth-century Imagism. *Poems: #0840, #0841, #0842, #0843, #0844, #0845, #0846, #0847*
-- **Stephen Vincent Benét** (1898–1943; United States) — American poet and short-story writer who won two Pulitzer Prizes, celebrated for his sweeping Civil War verse epic John Brown's Body (1928). *Poems: #1213*
-- **Stéphane Mallarmé** (1842–1898; France) — Stéphane Mallarmé was a French Symbolist poet whose difficult, musical poems and Tuesday salons shaped modern poetry. *Poems: #0848*
-- **Sulpicia** (fl. late 1st c. BCE; Ancient Rome) — Roman aristocratic poet of the Augustan era whose six short Latin elegies, preserved in the Corpus Tibullianum, are among the very few surviving verses by a classical Roman woman. *Poems: #0105, #0106*
-- **Sylvia Plath** (1932–1963; United States) — American poet and novelist whose late Ariel poems combine mythic extremity, fierce sonic control, and confessional psychological drama. *Poems: #1405, #1406, #1407*
-- **T. S. Eliot** (1888–1965; United States / United Kingdom) — St. Louis–born modernist poet, critic, and 1948 Nobel laureate whose early urban miniatures reshaped twentieth-century English verse. *Poems: #1214, #1215, #1216, #1217, #1218, #1219, #1220, #1221, #1222, #1223, #1224, #1225, #1226, #1227, #1228, #1229, #1408, #1409, #1410, #1411*
-- **Tang Xianzu** (1550–1616; China (Ming Dynasty)) — Foremost playwright of China's late Ming dynasty, whose masterpiece The Peony Pavilion (1598) remains the pinnacle of Kunqu musical drama. *Poems: #0401*
-- **Tao Yuanming** (365–427 CE; Eastern Jin China) — Also known as Tao Qian, Eastern Jin recluse and poet who renounced officialdom to celebrate rural simplicity, wine, and solitude. *Poems: #0107*
-- **Ted Hughes** (1930–1998; England) — English poet and British Poet Laureate (1984–1998) whose visceral animal and landscape poems draw on Yorkshire nature and myth. *Poems: #1412*
-- **Teresa of Ávila** (1515–1582; Spain) — Spanish Carmelite nun, reformer, and mystical writer whose devotional lyrics and prose treatises express ardent spiritual longing and contemplative surrender. *Poems: #0402, #0403*
-- **Theodore Roethke** (1908–1963; United States) — American Pulitzer Prize-winning poet whose visceral, rhythmically charged verse moves from greenhouse childhood memories to mystical self-reckoning. *Poems: #1413, #1414*
-- **Thodithalai Vizhuthandinar** (c. 100 BCE – 300 CE; Ancient Tamilakam (South India)) — Classical Tamil Sangam poet known from Purananuru 243, named after his heavy walking stick and famed for his poignant elegy on lost youth and aging. *Poems: #0108*
-- **Thomas Gray** (1716–1771; England) — English scholar and pre-Romantic poet whose Elegy Written in a Country Churchyard (1751) and personal sonnets shaped eighteenth-century sensibility. *Poems: #0532, #0533*
-- **Thomas Hardy** (1840–1928; England) — English novelist and poet of Wessex whose austere, deeply musical verses bridge Victorian doubt and twentieth-century modernism. *Poems: #0849, #0850, #0851, #0852, #0853, #0854, #0855, #0856, #0857, #0858, #0859, #0860, #1230*
-- **Thomas Moore** (1779–1852; Ireland) — Irish poet, singer, and lyricist celebrated for Irish Melodies, blending Romantic sentiment with traditional airs. *Poems: #0861, #0862, #0863*
-- **Thomas Nashe** (1567–c. 1601; England) — Elizabethan satirist, pamphleteer, and playwright remembered for The Unfortunate Traveller and his haunting plague lyric 'Adieu, farewell earth's bliss.' *Poems: #0404*
-- **Thomas Warton** (1728–1790; England) — English literary historian, Poet Laureate, and sonneteer whose medieval and nature poems heralded Romanticism. *Poems: #0534*
-- **Tony Harrison** (b. 1937; England (Leeds)) — English poet and dramatist from Leeds noted for his muscular, rhymed Yorkshire vernacular in v. and his theatrical versions of the Oresteia and Trackers of Oxyrhynchus. *Poems: #1415*
-- **Torquato Tasso** (1544–1595; Italy) — Late-Renaissance Italian poet whose epic Gerusalemme Liberata exerted immense influence on Spenser, Milton, and European opera. *Poems: #0405*
-- **Toru Dutt** (1856–1877; Bengal, India) — Pioneering Bengali poet who wrote in English and French, weaving Indian mythology and landscape into classic lyric forms before her death at twenty-one. *Poems: #0864*
-- **Tracy K. Smith** (b. 1972; United States) — American poet and two-term U.S. Poet Laureate (2017–2019) whose Pulitzer Prize-winning verse bridges intimate elegy, African American history, and speculative cosmology. *Poems: #1416*
-- **Tukaram** (c. 1608–1650; Maharashtra, India) — Seventeenth-century Marathi Varkari saint-poet of Dehu whose thousands of colloquial, fiercely intimate abhangs dedicated to Lord Vithoba of Pandharpur stand at the heart of Marathi Bhakti literature. *Poems: #0406, #0407*
-- **Turoldus** (fl. late 11th century; France (Normandy / Île-de-France)) — Medieval poet named in the final line of the Oxford manuscript of La Chanson de Roland, the oldest surviving major chanson de geste. *Poems: #0256*
-- **Uejima Onitsura** (1661–1738; Japan) — Japanese Edo-period haikai poet and contemporary of Matsuo Bashō who championed makoto (sincerity and natural truth) as the sole foundation of authentic haikai verse. *Poems: #0408*
-- **Vachel Lindsay** (1879–1931; United States) — American poet from Springfield, Illinois, celebrated for chant-like, jazz- and gospel-inflected performance poetry such as 'General William Booth Enters into Heaven' (1913). *Poems: #1231, #1232, #1233, #1234, #1235*
-- **Valmiki** (fl. c. 5th–4th century BCE; Ancient India) — Revered in Hindu tradition as the Adi Kavi ('First Poet'), the ancient Sanskrit sage credited with composing the Ramayana. *Poems: #0109*
-- **Vedic Rishis (Rigveda)** (c. 1500–1000 BCE; Ancient India) — Collective seer-poets (rishis) of early Vedic India, including Vasistha Maitravaruni, whose Sanskrit hymns in the Rigveda praise cosmic order, dawn, and natural forces. *Poems: #0110, #0111, #0112*
-- **Victor Hugo** (1802–1885; France) — Foremost French Romantic poet, novelist, and dramatist whose lyric collections Les Orientales and Les Contemplations shaped nineteenth-century European verse. *Poems: #0865, #0866*
-- **Virgil** (70–19 BCE; Ancient Rome) — Roman poet of the Augustan Age whose Aeneid, Georgics, and Eclogues defined classical Latin hexameter verse and shaped European epic and pastoral traditions. *Poems: #0113, #0114, #0115*
-- **Vladimir Mayakovsky** (1893–1930; Russia) — Pioneering Russian Futurist poet whose declamatory, boldly inventive verse became the voice of the early Soviet avant-garde. *Poems: #1236*
-- **Vyasa** (c. 4th century BCE – 4th century CE; Ancient India) — Legendary sage of ancient India revered as the compiler of the Mahabharata, the monumental Sanskrit epic containing the philosophical dialogue of the Bhagavad Gita. *Poems: #0116, #0117*
-- **W. B. Yeats** (1865–1939; Ireland) — Irish poet, dramatist, and 1923 Nobel laureate whose work moved from Celtic Twilight lyricism to austere modernist myth and history. *Poems: #1237, #1238, #1239, #1240, #1241, #1242, #1243, #1244, #1245, #1246, #1247, #1248, #1249, #1250, #1251, #1252, #1253, #1254, #1255, #1256*
-- **W. H. Auden** (1907–1973; England / United States) — Anglo-American poet, essayist, and dramatist celebrated for his formal virtuosity, moral seriousness, and acute diagnosis of modern political and spiritual anxiety. *Poems: #1417, #1418, #1419, #1420, #1421*
-- **Wallace Stevens** (1879–1955; United States) — Pulitzer Prize–winning American modernist poet and insurance executive whose Harmonium explores imagination, perception, and reality. *Poems: #1257, #1258, #1259, #1260, #1261, #1262, #1263, #1264, #1265, #1266, #1267, #1268, #1269, #1270, #1271, #1272, #1273, #1422, #1423*
-- **Wallāda bint al-Mustakfī** (c. 1001–1091; Al-Andalus (Spain)) — Andalusian Umayyad princess and celebrated poet of Córdoba who hosted a famed literary salon and defied social convention with bold, fiercely independent verse and her renowned love affair with Ibn Zaydūn. *Poems: #0257, #0258*
-- **Walt Whitman** (1819–1892; United States) — American poet, essayist, and journalist whose Leaves of Grass pioneered free verse in celebration of democracy, the body, and the cosmos. *Poems: #0867, #0868, #0869, #0870, #0871, #0872, #0873, #0874, #0875, #0876, #0877, #0878, #0879, #0880, #0881*
-- **Walter de la Mare** (1873–1956; England) — English poet, short-story writer, and novelist known for haunting, dreamlike verse for adults and children. *Poems: #1274*
-- **Walter Savage Landor** (1775–1864; England) — English poet and prose stylist whose epigrammatic, classically chiseled short lyrics were admired by Ezra Pound and W.B. Yeats. *Poems: #0882, #0883, #0884*
-- **Wang Changling** (698–756 CE; Tang Dynasty China) — High Tang master of the seven-syllable quatrain, famous for frontier war ballads and palace laments. *Poems: #0259, #0260*
-- **Wang Wei** (c. 699–761 CE; Tang Dynasty China) — Tang dynasty poet, painter, musician, and statesman whose serene quatrains embody Chan Buddhist stillness and mountain scenery. *Poems: #0261, #0262, #0263, #0264, #0265, #0266, #0267, #0268*
-- **Wei Yingwu** (737–792 CE; Tang Dynasty China) — Tang poet and provincial governor known for quiet, meditative nature lyrics reminiscent of Tao Yuanming. *Poems: #0269, #0270, #0271*
-- **Wilfred Owen** (1893–1918; England) — English soldier-poet whose searing, pararhymed testimony on World War I trench warfare reshaped modern war poetry. *Poems: #1275, #1276, #1277, #1278, #1279, #1280, #1281, #1282, #1283*
-- **William Blake** (1757–1827; England) — English visionary poet, painter, and printmaker whose illuminated Songs of Innocence and of Experience fuse lyric simplicity with radical prophetic critique. *Poems: #0535, #0536, #0537, #0538, #0539, #0540, #0541, #0542, #0543, #0544, #0545, #0546, #0547, #0548, #0549, #0550, #0551, #0552, #0885*
-- **William Carlos Williams** (1883–1963; United States) — American modernist poet and pediatrician in Rutherford, New Jersey, who championed plainspoken American speech and 'no ideas but in things.' *Poems: #1284, #1285, #1286, #1287, #1288, #1289, #1290, #1291, #1292, #1293, #1294, #1295, #1296, #1297, #1298, #1299, #1300, #1301, #1424*
-- **William Cowper** (1731–1800; England) — English poet and hymnwriter whose conversational nature verse and intimate struggles with melancholy bridged Augustan and Romantic sensibility. *Poems: #0553, #0554*
-- **William Ernest Henley** (1849–1903; England) — English poet, critic, and editor best known for the stoic lyric 'Invictus' (1875). *Poems: #0886, #0887, #0888*
-- **William Lisle Bowles** (1762–1850; England) — English cleric and poet whose Fourteen Sonnets (1789) deeply influenced the young Coleridge and Wordsworth. *Poems: #0555*
-- **William Morris** (1834–1896; England) — English textile designer, socialist activist, and Pre-Raphaelite poet associated with the Arts and Crafts movement. *Poems: #0889, #0890*
-- **William Shakespeare** (1564–1616; England) — English playwright, poet, and actor of Stratford-upon-Avon and London, widely regarded as the preeminent dramatist and sonneteer in the English language. *Poems: #0409, #0410, #0411, #0412, #0413, #0414, #0415, #0416, #0417, #0418, #0419, #0420, #0421, #0422, #0423, #0424, #0425, #0426, #0427, #0428, #0429, #0430, #0431, #0432, #0433, #0434, #0435, #0436, #0437, #0438, #0439, #0440, #0441, #0442*
-- **William Wordsworth** (1770–1850; England) — Co-founder of English Romanticism with Samuel Taylor Coleridge and Poet Laureate (1843–1850), celebrated for lyrics of nature, memory, and ordinary life. *Poems: #0891, #0892, #0893, #0894, #0895, #0896, #0897, #0898, #0899, #0900, #0901, #0902, #0903, #0904, #0905, #0906, #0907*
-- **Wisława Szymborska** (1923–2012; Poland) — Polish Nobel laureate celebrated for her ironic clarity, philosophical wit, and quiet wonder at the fragility of ordinary existence. *Poems: #1425, #1426, #1427*
-- **Wole Soyinka** (b. 1934; Nigeria) — Nigerian Nobel laureate playwright, poet, and essayist whose dramas weave Yoruba ritual, myth, music, and English poetic tragedy. *Poems: #1428*
-- **Xenophanes** (c. 570 – c. 475 BCE; Colophon, Ionia (later Elea)) — Ionian poet-philosopher from Colophon who attacked anthropomorphic gods and is often counted the forerunner of the Eleatic school. *Poems: #0118*
-- **Xu Shu** (fl. 2nd c. CE; Eastern Han China) — Eastern Han poet praised in early Chinese anthologies for her poignant verse letters exchanged with her husband Qin Jia. *Poems: #0119*
-- **Xu Zhimo** (1897–1931; China) — Celebrated early twentieth-century Chinese romantic poet and co-founder of the Crescent Moon Society, educated in part at King's College, Cambridge. *Poems: #1302*
-- **Yehuda Amichai** (1924–2000; Israel) — German-born Israeli poet and novelist credited with pioneering colloquial modern Hebrew poetry, blending everyday domestic detail with history, love, and theology. *Poems: #1429, #1430, #1431*
-- **Yosa Buson** (1716–1784; Japan) — Eighteenth-century Japanese haiku master and Nanga painter who revitalized the Edo haikai tradition with painterly visual clarity, lyrical atmosphere, and classical literary allusion. *Poems: #0556, #0557, #0558, #0559, #0560, #0561, #0562*
-- **Yosano Akiko** (1878–1942; Japan) — Pioneering modern Japanese feminist, poet, and translator whose passionate 1901 tanka collection Midaregami (Tangled Hair) revolutionized waka. *Poems: #1303, #1304, #1305, #1306, #1307, #1308*
-- **Yun Seondo** (1587–1671; Korea) — Joseon Korean statesman and master poet (pen name Gosan) whose vernacular sijo cycles, notably Song of Five Friends and The Fisherman's Calendar, brought classical Korean nature poetry to its height. *Poems: #0443*
-- **Zeami Motokiyo** (c. 1363–c. 1443; Japan (Muromachi Period)) — Japanese actor, theorist, and playwright who, alongside his father Kan'ami, brought classic Nō theatre and its aesthetics of yūgen to perfection. *Poems: #0272, #0273*
-- **Zhuangzi** (c. 369-286 BCE; China (Zhou dynasty)) — Zhuangzi (Zhuang Zhou) was a Chinese philosopher of the Warring States period to whom the Zhuangzi is traditionally attributed, though scholars hold that only its Inner Chapters are likely his own work. *Poems: #0120, #0121*
+- **Cen Shen** (715–770 CE; Tang Dynasty China) — Tang poet and frontier administrator whose dramatic desert and snow imagery defined Tang borderland verse. *Poems: #0156, #0157*
+- **Chang Jian** (c. 708–765 CE; Tang Dynasty China) — High Tang poet remembered especially for serene mountain-temple verses praised across East Asia. *Poems: #0158*
+- **Charles Baudelaire** (1821–1867; France) — French poet, essayist, and art critic whose 1857 collection Les Fleurs du mal transformed modern lyric poetry and laid the foundations for Symbolism. *Poems: #0616, #0617, #0618, #0619, #0620, #0621*
+- **Charles Olson** (1910–1970; United States) — American modernist poet and theorist of 'Projective Verse,' rector of Black Mountain College and author of the epic Maximus Poems. *Poems: #1339*
+- **Charles Sorley** (1895–1915; Scotland) — Scottish poet killed at twenty at the Battle of Loos, admired for his unsentimental sonnet 'When you see millions of the mouthless dead.' *Poems: #0961*
+- **Charlotte Brontë** (1816–1855; England) — English novelist and poet, author of Jane Eyre, who initiated the publication of Poems by Currer, Ellis, and Acton Bell (1846). *Poems: #0622*
+- **Charlotte Mew** (1869–1928; England) — English poet admired by Thomas Hardy and Virginia Woolf for the stark psychological intensity and dramatic monologues of The Farmer's Bride (1916). *Poems: #0962, #0963*
+- **Charlotte Smith** (1749–1806; England) — English poet and novelist whose Elegiac Sonnets (1784) helped revive the English sonnet and shaped the Romantic movement. *Poems: #0469, #0470, #0471*
+- **Chikamatsu Monzaemon** (1653–1725; Japan (Osaka)) — Foremost dramatist of Edo-period Japan, famed for both historical plays and domestic tragedies written for the bunraku puppet theatre. *Poems: #0472*
+- **Christina Rossetti** (1830–1894; England) — English devotional, romantic, and children's poet associated with the Pre-Raphaelite circle, acclaimed for lyric purity and formal mastery. *Poems: #0623, #0624, #0625, #0626, #0627, #0628, #0629, #0630, #0631, #0632, #0633*
+- **Christine de Pizan** (1364–c. 1430; France) — Venetian-born French poet, court writer, and early feminist thinker, celebrated as Europe's first professional woman of letters. *Poems: #0159, #0160*
+- **Christopher Fry** (1907–2005; England) — English playwright who sparked a mid-century revival of poetic theatre with witty, verbally exuberant comedies such as The Lady's Not for Burning. *Poems: #1340*
+- **Christopher Marlowe** (1564–1593; England) — Elizabethan playwright and poet whose 'mighty line' transformed English drama and whose pastoral lyric 'The Passionate Shepherd' sparked generations of replies. *Poems: #0297, #0298, #0299*
+- **Classical Japanese Poets (Hyakunin Isshu)** (7th–9th c. CE; Japan) — Anthologized in Fujiwara no Teika's thirteenth-century Hyakunin Isshu, spanning early imperial voices including Emperor Tenji and Empress Jitō. *Poems: #0161*
+- **Classical Japanese Poets (Man'yōshū Circle)** (7th–8th c. CE; Japan) — Master poets of the Man'yōshū and early Heian court, including Kakinomoto no Hitomaro, Ōtomo no Yakamochi, and Abe no Nakamaro. *Poems: #0162*
+- **Claude McKay** (1889–1948; Jamaica / United States) — Jamaican-born writer and foundational figure of the Harlem Renaissance who forged militant protest sonnets and nostalgic island lyrics. *Poems: #0964, #0965, #0966, #0967, #0968, #0969, #0970, #0971, #0972, #0973, #0974, #0975, #0976, #0977, #0978, #0979, #0980, #0981, #0982, #0983*
+- **Claudia Rankine** (b. 1963; Jamaica / United States) — Jamaican-born American poet, playwright, and essayist whose book-length lyric Citizen (2014) won the National Book Critics Circle Award. *Poems: #1341*
+- **Cleanthes** (c. 331 – c. 232 BCE; Assos, Troad (worked in Athens)) — Stoic philosopher, successor to Zeno of Citium as head of the Stoa, whose Hymn to Zeus is the chief surviving Stoic poem. *Poems: #0047, #0048*
+- **Comtessa de Dia** (fl. late 12th century; Occitania (France)) — Provençal noblewoman and the most celebrated of the trobairitz (female troubadours), renowned for her candid cansos on love, longing, and betrayal. *Poems: #0163, #0164*
+- **Countee Cullen** (1903–1946; United States) — Leading Harlem Renaissance poet known for classical sonnet and quatrain forms examining Black identity, faith, and heritage. *Poems: #0984, #0985, #0986, #0987, #0988, #0989, #0990, #0991, #0992*
+- **Cui Hao** (c. 704–754 CE; Tang Dynasty China) — High Tang poet celebrated for 'Yellow Crane Tower,' considered one of the finest regulated verses of the Tang era. *Poems: #0165*
+- **Czesław Miłosz** (1911–2004; Poland / Lithuania) — Polish-Lithuanian Nobel laureate and essayist whose poetry bore witness to twentieth-century totalitarianism, exile, and historical memory. *Poems: #1342, #1343*
+- **César Vallejo** (1892–1938; Peru) — Peruvian avant-garde poet whose radical syntax and compassionate urgency forged a deeply human witness to poverty, exile, and the Spanish Civil War. *Poems: #0993, #1344*
+- **D. H. Lawrence** (1885–1930; England) — English novelist, poet, and essayist whose visceral lyrics and free verse explore childhood memory, nature's vitality, and modern industrial alienation. *Poems: #0994, #0995*
+- **Dante Alighieri** (1265–1321; Italy) — Florentine poet, philosopher, and political thinker whose La Vita Nuova and Divine Comedy shaped Italian literature and the European poetic tradition. *Poems: #0166, #0167, #0168, #0169, #0170, #0171, #0172, #0173*
+- **Dante Gabriel Rossetti** (1828–1882; England) — English poet, painter, and co-founder of the Pre-Raphaelite Brotherhood, celebrated for the sensuous, painterly sonnet sequence The House of Life. *Poems: #0634, #0635*
+- **Delmira Agustini** (1886–1914; Uruguay) — Pioneering Uruguayan Modernista poet whose daring, visionary explorations of female desire and eros transformed early twentieth-century Latin American lyric poetry. *Poems: #0996*
+- **Derek Walcott** (1930–2017; Saint Lucia) — Saint Lucian Nobel laureate poet and playwright whose lush, formally inventive verse bridges Caribbean experience and Western epic traditions. *Poems: #1345, #1346, #1347*
+- **Dorothy Parker** (1893–1967; United States) — Dorothy Parker (1893–1967) was an American poet, short-story writer and critic, a member of the Algonquin Round Table, whose first poetry collection, Enough Rope (1926), was a bestseller. *Poems: #0997, #0998*
+- **Du Fu** (712–770 CE; Tang Dynasty China) — Tang dynasty poet revered alongside Li Bai as China's 'poet-historian' for compassionate, technically exacting verse during the An Lushan Rebellion. *Poems: #0174, #0175, #0176, #0177, #0178, #0179, #0180*
+- **Du Mu** (803–852 CE; Tang Dynasty China) — Late Tang poet admired for concise, evocative quatrains on autumn landscapes, river towns, and historical memory. *Poems: #0181, #0182, #0183, #0184*
+- **Dylan Thomas** (1914–1953; Wales) — Welsh poet and broadcaster renowned for incandescent, musical, and mythically charged lyrics exploring birth, nature, and mortality. *Poems: #1348, #1349, #1350, #1351*
+- **E. E. Cummings** (1894–1962; United States) — American modernist poet, painter, and essayist famous for radical experiments in lowercase typography, fractured syntax, and playful yet tender lyricism. *Poems: #0999, #1000, #1001, #1002, #1003*
+- **Eavan Boland** (1944–2020; Ireland) — Irish poet and essayist whose lyric work reclaims domestic life, maternal memory, and women's voices within Irish history and myth. *Poems: #1352, #1353*
+- **Edgar Allan Poe** (1809–1849; United States) — American writer, poet, and critic whose musical, melancholic lyrics and Gothic aesthetics deeply shaped French Symbolism. *Poems: #0636, #0637, #0638, #0639, #0640, #0641, #0642, #0643, #0644, #0645, #0646*
+- **Edgar Lee Masters** (1868–1950; United States) — American poet and lawyer whose Spoon River Anthology (1915) revolutionized modern verse through stark, candid free-verse epitaphs spoken by small-town Midwestern ghosts. *Poems: #1004, #1005, #1006, #1007, #1008, #1009, #1010, #1011, #1012*
+- **Edmond Rostand** (1868–1918; France) — French poet and Neo-Romantic playwright whose heroic comedy in Alexandrine couplets, Cyrano de Bergerac (1897), won enduring world acclaim. *Poems: #0647*
+- **Edmund Spenser** (1552–1599; England) — English Renaissance poet best known for The Faerie Queene and his Amoretti sonnet sequence celebrating courtship and spiritual beauty. *Poems: #0300, #0301, #0302, #0303, #0304, #0305*
+- **Edna St. Vincent Millay** (1892–1950; United States) — Pulitzer Prize–winning American lyric poet and playwright celebrated for witty, rebellious Jazz Age verse and masterful sonnets. *Poems: #1013, #1014, #1015, #1016, #1017, #1018, #1019, #1020, #1021, #1022, #1023, #1024, #1025, #1026, #1027, #1028, #1029, #1030*
+- **Eduard Mörike** (1804–1875; Germany) — German Lutheran pastor, novelist, and lyric poet of the Swabian school whose finely wrought lyrics were famously set to music by Hugo Wolf. *Poems: #0648*
+- **Edward Thomas** (1878–1917; England / Wales) — Anglo-Welsh poet and prose writer encouraged into verse by Robert Frost; killed at the Battle of Arras in 1917. *Poems: #1031, #1032, #1033, #1034, #1035, #1036, #1037, #1038, #1039, #1040*
+- **Edwin Arlington Robinson** (1869–1935; United States) — Edwin Arlington Robinson (1869–1935) was an American poet from Gardiner, Maine, famed for his character sketches of small-town New England life, and winner of three Pulitzer Prizes for poetry. *Poems: #1041, #1042*
+- **Egill Skallagrímsson** (c. 904–995; Iceland) — Tenth-century Icelandic Viking warrior and master skaldic poet, central figure of Egils Saga and author of the profound elegy Sonatorrek. *Poems: #0185*
+- **Elias Lönnrot (Finnish Oral Tradition)** (1802–1884; Finland / Karelia) — Finnish and Karelian oral runo-singers whose mythological epics were collected and woven into The Kalevala by Elias Lönnrot in the nineteenth century. *Poems: #0186, #0187*
+- **Elinor Wylie** (1885–1928; United States) — American poet and novelist admired in the 1920s for chiseled, silvered lyric craftsmanship and ironic poise. *Poems: #1043, #1044, #1045, #1046, #1047, #1048*
+- **Elizabeth Barrett Browning** (1806–1861; England) — Victorian English poet celebrated across Britain and America for Sonnets from the Portuguese and politically engaged verse. *Poems: #0649, #0650, #0651, #0652, #0653, #0654, #0655, #0656, #0657, #0658, #0659, #0660*
+- **Elizabeth Bishop** (1911–1979; United States) — American poet and short-story writer admired for her precise visual observation, understated emotional depth, and mastery of formal and free verse. *Poems: #1354, #1355, #1356, #1357*
+- **Else Lasker-Schüler** (1869–1945; Germany) — Else Lasker-Schüler was a German-Jewish poet and playwright of the Expressionist generation who died in exile in Jerusalem. *Poems: #1049*
+- **Emily Brontë** (1818–1848; England) — English novelist and poet, author of Wuthering Heights, whose austere, passionate Gondal and philosophical lyrics endure as masterpieces of nineteenth-century verse. *Poems: #0661, #0662, #0663, #0664, #0665, #0666*
+- **Emily Dickinson** (1830–1886; United States) — Reclusive Amherst poet whose slant-rhymed, compressed lyrics transformed American poetry after their posthumous publication. *Poems: #0667, #0668, #0669, #0670, #0671, #0672, #0673, #0674, #0675, #0676, #0677, #0678, #0679, #0680, #0681, #0682, #0683, #0684, #0685, #0686*
+- **Emma Lazarus** (1849–1887; United States) — American Jewish poet, translator, and activist whose sonnet 'The New Colossus' (1883) is inscribed on the Statue of Liberty. *Poems: #0687, #0688, #0689, #0690*
+- **Empedocles** (c. 494 – c. 434 BCE; Akragas (Agrigento), Sicily) — Empedocles of Akragas was a Greek Presocratic philosopher, poet and statesman who wrote the hexameter poem On Nature, with its cosmic cycle of Love and Strife. *Poems: #0049, #0050*
+- **Emperor Wu of Han** (156–87 BCE; Han Dynasty China) — Liu Che, seventh emperor of the Han dynasty, whose 'Autumn Wind' lyric reflects on mortality amidst imperial splendor. *Poems: #0051*
+- **Enomoto Kikaku** (1661–1707; Japan) — Japanese Edo-period haikai poet (also known as Takarai Kikaku) and foremost disciple of Matsuo Bashō, celebrated for his urban wit, bold imagery, and founding of the Edo-za school. *Poems: #0306*
+- **Erinna** (fl. c. 4th century BCE; Ancient Greece (Telos)) — Erinna of Telos was an early Greek poet celebrated for her poignant hexameter lament The Distaff and three surviving epigrams in the Greek Anthology mourning her childhood friend Baucis and praising lifelike portraiture. *Poems: #0052*
+- **Ernest Dowson** (1867–1900; England) — English Decadent poet of the 1890s whose wistful lyrics bequeathed 'days of wine and roses' and 'gone with the wind' to English idiom. *Poems: #0691*
+- **Eugenio Montale** (1896–1981; Italy) — Eugenio Montale was a Genoese poet and critic, author of Ossi di seppia, and winner of the 1975 Nobel Prize in Literature. *Poems: #1050*
+- **Euripides** (c. 480–406 BCE; Ancient Greece (Athens)) — Classical Athenian playwright celebrated for psychological realism, fierce tragic heroines, and haunting choral odes in plays such as Medea and The Bacchae. *Poems: #0053, #0054*
+- **Ezra Pound** (1885–1972; United States / Europe) — Expatriate American poet and critic who spearheaded Imagism and Vorticism, transforming modern free verse and poetic translation. *Poems: #1051, #1052, #1053, #1054, #1055, #1056, #1057, #1058, #1059, #1060, #1061, #1062*
+- **Federico García Lorca** (1898–1936; Spain (Andalusia)) — Andalusian poet and playwright of Spain's Generation of '27 whose verse tragedies Blood Wedding and Yerma fused folk balladry with modernist surrealism. *Poems: #1063, #1064, #1065, #1358*
+- **Ferdowsi** (940–c. 1020; Persia (Tus, Khorasan)) — Persian poet who spent thirty years composing the Shahnameh ('Book of Kings'), preserving pre-Islamic Iranian myth and epic history in over 50,000 couplets. *Poems: #0188, #0189*
+- **Fernando Pessoa** (1888–1935; Portugal) — Portuguese modernist poet, writer, and critic of Lisbon who created dozens of autonomous literary heteronyms—most famously Alberto Caeiro, Ricardo Reis, and Álvaro de Campos. *Poems: #1066, #1067*
+- **Flann O'Brien** (1911–1966; Ireland) — Pseudonym of Irish novelist, playwright, and satirist Brian O'Nolan, author of At Swim-Two-Birds and The Third Policeman. *Poems: #1359*
+- **Forugh Farrokhzad** (1934–1967; Iran) — Pioneering Iranian modernist poet and filmmaker whose bold, intimate lyrics transformed contemporary Persian poetry by giving voice to female desire and autonomy. *Poems: #1360, #1361*
+- **Frances Ellen Watkins Harper** (1825–1911; United States) — Abolitionist, suffragist, lecturer, and pioneering African American poet and novelist whose accessible verse championed freedom and racial justice. *Poems: #0692, #0693, #0694, #0695, #0696*
+- **Francesco Petrarca (Petrarch)** (1304–1374; Italy) — Italian Renaissance humanist, scholar, and poet whose Canzoniere established the Petrarchan sonnet as a cornerstone of European lyric verse. *Poems: #0190, #0191, #0192*
+- **François Villon** (c. 1431–after 1463; France) — French late-medieval lyric poet famed for Le Testament and his poignant ballades on mortality, poverty, and lost beauty. *Poems: #0193*
+- **Friedrich Hölderlin** (1770–1843; Germany) — German lyric poet whose classical odes and late elegiac fragments fuse ancient Greek form with Romantic yearning and visionary intensity. *Poems: #0473, #0474*
+- **Friedrich Nietzsche** (1844–1900; Germany) — Friedrich Nietzsche was a German philosopher, classical philologist and poet whose works, including Also sprach Zarathustra, profoundly shaped modern thought. *Poems: #0697, #0698, #0699, #0700, #0701, #0702*
+- **Friedrich Schiller** (1759–1805; Germany) — German poet, playwright, philosopher, and historian closely allied with Goethe in Weimar Classicism, celebrated for his philosophical lyrics, ballads, and epigrams on freedom and idealism. *Poems: #0475, #0476, #0477, #0478*
+- **Fu Xuan** (217–278 CE; Western Jin China) — Chinese scholar-official and poet of the Wei and Western Jin dynasties, noted for yuefu ballads and meditative verse. *Poems: #0055*
+- **Fujiwara no Teika, Shunzei & Princess Shikishi** (12th–13th c. CE; Japan) — Leading architects of the Shinkokinshū style, led by compiler Fujiwara no Teika and imperial princess-poet Princess Shikishi. *Poems: #0194*
+- **Fukuda Chiyo-ni** (1703–1775; Japan) — Celebrated eighteenth-century Japanese haiku master and Buddhist nun of Kaga Province, widely honored as the foremost woman poet of the Edo haikai tradition. *Poems: #0479, #0480, #0481, #0482*
+- **Fyodor Tyutchev** (1803–1873; Russia) — Russian diplomat and philosophical lyric poet admired by Symbolists for compressed meditations on cosmos, night, and human silence. *Poems: #0703*
+- **Gabriela Mistral** (1889–1957; Chile) — Chilean poet, educator, and diplomat (born Lucila Godoy Alcayaga) who in 1945 became the first Latin American author to win the Nobel Prize in Literature. *Poems: #1068, #1069, #1070*
+- **Gaspara Stampa** (1523–1554; Italy) — Italian Renaissance lyric poet and musician of Padua and Venice whose posthumous Rime (1554) broke Petrarchan convention with passionate, candid self-examination. *Poems: #0307, #0308*
+- **Geoffrey Chaucer** (c. 1340–1400; England) — English poet, civil servant, and diplomat, widely regarded as the father of English literature and author of The Canterbury Tales. *Poems: #0195, #0196, #0197*
+- **Georg Trakl** (1887–1914; Austria) — Georg Trakl was an Austrian Expressionist poet from Salzburg who died of a cocaine overdose in 1914 while serving as a medical officer in the First World War. *Poems: #1071, #1072*
+- **George Eliot** (1819–1880; England) — Pen name of Mary Ann Evans, major Victorian novelist, translator, and poet of moral sympathy. *Poems: #0704*
+- **George Herbert** (1593–1633; Wales / England) — Welsh-born English poet, orator, and Anglican priest whose posthumous collection The Temple (1633) exemplifies devotional Metaphysical lyric. *Poems: #0309, #0310, #0311, #0312, #0313, #0314, #0315, #0316*
+- **George Meredith** (1828–1909; England) — English Victorian novelist and poet best known in verse for Modern Love (1862), a sequence of sixteen-line sonnets anatomizing a failing marriage. *Poems: #0705, #0706, #0707*
+- **Georgia Douglas Johnson** (1880–1966; United States) — Poet, playwright, and host of Washington, D.C.'s Saturday Nighters literary salon, a vital woman voice of the Harlem Renaissance. *Poems: #1073, #1074, #1075*
+- **Gerard Manley Hopkins** (1844–1889; England) — English Jesuit priest and poet whose posthumously published 'sprung rhythm' and 'inscape' imagery anticipated twentieth-century modernism. *Poems: #0708, #0709, #0710, #0711, #0712, #0713, #0714, #0715, #0716, #0717, #0718, #0719, #0720*
+- **Gertrude Stein** (1874–1946; United States / France) — American modernist writer, librettist, and salon host in Paris whose Tender Buttons and Four Saints in Three Acts radicalized syntax, repetition, and sound. *Poems: #1362*
+- **Giacomo Leopardi** (1798–1837; Italy) — Italian poet, philologist, and philosopher whose Canti rank among the supreme lyrical and existential works of nineteenth-century Europe. *Poems: #0721*
+- **Giuseppe Ungaretti** (1888–1970; Italy) — Giuseppe Ungaretti was an Italian poet born in Alexandria, Egypt, whose spare trench poems of the First World War opened modern Italian poetry. *Poems: #1076*
+- **Guillaume Apollinaire** (1880–1918; France) — French poet, critic, and champion of Cubism and Surrealism (born Wilhelm Apollinaris de Kostrowitzky) whose Alcools (1913) and Calligrammes (1918) reshaped European avant-garde verse. *Poems: #1077, #1078*
+- **Gustavo Adolfo Bécquer** (1836–1870; Spain) — Spanish post-Romantic poet and writer whose intimate, musical Rimas profoundly influenced modern Hispanic poetry. *Poems: #0722*
+- **Gwendolyn Brooks** (1917–2000; United States) — American poet from Chicago who became the first Black author to win the Pulitzer Prize, uniting formal rigor with unflinching portraits of urban Black life. *Poems: #1363, #1364, #1365*
+- **Gérard de Nerval** (1808–1855; France) — French Romantic poet, prose stylist, and precursor to Symbolism and Surrealism whose esoteric sonnet sequence Les Chimères opens with 'El Desdichado'. *Poems: #0723*
+- **H.D. (Hilda Doolittle)** (1886–1961; United States / United Kingdom) — American-born modernist poet and novelist who moved to London and helped define the Imagist movement with crystalline, stark natural imagery and classical austerity. *Poems: #1079, #1080, #1081, #1082, #1083, #1366*
+- **Hafez** (c. 1315–1390; Persia (Shiraz)) — Fourteenth-century Persian lyric master of Shiraz whose Divan of ghazals fuses musical mastery, earthly beauty, and Sufi spiritual longing. *Poems: #0198, #0199, #0200, #0201, #0202, #0203, #0204, #0205*
+- **Hart Crane** (1899–1932; United States) — American modernist poet celebrated for visionary, densely metaphorical lyrics and his 1930 epic sequence The Bridge. *Poems: #1084, #1085, #1086*
+- **Heinrich Heine** (1797–1856; Germany) — German lyric poet, essayist, and satirist whose Buch der Lieder blended folk-song simplicity with Romantic longing and biting irony. *Poems: #0724, #0725, #0726*
+- **Helen Hunt Jackson** (1830–1885; United States) — American poet, novelist, and activist for Indigenous rights, championed as a lyricist by her Amherst contemporary Emily Dickinson. *Poems: #0727, #0728, #0729, #0730, #0731*
+- **Henrik Ibsen** (1828–1906; Norway) — Norwegian playwright who revolutionized European theatre, moving from sweeping dramatic poems like Brand and Peer Gynt to landmark realist prose plays. *Poems: #0732*
+- **Henry David Thoreau** (1817–1862; United States) — American Transcendentalist philosopher, naturalist, and poet whose spare nature verses complement Walden. *Poems: #0733, #0734, #0735*
+- **Henry Vaughan** (1621–1695; Wales) — Welsh-born Metaphysical poet and physician whose Silex Scintillans explores mystical light, childhood memory, and nature. *Poems: #0317*
+- **Henry Wadsworth Longfellow** (1807–1882; United States) — Beloved nineteenth-century American poet and Harvard scholar known for lyrical ballads, sonnets, and translations. *Poems: #0736, #0737, #0738, #0739, #0740*
+- **Hildegard of Bingen** (1098–1179; Germany) — German Benedictine abbess, mystic, visionary, polymath, and composer of the liturgical song cycle Symphonia armonie celestium revelationum. *Poems: #0206*
+- **Homer** (fl. c. 8th century BCE; Ancient Greece (Ionia)) — Ancient Greek epic poet traditionally credited with the Iliad and the Odyssey, the foundational oral epics of Western literature composed around the eighth century BCE. *Poems: #0056, #0057, #0058, #0059*
+- **Horace** (65–8 BCE; Ancient Rome) — Quintus Horatius Flaccus, leading Roman lyric poet of the Augustan age, famed for Odes blending Epicurean calm, friendship, and civic grace. *Poems: #0060, #0061, #0062, #0063, #0064, #0065, #0066, #0067, #0068, #0069*
+- **Hugo von Hofmannsthal** (1874–1929; Austria) — Hugo von Hofmannsthal was a Viennese poet, dramatist and librettist, a prodigy who wrote his best-known lyric poems as a teenager and young man. *Poems: #0741*
+- **Hwang Jini** (c. 1506–1567; Korea) — Sixteenth-century Joseon Korean poet and gisaeng of Songdo (Kaesong), celebrated as the foremost woman master of classical Korean sijo for her subtle wit, musicality, and meditations on love and time. *Poems: #0318, #0319*
+- **Ibn ʿArabī** (1165–1240; Al-Andalus / Syria) — Andalusian-born Sufi philosopher, mystic, and poet (al-Shaykh al-Akbar) whose Tarjumān al-Ashwāq ('The Interpreter of Desires') transforms classical Arabic love imagery into mystical allegory. *Poems: #0207, #0208*
+- **Ibycus** (c. 6th century BCE; Ancient Greece (Rhegium / Samos)) — Archaic Greek choral lyric poet from Rhegium in southern Italy who spent his career at the court of Polycrates on Samos, celebrated for passionate erotic imagery. *Poems: #0070*
+- **Isaac Rosenberg** (1890–1918; England) — English poet and painter of Jewish immigrant parentage, killed on the Western Front in 1918, whose compressed, original war poems were collected posthumously. *Poems: #1087*
+- **Isaac Watts** (1674–1748; England) — English Nonconformist minister and prolific hymnwriter who modernized English sacred lyric. *Poems: #0483, #0484, #0485, #0486*
+- **Ishikawa Takuboku** (1886–1912; Japan) — Pioneering Japanese Meiji-era poet who revolutionized traditional 31-syllable tanka by breaking lines into colloquial, diary-like reflections on poverty, alienation, and daily life. *Poems: #1088, #1089*
+- **Izumi Shikibu, Sei Shōnagon & Murasaki Shikibu** (c. 966–c. 1030 CE; Japan) — The three towering women writers of mid-Heian Japan, famed respectively for passionate tanka, The Pillow Book, and The Tale of Genji. *Poems: #0209*
+- **J. M. Synge** (1871–1909; Ireland) — Irish dramatist and poet of the Irish Literary Revival whose Riders to the Sea and The Playboy of the Western World distilled the speech and grief of the Aran Islands. *Poems: #1090, #1091*
+- **Jalal al-Din Rumi** (1207–1273; Persia / Anatolia) — Thirteenth-century Persian Sufi mystic, jurist, and poet born in Balkh and settled in Konya, celebrated for the Masnavi and the ecstatic lyric odes of the Divan-i Shams-i Tabrizi. *Poems: #0210, #0211, #0212, #0213, #0214, #0215, #0216, #0217, #0218*
+- **James Joyce** (1882–1941; Ireland) — Irish modernist writer whose lyric collections Chamber Music and Pomes Penyeach, alongside Ulysses and Finnegans Wake, reshaped twentieth-century musicality and narrative prose. *Poems: #1092, #1093, #1094, #1095, #1096, #1097, #1098, #1099, #1100, #1101, #1367*
+- **Jane Austen** (1775–1817; England) — English novelist famed for Pride and Prejudice and Emma, who also composed witty occasional and lyric poems. *Poems: #0742*
+- **Jean Racine** (1639–1699; France) — Master of French neoclassical tragedy whose Phèdre and Andromaque pair crystalline psychological torment with strict classical restraint. *Poems: #0320*
+- **Jean Toomer** (1894–1967; United States) — American poet and novelist whose genre-blending Harlem Renaissance masterwork Cane (1923) fuses Southern Black folk song with modernist lyric. *Poems: #1102, #1103, #1104, #1105, #1106, #1107*
+- **Jeong Cheol** (1536–1593; Korea) — Sixteenth-century Joseon Korean statesman and lyric poet (pen name Songgang), renowned alongside Yun Seondo as a preeminent master of both vernacular sijo and long-form gasa verse. *Poems: #0321*
+- **Jericho Brown** (b. 1976; United States) — American poet and Pulitzer Prize winner born in Shreveport, Louisiana, known for formal invention—including the 'duplex'—and unflinching meditations on race, queerness, and survival. *Poems: #1368*
+- **Joachim du Bellay** (c. 1522–1560; France) — French Renaissance poet and co-founder of La Pléiade, famed for his linguistic manifesto and for Les Regrets (1558), a bittersweet sonnet sequence of homesickness and satire composed in Rome. *Poems: #0322, #0323*
+- **Joanna Baillie** (1762–1851; Scotland) — Scottish poet and dramatist admired by Wordsworth and Scott for natural diction and vivid domestic and Scots-vernacular songs. *Poems: #0487, #0488*
+- **Johann Wolfgang von Goethe** (1749–1832; Germany) — German poet, playwright, novelist, and polymath whose lyrics—from Sturm und Drang folk-songs to Weimar Classicism—reshaped European literature. *Poems: #0489, #0490, #0491, #0492, #0493, #0494*
+- **John Ashbery** (1927–2017; United States) — Pulitzer Prize–winning American poet and central figure of the New York School, celebrated for fluid, associative meditations on art and consciousness. *Poems: #1369*
+- **John Berryman** (1914–1972; United States) — American poet and scholar celebrated for The Dream Songs, a 385-poem sequence blending vernacular blues, fractured syntax, and tragicomic persona. *Poems: #1370*
+- **John Clare** (1793–1864; England) — Northamptonshire agricultural laborer turned poet, revered for unflinching, intimate observation of English rural ecology and personal alienation. *Poems: #0743, #0744, #0745, #0746, #0747, #0748, #0749, #0750, #0751*
+- **John Donne** (1572–1631; England) — English poet, satirist, and Dean of St Paul's Cathedral, celebrated as the foremost figure of Metaphysical poetry for his intricate wit and spiritual intensity. *Poems: #0324, #0325, #0326, #0327, #0328, #0329, #0330, #0331, #0332, #0333, #0334, #0335*
+- **John Dryden** (1631–1700; England) — England's first official Poet Laureate, whose satires, odes, and translations shaped Neoclassical English prosody. *Poems: #0336*
+- **John Keats** (1795–1821; England) — Second-generation English Romantic poet whose odes, sonnets, and letters achieved extraordinary sensory richness before his death at twenty-five. *Poems: #0752, #0753, #0754, #0755, #0756, #0757, #0758, #0759, #0760, #0761, #0762*
+- **John Masefield** (1878–1967; England) — English poet and novelist, Poet Laureate from 1930 to 1967, best known for his sea poems and narrative verse. *Poems: #1108, #1109*
+- **John McCrae** (1872–1918; Canada) — Canadian physician, soldier, and poet who wrote 'In Flanders Fields' during the Second Battle of Ypres in 1915. *Poems: #1110*
+- **John Milton** (1608–1674; England) — English poet and polemicist, author of Paradise Lost, whose sonnets transformed the Italian form into an instrument of political and personal meditation. *Poems: #0337, #0338, #0339, #0340, #0341, #0342, #0343, #0344*
+- **John Webster** (c. 1580–c. 1634; England) — Jacobean dramatist renowned for the dark poetic intensity of The White Devil and The Duchess of Malfi. *Poems: #0345*
+- **John Wilmot, Earl of Rochester** (1647–1680; England) — English Restoration courtier, satirist, and lyricist known for sharp philosophical wit and skeptical verse. *Poems: #0346*
+- **Jonathan Swift** (1667–1745; Ireland) — Anglo-Irish satirist, essayist, and poet, Dean of St Patrick's Cathedral, famous for Gulliver's Travels and sharp, colloquial octosyllabic verse. *Poems: #0495, #0496*
+- **Joseph Addison** (1672–1719; England) — English essayist, poet, and statesman who co-founded The Spectator and achieved European fame with his blank-verse tragedy Cato. *Poems: #0497*
+- **José Martí** (1853–1895; Cuba) — Cuban poet, essayist, journalist, and independence hero whose Versos Sencillos (1891) helped inaugurate Spanish-American Modernismo. *Poems: #0763*
+- **Joy Harjo** (b. 1951; United States (Muscogee Creek Nation)) — Muscogee (Creek) Nation poet, musician, and author who served three terms as U.S. Poet Laureate (2019–2022), weaving Indigenous cosmology, jazz rhythms, and historical witness. *Poems: #1371, #1372*
+- **Joyce Kilmer** (1886–1918; United States) — American journalist and poet killed in World War I, widely remembered for his lyric 'Trees' (1913). *Poems: #1111, #1112, #1113*
+- **Jupiter Hammon** (1711–c. 1806; United States) — Enslaved African American poet of Long Island, New York, whose 1761 broadside 'An Evening Thought' made him the first published Black poet in North America. *Poems: #0498*
+- **Kabir** (c. 1440–1518; Varanasi, India) — Fifteenth-century Indian mystic poet and saint of Varanasi whose vernacular songs bridged Hindu Bhakti and Islamic Sufi devotion, rejecting caste hierarchy and empty ritualism. *Poems: #0219, #0220, #0221, #0222, #0223, #0224*
+- **Kahlil Gibran** (1883–1931; Lebanon / United States) — Lebanese-American writer, poet, and visual artist whose English prose-poetry classic The Prophet (1923) became one of the most widely translated spiritual works of the twentieth century. *Poems: #1114, #1115, #1116*
+- **Kalidasa** (c. 4th–5th c. CE; Ancient India) — Foremost Classical Sanskrit poet and dramatist of Gupta-era India, renowned for Shakuntala, The Cloud-Messenger (Meghaduta), and The Seasons (Ritusamhara). *Poems: #0071*
+- **Kamau Brathwaite** (1930–2020; Barbados) — Barbadian poet and historian who pioneered 'nation language' in Caribbean verse across his epic trilogy The Arrivants (1967–1969). *Poems: #1373, #1374*
+- **Kaniyan Pungundranar** (c. 100 BCE – 300 CE; Ancient Tamilakam (South India)) — Classical Tamil Sangam philosopher-poet whose Purananuru 192 ('To us all towns are one, all men our kin') stands as a landmark of universal humanism. *Poems: #0072*
+- **Katherine Philips** (1632–1664; Wales / England) — Anglo-Welsh poet known as 'the Matchless Orinda,' admired by contemporaries for her poems on female friendship and Cavalier royalism. *Poems: #0347*
+- **Kavarppendu** (c. 100 BCE – 300 CE; Ancient Tamilakam (South India)) — Classical Tamil Sangam woman poet celebrated for Purananuru 86, a terse heroic lyric comparing a mother's womb to a tiger's lair. *Poems: #0073*
+- **Ki no Tsurayuki & Kokinshū Circle** (c. 905 CE; Japan) — Chief compilers of the Kokin Wakashū (c. 905), who established the seasonal and aesthetic canons of classical Japanese waka. *Poems: #0225*
+- **Kobayashi Issa** (1763–1828; Japan) — Japanese haiku master of the late Edo period renowned for his deeply humane, tender, and wryly humorous verses celebrating small creatures, rural poverty, and personal grief. *Poems: #0499, #0500, #0501, #0502, #0503*
+- **Koshikibu no Naishi, Ise no Taifu & Horikawa** (11th–12th c. CE; Japan) — Acclaimed women poets of the Heian imperial court celebrated for wit, spontaneous repartee, and emotional clarity. *Poems: #0226*
+- **Kālidāsa** (fl. 4th–5th century CE; Classical India) — Classical Sanskrit poet and dramatist of the Gupta era, celebrated as India's foremost playwright and master of Meghaduta and Abhijnanashakuntalam. *Poems: #0074*
+- **Lady Mary Wortley Montagu** (1689–1762; England) — English aristocrat, essayist, traveler, and poet celebrated for sharp Augustan wit, her Turkish Embassy Letters, and satirical verse. *Poems: #0504, #0505, #0506, #0507*
+- **Lady Mary Wroth** (1587–c. 1651; England) — English Renaissance poet and prose writer, niece of Sir Philip Sidney, who authored Pamphilia to Amphilanthus (1621), the first known sonnet sequence written by an Englishwoman. *Poems: #0348, #0349*
+- **Lal Ded** (c. 1320–1392; Kashmir, India) — Fourteenth-century Kashmiri Shaivite yogini and mystic poet—revered across Hindu and Sufi traditions alike—whose terse vernacular vakhs remain foundational to Kashmiri literature. *Poems: #0227, #0228*
+- **Langston Hughes** (1901–1967; United States) — Central figure of the Harlem Renaissance and pioneer of jazz poetry, whose lyrics celebrate Black working-class life, resilience, and vernacular rhythm. *Poems: #1117, #1118, #1119, #1120, #1121, #1122, #1123, #1124, #1125, #1126, #1127, #1128, #1129, #1130, #1131, #1132, #1133, #1375, #1376*
+- **Laozi** (traditionally 6th century BCE; China (Zhou dynasty)) — Laozi is the semi-legendary Chinese sage traditionally credited as author of the Tao Te Ching and as an elder contemporary of Confucius, though modern scholars regard the text as a composite compiled in the Warring States period. *Poems: #0075, #0076, #0077, #0078*
+- **Layli Long Soldier** (b. 1974; United States (Oglala Lakota)) — Oglala Lakota poet, writer, and visual artist whose National Book Award–finalist Whereas (2017) interrogates legal language and Indigenous survival. *Poems: #1377*
+- **Lewis Carroll** (1832–1898; England) — Pen name of Charles Lutwidge Dodgson, English mathematician and author of Alice's Adventures in Wonderland and its sequel, famed for nonsense verse. *Poems: #0764*
+- **Li Bai** (701–762 CE; Tang Dynasty China) — Tang dynasty master poet celebrated for exuberant imagination, moonlit solitude, friendship, and Daoist transcendence. *Poems: #0229, #0230, #0231, #0232, #0233, #0234, #0235, #0236*
+- **Li Shangyin** (c. 813–858 CE; Tang Dynasty China) — Late Tang poet celebrated for enigmatic, jewel-like 'Untitled' poems of longing, memory, and political disillusion. *Poems: #0237, #0238*
+- **Liu Xijun** (fl. 105 BCE; Han Dynasty China) — Han princess sent in diplomatic marriage to the Wusun confederation in Central Asia, remembered for her homesick lament. *Poems: #0079*
+- **Lord Byron** (1788–1824; England / Scotland) — Flamboyant British Romantic poet and satirist whose brooding lyric persona and Mediterranean travels electrified nineteenth-century Europe. *Poems: #0765, #0766, #0767, #0768, #0769, #0770, #0771, #0772, #0773, #0774, #0775, #0776*
+- **Louis MacNeice** (1907–1963; Northern Ireland / England) — Belfast-born poet, classicist, and BBC radio dramatist whose Autumn Journal, 'Snow,' and verse plays bridge lucid formal craft and modern disillusion. *Poems: #1378*
+- **Louisa May Alcott** (1832–1888; United States) — American novelist and poet, author of Little Women, who also published earnest personal and abolitionist verse. *Poems: #0777*
+- **Louise Glück** (1943–2023; United States) — American Nobel laureate and former U.S. Poet Laureate (2003–2004) celebrated for stripped-down, mythically resonant lyrics examining grief, family, and mortality. *Poems: #1379, #1380*
+- **Louise Labé** (c. 1524–1566; France) — French Renaissance poet of Lyon, known as La Belle Cordière, whose 1555 Oeuvres—especially her sequence of twenty-four Petrarchan love sonnets—transformed female desire into bold vernacular lyric. *Poems: #0350, #0351, #0352, #0353*
+- **Lucille Clifton** (1936–2010; United States) — American poet and former Poet Laureate of Maryland praised for spare, uncapitalized lyrics of Black womanhood, family, grief, and endurance. *Poems: #1381, #1382*
+- **Lucretius** (c. 99–55 BCE; Ancient Rome) — Roman poet and Epicurean philosopher whose six-book didactic epic De Rerum Natura explains atomism and mortality in luminous Latin hexameters. *Poems: #0080, #0081*
+- **Ludovico Ariosto** (1474–1533; Italy (Ferrara)) — Italian Renaissance poet of the Este court at Ferrara, celebrated for his sparkling chivalric epic Orlando Furioso. *Poems: #0354*
+- **Luís de Camões** (c. 1524–1580; Portugal) — Soldier, traveler, and national poet of Portugal, author of the Renaissance maritime epic Os Lusíadas (1572). *Poems: #0355*
+- **Léopold Sédar Senghor** (1906–2001; Senegal) — Senegalese poet, cultural theorist, and first President of Senegal, who co-founded the Négritude movement celebrating African heritage and rhythmic lyricism. *Poems: #1383*
+- **Mahmoud Darwish** (1941–2008; Palestine) — Palestinian poet and prose writer widely regarded as Palestine's national poet, whose lyric sequences explore exile, memory, homeland, and endurance. *Poems: #1384, #1385*
+- **Marceline Desbordes-Valmore** (1786–1859; France) — French Romantic lyric poet admired by Baudelaire and Verlaine for the musical intimacy, tenderness, and emotional candor of her elegiac verse. *Poems: #0778, #0779*
+- **Marianne Moore** (1887–1972; United States) — Pulitzer Prize–winning American modernist poet celebrated for intricate syllabic stanzas, crisp observation, and witty ethical precision in Observations (1924). *Poems: #1134, #1135, #1136, #1137*
+- **Marina Tsvetaeva** (1892–1941; Russia) — Major Russian modernist poet of fierce rhythmic invention and emotional intensity whose life spanned revolution, Parisian exile, and tragic return to the Soviet Union. *Poems: #1138, #1139*
+- **Martial** (c. 38–104 CE; Ancient Rome) — Marcus Valerius Martialis, Hispania-born Roman poet of the Flavian era, celebrated as the supreme master of the concise, witty, and satirical Latin epigram. *Poems: #0082, #0083*
+- **Mary Elizabeth Coleridge** (1861–1907; England) — English poet and novelist, great-niece of Samuel Taylor Coleridge, admired for uncanny, compressed lyric miniatures. *Poems: #0780, #0781, #0782*
+- **Mary Oliver** (1935–2019; United States) — American Pulitzer Prize-winning poet revered for luminous, attentive lyrics on the natural world, solitude, and spiritual wonder. *Poems: #1386, #1387*
+- **Mary Robinson** (1757–1800; England) — English poet, novelist, and actress dubbed 'the English Sappho,' celebrated for her innovative sonnet sequence Sappho and Phaon (1796). *Poems: #0508, #0509, #0510, #0511, #0512, #0513*
+- **Masaoka Shiki** (1867–1902; Japan) — Meiji-era Japanese poet, critic, and reformer who revitalized traditional hokku into modern haiku through direct visual observation. *Poems: #0783*
+- **Matsuo Bashō** (1644–1694; Japan) — Japanese Edo-period master poet of haikai and renku whose spare, meditative seventeen-syllable hokku elevated haiku into an enduring art of nature, travel, and impermanence. *Poems: #0356, #0357, #0358, #0359, #0360, #0361, #0362, #0363*
+- **Matthew Arnold** (1822–1888; England) — English poet and cultural critic whose elegiac verse confronts modern religious doubt and historical transition. *Poems: #0784, #0785*
+- **Maya Angelou** (1928–2014; United States) — American poet, memoirist, and civil rights activist celebrated for rhythmic, resilient verse rooted in African American oral and musical traditions. *Poems: #1388, #1389, #1390*
+- **Meleager** (c. 130–60 BCE; Hellenistic Syria (Gadara)) — Hellenistic Syrian-Greek poet of Gadara who compiled the Garland, the foundational collection that formed the core of the Greek Anthology, famed for sensuous and poignant epigrams. *Poems: #0084*
+- **Meng Haoran** (c. 689–740 CE; Tang Dynasty China) — Tang recluse poet of Xiangyang whose understated nature lyrics pioneered High Tang landscape verse. *Poems: #0239, #0240, #0241*
+- **Michael Drayton** (1563–1631; England) — English Elizabethan and Jacobean poet whose Idea sonnet sequence and historical verses spanned five decades. *Poems: #0364, #0365, #0366, #0367*
+- **Michelangelo Buonarroti** (1475–1564; Italy) — Italian High Renaissance sculptor, painter, architect, and poet whose rugged, philosophically intense Rime probe Neoplatonic beauty, artistic creation, and spiritual yearning. *Poems: #0368, #0369*
+- **Mikhail Lermontov** (1814–1841; Russia) — Russian Romantic poet, novelist, and painter, author of A Hero of Our Time, famed for restless lyrics of exile, storm, and Caucasus landscapes. *Poems: #0786*
+- **Mina Loy** (1882–1966; United Kingdom / United States / France) — British-born avant-garde poet, artist, and feminist modernist associated with Futurism, Dada, and the Paris expatriate circles of Lunar Baedecker (1923). *Poems: #1140, #1141, #1142*
+- **Mir Taqi Mir** (1723–1810; India (Delhi / Lucknow)) — Preeminent eighteenth-century Urdu poet of Mughal Delhi and Lucknow, revered as Khuda-e Sukhan ('God of Poetry') for the stark emotional immediacy of his ghazals. *Poems: #0514*
+- **Mirabai** (c. 1498–c. 1547; Rajasthan, India) — Sixteenth-century Rajput princess, mystic, and Bhakti poet-saint of Rajasthan whose passionate vernacular bhajans celebrate fearless, ecstatic devotion to Krishna. *Poems: #0242, #0243, #0244, #0245*
+- **Mirza Ghalib** (1797–1869; Delhi, India) — Preeminent Urdu and Persian poet of Mughal Delhi, revered for philosophical depth, ironic wit, and the perfection of the classical ghazal. *Poems: #0787*
+- **Moero of Byzantium** (fl. c. 300 BCE; Ancient Greece (Byzantium)) — Moero (or Myro) of Byzantium was a Hellenistic Greek poet praised in Antipater of Thessalonica's canon of the nine earthly Muses, known for her epic Mnemosyne and two surviving epigrams in the Greek Anthology. *Poems: #0085*
+- **Molière (Jean-Baptiste Poquelin)** (1622–1673; France) — French comic dramatist and actor whose verse satires Tartuffe and The Misanthrope lampooned religious hypocrisy and social vanity. *Poems: #0370*
+- **Muhammad Iqbal** (1877–1938; South Asia (British India / Pakistan)) — South Asian philosopher, poet, and political thinker writing in Urdu and Persian whose verse explores the awakening of the individual selfhood (khudi) and spiritual renewal. *Poems: #1143*
+- **Muriel Rukeyser** (1913–1980; United States) — American poet, biographer, and political activist whose documentary and lyric verse fused social witness with feminist and modernist experimentation. *Poems: #1391*
+- **Natalie Diaz** (b. 1978; United States (Mojave / Gila River Indian Community)) — Mojave and Akimel O'odham poet, MacArthur Fellow, and Pulitzer Prize winner whose sensuous, politically charged verse explores Indigenous language, desire, water, and survival. *Poems: #1392*
+- **Natasha Trethewey** (b. 1966; United States) — American poet and two-term U.S. Poet Laureate (2012–2014) whose formal and historical verse investigates racial memory, the American South, and personal grief. *Poems: #1393*
+- **Nossis** (fl. c. 300 BCE; Ancient Greece (Locri, Magna Graecia)) — Nossis of Epizephyrian Locri in southern Italy was a Hellenistic poet famed for epigrams celebrating women's lives, love, art, and her own kinship with Sappho. *Poems: #0086*
+- **Nōin, Tsunenobu & Yoshitaka** (10th–11th c. CE; Japan) — Mid-Heian poets whose evocative coastal and seasonal tanka bridged the Kokinshū and Shinkokinshū eras. *Poems: #0246*
+- **Ocean Vuong** (b. 1988; Vietnam / United States) — Vietnamese-born American poet and novelist whose debut collection Night Sky with Exit Wounds won the T. S. Eliot Prize and Whiting Award for its luminous, tender lyrics of war, queer desire, and exile. *Poems: #1394*
+- **Octavio Paz** (1914–1998; Mexico) — Mexican poet, essayist, and Nobel laureate whose work unites Mesoamerican myth, Surrealist imagery, and philosophical reflections on time and solitude. *Poems: #1395*
+- **Okot p'Bitek** (1931–1982; Uganda) — Ugandan poet and social anthropologist whose Acoli-rooted Song of Lawino (1966) became a landmark of post-colonial East African literature. *Poems: #1396, #1397, #1398*
+- **Old Norse Eddic Tradition** (c. 10th–13th century; Iceland / Norway) — Anonymous Old Norse oral poets and skaldic preservers of the Poetic Edda, compiled in medieval Iceland in the thirteenth-century Codex Regius. *Poems: #0247, #0248, #0249, #0250*
+- **Oliver Goldsmith** (1728–1774; Ireland / England) — Anglo-Irish novelist, playwright, and poet remembered for The Deserted Village, She Stoops to Conquer, and lyric brevity. *Poems: #0515*
+- **Omar Khayyam** (1048–1131; Persia (Nishapur)) — Persian mathematician, astronomer, philosopher, and poet of Nishapur whose attributed quatrains (ruba'iyat) meditate on mortality, fate, and the fleeting present. *Poems: #0251, #0252, #0253, #0254, #0255, #0256*
+- **Ono no Komachi, Lady Ise & Ukon** (9th–10th c. CE; Japan) — Foremost women tanka poets of the Heian court, whose subtle meditations on rain, fading blossoms, and broken vows define classical Japanese lyric. *Poems: #0257*
+- **Oscar Wilde** (1854–1900; Ireland) — Irish poet, playwright, and wit whose early Poems (1881) and late Ballad of Reading Gaol span Aestheticism and tragic confession. *Poems: #0788, #0789, #0790*
+- **Osip Mandelstam** (1891–1938; Russia) — Russian Acmeist poet of Petersburg, author of Kamen (Stone) and Tristia, who died in a Soviet transit camp. *Poems: #1144, #1145*
+- **Ovid** (43 BCE – 17/18 CE; Ancient Rome) — Roman poet whose Metamorphoses, Amores, and Heroides became an inexhaustible sourcebook of classical myth for European art and literature. *Poems: #0087, #0088, #0089, #0090, #0091*
+- **Pablo Neruda** (1904–1973; Chile) — Chilean Nobel laureate and diplomat whose poetry ranged from surrealist alienation and erotic odes to monumental historical epics of the Americas. *Poems: #1146, #1147, #1148, #1399, #1400, #1401*
+- **Parmenides** (c. 515 – c. 450 BCE; Elea, Magna Graecia) — Philosopher of Elea who set out his doctrine of being in a hexameter poem presented as a goddess's revelation. *Poems: #0092*
+- **Patrick Kavanagh** (1904–1967; Ireland (Monaghan)) — Irish poet from County Monaghan whose landmark long poem The Great Hunger and lyrics like 'On Raglan Road' transformed post-Yeatsian Irish poetry. *Poems: #1402*
+- **Paul Celan** (1920–1970; Romania / France (German-language)) — German-language Romanian-born Jewish poet and Holocaust survivor whose fractured, contrapuntal verse confronts trauma, silence, and memory. *Poems: #1403, #1404*
+- **Paul Laurence Dunbar** (1872–1906; United States) — Trailblazing African American poet and novelist of the late nineteenth century, renowned for both standard English lyrics and dialect verse. *Poems: #0791, #0792, #0793, #0794, #0795, #0796, #0797, #0798, #0799, #0800, #0801, #0802*
+- **Paul Valéry** (1871–1945; France) — Paul Valéry was a French poet, essayist and philosopher, a disciple of Mallarmé whose poems La Jeune Parque and Charmes define late French Symbolism. *Poems: #1149*
+- **Paul Verlaine** (1844–1896; France) — French Symbolist and Decadent poet celebrated for the musicality, delicate melancholy, and rhythmic subtlety of collections such as Poèmes saturniens and Fêtes galantes. *Poems: #0803, #0804, #0805, #0806*
+- **Pedro Calderón de la Barca** (1600–1681; Spain) — Supreme dramatist of Spain's Golden Age after Lope de Vega, author of the philosophical verse drama La vida es sueño (Life Is a Dream). *Poems: #0371*
+- **Percy Bysshe Shelley** (1792–1822; England) — Major English Romantic poet known for radical political vision, lyrical intensity, and philosophical idealism. *Poems: #0807, #0808, #0809, #0810, #0811, #0812, #0813, #0814, #0815, #0816, #0817, #0818, #0819, #0820, #0821*
+- **Phaedrus** (c. 15 BCE – c. 50 CE; Ancient Rome) — Thracian-born freedman of the emperor Augustus who retold Aesopic fables in Latin iambic senarii. *Poems: #0093, #0094*
+- **Philip Freneau** (1752–1832; United States) — American poet, editor, and 'Poet of the American Revolution,' noted for both political satire and early American nature lyrics. *Poems: #0516, #0517*
+- **Philip Larkin** (1922–1985; England) — English poet, novelist, and university librarian at Hull, central figure of 'The Movement' famed for wry, formal clarity on ordinary British life. *Poems: #1405, #1406*
+- **Phillis Wheatley** (c. 1753–1784; Colonial America (Massachusetts)) — African-born American poet whose Poems on Various Subjects, Religious and Moral (1773) made her the first African American author of a published book of poetry. *Poems: #0518, #0519, #0520, #0521, #0522, #0523, #0524, #0525*
+- **Pierre de Ronsard** (1524–1585; France) — French Renaissance poet and leader of La Pléiade, celebrated as the 'Prince of Poets' for his Horatian odes, Petrarchan love sonnets, and carpe diem lyrics. *Poems: #0372, #0373, #0374, #0375*
+- **Qiwu Qian** (692–c. 749 CE; Tang Dynasty China) — High Tang poet and friend of Wang Wei whose meditative river verses exemplify Tang nature aesthetics. *Poems: #0258*
+- **Rabindranath Tagore** (1861–1941; Bengal, India) — Bengali polymath, poet, composer, and 1913 Nobel laureate—the first non-European to win the Nobel Prize in Literature—for Gitanjali. *Poems: #1150, #1151, #1152, #1153, #1154, #1155, #1156, #1157, #1158, #1159, #1160, #1161, #1162*
+- **Rainer Maria Rilke** (1875–1926; Prague / Austria) — Bohemian-Austrian poet celebrated as one of the most intense German-language lyricists, exploring solitude, art, and existential transformation. *Poems: #1163, #1164, #1165, #1166, #1167, #1168, #1169, #1170, #1171, #1172, #1173*
+- **Richard Crashaw** (c. 1613–1649; England) — English Metaphysical poet and Roman Catholic convert celebrated for ecstatic, Baroque religious imagery. *Poems: #0376, #0377*
+- **Richard Lovelace** (1618–1657; England) — English Cavalier poet and Royalist soldier whose collection Lucasta (1649) celebrates chivalric honor, loyalty, and steadfast love during the English Civil War. *Poems: #0378, #0379, #0380*
+- **Rita Dove** (b. 1952; United States) — American Pulitzer Prize-winning poet and former U.S. Poet Laureate whose formal and historical poems weave intimate memory with global history. *Poems: #1407*
+- **Robert Browning** (1812–1889; England) — Victorian English poet famous for dramatic monologues, psychological portraiture, and condensed lyric intensity. *Poems: #0822, #0823, #0824, #0825, #0826, #0827, #0828, #0829, #0830*
+- **Robert Burns** (1759–1796; Scotland) — Scotland's national poet, whose Scots and English songs drew on folk melody to celebrate love, egalitarianism, and rural life. *Poems: #0526, #0527, #0528, #0529, #0530, #0531, #0532, #0533, #0534, #0535, #0536, #0537, #0538*
+- **Robert Frost** (1874–1963; United States) — Four-time Pulitzer Prize–winning American poet whose conversational New England verse pairs deceptive rural simplicity with philosophical tension. *Poems: #1174, #1175, #1176, #1177, #1178, #1179, #1180, #1181, #1182, #1183, #1184, #1185, #1186, #1187, #1188, #1189, #1190, #1191, #1192, #1193*
+- **Robert Hayden** (1913–1980; United States) — American poet, essayist, and U.S. Consultant in Poetry whose richly layered historical lyrics confront African American history and spiritual endurance. *Poems: #1408, #1409*
+- **Robert Herrick** (1591–1674; England) — English Cavalier lyric poet and Anglican cleric whose Hesperides (1648) is renowned for musicality, pastoral wit, and carpe diem verse. *Poems: #0381, #0382, #0383, #0384, #0385, #0386, #0387, #0388*
+- **Robert Louis Stevenson** (1850–1894; Scotland) — Scottish novelist, travel writer, and poet whose A Child's Garden of Verses (1885) and Songs of Travel are prized for clarity and cadence. *Poems: #0831, #0832, #0833, #0834, #0835*
+- **Robert Lowell** (1917–1977; United States) — American Confessional poet and Pulitzer Prize winner whose Life Studies (1959) and For the Union Dead (1964) turned personal and civic history into lyric. *Poems: #1410, #1411*
+- **Rosalía de Castro** (1837–1885; Galicia, Spain) — Galician-Spanish poet and novelist, central figure of the Galician Rexurdimento whose haunting verses express existential solitude and homeland. *Poems: #0836*
+- **Rubén Darío** (1867–1916; Nicaragua) — Rubén Darío (1867–1916) was a Nicaraguan poet, the leading figure of Spanish-language Modernismo. *Poems: #0837, #1194*
+- **Rudyard Kipling** (1865–1936; India / England) — British writer, poet, and 1907 Nobel laureate born in Bombay, famed for rhythmic ballads, Barrack-Room verse, and imperial-era storytelling. *Poems: #0838, #0839, #0840, #0841, #0842, #0843*
+- **Rupert Brooke** (1887–1915; England) — English poet famed for his 1914 war sonnets before his death of sepsis in the Aegean en route to Gallipoli. *Poems: #1195, #1196, #1197, #1198, #1199*
+- **Rābiʿa al-ʿAdawiyya** (c. 717–801; Iraq) — Early Islamic ascetic and Sufi mystic of Basra, celebrated as the pioneering poet of disinterested divine love (mahabbah), worshipping God neither from fear of hell nor hope of paradise. *Poems: #0259, #0260*
+- **Saadi of Shiraz** (c. 1210–c. 1291; Persia (Shiraz)) — Thirteenth-century Persian poet and moralist of Shiraz, revered for the ethical wisdom, humane wit, and lucid style of the Bustan (1257) and the Gulistan (1258). *Poems: #0261, #0262*
+- **Saigyō & Shinkokinshū Monk Poets** (12th c. CE; Japan) — Late Heian and early Kamakura Buddhist monk-poets whose wandering mountain and moonlit tanka embody sabi and yūgen. *Poems: #0263*
+- **Samuel Beckett** (1906–1989; Ireland / France) — Irish Nobel laureate playwright, novelist, and poet writing in English and French, pioneer of absurdist theatre and minimalist late verse through Waiting for Godot, Endgame, and Comment dire. *Poems: #1412, #1413, #1414*
+- **Samuel Johnson** (1709–1784; England) — Poet, critic, moralist, and lexicographer of eighteenth-century London whose Vanity of Human Wishes remains a monument of English moral verse. *Poems: #0539*
+- **Samuel Taylor Coleridge** (1772–1834; England) — English poet, critic, and philosopher who co-founded the Romantic Movement with William Wordsworth in Lyrical Ballads (1798). *Poems: #0844, #0845, #0846, #0847, #0848, #0849*
+- **Sappho** (c. 630–570 BCE; Ancient Greece (Lesbos)) — Sappho of Lesbos was the foremost archaic Greek lyric poet, celebrated throughout antiquity as the "Tenth Muse" for her monodic songs of longing, Aphrodite, and intimate female companionship. *Poems: #0095, #0096, #0097, #0098, #0099, #0100, #0101, #0102*
+- **Sara Teasdale** (1884–1933; United States) — American lyric poet awarded the inaugural 1918 Columbia Poetry Prize (precursor to the Pulitzer) for Love Songs, noted for crystalline emotional brevity. *Poems: #1200, #1201, #1202, #1203, #1204, #1205, #1206, #1207, #1208, #1209*
+- **Sarah Flower Adams** (1805–1848; England) — English poet and Unitarian hymnwriter remembered especially for 'Nearer, My God, to Thee' (1841). *Poems: #0850*
+- **Sarojini Naidu** (1879–1949; Hyderabad, India) — Indian independence activist and poet dubbed 'the Nightingale of India,' acclaimed for lyrical depictions of Indian landscapes, folk songs, and festivals. *Poems: #1210, #1211, #1212, #1213, #1214, #1215, #1216, #1217, #1218, #1219*
+- **Seamus Heaney** (1939–2013; Northern Ireland) — Northern Irish Nobel laureate poet celebrated for tactile, archaeological lyrics probing rural labor, language, memory, and the Troubles. *Poems: #1415, #1416, #1417, #1418*
+- **Seneca the Younger** (c. 4 BCE – 65 CE; Ancient Rome (born in Corduba, Hispania)) — Lucius Annaeus Seneca was a Roman Stoic philosopher, statesman and dramatist, tutor and adviser to Nero, whose verse tragedies strongly influenced Renaissance drama. *Poems: #0103, #0104*
+- **Sergei Yesenin** (1895–1925; Russia) — Russian lyric poet of peasant origin, a leading figure of the Imagists, beloved for his songs of village Russia and tavern life. *Poems: #1220*
+- **Sidney Lanier** (1842–1881; United States) — American musician and poet from Georgia who theorized verse through musical prosody. *Poems: #0851, #0852*
+- **Siegfried Sassoon** (1886–1967; England) — English soldier-poet and novelist decorated for bravery on the Western Front, whose bitterly ironic trench lyrics in Counter-Attack (1918) exposed war's brutality. *Poems: #1221, #1222, #1223, #1224, #1225, #1226*
+- **Simonides of Ceos** (c. 556–468 BCE; Ancient Greece (Ceos)) — Celebrated Greek lyric and elegiac poet of the island of Ceos, renowned for choral odes and poignant epitaphs honoring the fallen of the Greco-Persian Wars. *Poems: #0105, #0106*
+- **Sir John Suckling** (1609–1642; England) — English Cavalier poet, courtier, and dramatist famed for his witty, cynical, and conversational love lyrics collected posthumously in Fragmenta Aurea (1646). *Poems: #0389, #0390*
+- **Sir Philip Sidney** (1554–1586; England) — Elizabethan courtier, soldier, scholar, and poet whose sonnet sequence Astrophil and Stella helped ignite the English Renaissance sonnet tradition. *Poems: #0391, #0392, #0393, #0394, #0395*
+- **Sir Thomas Wyatt** (1503–1542; England) — Tudor diplomat and poet credited with introducing the Petrarchan sonnet and Italian lyric forms into English verse. *Poems: #0396, #0397, #0398*
+- **Sir Walter Raleigh** (c. 1552–1618; England) — Elizabethan explorer, courtier, and poet whose sparse, disillusioned lyrics probe mortality, vanity, and the passing of youth. *Poems: #0399, #0400*
+- **Sophocles** (c. 497–406 BCE; Ancient Greece (Athens)) — Athenian tragedian of the fifth century BCE who introduced a third actor to Greek drama and authored enduring tragedies including Antigone, Oedipus Rex, and Oedipus at Colonus. *Poems: #0107, #0108, #0109, #0110*
+- **Sor Juana Inés de la Cruz** (1648–1695; New Spain (Mexico)) — Mexican Hieronymite nun, scholar, dramatist, and Baroque poet of New Spain, celebrated as the Tenth Muse for her philosophical sonnets, satires, and defense of women's intellectual life. *Poems: #0401, #0402, #0403, #0404, #0405*
+- **St. John of the Cross** (1542–1591; Spain) — Spanish Carmelite friar, Catholic mystic, and Counter-Reformation poet whose allegorical lyrics of nocturnal ascent and divine union rank among the summits of Spanish Renaissance verse. *Poems: #0406, #0407, #0408*
+- **Stefan George** (1868–1933; Germany) — Stefan George was a German poet and the leader of the George-Kreis, known for his austere lowercase style and his journal Blätter für die Kunst. *Poems: #0853*
+- **Stephen Crane** (1871–1900; United States) — American novelist and poet whose terse, ironic free-verse parables in The Black Riders (1895) foreshadowed twentieth-century Imagism. *Poems: #0854, #0855, #0856, #0857, #0858, #0859, #0860, #0861*
+- **Stephen Vincent Benét** (1898–1943; United States) — American poet and short-story writer who won two Pulitzer Prizes, celebrated for his sweeping Civil War verse epic John Brown's Body (1928). *Poems: #1227*
+- **Stéphane Mallarmé** (1842–1898; France) — Stéphane Mallarmé was a French Symbolist poet whose difficult, musical poems and Tuesday salons shaped modern poetry. *Poems: #0862*
+- **Sulpicia** (fl. late 1st c. BCE; Ancient Rome) — Roman aristocratic poet of the Augustan era whose six short Latin elegies, preserved in the Corpus Tibullianum, are among the very few surviving verses by a classical Roman woman. *Poems: #0111, #0112*
+- **Sylvia Plath** (1932–1963; United States) — American poet and novelist whose late Ariel poems combine mythic extremity, fierce sonic control, and confessional psychological drama. *Poems: #1419, #1420, #1421*
+- **T. S. Eliot** (1888–1965; United States / United Kingdom) — St. Louis–born modernist poet, critic, and 1948 Nobel laureate whose early urban miniatures reshaped twentieth-century English verse. *Poems: #1228, #1229, #1230, #1231, #1232, #1233, #1234, #1235, #1236, #1237, #1238, #1239, #1240, #1241, #1242, #1243, #1422, #1423, #1424, #1425*
+- **Tang Xianzu** (1550–1616; China (Ming Dynasty)) — Foremost playwright of China's late Ming dynasty, whose masterpiece The Peony Pavilion (1598) remains the pinnacle of Kunqu musical drama. *Poems: #0409*
+- **Tao Yuanming** (365–427 CE; Eastern Jin China) — Also known as Tao Qian, Eastern Jin recluse and poet who renounced officialdom to celebrate rural simplicity, wine, and solitude. *Poems: #0113*
+- **Ted Hughes** (1930–1998; England) — English poet and British Poet Laureate (1984–1998) whose visceral animal and landscape poems draw on Yorkshire nature and myth. *Poems: #1426*
+- **Teresa of Ávila** (1515–1582; Spain) — Spanish Carmelite nun, reformer, and mystical writer whose devotional lyrics and prose treatises express ardent spiritual longing and contemplative surrender. *Poems: #0410, #0411*
+- **Theodore Roethke** (1908–1963; United States) — American Pulitzer Prize-winning poet whose visceral, rhythmically charged verse moves from greenhouse childhood memories to mystical self-reckoning. *Poems: #1427, #1428*
+- **Thodithalai Vizhuthandinar** (c. 100 BCE – 300 CE; Ancient Tamilakam (South India)) — Classical Tamil Sangam poet known from Purananuru 243, named after his heavy walking stick and famed for his poignant elegy on lost youth and aging. *Poems: #0114*
+- **Thomas Gray** (1716–1771; England) — English scholar and pre-Romantic poet whose Elegy Written in a Country Churchyard (1751) and personal sonnets shaped eighteenth-century sensibility. *Poems: #0540, #0541*
+- **Thomas Hardy** (1840–1928; England) — English novelist and poet of Wessex whose austere, deeply musical verses bridge Victorian doubt and twentieth-century modernism. *Poems: #0863, #0864, #0865, #0866, #0867, #0868, #0869, #0870, #0871, #0872, #0873, #0874, #1244*
+- **Thomas Moore** (1779–1852; Ireland) — Irish poet, singer, and lyricist celebrated for Irish Melodies, blending Romantic sentiment with traditional airs. *Poems: #0875, #0876, #0877*
+- **Thomas Nashe** (1567–c. 1601; England) — Elizabethan satirist, pamphleteer, and playwright remembered for The Unfortunate Traveller and his haunting plague lyric 'Adieu, farewell earth's bliss.' *Poems: #0412*
+- **Thomas Warton** (1728–1790; England) — English literary historian, Poet Laureate, and sonneteer whose medieval and nature poems heralded Romanticism. *Poems: #0542*
+- **Tony Harrison** (b. 1937; England (Leeds)) — English poet and dramatist from Leeds noted for his muscular, rhymed Yorkshire vernacular in v. and his theatrical versions of the Oresteia and Trackers of Oxyrhynchus. *Poems: #1429*
+- **Torquato Tasso** (1544–1595; Italy) — Late-Renaissance Italian poet whose epic Gerusalemme Liberata exerted immense influence on Spenser, Milton, and European opera. *Poems: #0413*
+- **Toru Dutt** (1856–1877; Bengal, India) — Pioneering Bengali poet who wrote in English and French, weaving Indian mythology and landscape into classic lyric forms before her death at twenty-one. *Poems: #0878*
+- **Tracy K. Smith** (b. 1972; United States) — American poet and two-term U.S. Poet Laureate (2017–2019) whose Pulitzer Prize-winning verse bridges intimate elegy, African American history, and speculative cosmology. *Poems: #1430*
+- **Tukaram** (c. 1608–1650; Maharashtra, India) — Seventeenth-century Marathi Varkari saint-poet of Dehu whose thousands of colloquial, fiercely intimate abhangs dedicated to Lord Vithoba of Pandharpur stand at the heart of Marathi Bhakti literature. *Poems: #0414, #0415*
+- **Turoldus** (fl. late 11th century; France (Normandy / Île-de-France)) — Medieval poet named in the final line of the Oxford manuscript of La Chanson de Roland, the oldest surviving major chanson de geste. *Poems: #0264*
+- **Uejima Onitsura** (1661–1738; Japan) — Japanese Edo-period haikai poet and contemporary of Matsuo Bashō who championed makoto (sincerity and natural truth) as the sole foundation of authentic haikai verse. *Poems: #0416*
+- **Vachel Lindsay** (1879–1931; United States) — American poet from Springfield, Illinois, celebrated for chant-like, jazz- and gospel-inflected performance poetry such as 'General William Booth Enters into Heaven' (1913). *Poems: #1245, #1246, #1247, #1248, #1249*
+- **Valmiki** (fl. c. 5th–4th century BCE; Ancient India) — Revered in Hindu tradition as the Adi Kavi ('First Poet'), the ancient Sanskrit sage credited with composing the Ramayana. *Poems: #0115*
+- **Vedic Rishis (Rigveda)** (c. 1500–1000 BCE; Ancient India) — Collective seer-poets (rishis) of early Vedic India, including Vasistha Maitravaruni, whose Sanskrit hymns in the Rigveda praise cosmic order, dawn, and natural forces. *Poems: #0116, #0117, #0118*
+- **Victor Hugo** (1802–1885; France) — Foremost French Romantic poet, novelist, and dramatist whose lyric collections Les Orientales and Les Contemplations shaped nineteenth-century European verse. *Poems: #0879, #0880*
+- **Virgil** (70–19 BCE; Ancient Rome) — Roman poet of the Augustan Age whose Aeneid, Georgics, and Eclogues defined classical Latin hexameter verse and shaped European epic and pastoral traditions. *Poems: #0119, #0120, #0121*
+- **Vladimir Mayakovsky** (1893–1930; Russia) — Pioneering Russian Futurist poet whose declamatory, boldly inventive verse became the voice of the early Soviet avant-garde. *Poems: #1250*
+- **Vyasa** (c. 4th century BCE – 4th century CE; Ancient India) — Legendary sage of ancient India revered as the compiler of the Mahabharata, the monumental Sanskrit epic containing the philosophical dialogue of the Bhagavad Gita. *Poems: #0122, #0123*
+- **W. B. Yeats** (1865–1939; Ireland) — Irish poet, dramatist, and 1923 Nobel laureate whose work moved from Celtic Twilight lyricism to austere modernist myth and history. *Poems: #1251, #1252, #1253, #1254, #1255, #1256, #1257, #1258, #1259, #1260, #1261, #1262, #1263, #1264, #1265, #1266, #1267, #1268, #1269, #1270*
+- **W. H. Auden** (1907–1973; England / United States) — Anglo-American poet, essayist, and dramatist celebrated for his formal virtuosity, moral seriousness, and acute diagnosis of modern political and spiritual anxiety. *Poems: #1431, #1432, #1433, #1434, #1435*
+- **Wallace Stevens** (1879–1955; United States) — Pulitzer Prize–winning American modernist poet and insurance executive whose Harmonium explores imagination, perception, and reality. *Poems: #1271, #1272, #1273, #1274, #1275, #1276, #1277, #1278, #1279, #1280, #1281, #1282, #1283, #1284, #1285, #1286, #1287, #1436, #1437*
+- **Wallāda bint al-Mustakfī** (c. 1001–1091; Al-Andalus (Spain)) — Andalusian Umayyad princess and celebrated poet of Córdoba who hosted a famed literary salon and defied social convention with bold, fiercely independent verse and her renowned love affair with Ibn Zaydūn. *Poems: #0265, #0266*
+- **Walt Whitman** (1819–1892; United States) — American poet, essayist, and journalist whose Leaves of Grass pioneered free verse in celebration of democracy, the body, and the cosmos. *Poems: #0881, #0882, #0883, #0884, #0885, #0886, #0887, #0888, #0889, #0890, #0891, #0892, #0893, #0894, #0895*
+- **Walter de la Mare** (1873–1956; England) — English poet, short-story writer, and novelist known for haunting, dreamlike verse for adults and children. *Poems: #1288*
+- **Walter Savage Landor** (1775–1864; England) — English poet and prose stylist whose epigrammatic, classically chiseled short lyrics were admired by Ezra Pound and W.B. Yeats. *Poems: #0896, #0897, #0898*
+- **Wang Changling** (698–756 CE; Tang Dynasty China) — High Tang master of the seven-syllable quatrain, famous for frontier war ballads and palace laments. *Poems: #0267, #0268*
+- **Wang Wei** (c. 699–761 CE; Tang Dynasty China) — Tang dynasty poet, painter, musician, and statesman whose serene quatrains embody Chan Buddhist stillness and mountain scenery. *Poems: #0269, #0270, #0271, #0272, #0273, #0274, #0275, #0276*
+- **Wei Yingwu** (737–792 CE; Tang Dynasty China) — Tang poet and provincial governor known for quiet, meditative nature lyrics reminiscent of Tao Yuanming. *Poems: #0277, #0278, #0279*
+- **Wilfred Owen** (1893–1918; England) — English soldier-poet whose searing, pararhymed testimony on World War I trench warfare reshaped modern war poetry. *Poems: #1289, #1290, #1291, #1292, #1293, #1294, #1295, #1296, #1297*
+- **William Blake** (1757–1827; England) — English visionary poet, painter, and printmaker whose illuminated Songs of Innocence and of Experience fuse lyric simplicity with radical prophetic critique. *Poems: #0543, #0544, #0545, #0546, #0547, #0548, #0549, #0550, #0551, #0552, #0553, #0554, #0555, #0556, #0557, #0558, #0559, #0560, #0899*
+- **William Carlos Williams** (1883–1963; United States) — American modernist poet and pediatrician in Rutherford, New Jersey, who championed plainspoken American speech and 'no ideas but in things.' *Poems: #1298, #1299, #1300, #1301, #1302, #1303, #1304, #1305, #1306, #1307, #1308, #1309, #1310, #1311, #1312, #1313, #1314, #1315, #1438*
+- **William Cowper** (1731–1800; England) — English poet and hymnwriter whose conversational nature verse and intimate struggles with melancholy bridged Augustan and Romantic sensibility. *Poems: #0561, #0562*
+- **William Ernest Henley** (1849–1903; England) — English poet, critic, and editor best known for the stoic lyric 'Invictus' (1875). *Poems: #0900, #0901, #0902*
+- **William Lisle Bowles** (1762–1850; England) — English cleric and poet whose Fourteen Sonnets (1789) deeply influenced the young Coleridge and Wordsworth. *Poems: #0563*
+- **William Morris** (1834–1896; England) — English textile designer, socialist activist, and Pre-Raphaelite poet associated with the Arts and Crafts movement. *Poems: #0903, #0904*
+- **William Shakespeare** (1564–1616; England) — English playwright, poet, and actor of Stratford-upon-Avon and London, widely regarded as the preeminent dramatist and sonneteer in the English language. *Poems: #0417, #0418, #0419, #0420, #0421, #0422, #0423, #0424, #0425, #0426, #0427, #0428, #0429, #0430, #0431, #0432, #0433, #0434, #0435, #0436, #0437, #0438, #0439, #0440, #0441, #0442, #0443, #0444, #0445, #0446, #0447, #0448, #0449, #0450*
+- **William Wordsworth** (1770–1850; England) — Co-founder of English Romanticism with Samuel Taylor Coleridge and Poet Laureate (1843–1850), celebrated for lyrics of nature, memory, and ordinary life. *Poems: #0905, #0906, #0907, #0908, #0909, #0910, #0911, #0912, #0913, #0914, #0915, #0916, #0917, #0918, #0919, #0920, #0921*
+- **Wisława Szymborska** (1923–2012; Poland) — Polish Nobel laureate celebrated for her ironic clarity, philosophical wit, and quiet wonder at the fragility of ordinary existence. *Poems: #1439, #1440, #1441*
+- **Wole Soyinka** (b. 1934; Nigeria) — Nigerian Nobel laureate playwright, poet, and essayist whose dramas weave Yoruba ritual, myth, music, and English poetic tragedy. *Poems: #1442*
+- **Xenophanes** (c. 570 – c. 475 BCE; Colophon, Ionia (later Elea)) — Ionian poet-philosopher from Colophon who attacked anthropomorphic gods and is often counted the forerunner of the Eleatic school. *Poems: #0124*
+- **Xu Shu** (fl. 2nd c. CE; Eastern Han China) — Eastern Han poet praised in early Chinese anthologies for her poignant verse letters exchanged with her husband Qin Jia. *Poems: #0125*
+- **Xu Zhimo** (1897–1931; China) — Celebrated early twentieth-century Chinese romantic poet and co-founder of the Crescent Moon Society, educated in part at King's College, Cambridge. *Poems: #1316*
+- **Yehuda Amichai** (1924–2000; Israel) — German-born Israeli poet and novelist credited with pioneering colloquial modern Hebrew poetry, blending everyday domestic detail with history, love, and theology. *Poems: #1443, #1444, #1445*
+- **Yosa Buson** (1716–1784; Japan) — Eighteenth-century Japanese haiku master and Nanga painter who revitalized the Edo haikai tradition with painterly visual clarity, lyrical atmosphere, and classical literary allusion. *Poems: #0564, #0565, #0566, #0567, #0568, #0569, #0570*
+- **Yosano Akiko** (1878–1942; Japan) — Pioneering modern Japanese feminist, poet, and translator whose passionate 1901 tanka collection Midaregami (Tangled Hair) revolutionized waka. *Poems: #1317, #1318, #1319, #1320, #1321, #1322*
+- **Yun Seondo** (1587–1671; Korea) — Joseon Korean statesman and master poet (pen name Gosan) whose vernacular sijo cycles, notably Song of Five Friends and The Fisherman's Calendar, brought classical Korean nature poetry to its height. *Poems: #0451*
+- **Zeami Motokiyo** (c. 1363–c. 1443; Japan (Muromachi Period)) — Japanese actor, theorist, and playwright who, alongside his father Kan'ami, brought classic Nō theatre and its aesthetics of yūgen to perfection. *Poems: #0280, #0281*
+- **Zhuangzi** (c. 369-286 BCE; China (Zhou dynasty)) — Zhuangzi (Zhuang Zhou) was a Chinese philosopher of the Warring States period to whom the Zhuangzi is traditionally attributed, though scholars hold that only its Inner Chapters are likely his own work. *Poems: #0126, #0127*

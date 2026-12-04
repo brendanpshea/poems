@@ -18,6 +18,7 @@
     gender: "",
     origin: "",
     type: "",
+    theme: "",
     author: "",
     sort: "chronological",
     page: 1,
@@ -34,6 +35,7 @@
   const genderFilter = document.getElementById("genderFilter");
   const originFilter = document.getElementById("originFilter");
   const typeFilter = document.getElementById("typeFilter");
+  const themeFilter = document.getElementById("themeFilter");
   const authorFilter = document.getElementById("authorFilter");
   const sortSelect = document.getElementById("sortSelect");
   const resultsCount = document.getElementById("resultsCount");
@@ -87,6 +89,16 @@
     fillSelect(genderFilter, "All Genders", countBy(poems, (p) => p.gender));
     fillSelect(originFilter, "All Origins", countBy(poems, (p) => p.origin));
     fillSelect(authorFilter, "All Poets", countBy(poems, (p) => p.author), true);
+
+    for (const t of DATA.meta.themes || []) {
+      const n = poems.filter((p) => (p.themes || []).includes(t.id)).length;
+      if (!n) continue;
+      const opt = document.createElement("option");
+      opt.value = t.id;
+      opt.textContent = `${t.label} (${n})`;
+      themeFilter.appendChild(opt);
+    }
+    themeFilter.closest(".filter-group").hidden = themeFilter.options.length < 2;
   }
 
   function applyFilters() {
@@ -97,6 +109,7 @@
       if (state.gender && p.gender !== state.gender) return false;
       if (state.origin && p.origin !== state.origin) return false;
       if (state.author && p.author !== state.author) return false;
+      if (state.theme && !(p.themes || []).includes(state.theme)) return false;
       if (state.type === "public_domain" && p.copyright_status !== "public_domain") return false;
       if (state.type === "fair_use_excerpt" && !p.is_excerpt) return false;
       if (state.type === "collection" && !p.is_collection) return false;
@@ -421,6 +434,10 @@
     state.type = e.target.value;
     applyFilters();
   });
+  themeFilter.addEventListener("change", (e) => {
+    state.theme = e.target.value;
+    applyFilters();
+  });
   authorFilter.addEventListener("change", (e) => {
     state.author = e.target.value;
     applyFilters();
@@ -431,8 +448,8 @@
   });
 
   document.getElementById("clearFiltersBtn").addEventListener("click", () => {
-    state.search = state.era = state.lang = state.gender = state.origin = state.type = state.author = "";
-    searchInput.value = eraFilter.value = langFilter.value = genderFilter.value = originFilter.value = typeFilter.value = authorFilter.value = "";
+    state.search = state.era = state.lang = state.gender = state.origin = state.type = state.theme = state.author = "";
+    searchInput.value = eraFilter.value = langFilter.value = genderFilter.value = originFilter.value = typeFilter.value = themeFilter.value = authorFilter.value = "";
     state.sort = "chronological";
     sortSelect.value = "chronological";
     applyFilters();

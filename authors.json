@@ -2679,5 +2679,33 @@
     "tradition": "Russian Futurism",
     "gender": "Male",
     "bio": "Pioneering Russian Futurist poet whose declamatory, boldly inventive verse became the voice of the early Soviet avant-garde."
+  },
+  "Empedocles": {
+    "dates": "c. 494 – c. 434 BCE",
+    "origin": "Akragas (Agrigento), Sicily",
+    "tradition": "Presocratic Philosophical Poetry",
+    "gender": "Male",
+    "bio": "Empedocles of Akragas was a Greek Presocratic philosopher, poet and statesman who wrote the hexameter poem On Nature, with its cosmic cycle of Love and Strife."
+  },
+  "Seneca the Younger": {
+    "dates": "c. 4 BCE – 65 CE",
+    "origin": "Ancient Rome (born in Corduba, Hispania)",
+    "tradition": "Roman Stoic Tragedy",
+    "gender": "Male",
+    "bio": "Lucius Annaeus Seneca was a Roman Stoic philosopher, statesman and dramatist, tutor and adviser to Nero, whose verse tragedies strongly influenced Renaissance drama."
+  },
+  "Boethius": {
+    "dates": "c. 477–524 CE",
+    "origin": "Ostrogothic Italy (Rome)",
+    "tradition": "Late Antique Latin Philosophical Verse",
+    "gender": "Male",
+    "bio": "Anicius Manlius Severinus Boethius was a Roman senator and philosopher who wrote The Consolation of Philosophy in prison before his execution under Theodoric."
+  },
+  "Friedrich Nietzsche": {
+    "dates": "1844–1900",
+    "origin": "Germany",
+    "tradition": "German Philosophical Lyric",
+    "gender": "Male",
+    "bio": "Friedrich Nietzsche was a German philosopher, classical philologist and poet whose works, including Also sprach Zarathustra, profoundly shaped modern thought."
   }
 }

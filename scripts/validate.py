@@ -98,6 +98,30 @@ MODERN_REQUIRED = {
 }
 
 
+LINE_TARGET = 20
+LINE_LIMIT = 22  # allowed without comment, so a complete short poem need not be cut
+LINE_LIMIT_WITH_REASON = 28  # allowed only with a stated reason in the front matter
+
+
+def line_limit_error(meta: dict, n: int) -> str | None:
+    """Entries aim for 20 lines and may run to 22. A file may go a little further, up to 28,
+    when cutting it would lose something essential (a refrain, a closing line, the turn of an
+    argument), by giving the reason in ``line_limit_exception: "<why>"``."""
+    reason = str(meta.get("line_limit_exception") or "").strip()
+    if n <= LINE_LIMIT:
+        if reason:
+            return f"line_limit_exception is set but the poem has only {n} lines; remove it"
+        return None
+    if not reason:
+        return (
+            f"{n} verse lines exceeds limit of {LINE_LIMIT} (target is {LINE_TARGET}); "
+            f'up to {LINE_LIMIT_WITH_REASON} is allowed with line_limit_exception: "<reason>"'
+        )
+    if n > LINE_LIMIT_WITH_REASON:
+        return f"{n} verse lines exceeds even the excepted limit of {LINE_LIMIT_WITH_REASON}"
+    return None
+
+
 def is_modern(path: Path) -> bool:
     """True for a modern-translation sibling file (<slug>.modern.md)."""
     return path.name.endswith(MODERN_SUFFIX)
@@ -200,8 +224,9 @@ def validate_modern_files(errors: list[str]) -> Counter:
             n = count_verse_lines(parsed["verse"])
             if "PENDING" in parsed["verse"] or n == 0:
                 errors.append(f"{mp}: published but has no translation")
-            if n > 22:
-                errors.append(f"{mp}: {n} verse lines exceeds limit of 22 (target is 20)")
+            err = line_limit_error(meta, n)
+            if err:
+                errors.append(f"{mp}: {err}")
             if meta["verse_lines"] != n:
                 errors.append(f"{mp}: frontmatter verse_lines={meta['verse_lines']} != actual={n}")
             if not parsed["note"] or parsed["note"] == "PENDING":
@@ -257,8 +282,9 @@ def validate(strict_total: bool = False) -> int:
         actual_lines = count_verse_lines(verse_text)
         if actual_lines == 0:
             errors.append(f"{pf}: empty poem verse")
-        if actual_lines > 22:
-            errors.append(f"{pf}: {actual_lines} verse lines exceeds limit of 22 (target is 20)")
+        err = line_limit_error(meta, actual_lines)
+        if err:
+            errors.append(f"{pf}: {err}")
         if meta["verse_lines"] != actual_lines:
             errors.append(
                 f"{pf}: frontmatter verse_lines={meta['verse_lines']} != actual={actual_lines}"
@@ -310,8 +336,8 @@ def validate(strict_total: bool = False) -> int:
     total = sum(author_counts.values())
     post_1900 = era_counts["06_early_twentieth_century"] + era_counts["07_mid_to_contemporary"]
 
-    if strict_total and total != 1431:
-        errors.append(f"Total poems is {total}, expected 1431")
+    if strict_total and total != 1445:
+        errors.append(f"Total poems is {total}, expected 1445")
 
     print(f"Total poems: {total}")
     print(f"Unique authors: {len(author_counts)}")

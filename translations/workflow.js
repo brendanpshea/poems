@@ -77,7 +77,7 @@ const REVIEW_SCHEMA = {
 
 const HOUSE = `House policy:
 - Goal: translations a modern general reader can enjoy and memorise, faithful to what the poem says and does. Plain contemporary English: no thee/thou/o'er/'tis, no inverted syntax, no poeticisms, and no slang or idiom that will date.
-- Form: same number of lines as the Original section and the same stanza shape (each haiku becomes three lines; a set of short poems stays in order, separated by blank lines). Never more than 20 verse lines. Find a living English equivalent for the metre (it may be loosened). Rhymed originals default to metre with slant rhyme or no rhyme; full rhyme only where it comes without padding or distortion. Never pad to count syllables in haiku/tanka.
+- Form: same number of lines as the Original section and the same stanza shape (each haiku becomes three lines; a set of short poems stays in order, separated by blank lines). Never more than 20 verse lines (22 to complete a poem; more only if the file's front matter already has line_limit_exception). Find a living English equivalent for the metre (it may be loosened). Rhymed originals default to metre with slant rhyme or no rhyme; full rhyme only where it comes without padding or distortion. Never pad to count syllables in haiku/tanka.
 - Fixed forms stay recognisable as the form. A sonnet must read as a sonnet: 14 lines of iambic pentameter (natural, not metronomic), the original's octave/sestet or quatrain division with the turn in the same place, and a real rhyme scheme modelled on the original's (e.g. ABBA ABBA CDE CDE for Petrarch), using slant rhyme freely to avoid padding or distorted sense. The same goes for other strict forms (terza rima, ballade, villanelle, ghazal refrain): keep the defining pattern, with slant rhyme where needed.
 - Nothing added, dropped, softened or explained inside the verse.
 - The wording must be the translator's own: no phrasing reused from the old translation or from any published modern translation.`
@@ -136,7 +136,7 @@ ${HOUSE}
 For each poem do two separate passes:
 A. Fidelity: go through the original line by line against the new translation. Note every mistranslation, omission, addition, softening, or shift of tone or image. Check the Original section itself: right poem, complete for its scope, uncorrupted?
 B. Readability: read the English alone, by ear. Note anything archaic, stiff, padded, inverted, translationese or tone-deaf; forced rhyme; rhythm that stumbles; lines that would be hard to memorise; lines that read as flat prose chopped into verse or run much longer than their neighbours; phrasing lifted from the old translation or closely echoing a well-known published modern translation.
-Also check mechanics: line count and stanza shape match the original, at most 20 verse lines, verse_lines correct, Translator's Note present and accurate.
+Also check mechanics: line count and stanza shape match the original, at most 20 verse lines (22 to complete a poem; up to 28 if the front matter has line_limit_exception), verse_lines correct, Translator's Note present and accurate.
 
 Verdict per poem:
 - "approve" if there are no meaning errors and at most trivial quibbles: set the status line to "approved" and change nothing else.

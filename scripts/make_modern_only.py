@@ -67,6 +67,7 @@ def main() -> int:
             f"is_excerpt: {'true' if meta.get('is_excerpt') else 'false'}",
             f"verse_lines: {count}",
             "modern_only: true",
+            *([f"line_limit_exception: {q(meta['line_limit_exception'])}"] if meta.get("line_limit_exception") else []),
             "---",
             "",
             f"# {meta['title']}",

@@ -1,0 +1,17 @@
+{
+  "philosophy": {
+    "label": "Philosophical Verse",
+    "authors": [
+      "Lucretius", "Parmenides", "Xenophanes", "Cleanthes", "Empedocles", "Seneca the Younger",
+      "Boethius", "Laozi", "Zhuangzi", "Omar Khayyam", "Bhartrihari", "Friedrich Nietzsche",
+      "Giordano Bruno", "Tommaso Campanella", "Angelus Silesius", "Nagarjuna"
+    ],
+    "files": [
+      "poems/01_ancient_and_classical/vedic-rishis-rigveda/rigveda-10-129-hymn-of-creation-nasadiya-sukta",
+      "poems/01_ancient_and_classical/anonymous-ancient-israel/ecclesiastes-3-1-8-to-every-thing-there-is-a-season",
+      "poems/04_eighteenth_century/alexander-pope/an-essay-on-man-epistle-ii-the-proper-study-of-mankind-is-man",
+      "poems/05_nineteenth_century/giacomo-leopardi/l-infinito-the-infinite-closing-excerpt",
+      "poems/06_early_twentieth_century/fernando-pessoa/the-keeper-of-sheep-poem-ii"
+    ]
+  }
+}
